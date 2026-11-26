@@ -1,0 +1,678 @@
+assetId,assetType,category,outputPath,triBudget,specNotes,status
+FPS_HoldBox_Idle,animation,anim_fps,Assets/_Project/Art/Animations/FPS_HoldBox_Idle.fbx,N/A,"30 FPS In-Place Baked NLA - 60f loop, two-handed crate carry idle",ready
+FPS_HoldBox_Walk,animation,anim_fps,Assets/_Project/Art/Animations/FPS_HoldBox_Walk.fbx,N/A,"30 FPS In-Place Baked NLA - 30f loop, two-handed crate carry walk bob",ready
+FPS_Idle,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Idle.fbx,N/A,"30 FPS In-Place Baked NLA - 60f loop, subtle breathing idle",ready
+FPS_Interact_Deposit,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Interact_Deposit.fbx,N/A,"30 FPS In-Place Baked NLA - 20f one-shot, place item into depot or drop box",ready
+FPS_Interact_Knock,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Interact_Knock.fbx,N/A,"30 FPS In-Place Baked NLA - 24f one-shot, 3 knock beats (f6, f12, f18)",ready
+FPS_Interact_Use,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Interact_Use.fbx,N/A,"30 FPS In-Place Baked NLA - 18f one-shot, press button or flip switch",ready
+FPS_Mix_Pour,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Mix_Pour.fbx,N/A,"30 FPS In-Place Baked NLA - 30f one-shot, pour fictional additive into mixer",ready
+FPS_Pack_Bag,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Pack_Bag.fbx,N/A,"30 FPS In-Place Baked NLA - 28f one-shot, scoop and seal product into bag",ready
+FPS_Phone_Idle,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Phone_Idle.fbx,N/A,"30 FPS In-Place Baked NLA - 60f loop, hold phone steady in left hand",ready
+FPS_Phone_Lower,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Phone_Lower.fbx,N/A,"30 FPS In-Place Baked NLA - 12f one-shot, lower phone out of view",ready
+FPS_Phone_Raise,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Phone_Raise.fbx,N/A,"30 FPS In-Place Baked NLA - 12f one-shot, raise phone in left hand",ready
+FPS_Phone_Swipe,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Phone_Swipe.fbx,N/A,"30 FPS In-Place Baked NLA - 12f one-shot, right hand swipe gesture",ready
+FPS_Phone_Tap,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Phone_Tap.fbx,N/A,"30 FPS In-Place Baked NLA - 10f one-shot, right index tap on phone screen",ready
+FPS_Phone_TossBurner,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Phone_TossBurner.fbx,N/A,"30 FPS In-Place Baked NLA - 22f one-shot, snap and toss burner phone",ready
+FPS_Tool_Harvest,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Tool_Harvest.fbx,N/A,"30 FPS In-Place Baked NLA - 24f one-shot, clip fictional crop with shears",ready
+FPS_Tool_Watering,animation,anim_fps,Assets/_Project/Art/Animations/FPS_Tool_Watering.fbx,N/A,"30 FPS In-Place Baked NLA - 36f loop, tilt watering can pour arc",ready
+ANIM_NPC_Carry,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_NPC_Carry.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_NPC_Idle,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_NPC_Idle.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_NPC_Interact_Depot,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_NPC_Interact_Depot.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_NPC_Operate_Machine,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_NPC_Operate_Machine.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_NPC_Pack_Table,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_NPC_Pack_Table.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_NPC_Phone_Hold_UpperBody,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_NPC_Phone_Hold_UpperBody.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_NPC_Water_Plant,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_NPC_Water_Plant.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_Special_Cartel_Idle,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_Special_Cartel_Idle.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_Special_Cop_Idle,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_Special_Cop_Idle.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_Special_Corp_Idle,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_Special_Corp_Idle.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_Special_Dock_Idle,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_Special_Dock_Idle.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_Special_Fixer_Idle,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_Special_Fixer_Idle.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_Special_Mafia_Idle,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_Special_Mafia_Idle.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_Special_Story_Idle,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_Special_Story_Idle.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+ANIM_Special_Street_Idle,animation,anim_humanoid,Assets/_Project/Art/Animations/ANIM_Special_Street_Idle.fbx,N/A,30 FPS In-Place Baked NLA animation clip,ready
+NPC_Carry_Idle,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Carry_Idle.fbx,N/A,"30 FPS In-Place Baked NLA - 60f loop, carrying crate idle",ready
+NPC_Carry_Walk,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Carry_Walk.fbx,N/A,"30 FPS In-Place Baked NLA - 30f loop, carrying crate walk",ready
+NPC_Door_Open_Greet,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Door_Open_Greet.fbx,N/A,"30 FPS In-Place Baked NLA - 36f one-shot, open door and greet player",ready
+NPC_Door_Peek_Suspicious,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Door_Peek_Suspicious.fbx,N/A,"30 FPS In-Place Baked NLA - 36f one-shot, peek through peephole suspiciously",ready
+NPC_Idle,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Idle.fbx,N/A,"30 FPS In-Place Baked NLA - 60f loop, standard NPC idle",ready
+NPC_Idle_Broker_Terminal,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Idle_Broker_Terminal.fbx,N/A,"30 FPS In-Place Baked NLA - 75f loop, Black Market broker encrypted tablet idle",ready
+NPC_Idle_Captain_Radio,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Idle_Captain_Radio.fbx,N/A,"30 FPS In-Place Baked NLA - 75f loop, maritime captain radio check idle",ready
+NPC_Idle_Corporate_Audit,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Idle_Corporate_Audit.fbx,N/A,"30 FPS In-Place Baked NLA - 75f loop, corporate auditor briefcase & pen idle",ready
+NPC_Idle_Detective_Dossier,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Idle_Detective_Dossier.fbx,N/A,"30 FPS In-Place Baked NLA - 75f loop, detective coffee & dossier idle",ready
+NPC_Idle_Gang_Boss,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Idle_Gang_Boss.fbx,N/A,"30 FPS In-Place Baked NLA - 75f loop, street gang boss confident sway",ready
+NPC_Idle_Smuggler_Manifest,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Idle_Smuggler_Manifest.fbx,N/A,"30 FPS In-Place Baked NLA - 75f loop, desert smuggler manifest clipboard idle",ready
+NPC_Idle_Story_Mentor,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Idle_Story_Mentor.fbx,N/A,"30 FPS In-Place Baked NLA - 75f loop, story mentor thoughtful stance",ready
+NPC_Idle_VIP_Ledger,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Idle_VIP_Ledger.fbx,N/A,"30 FPS In-Place Baked NLA - 75f loop, VIP buyer gold ledger idle",ready
+NPC_Interact_Depot,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Interact_Depot.fbx,N/A,"30 FPS In-Place Baked NLA - 30f one-shot, open depot and deposit/retrieve",ready
+NPC_Operate_Machine,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Operate_Machine.fbx,N/A,"30 FPS In-Place Baked NLA - 48f loop, operate machine controls",ready
+NPC_Pack_Table,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Pack_Table.fbx,N/A,"30 FPS In-Place Baked NLA - 40f loop, weigh and pack at table",ready
+NPC_Phone_Hold_UpperBody,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Phone_Hold_UpperBody.fbx,N/A,"30 FPS In-Place Baked NLA - 60f loop, upper-body phone hold mask",ready
+NPC_Run,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Run.fbx,N/A,"30 FPS In-Place Baked NLA - 20f loop, in-place run cycle",ready
+NPC_Surrender_Arrested,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Surrender_Arrested.fbx,N/A,"30 FPS In-Place Baked NLA - 36f one-shot, hands up surrender pose",ready
+NPC_Tired_Slouch,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Tired_Slouch.fbx,N/A,"30 FPS In-Place Baked NLA - 60f loop, fatigued worker slouch",ready
+NPC_Walk,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Walk.fbx,N/A,"30 FPS In-Place Baked NLA - 30f loop, in-place walk cycle",ready
+NPC_Water_Plant,animation,anim_humanoid,Assets/_Project/Art/Animations/NPC_Water_Plant.fbx,N/A,"30 FPS In-Place Baked NLA - 45f loop, water grow rack plants",ready
+SFX_BlackMarket_Auction_Gavel,audio_sfx,sfx,Assets/_Project/Audio/SFX_BlackMarket_Auction_Gavel.wav,N/A,Wooden gavel strike for auction win,ready
+SFX_Cash_Count_Paper,audio_sfx,sfx,Assets/_Project/Audio/SFX_Cash_Count_Paper.wav,N/A,Crisp banknotes shuffling,ready
+SFX_Depot_Brick_Slide,audio_sfx,sfx,Assets/_Project/Audio/SFX_Depot_Brick_Slide.wav,N/A,Gritty stone brick scraping loose,ready
+SFX_Depot_Drop_Item,audio_sfx,sfx,Assets/_Project/Audio/SFX_Depot_Drop_Item.wav,N/A,Package thud placed inside depot,ready
+SFX_Depot_Locker_Open,audio_sfx,sfx,Assets/_Project/Audio/SFX_Depot_Locker_Open.wav,N/A,Metal station locker latch and swing,ready
+SFX_Depot_Manhole_Lift,audio_sfx,sfx,Assets/_Project/Audio/SFX_Depot_Manhole_Lift.wav,N/A,Heavy iron manhole cover clank,ready
+SFX_Depot_Safe_Beep,audio_sfx,sfx,Assets/_Project/Audio/SFX_Depot_Safe_Beep.wav,N/A,Electronic keypad beep and bolt unlock,ready
+SFX_Depot_Trunk_Pop,audio_sfx,sfx,Assets/_Project/Audio/SFX_Depot_Trunk_Pop.wav,N/A,Car trunk latch pop and creak,ready
+SFX_Door_Angry_Shout,audio_sfx,sfx,Assets/_Project/Audio/SFX_Door_Angry_Shout.wav,N/A,Muffled irritated voice behind door,ready
+SFX_Door_Close_Latch,audio_sfx,sfx,Assets/_Project/Audio/SFX_Door_Close_Latch.wav,N/A,Door shut and latch,ready
+SFX_Door_Knock_Metal,audio_sfx,sfx,Assets/_Project/Audio/SFX_Door_Knock_Metal.wav,N/A,3-beat heavy steel door knock,ready
+SFX_Door_Knock_Wood,audio_sfx,sfx,Assets/_Project/Audio/SFX_Door_Knock_Wood.wav,N/A,3-beat hollow wooden door knock,ready
+SFX_Door_Locked_Rattle,audio_sfx,sfx,Assets/_Project/Audio/SFX_Door_Locked_Rattle.wav,N/A,Locked doorknob rattle,ready
+SFX_Door_Open_Creak,audio_sfx,sfx,Assets/_Project/Audio/SFX_Door_Open_Creak.wav,N/A,Door hinge swing open,ready
+SFX_Door_Peephole_Slide,audio_sfx,sfx,Assets/_Project/Audio/SFX_Door_Peephole_Slide.wav,N/A,Metal peephole shutter slide open/close,ready
+SFX_Door_Unlock_Bolt,audio_sfx,sfx,Assets/_Project/Audio/SFX_Door_Unlock_Bolt.wav,N/A,Deadbolt slide and latch click,ready
+SFX_Faction_Deal_Stamp,audio_sfx,sfx,Assets/_Project/Audio/SFX_Faction_Deal_Stamp.wav,N/A,Heavy ink stamp thud on contract,ready
+SFX_Farm_Harvest_Snip,audio_sfx,sfx,Assets/_Project/Audio/SFX_Farm_Harvest_Snip.wav,N/A,Pruning shears crisp snip,ready
+SFX_Farm_Soil_Scoop,audio_sfx,sfx,Assets/_Project/Audio/SFX_Farm_Soil_Scoop.wav,N/A,Potting soil rustle and pat,ready
+SFX_Farm_Water_Pour,audio_sfx,sfx,Assets/_Project/Audio/SFX_Farm_Water_Pour.wav,N/A,Watering can gentle pour on soil,ready
+SFX_Fishing_Cast_Line,audio_sfx,sfx,Assets/_Project/Audio/SFX_Fishing_Cast_Line.wav,N/A,Fishing rod cast zip and splash,ready
+SFX_Fishing_Catch_Splash,audio_sfx,sfx,Assets/_Project/Audio/SFX_Fishing_Catch_Splash.wav,N/A,Water splash on fish catch,ready
+SFX_Fishing_Reel_Click,audio_sfx,sfx,Assets/_Project/Audio/SFX_Fishing_Reel_Click.wav,N/A,Fishing reel rapid clicking,ready
+SFX_Handcuffs_Click,audio_sfx,sfx,Assets/_Project/Audio/SFX_Handcuffs_Click.wav,N/A,Metal handcuff ratchet click,ready
+SFX_Loot_Rummage,audio_sfx,sfx,Assets/_Project/Audio/SFX_Loot_Rummage.wav,N/A,Trash/crate rummage rustle,ready
+SFX_Machine_Batch_Done,audio_sfx,sfx,Assets/_Project/Audio/SFX_Machine_Batch_Done.wav,N/A,Mechanical ding when batch finishes,ready
+SFX_Machine_Fault_Buzz,audio_sfx,sfx,Assets/_Project/Audio/SFX_Machine_Fault_Buzz.wav,N/A,Overload warning buzzer,ready
+SFX_Machine_Loop_Hum,audio_sfx,sfx,Assets/_Project/Audio/SFX_Machine_Loop_Hum.wav,N/A,Steady low-poly factory machine hum,ready
+SFX_Machine_Power_Off,audio_sfx,sfx,Assets/_Project/Audio/SFX_Machine_Power_Off.wav,N/A,Machine power-down hum,ready
+SFX_Machine_Power_On,audio_sfx,sfx,Assets/_Project/Audio/SFX_Machine_Power_On.wav,N/A,Industrial breaker clunk and spin-up,ready
+SFX_Mix_Blend_Hum,audio_sfx,sfx,Assets/_Project/Audio/SFX_Mix_Blend_Hum.wav,N/A,Mixing station mechanical whirr,ready
+SFX_Mix_Pour_Liquid,audio_sfx,sfx,Assets/_Project/Audio/SFX_Mix_Pour_Liquid.wav,N/A,Fictional solution glug into mixing bowl,ready
+SFX_Mix_Powder_Shake,audio_sfx,sfx,Assets/_Project/Audio/SFX_Mix_Powder_Shake.wav,N/A,Fictional powder sprinkle/shake,ready
+SFX_Pack_Bag_Zip,audio_sfx,sfx,Assets/_Project/Audio/SFX_Pack_Bag_Zip.wav,N/A,Resealable baggie zip seal,ready
+SFX_Pack_Jar_Lid,audio_sfx,sfx,Assets/_Project/Audio/SFX_Pack_Jar_Lid.wav,N/A,Glass jar screw lid twist,ready
+SFX_Pack_Tape_Box,audio_sfx,sfx,Assets/_Project/Audio/SFX_Pack_Tape_Box.wav,N/A,Shipping box packing tape rip,ready
+SFX_Phone_Alert_Emergency,audio_sfx,sfx,Assets/_Project/Audio/SFX_Phone_Alert_Emergency.wav,N/A,44.1kHz 16-bit mono/stereo stylized game SFX,ready
+SFX_Phone_Alert_High,audio_sfx,sfx,Assets/_Project/Audio/SFX_Phone_Alert_High.wav,N/A,44.1kHz 16-bit mono/stereo stylized game SFX,ready
+SFX_Phone_Camera_Shutter,audio_sfx,sfx,Assets/_Project/Audio/SFX_Phone_Camera_Shutter.wav,N/A,Digital camera shutter click,ready
+SFX_Phone_Lower,audio_sfx,sfx,Assets/_Project/Audio/SFX_Phone_Lower.wav,N/A,Pocket tuck sound,ready
+SFX_Phone_Notify_Low,audio_sfx,sfx,Assets/_Project/Audio/SFX_Phone_Notify_Low.wav,N/A,44.1kHz 16-bit mono/stereo stylized game SFX,ready
+SFX_Phone_Notify_Normal,audio_sfx,sfx,Assets/_Project/Audio/SFX_Phone_Notify_Normal.wav,N/A,44.1kHz 16-bit mono/stereo stylized game SFX,ready
+SFX_Phone_Raise,audio_sfx,sfx,Assets/_Project/Audio/SFX_Phone_Raise.wav,N/A,Fabric pocket draw sound,ready
+SFX_Phone_Swipe,audio_sfx,sfx,Assets/_Project/Audio/SFX_Phone_Swipe.wav,N/A,Touchscreen UI soft whoosh,ready
+SFX_Phone_Tap,audio_sfx,sfx,Assets/_Project/Audio/SFX_Phone_Tap.wav,N/A,Touchscreen UI tap click,ready
+SFX_Phone_TossBurner,audio_sfx,sfx,Assets/_Project/Audio/SFX_Phone_TossBurner.wav,N/A,Plastic snap and clatter on concrete,ready
+SFX_Police_Radio_Chatter,audio_sfx,sfx,Assets/_Project/Audio/SFX_Police_Radio_Chatter.wav,N/A,Short stylized walkie-talkie squelch,ready
+SFX_Police_Siren_Distant,audio_sfx,sfx,Assets/_Project/Audio/SFX_Police_Siren_Distant.wav,N/A,Distant city police siren wail,ready
+SFX_Power_Blackout_Down,audio_sfx,sfx,Assets/_Project/Audio/SFX_Power_Blackout_Down.wav,N/A,City transformer power-down boom,ready
+SFX_UI_Cash_Register,audio_sfx,sfx,Assets/_Project/Audio/SFX_UI_Cash_Register.wav,N/A,Cash payout / bank transfer chime,ready
+SFX_UI_Unlock_Card,audio_sfx,sfx,Assets/_Project/Audio/SFX_UI_Unlock_Card.wav,N/A,Stylized synth chord for unlock banner,ready
+SFX_Vehicle_Engine_Start,audio_sfx,sfx,Assets/_Project/Audio/SFX_Vehicle_Engine_Start.wav,N/A,Low-poly van/scooter engine ignition,ready
+SFX_Vehicle_Horn_Short,audio_sfx,sfx,Assets/_Project/Audio/SFX_Vehicle_Horn_Short.wav,N/A,Short car horn honk,ready
+SFX_Vehicle_Trunk_Slam,audio_sfx,sfx,Assets/_Project/Audio/SFX_Vehicle_Trunk_Slam.wav,N/A,Vehicle cargo trunk slam,ready
+SFX_Weather_Rain_Loop,audio_sfx,sfx,Assets/_Project/Audio/SFX_Weather_Rain_Loop.wav,N/A,Stylized city rain ambience loop,ready
+SFX_Weather_Thunder_Clap,audio_sfx,sfx,Assets/_Project/Audio/SFX_Weather_Thunder_Clap.wav,N/A,Deep storm thunder rumble,ready
+ICO_Crest_AlchemistGuild,icon,crest,Assets/_Project/Art/Icons/ICO_Crest_AlchemistGuild.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Crest_CorporateSyndicate,icon,crest,Assets/_Project/Art/Icons/ICO_Crest_CorporateSyndicate.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Crest_CorruptPolice,icon,crest,Assets/_Project/Art/Icons/ICO_Crest_CorruptPolice.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Crest_DockPirates,icon,crest,Assets/_Project/Art/Icons/ICO_Crest_DockPirates.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Crest_ItalianMafia,icon,crest,Assets/_Project/Art/Icons/ICO_Crest_ItalianMafia.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Crest_MexicoCartel,icon,crest,Assets/_Project/Art/Icons/ICO_Crest_MexicoCartel.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Crest_StreetGang,icon,crest,Assets/_Project/Art/Icons/ICO_Crest_StreetGang.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Achievements,icon,icon,Assets/_Project/Art/Icons/ICON_App_Achievements.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Bank,icon,icon,Assets/_Project/Art/Icons/ICON_App_Bank.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Calendar,icon,icon,Assets/_Project/Art/Icons/ICON_App_Calendar.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Camera,icon,icon,Assets/_Project/Art/Icons/ICON_App_Camera.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Contacts,icon,icon,Assets/_Project/Art/Icons/ICON_App_Contacts.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Contracts,icon,icon,Assets/_Project/Art/Icons/ICON_App_Contracts.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Crew,icon,icon,Assets/_Project/Art/Icons/ICON_App_Crew.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_DarkNet,icon,icon,Assets/_Project/Art/Icons/ICON_App_DarkNet.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Employees,icon,icon,Assets/_Project/Art/Icons/ICON_App_Employees.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Factions,icon,icon,Assets/_Project/Art/Icons/ICON_App_Factions.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Fishing,icon,icon,Assets/_Project/Art/Icons/ICON_App_Fishing.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Journal,icon,icon,Assets/_Project/Art/Icons/ICON_App_Journal.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_LawHeat,icon,icon,Assets/_Project/Art/Icons/ICON_App_LawHeat.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Map,icon,icon,Assets/_Project/Art/Icons/ICON_App_Map.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Market,icon,icon,Assets/_Project/Art/Icons/ICON_App_Market.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Messages,icon,icon,Assets/_Project/Art/Icons/ICON_App_Messages.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_MiniGames,icon,icon,Assets/_Project/Art/Icons/ICON_App_MiniGames.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Music,icon,icon,Assets/_Project/Art/Icons/ICON_App_Music.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_News,icon,icon,Assets/_Project/Art/Icons/ICON_App_News.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Notes,icon,icon,Assets/_Project/Art/Icons/ICON_App_Notes.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Ordering,icon,icon,Assets/_Project/Art/Icons/ICON_App_Ordering.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Production,icon,icon,Assets/_Project/Art/Icons/ICON_App_Production.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Properties,icon,icon,Assets/_Project/Art/Icons/ICON_App_Properties.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Settings,icon,icon,Assets/_Project/Art/Icons/ICON_App_Settings.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICON_App_Weather,icon,icon,Assets/_Project/Art/Icons/ICON_App_Weather.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_BaggedVerdis,icon,icon,Assets/_Project/Art/Icons/ICO_Item_BaggedVerdis.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_BaggiePack,icon,icon,Assets/_Project/Art/Icons/ICO_Item_BaggiePack.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_BarrelAgedSpirit,icon,icon,Assets/_Project/Art/Icons/ICO_Item_BarrelAgedSpirit.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_BlisterPack,icon,icon,Assets/_Project/Art/Icons/ICO_Item_BlisterPack.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_BlisterSheet,icon,icon,Assets/_Project/Art/Icons/ICO_Item_BlisterSheet.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_BottledSpirit,icon,icon,Assets/_Project/Art/Icons/ICO_Item_BottledSpirit.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_BoxedApparel,icon,icon,Assets/_Project/Art/Icons/ICO_Item_BoxedApparel.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_BrokenConsole,icon,icon,Assets/_Project/Art/Icons/ICO_Item_BrokenConsole.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_BrokenPhone,icon,icon,Assets/_Project/Art/Icons/ICO_Item_BrokenPhone.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_BurnerPhone,icon,icon,Assets/_Project/Art/Icons/ICO_Item_BurnerPhone.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_CaffeineBlend,icon,icon,Assets/_Project/Art/Icons/ICO_Item_CaffeineBlend.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_CashEnvelope,icon,icon,Assets/_Project/Art/Icons/ICO_Item_CashEnvelope.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_ChiliExtract,icon,icon,Assets/_Project/Art/Icons/ICO_Item_ChiliExtract.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_CigarBox,icon,icon,Assets/_Project/Art/Icons/ICO_Item_CigarBox.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_CigarBoxEmpty,icon,icon,Assets/_Project/Art/Icons/ICO_Item_CigarBoxEmpty.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_CigarWrapper,icon,icon,Assets/_Project/Art/Icons/ICO_Item_CigarWrapper.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_CitrusZest,icon,icon,Assets/_Project/Art/Icons/ICO_Item_CitrusZest.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_CleaningRag,icon,icon,Assets/_Project/Art/Icons/ICO_Item_CleaningRag.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_ColorDyePellet,icon,icon,Assets/_Project/Art/Icons/ICO_Item_ColorDyePellet.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_CommonFish,icon,icon,Assets/_Project/Art/Icons/ICO_Item_CommonFish.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_CrystalPrecursor,icon,icon,Assets/_Project/Art/Icons/ICO_Item_CrystalPrecursor.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_CuredLeaf,icon,icon,Assets/_Project/Art/Icons/ICO_Item_CuredLeaf.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_CuredVerdis,icon,icon,Assets/_Project/Art/Icons/ICO_Item_CuredVerdis.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_DamagedAntique,icon,icon,Assets/_Project/Art/Icons/ICO_Item_DamagedAntique.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_DigitalScale,icon,icon,Assets/_Project/Art/Icons/ICO_Item_DigitalScale.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_DistilledSpirit,icon,icon,Assets/_Project/Art/Icons/ICO_Item_DistilledSpirit.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_DriedVerdis,icon,icon,Assets/_Project/Art/Icons/ICO_Item_DriedVerdis.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_DuctTape,icon,icon,Assets/_Project/Art/Icons/ICO_Item_DuctTape.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_EmberSpice,icon,icon,Assets/_Project/Art/Icons/ICO_Item_EmberSpice.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_EmptyBottle,icon,icon,Assets/_Project/Art/Icons/ICO_Item_EmptyBottle.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_EmptyCan,icon,icon,Assets/_Project/Art/Icons/ICO_Item_EmptyCan.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_EnergyDrinkCan,icon,icon,Assets/_Project/Art/Icons/ICO_Item_EnergyDrinkCan.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_EnergyDrinkCase,icon,icon,Assets/_Project/Art/Icons/ICO_Item_EnergyDrinkCase.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_ExoticFish,icon,icon,Assets/_Project/Art/Icons/ICO_Item_ExoticFish.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_FabricDye,icon,icon,Assets/_Project/Art/Icons/ICO_Item_FabricDye.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_FabricRoll,icon,icon,Assets/_Project/Art/Icons/ICO_Item_FabricRoll.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_FakeTag,icon,icon,Assets/_Project/Art/Icons/ICO_Item_FakeTag.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_FilletPack,icon,icon,Assets/_Project/Art/Icons/ICO_Item_FilletPack.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_FilterSolvent,icon,icon,Assets/_Project/Art/Icons/ICO_Item_FilterSolvent.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_FishingBait,icon,icon,Assets/_Project/Art/Icons/ICO_Item_FishingBait.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_FishingRod,icon,icon,Assets/_Project/Art/Icons/ICO_Item_FishingRod.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_FlavorSyrup,icon,icon,Assets/_Project/Art/Icons/ICO_Item_FlavorSyrup.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_FrostPowder,icon,icon,Assets/_Project/Art/Icons/ICO_Item_FrostPowder.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_FuelCanister,icon,icon,Assets/_Project/Art/Icons/ICO_Item_FuelCanister.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_GlassJar,icon,icon,Assets/_Project/Art/Icons/ICO_Item_GlassJar.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_GoldLeaf,icon,icon,Assets/_Project/Art/Icons/ICO_Item_GoldLeaf.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_GrainMash,icon,icon,Assets/_Project/Art/Icons/ICO_Item_GrainMash.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_GrowthFertilizer,icon,icon,Assets/_Project/Art/Icons/ICO_Item_GrowthFertilizer.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_HandRolledCigar,icon,icon,Assets/_Project/Art/Icons/ICO_Item_HandRolledCigar.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_HoneyGlaze,icon,icon,Assets/_Project/Art/Icons/ICO_Item_HoneyGlaze.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_JarredVerdis,icon,icon,Assets/_Project/Art/Icons/ICO_Item_JarredVerdis.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_MicroChip,icon,icon,Assets/_Project/Art/Icons/ICO_Item_MicroChip.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_MintEssence,icon,icon,Assets/_Project/Art/Icons/ICO_Item_MintEssence.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_MixedVerdis,icon,icon,Assets/_Project/Art/Icons/ICO_Item_MixedVerdis.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_NeonDust,icon,icon,Assets/_Project/Art/Icons/ICO_Item_NeonDust.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_PackedCrystal,icon,icon,Assets/_Project/Art/Icons/ICO_Item_PackedCrystal.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_PackedPowder,icon,icon,Assets/_Project/Art/Icons/ICO_Item_PackedPowder.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_PearlShell,icon,icon,Assets/_Project/Art/Icons/ICO_Item_PearlShell.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_PhoneT1,icon,icon,Assets/_Project/Art/Icons/ICO_Item_PhoneT1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_PhoneT2,icon,icon,Assets/_Project/Art/Icons/ICO_Item_PhoneT2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_PhoneT3,icon,icon,Assets/_Project/Art/Icons/ICO_Item_PhoneT3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_PottingSoil,icon,icon,Assets/_Project/Art/Icons/ICO_Item_PottingSoil.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_PressedTablet,icon,icon,Assets/_Project/Art/Icons/ICO_Item_PressedTablet.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_PruningShears,icon,icon,Assets/_Project/Art/Icons/ICO_Item_PruningShears.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_PureCrystal,icon,icon,Assets/_Project/Art/Icons/ICO_Item_PureCrystal.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_RareFish,icon,icon,Assets/_Project/Art/Icons/ICO_Item_RareFish.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_RawCrystal,icon,icon,Assets/_Project/Art/Icons/ICO_Item_RawCrystal.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_RawMineralPowder,icon,icon,Assets/_Project/Art/Icons/ICO_Item_RawMineralPowder.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_RawVerdis,icon,icon,Assets/_Project/Art/Icons/ICO_Item_RawVerdis.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_RefinedPowder,icon,icon,Assets/_Project/Art/Icons/ICO_Item_RefinedPowder.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_RefurbishedConsole,icon,icon,Assets/_Project/Art/Icons/ICO_Item_RefurbishedConsole.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_RefurbishedPhone,icon,icon,Assets/_Project/Art/Icons/ICO_Item_RefurbishedPhone.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_ReplicaAntique,icon,icon,Assets/_Project/Art/Icons/ICO_Item_ReplicaAntique.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_RestoredAntique,icon,icon,Assets/_Project/Art/Icons/ICO_Item_RestoredAntique.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_ShippingBox,icon,icon,Assets/_Project/Art/Icons/ICO_Item_ShippingBox.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_SolderKit,icon,icon,Assets/_Project/Art/Icons/ICO_Item_SolderKit.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_StitchedGarment,icon,icon,Assets/_Project/Art/Icons/ICO_Item_StitchedGarment.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_TabletBinder,icon,icon,Assets/_Project/Art/Icons/ICO_Item_TabletBinder.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_ThermalCatalyst,icon,icon,Assets/_Project/Art/Icons/ICO_Item_ThermalCatalyst.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_VelvetOil,icon,icon,Assets/_Project/Art/Icons/ICO_Item_VelvetOil.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_VerdisSeeds,icon,icon,Assets/_Project/Art/Icons/ICO_Item_VerdisSeeds.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_WateringCan,icon,icon,Assets/_Project/Art/Icons/ICO_Item_WateringCan.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_WoodVarnish,icon,icon,Assets/_Project/Art/Icons/ICO_Item_WoodVarnish.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Item_YeastCulture,icon,icon,Assets/_Project/Art/Icons/ICO_Item_YeastCulture.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_AnalogCCTV_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_AnalogCCTV_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ArmoredFreightTruck_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ArmoredFreightTruck_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ArmoredPanicRoom_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ArmoredPanicRoom_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_AutoBeverageLine_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_AutoBeverageLine_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_AutoCasePacker_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_AutoCasePacker_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_AutonomousAGV_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_AutonomousAGV_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_BackupTurbineGen_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_BackupTurbineGen_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_BeltMerger_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_BeltMerger_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_BeltSplitter_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_BeltSplitter_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_BenchCanSeamer_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_BenchCanSeamer_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_BiometricDropBox_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_BiometricDropBox_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_BottlingBench_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_BottlingBench_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_CarbonFilter_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_CarbonFilter_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_CigarRollingBench_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_CigarRollingBench_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ClimateGreenhouse_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ClimateGreenhouse_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ClipGrowFan_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ClipGrowFan_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ColumnRefluxStill_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ColumnRefluxStill_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_CommercialBoxTruck_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_CommercialBoxTruck_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_CopperPotStill_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_CopperPotStill_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_CourierMotorcycle_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_CourierMotorcycle_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_CrossCutShredder_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_CrossCutShredder_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_CrystalChamber_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_CrystalChamber_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_CuringChamber_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_CuringChamber_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_DigitalScaleStation_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_DigitalScaleStation_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_DripSprinkler_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_DripSprinkler_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_DryingCabinet_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_DryingCabinet_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_DryingRack_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_DryingRack_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_DualDiePillPress_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_DualDiePillPress_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_EVChargingDock_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_EVChargingDock_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ElectricForklift_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ElectricForklift_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ElectricMixer_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ElectricMixer_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_EmbroideryLine_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_EmbroideryLine_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_FabricAirPot_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_FabricAirPot_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_FactoryPLCPanel_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_FactoryPLCPanel_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_FalseBottomStash_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_FalseBottomStash_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_FishFilletTable_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_FishFilletTable_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_FluorescentLight_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_FluorescentLight_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_FoldableEScooter_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_FoldableEScooter_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_FullSpecLED_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_FullSpecLED_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_GasGenerator_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_GasGenerator_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_GildingStudioBench_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_GildingStudioBench_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_GreenhousePod_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_GreenhousePod_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_GrowPot_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_GrowPot_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_GrowTent_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_GrowTent_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_GuardDogKennel_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_GuardDogKennel_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_HalogenLight_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_HalogenLight_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_HeavyCargoAGV_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_HeavyCargoAGV_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_HeavyPalletRack_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_HeavyPalletRack_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_HiddenWallSafe_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_HiddenWallSafe_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_HighYieldSolarArray_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_HighYieldSolarArray_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_HydroNutrientPump_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_HydroNutrientPump_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_HydroTray8_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_HydroTray8_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_IRMotionSensor_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_IRMotionSensor_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_IndustrialCarbonExtractor_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_IndustrialCarbonExtractor_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_IndustrialPowerWall_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_IndustrialPowerWall_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_InsulatedTent_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_InsulatedTent_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_KeypadDropBox_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_KeypadDropBox_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_LabCentrifuge_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_LabCentrifuge_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_LeverPillPress_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_LeverPillPress_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_LithiumBatteryPack_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_LithiumBatteryPack_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_LoaderRobotArm_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_LoaderRobotArm_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ManualPalletJack_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ManualPalletJack_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_MasterAutoMixer_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_MasterAutoMixer_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_MasterBlisterPress_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_MasterBlisterPress_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_MasterCigarPress_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_MasterCigarPress_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_MasterTelemetryPLC_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_MasterTelemetryPLC_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_MicroReflowStation_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_MicroReflowStation_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_MistRail_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_MistRail_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_MixingStation_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_MixingStation_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_NightVisionPTZ_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_NightVisionPTZ_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_OakAgingBarrel_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_OakAgingBarrel_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_OpticalBeltFilter_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_OpticalBeltFilter_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_OzoneOdorScrubber_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_OzoneOdorScrubber_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_PanelDeliveryVan_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_PanelDeliveryVan_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_PlantBed4_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_PlantBed4_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_PowderSifter_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_PowderSifter_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_PoweredConveyor_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_PoweredConveyor_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_PrecisionMixer_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_PrecisionMixer_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_QuadBarrelRack_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_QuadBarrelRack_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_QuantumLEDArray_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_QuantumLEDArray_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ReactionTank_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ReactionTank_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ReinforcedSteelDoor_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ReinforcedSteelDoor_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ReinforcedVault_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ReinforcedVault_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ResidentialDropBox_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ResidentialDropBox_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_RestorationBench_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_RestorationBench_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_RollerConveyor_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_RollerConveyor_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_RooftopSolarPanel_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_RooftopSolarPanel_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_RotaryPillPress_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_RotaryPillPress_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_RotaryRefiner_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_RotaryRefiner_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_SewingTable_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_SewingTable_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_SilentDieselGen_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_SilentDieselGen_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_SmartLoadBreaker_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_SmartLoadBreaker_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_SolderingBench_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_SolderingBench_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_SpeedBagTable_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_SpeedBagTable_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_StealthCargoDrone_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_StealthCargoDrone_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_StealthCargoVan_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_StealthCargoVan_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_SteelPrepBench_T2,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_SteelPrepBench_T2.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_StreetSkateboard_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_StreetSkateboard_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_SubPanelBreaker_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_SubPanelBreaker_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ThermalCooker_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ThermalCooker_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_ThermalNeutralizer_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_ThermalNeutralizer_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_TwinCrystallizer_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_TwinCrystallizer_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_TwinRobotArm_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_TwinRobotArm_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_UtilityCargoBike_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_UtilityCargoBike_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_VacuumCentrifuge_T4,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_VacuumCentrifuge_T4.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_VacuumHeatSealer_T3,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_VacuumHeatSealer_T3.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_WireStorageShelf_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_WireStorageShelf_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Mch_WoodPrepTable_T1,icon,icon,Assets/_Project/Art/Icons/ICO_Mch_WoodPrepTable_T1.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Boss_Cartel,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Boss_Cartel.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Boss_Cop,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Boss_Cop.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Boss_Corp,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Boss_Corp.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Boss_Dock,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Boss_Dock.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Boss_Mafia,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Boss_Mafia.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Boss_Street,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Boss_Street.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Boss_Syndicate,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Boss_Syndicate.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Broker_Kane,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Broker_Kane.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Cust_Chloe,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Cust_Chloe.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Cust_Devon,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Cust_Devon.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Cust_Marco,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Cust_Marco.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Cust_Mei,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Cust_Mei.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Cust_Nadia,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Cust_Nadia.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Cust_Tomas,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Cust_Tomas.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Fence_Linh,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Fence_Linh.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Fixer_Hung,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Fixer_Hung.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Shop_Electronics,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Shop_Electronics.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Shop_Garden,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Shop_Garden.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Shop_Hardware,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Shop_Hardware.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Shop_Pawn,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Shop_Pawn.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Shop_Pharmacy,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Shop_Pharmacy.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Story_Ally,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Story_Ally.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Story_Detective,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Story_Detective.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Story_Lawyer,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Story_Lawyer.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Story_Mentor,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Story_Mentor.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_01,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_01.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_02,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_02.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_03,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_03.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_04,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_04.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_05,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_05.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_06,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_06.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_07,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_07.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_08,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_08.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_09,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_09.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_10,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_10.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_11,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_11.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_12,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_12.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_13,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_13.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_14,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_14.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_15,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_15.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_16,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_16.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_17,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_17.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_18,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_18.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_19,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_19.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+ICO_Portrait_Worker_20,icon,portrait,Assets/_Project/Art/Icons/ICO_Portrait_Worker_20.png,N/A,"256x256 stylized low-poly PNG icon, transparent background",ready
+BLD_BM_AbandonedFactory,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_BM_AbandonedFactory.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_BM_BarBackdoor,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_BM_BarBackdoor.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_BM_NightDockWarehouse,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_BM_NightDockWarehouse.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_BM_ParkingGarage,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_BM_ParkingGarage.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_BM_SewerEntrance,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_BM_SewerEntrance.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Faction_AlchemistGuild,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Faction_AlchemistGuild.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Faction_CorporateSyndicate,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Faction_CorporateSyndicate.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Faction_CorruptPolice,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Faction_CorruptPolice.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Faction_DockPirates,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Faction_DockPirates.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Faction_ItalianMafia,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Faction_ItalianMafia.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Faction_MexicoCartel,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Faction_MexicoCartel.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Faction_StreetGang,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Faction_StreetGang.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Res_Apartment,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Res_Apartment.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Res_Bungalow,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Res_Bungalow.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Res_Loft,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Res_Loft.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Res_Motel,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Res_Motel.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Res_MotelUnit,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Res_MotelUnit.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Res_Penthouse,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Res_Penthouse.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Res_Townhouse,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Res_Townhouse.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Res_Trailer,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Res_Trailer.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Res_Villa,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Res_Villa.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Res_Walkup,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Res_Walkup.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_AutoParts,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_AutoParts.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_ElectronicsShop,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_ElectronicsShop.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_FabricTailor,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_FabricTailor.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_FishMarket,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_FishMarket.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_FurnitureStore,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_FurnitureStore.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_GardenCenter,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_GardenCenter.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_HardwareStore,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_HardwareStore.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_LiquorStore,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_LiquorStore.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_MarinaSupply,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_MarinaSupply.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_OfficeSupply,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_OfficeSupply.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_PackagingSupply,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_PackagingSupply.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_PawnShop,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_PawnShop.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_PharmacyAdditives,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_PharmacyAdditives.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_PrintShop,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_PrintShop.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_Supermarket,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_Supermarket.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_ThriftAntique,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_ThriftAntique.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Shop_ToolRental,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Shop_ToolRental.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Supplier_Farmer,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Supplier_Farmer.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Supplier_Industrial,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Supplier_Industrial.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+BLD_Supplier_Underground,model_3d,building,Assets/_Project/Art/Models/Buildings/BLD_Supplier_Underground.fbx,1500-6000,Stylized low-poly building/door with NPCHomeDoor hierarchy,ready
+NPCHomeDoor,model_3d,building,Assets/_Project/Art/Models/Buildings/NPCHomeDoor.fbx,600-1200,"Door_Frame, Door_Pivot (0-85 deg), Peephole_Slide (1.55m), Door_Number_Plate, Window_Glow_Mesh, Doorstep_Anchor, Player_Knock_Anchor, DropBox_Mount",ready
+NPC_Base_Citizen,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Base_Citizen.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Base_Shopkeeper,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Base_Shopkeeper.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Boss_Cartel,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Boss_Cartel.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Boss_Cop,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Boss_Cop.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Boss_Corp,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Boss_Corp.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Boss_Dock,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Boss_Dock.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Boss_Mafia,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Boss_Mafia.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Boss_Street,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Boss_Street.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Boss_Syndicate,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Boss_Syndicate.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Broker_Kane,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Broker_Kane.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Fence_Linh,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Fence_Linh.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Fixer_Hung,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Fixer_Hung.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Story_Ally,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Story_Ally.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Story_Detective,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Story_Detective.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Story_Lawyer,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Story_Lawyer.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Special_Story_Mentor,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Special_Story_Mentor.fbx,3800-5800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_01,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_01.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_02,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_02.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_03,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_03.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_04,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_04.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_05,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_05.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_06,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_06.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_07,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_07.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_08,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_08.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_09,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_09.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_10,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_10.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_11,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_11.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_12,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_12.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_13,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_13.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_14,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_14.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_15,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_15.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_16,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_16.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_17,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_17.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_18,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_18.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_19,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_19.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+NPC_Worker_20,model_3d,character,Assets/_Project/Art/Models/Characters/NPC_Worker_20.fbx,2800-4800,"1.78m stylized Humanoid A-Pose rigged character, 4 bones/vert limit",ready
+FPS_Arms,model_3d,character_fps,Assets/_Project/Art/Models/Characters/FPS_Arms.fbx,1500,First-person arms with Socket_Phone_L and Socket_Item_R,ready
+DPT_Abandoned_Trunk,model_3d,depot,Assets/_Project/Art/Models/Depots/DPT_Abandoned_Trunk.fbx,800-3500,Depot/DropBox with Loot_Anchor and hinged lid/door pivot,ready
+DPT_Custom_Safe,model_3d,depot,Assets/_Project/Art/Models/Depots/DPT_Custom_Safe.fbx,800-3500,Depot/DropBox with Loot_Anchor and hinged lid/door pivot,ready
+DPT_Faction_Crate,model_3d,depot,Assets/_Project/Art/Models/Depots/DPT_Faction_Crate.fbx,800-3500,Depot/DropBox with Loot_Anchor and hinged lid/door pivot,ready
+DPT_Front_Counter,model_3d,depot,Assets/_Project/Art/Models/Depots/DPT_Front_Counter.fbx,800-3500,Depot/DropBox with Loot_Anchor and hinged lid/door pivot,ready
+DPT_Loose_Brick,model_3d,depot,Assets/_Project/Art/Models/Depots/DPT_Loose_Brick.fbx,800-3500,Depot/DropBox with Loot_Anchor and hinged lid/door pivot,ready
+DPT_Park_Bin,model_3d,depot,Assets/_Project/Art/Models/Depots/DPT_Park_Bin.fbx,800-3500,Depot/DropBox with Loot_Anchor and hinged lid/door pivot,ready
+DPT_Sewer_Manhole,model_3d,depot,Assets/_Project/Art/Models/Depots/DPT_Sewer_Manhole.fbx,800-3500,Depot/DropBox with Loot_Anchor and hinged lid/door pivot,ready
+DPT_Station_Locker,model_3d,depot,Assets/_Project/Art/Models/Depots/DPT_Station_Locker.fbx,800-3500,Depot/DropBox with Loot_Anchor and hinged lid/door pivot,ready
+DropBox_T1,model_3d,depot,Assets/_Project/Art/Models/Depots/DropBox_T1.fbx,800-3500,Depot/DropBox with Loot_Anchor and hinged lid/door pivot,ready
+DropBox_T2,model_3d,depot,Assets/_Project/Art/Models/Depots/DropBox_T2.fbx,800-3500,Depot/DropBox with Loot_Anchor and hinged lid/door pivot,ready
+DropBox_T3,model_3d,depot,Assets/_Project/Art/Models/Depots/DropBox_T3.fbx,800-3500,Depot/DropBox with Loot_Anchor and hinged lid/door pivot,ready
+MCH_AnalogCCTV_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_AnalogCCTV_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ArmoredFreightTruck_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ArmoredFreightTruck_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ArmoredPanicRoom_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ArmoredPanicRoom_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_AutoBeverageLine_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_AutoBeverageLine_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_AutoCasePacker_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_AutoCasePacker_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_AutonomousAGV_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_AutonomousAGV_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_BackupTurbineGen_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_BackupTurbineGen_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_BeltMerger_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_BeltMerger_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_BeltSplitter_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_BeltSplitter_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_BenchCanSeamer_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_BenchCanSeamer_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_BiometricDropBox_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_BiometricDropBox_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_BottlingBench_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_BottlingBench_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_CarbonFilter_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_CarbonFilter_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_CigarRollingBench_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_CigarRollingBench_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ClimateGreenhouse_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ClimateGreenhouse_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ClipGrowFan_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ClipGrowFan_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ColumnRefluxStill_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ColumnRefluxStill_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_CommercialBoxTruck_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_CommercialBoxTruck_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_CopperPotStill_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_CopperPotStill_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_CourierMotorcycle_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_CourierMotorcycle_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_CrossCutShredder_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_CrossCutShredder_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_CrystalChamber_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_CrystalChamber_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_CuringChamber_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_CuringChamber_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_DigitalScaleStation_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_DigitalScaleStation_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_DripSprinkler_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_DripSprinkler_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_DryingCabinet_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_DryingCabinet_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_DryingRack_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_DryingRack_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_DualDiePillPress_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_DualDiePillPress_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_EVChargingDock_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_EVChargingDock_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ElectricForklift_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ElectricForklift_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ElectricMixer_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ElectricMixer_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_EmbroideryLine_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_EmbroideryLine_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_FabricAirPot_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_FabricAirPot_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_FactoryPLCPanel_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_FactoryPLCPanel_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_FalseBottomStash_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_FalseBottomStash_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_FishFilletTable_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_FishFilletTable_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_FluorescentLight_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_FluorescentLight_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_FoldableEScooter_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_FoldableEScooter_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_FullSpecLED_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_FullSpecLED_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_GasGenerator_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_GasGenerator_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_GildingStudioBench_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_GildingStudioBench_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_GreenhousePod_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_GreenhousePod_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_GrowPot_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_GrowPot_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_GrowTent_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_GrowTent_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_GuardDogKennel_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_GuardDogKennel_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_HalogenLight_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_HalogenLight_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_HeavyCargoAGV_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_HeavyCargoAGV_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_HeavyPalletRack_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_HeavyPalletRack_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_HiddenWallSafe_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_HiddenWallSafe_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_HighYieldSolarArray_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_HighYieldSolarArray_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_HydroNutrientPump_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_HydroNutrientPump_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_HydroTray8_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_HydroTray8_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_IRMotionSensor_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_IRMotionSensor_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_IndustrialCarbonExtractor_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_IndustrialCarbonExtractor_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_IndustrialPowerWall_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_IndustrialPowerWall_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_InsulatedTent_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_InsulatedTent_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_KeypadDropBox_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_KeypadDropBox_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_LabCentrifuge_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_LabCentrifuge_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_LeverPillPress_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_LeverPillPress_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_LithiumBatteryPack_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_LithiumBatteryPack_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_LoaderRobotArm_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_LoaderRobotArm_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ManualPalletJack_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ManualPalletJack_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_MasterAutoMixer_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_MasterAutoMixer_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_MasterBlisterPress_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_MasterBlisterPress_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_MasterCigarPress_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_MasterCigarPress_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_MasterTelemetryPLC_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_MasterTelemetryPLC_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_MicroReflowStation_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_MicroReflowStation_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_MistRail_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_MistRail_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_MixingStation_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_MixingStation_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_NightVisionPTZ_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_NightVisionPTZ_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_OakAgingBarrel_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_OakAgingBarrel_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_OpticalBeltFilter_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_OpticalBeltFilter_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_OzoneOdorScrubber_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_OzoneOdorScrubber_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_PanelDeliveryVan_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_PanelDeliveryVan_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_PlantBed4_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_PlantBed4_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_PowderSifter_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_PowderSifter_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_PoweredConveyor_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_PoweredConveyor_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_PrecisionMixer_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_PrecisionMixer_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_QuadBarrelRack_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_QuadBarrelRack_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_QuantumLEDArray_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_QuantumLEDArray_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ReactionTank_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ReactionTank_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ReinforcedSteelDoor_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ReinforcedSteelDoor_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ReinforcedVault_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ReinforcedVault_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ResidentialDropBox_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ResidentialDropBox_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_RestorationBench_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_RestorationBench_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_RollerConveyor_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_RollerConveyor_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_RooftopSolarPanel_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_RooftopSolarPanel_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_RotaryPillPress_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_RotaryPillPress_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_RotaryRefiner_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_RotaryRefiner_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_SewingTable_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_SewingTable_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_SilentDieselGen_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_SilentDieselGen_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_SmartLoadBreaker_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_SmartLoadBreaker_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_SolderingBench_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_SolderingBench_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_SpeedBagTable_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_SpeedBagTable_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_StealthCargoDrone_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_StealthCargoDrone_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_StealthCargoVan_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_StealthCargoVan_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_SteelPrepBench_T2,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_SteelPrepBench_T2.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_StreetSkateboard_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_StreetSkateboard_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_SubPanelBreaker_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_SubPanelBreaker_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ThermalCooker_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ThermalCooker_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_ThermalNeutralizer_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_ThermalNeutralizer_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_TwinCrystallizer_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_TwinCrystallizer_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_TwinRobotArm_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_TwinRobotArm_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_UtilityCargoBike_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_UtilityCargoBike_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_VacuumCentrifuge_T4,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_VacuumCentrifuge_T4.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_VacuumHeatSealer_T3,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_VacuumHeatSealer_T3.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_WireStorageShelf_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_WireStorageShelf_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+MCH_WoodPrepTable_T1,model_3d,machine,Assets/_Project/Art/Models/Machines/MCH_WoodPrepTable_T1.fbx,500-3000,Modular machine chassis T1-T4 with Input/Output/Worker/Power sockets,ready
+PROP_BaggedVerdis,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_BaggedVerdis.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_BaggiePack,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_BaggiePack.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_BarrelAgedSpirit,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_BarrelAgedSpirit.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_BlisterPack,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_BlisterPack.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_BlisterSheet,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_BlisterSheet.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_BottledSpirit,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_BottledSpirit.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_BoxedApparel,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_BoxedApparel.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_BrokenConsole,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_BrokenConsole.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_BrokenPhone,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_BrokenPhone.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_BurnerPhone,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_BurnerPhone.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_CaffeineBlend,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_CaffeineBlend.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_CashEnvelope,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_CashEnvelope.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_ChiliExtract,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_ChiliExtract.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_CigarBox,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_CigarBox.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_CigarBoxEmpty,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_CigarBoxEmpty.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_CigarWrapper,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_CigarWrapper.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_CitrusZest,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_CitrusZest.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_CleaningRag,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_CleaningRag.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_ColorDyePellet,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_ColorDyePellet.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_CommonFish,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_CommonFish.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_CrystalPrecursor,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_CrystalPrecursor.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_CuredLeaf,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_CuredLeaf.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_CuredVerdis,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_CuredVerdis.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_DamagedAntique,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_DamagedAntique.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_DigitalScale,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_DigitalScale.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_DistilledSpirit,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_DistilledSpirit.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_DriedVerdis,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_DriedVerdis.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_DuctTape,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_DuctTape.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_EmberSpice,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_EmberSpice.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_EmptyBottle,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_EmptyBottle.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_EmptyCan,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_EmptyCan.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_EnergyDrinkCan,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_EnergyDrinkCan.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_EnergyDrinkCase,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_EnergyDrinkCase.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_ExoticFish,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_ExoticFish.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_FabricDye,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_FabricDye.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_FabricRoll,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_FabricRoll.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_FakeTag,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_FakeTag.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_FilletPack,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_FilletPack.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_FilterSolvent,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_FilterSolvent.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_FishingBait,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_FishingBait.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_FishingRod,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_FishingRod.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_FlavorSyrup,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_FlavorSyrup.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_FrostPowder,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_FrostPowder.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_FuelCanister,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_FuelCanister.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_GlassJar,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_GlassJar.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_GoldLeaf,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_GoldLeaf.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_GrainMash,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_GrainMash.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_GrowthFertilizer,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_GrowthFertilizer.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_HandRolledCigar,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_HandRolledCigar.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_HoneyGlaze,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_HoneyGlaze.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_JarredVerdis,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_JarredVerdis.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Loot_AlleyBag,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Loot_AlleyBag.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Loot_DockContainer,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Loot_DockContainer.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Loot_Dumpster,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Loot_Dumpster.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Loot_FilingCabinet,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Loot_FilingCabinet.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Loot_FreightCar,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Loot_FreightCar.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Loot_GarageToolbox,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Loot_GarageToolbox.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Loot_OldChest,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Loot_OldChest.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Loot_SewerStash,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Loot_SewerStash.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Loot_SitePallet,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Loot_SitePallet.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Loot_WarehouseCrate,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Loot_WarehouseCrate.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_MicroChip,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_MicroChip.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_MintEssence,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_MintEssence.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_MixedVerdis,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_MixedVerdis.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_NeonDust,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_NeonDust.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_PackedCrystal,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_PackedCrystal.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_PackedPowder,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_PackedPowder.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_PearlShell,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_PearlShell.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_PhoneT1,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_PhoneT1.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_PhoneT2,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_PhoneT2.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_PhoneT3,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_PhoneT3.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_PottingSoil,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_PottingSoil.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_PressedTablet,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_PressedTablet.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_PruningShears,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_PruningShears.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_PureCrystal,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_PureCrystal.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_RareFish,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_RareFish.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_RawCrystal,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_RawCrystal.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_RawMineralPowder,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_RawMineralPowder.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_RawVerdis,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_RawVerdis.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_RefinedPowder,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_RefinedPowder.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_RefurbishedConsole,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_RefurbishedConsole.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_RefurbishedPhone,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_RefurbishedPhone.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_ReplicaAntique,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_ReplicaAntique.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_RestoredAntique,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_RestoredAntique.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_ShippingBox,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_ShippingBox.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Signal_Lamp_Amber,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Signal_Lamp_Amber.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Signal_Lamp_Blue,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Signal_Lamp_Blue.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Signal_Lamp_Green,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Signal_Lamp_Green.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Signal_Lamp_Red,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Signal_Lamp_Red.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_Signal_Lamp_Violet,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_Signal_Lamp_Violet.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_SolderKit,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_SolderKit.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_StitchedGarment,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_StitchedGarment.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_TabletBinder,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_TabletBinder.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_ThermalCatalyst,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_ThermalCatalyst.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_VelvetOil,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_VelvetOil.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_VerdisSeeds,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_VerdisSeeds.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_WateringCan,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_WateringCan.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_WoodVarnish,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_WoodVarnish.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+PROP_YeastCulture,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_YeastCulture.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
+palette_main,texture,material_palette,Assets/_Project/Art/Materials/palette_main.png,N/A,"512x512 16x16 color palette atlas, Filter=Point, Compression=None",ready

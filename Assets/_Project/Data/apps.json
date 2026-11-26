@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "1.0.0",
+  "apps": [
+    {
+      "id": "app_messages",
+      "nameKey": "app.messages.name",
+      "descKey": "app.messages.desc",
+      "iconId": "ICON_App_Messages",
+      "unlockId": "unlock_starter",
+      "category": "communication",
+      "requiresSignal": true,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_contacts",
+      "nameKey": "app.contacts.name",
+      "descKey": "app.contacts.desc",
+      "iconId": "ICON_App_Contacts",
+      "unlockId": "unlock_starter",
+      "category": "communication",
+      "requiresSignal": false,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_map",
+      "nameKey": "app.map.name",
+      "descKey": "app.map.desc",
+      "iconId": "ICON_App_Map",
+      "unlockId": "unlock_starter",
+      "category": "navigation",
+      "requiresSignal": false,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_bank",
+      "nameKey": "app.bank.name",
+      "descKey": "app.bank.desc",
+      "iconId": "ICON_App_Bank",
+      "unlockId": "unlock_starter",
+      "category": "finance",
+      "requiresSignal": true,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_ordering",
+      "nameKey": "app.ordering.name",
+      "descKey": "app.ordering.desc",
+      "iconId": "ICON_App_Ordering",
+      "unlockId": "unlock_shops_legal",
+      "category": "commerce",
+      "requiresSignal": true,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_darknet",
+      "nameKey": "app.darknet.name",
+      "descKey": "app.darknet.desc",
+      "iconId": "ICON_App_DarkNet",
+      "unlockId": "unlock_app_darknet",
+      "category": "underground",
+      "requiresSignal": true,
+      "minPhoneTier": 2
+    },
+    {
+      "id": "app_contracts",
+      "nameKey": "app.contracts.name",
+      "descKey": "app.contracts.desc",
+      "iconId": "ICON_App_Contracts",
+      "unlockId": "unlock_app_contracts",
+      "category": "commerce",
+      "requiresSignal": true,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_journal",
+      "nameKey": "app.journal.name",
+      "descKey": "app.journal.desc",
+      "iconId": "ICON_App_Journal",
+      "unlockId": "unlock_starter",
+      "category": "progression",
+      "requiresSignal": false,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_news",
+      "nameKey": "app.news.name",
+      "descKey": "app.news.desc",
+      "iconId": "ICON_App_News",
+      "unlockId": "unlock_starter",
+      "category": "world",
+      "requiresSignal": true,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_calendar",
+      "nameKey": "app.calendar.name",
+      "descKey": "app.calendar.desc",
+      "iconId": "ICON_App_Calendar",
+      "unlockId": "unlock_starter",
+      "category": "utility",
+      "requiresSignal": false,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_market",
+      "nameKey": "app.market.name",
+      "descKey": "app.market.desc",
+      "iconId": "ICON_App_Market",
+      "unlockId": "unlock_app_market",
+      "category": "finance",
+      "requiresSignal": true,
+      "minPhoneTier": 2
+    },
+    {
+      "id": "app_properties",
+      "nameKey": "app.properties.name",
+      "descKey": "app.properties.desc",
+      "iconId": "ICON_App_Properties",
+      "unlockId": "unlock_app_properties",
+      "category": "management",
+      "requiresSignal": true,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_employees",
+      "nameKey": "app.employees.name",
+      "descKey": "app.employees.desc",
+      "iconId": "ICON_App_Employees",
+      "unlockId": "unlock_workers_basic",
+      "category": "management",
+      "requiresSignal": true,
+      "minPhoneTier": 2
+    },
+    {
+      "id": "app_production",
+      "nameKey": "app.production.name",
+      "descKey": "app.production.desc",
+      "iconId": "ICON_App_Production",
+      "unlockId": "unlock_app_production",
+      "category": "management",
+      "requiresSignal": false,
+      "minPhoneTier": 2
+    },
+    {
+      "id": "app_factions",
+      "nameKey": "app.factions.name",
+      "descKey": "app.factions.desc",
+      "iconId": "ICON_App_Factions",
+      "unlockId": "unlock_factions_diplomacy",
+      "category": "underground",
+      "requiresSignal": true,
+      "minPhoneTier": 2
+    },
+    {
+      "id": "app_law_heat",
+      "nameKey": "app.law_heat.name",
+      "descKey": "app.law_heat.desc",
+      "iconId": "ICON_App_LawHeat",
+      "unlockId": "unlock_app_law_heat",
+      "category": "underground",
+      "requiresSignal": true,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_crew",
+      "nameKey": "app.crew.name",
+      "descKey": "app.crew.desc",
+      "iconId": "ICON_App_Crew",
+      "unlockId": "unlock_app_crew",
+      "category": "social",
+      "requiresSignal": true,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_fishing",
+      "nameKey": "app.fishing.name",
+      "descKey": "app.fishing.desc",
+      "iconId": "ICON_App_Fishing",
+      "unlockId": "unlock_chain_fishing",
+      "category": "lifestyle",
+      "requiresSignal": false,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_minigames",
+      "nameKey": "app.minigames.name",
+      "descKey": "app.minigames.desc",
+      "iconId": "ICON_App_MiniGames",
+      "unlockId": "unlock_app_minigames",
+      "category": "lifestyle",
+      "requiresSignal": false,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_camera",
+      "nameKey": "app.camera.name",
+      "descKey": "app.camera.desc",
+      "iconId": "ICON_App_Camera",
+      "unlockId": "unlock_starter",
+      "category": "utility",
+      "requiresSignal": false,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_notes",
+      "nameKey": "app.notes.name",
+      "descKey": "app.notes.desc",
+      "iconId": "ICON_App_Notes",
+      "unlockId": "unlock_starter",
+      "category": "utility",
+      "requiresSignal": false,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_weather",
+      "nameKey": "app.weather.name",
+      "descKey": "app.weather.desc",
+      "iconId": "ICON_App_Weather",
+      "unlockId": "unlock_starter",
+      "category": "world",
+      "requiresSignal": true,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_music",
+      "nameKey": "app.music.name",
+      "descKey": "app.music.desc",
+      "iconId": "ICON_App_Music",
+      "unlockId": "unlock_starter",
+      "category": "lifestyle",
+      "requiresSignal": false,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_achievements",
+      "nameKey": "app.achievements.name",
+      "descKey": "app.achievements.desc",
+      "iconId": "ICON_App_Achievements",
+      "unlockId": "unlock_starter",
+      "category": "progression",
+      "requiresSignal": false,
+      "minPhoneTier": 1
+    },
+    {
+      "id": "app_settings",
+      "nameKey": "app.settings.name",
+      "descKey": "app.settings.desc",
+      "iconId": "ICON_App_Settings",
+      "unlockId": "unlock_starter",
+      "category": "system",
+      "requiresSignal": false,
+      "minPhoneTier": 1
+    }
+  ]
+}

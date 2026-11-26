@@ -1,0 +1,83 @@
+{
+  "version": "1.0.0",
+  "channels": [
+    {
+      "id": "street_flyer",
+      "nameKey": "hiring.channel.street_flyer.name",
+      "descKey": "hiring.channel.street_flyer.desc",
+      "unlockRank": 1,
+      "listingFee": 100,
+      "refreshHours": 24,
+      "candidateCountMin": 2,
+      "candidateCountMax": 4,
+      "informantRiskModifier": 1.35,
+      "spyRiskModifier": 1.15,
+      "availableRoles": ["grower", "trimmer", "packer", "courier", "cleaner", "scout"]
+    },
+    {
+      "id": "job_board_app",
+      "nameKey": "hiring.channel.job_board_app.name",
+      "descKey": "hiring.channel.job_board_app.desc",
+      "unlockRank": 1,
+      "listingFee": 250,
+      "refreshHours": 24,
+      "candidateCountMin": 3,
+      "candidateCountMax": 5,
+      "informantRiskModifier": 1.10,
+      "spyRiskModifier": 0.90,
+      "availableRoles": ["grower", "trimmer", "packer", "technician", "cleaner", "accountant", "shift_manager"]
+    },
+    {
+      "id": "bar_referral",
+      "nameKey": "hiring.channel.bar_referral.name",
+      "descKey": "hiring.channel.bar_referral.desc",
+      "unlockRank": 2,
+      "listingFee": 400,
+      "refreshHours": 36,
+      "candidateCountMin": 2,
+      "candidateCountMax": 4,
+      "informantRiskModifier": 0.85,
+      "spyRiskModifier": 1.00,
+      "availableRoles": ["grower", "trimmer", "packer", "courier", "guard", "scout", "shift_manager", "driver"]
+    },
+    {
+      "id": "darknet_forum",
+      "nameKey": "hiring.channel.darknet_forum.name",
+      "descKey": "hiring.channel.darknet_forum.desc",
+      "unlockRank": 3,
+      "listingFee": 750,
+      "refreshHours": 48,
+      "candidateCountMin": 2,
+      "candidateCountMax": 3,
+      "informantRiskModifier": 1.20,
+      "spyRiskModifier": 1.25,
+      "availableRoles": ["mixer", "technician", "scout", "accountant", "hacker"]
+    },
+    {
+      "id": "faction_vouch",
+      "nameKey": "hiring.channel.faction_vouch.name",
+      "descKey": "hiring.channel.faction_vouch.desc",
+      "unlockRank": 3,
+      "listingFee": 900,
+      "refreshHours": 48,
+      "candidateCountMin": 1,
+      "candidateCountMax": 3,
+      "informantRiskModifier": 0.40,
+      "spyRiskModifier": 0.70,
+      "availableRoles": ["mixer", "courier", "guard", "accountant", "shift_manager", "driver", "broker_assistant"]
+    },
+    {
+      "id": "blackmarket_fixer",
+      "nameKey": "hiring.channel.blackmarket_fixer.name",
+      "descKey": "hiring.channel.blackmarket_fixer.desc",
+      "unlockRank": 4,
+      "listingFee": 1400,
+      "refreshHours": 72,
+      "candidateCountMin": 1,
+      "candidateCountMax": 3,
+      "informantRiskModifier": 0.35,
+      "spyRiskModifier": 0.50,
+      "availableRoles": ["mixer", "technician", "guard", "driver", "hacker", "broker_assistant"]
+    }
+  ]
+}

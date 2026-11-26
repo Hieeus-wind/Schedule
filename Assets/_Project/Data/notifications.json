@@ -1,0 +1,346 @@
+{
+  "schemaVersion": "1.0.0",
+  "priorities": [
+    {
+      "id": "emergency",
+      "rank": 4,
+      "bannerDurationSec": 8.0,
+      "bypassesDnd": true,
+      "vibratePattern": "urgent_pulse",
+      "sfxId": "SFX_Phone_Alert_Emergency",
+      "showOnLockScreen": true
+    },
+    {
+      "id": "high",
+      "rank": 3,
+      "bannerDurationSec": 6.0,
+      "bypassesDnd": false,
+      "vibratePattern": "double_buzz",
+      "sfxId": "SFX_Phone_Alert_High",
+      "showOnLockScreen": true
+    },
+    {
+      "id": "normal",
+      "rank": 2,
+      "bannerDurationSec": 4.5,
+      "bypassesDnd": false,
+      "vibratePattern": "single_buzz",
+      "sfxId": "SFX_Phone_Notify_Normal",
+      "showOnLockScreen": true
+    },
+    {
+      "id": "low",
+      "rank": 1,
+      "bannerDurationSec": 3.0,
+      "bypassesDnd": false,
+      "vibratePattern": "none",
+      "sfxId": "SFX_Phone_Notify_Low",
+      "showOnLockScreen": false
+    }
+  ],
+  "dndRules": {
+    "defaultEnabled": false,
+    "alwaysAllowPriorities": ["emergency"],
+    "userAllowlistChannels": ["ch_law_heat", "ch_orders"],
+    "quietHoursStart": 23,
+    "quietHoursEnd": 6
+  },
+  "antiSpamRules": {
+    "defaultGroupCooldownSec": 8,
+    "minCooldownSec": 5,
+    "maxCooldownSec": 10,
+    "collapseThreshold": 3,
+    "collapsedTitleKey": "notif.spam.collapsed_title",
+    "collapsedBodyKey": "notif.spam.collapsed_body"
+  },
+  "channels": [
+    {
+      "id": "ch_messages",
+      "nameKey": "notif.channel.messages",
+      "appId": "app_messages",
+      "defaultPriority": "normal",
+      "groupCooldownSec": 5,
+      "canMute": true
+    },
+    {
+      "id": "ch_orders",
+      "nameKey": "notif.channel.orders",
+      "appId": "app_ordering",
+      "defaultPriority": "high",
+      "groupCooldownSec": 6,
+      "canMute": true
+    },
+    {
+      "id": "ch_bank",
+      "nameKey": "notif.channel.bank",
+      "appId": "app_bank",
+      "defaultPriority": "normal",
+      "groupCooldownSec": 8,
+      "canMute": true
+    },
+    {
+      "id": "ch_production",
+      "nameKey": "notif.channel.production",
+      "appId": "app_production",
+      "defaultPriority": "low",
+      "groupCooldownSec": 10,
+      "canMute": true
+    },
+    {
+      "id": "ch_employees",
+      "nameKey": "notif.channel.employees",
+      "appId": "app_employees",
+      "defaultPriority": "high",
+      "groupCooldownSec": 8,
+      "canMute": true
+    },
+    {
+      "id": "ch_factions",
+      "nameKey": "notif.channel.factions",
+      "appId": "app_factions",
+      "defaultPriority": "high",
+      "groupCooldownSec": 7,
+      "canMute": true
+    },
+    {
+      "id": "ch_blackmarket",
+      "nameKey": "notif.channel.blackmarket",
+      "appId": "app_darknet",
+      "defaultPriority": "high",
+      "groupCooldownSec": 8,
+      "canMute": true
+    },
+    {
+      "id": "ch_law_heat",
+      "nameKey": "notif.channel.law_heat",
+      "appId": "app_law_heat",
+      "defaultPriority": "emergency",
+      "groupCooldownSec": 5,
+      "canMute": false
+    },
+    {
+      "id": "ch_world_events",
+      "nameKey": "notif.channel.world_events",
+      "appId": "app_news",
+      "defaultPriority": "normal",
+      "groupCooldownSec": 10,
+      "canMute": true
+    },
+    {
+      "id": "ch_unlocks",
+      "nameKey": "notif.channel.unlocks",
+      "appId": "app_journal",
+      "defaultPriority": "high",
+      "groupCooldownSec": 5,
+      "canMute": false
+    },
+    {
+      "id": "ch_quests",
+      "nameKey": "notif.channel.quests",
+      "appId": "app_contracts",
+      "defaultPriority": "normal",
+      "groupCooldownSec": 6,
+      "canMute": true
+    },
+    {
+      "id": "ch_system",
+      "nameKey": "notif.channel.system",
+      "appId": "app_settings",
+      "defaultPriority": "low",
+      "groupCooldownSec": 10,
+      "canMute": true
+    }
+  ],
+  "templates": [
+    {
+      "id": "tpl_unlock_starter",
+      "channelId": "ch_unlocks",
+      "priority": "normal",
+      "groupKey": "unlock_card",
+      "cardStyle": "unlock_banner",
+      "titleKey": "notif.tpl.unlock_starter.title",
+      "bodyKey": "notif.tpl.unlock_starter.body",
+      "actions": ["open_app", "dismiss"]
+    },
+    {
+      "id": "tpl_unlock_rank",
+      "channelId": "ch_unlocks",
+      "priority": "high",
+      "groupKey": "unlock_rank",
+      "cardStyle": "unlock_rank_card",
+      "titleKey": "notif.tpl.unlock_rank.title",
+      "bodyKey": "notif.tpl.unlock_rank.body",
+      "actions": ["open_app", "dismiss"]
+    },
+    {
+      "id": "tpl_unlock_app",
+      "channelId": "ch_unlocks",
+      "priority": "high",
+      "groupKey": "unlock_app",
+      "cardStyle": "unlock_app_card",
+      "titleKey": "notif.tpl.unlock_app.title",
+      "bodyKey": "notif.tpl.unlock_app.body",
+      "actions": ["open_app", "dismiss"]
+    },
+    {
+      "id": "tpl_unlock_chain",
+      "channelId": "ch_unlocks",
+      "priority": "high",
+      "groupKey": "unlock_chain",
+      "cardStyle": "unlock_chain_card",
+      "titleKey": "notif.tpl.unlock_chain.title",
+      "bodyKey": "notif.tpl.unlock_chain.body",
+      "actions": ["open_app", "dismiss"]
+    },
+    {
+      "id": "tpl_unlock_machine",
+      "channelId": "ch_unlocks",
+      "priority": "normal",
+      "groupKey": "unlock_machine",
+      "cardStyle": "unlock_blueprint_card",
+      "titleKey": "notif.tpl.unlock_machine.title",
+      "bodyKey": "notif.tpl.unlock_machine.body",
+      "actions": ["open_app", "dismiss"]
+    },
+    {
+      "id": "tpl_unlock_blackmarket",
+      "channelId": "ch_blackmarket",
+      "priority": "high",
+      "groupKey": "unlock_bm",
+      "cardStyle": "unlock_darknet_card",
+      "titleKey": "notif.tpl.unlock_blackmarket.title",
+      "bodyKey": "notif.tpl.unlock_blackmarket.body",
+      "actions": ["open_app", "mark_map"]
+    },
+    {
+      "id": "tpl_unlock_faction",
+      "channelId": "ch_factions",
+      "priority": "high",
+      "groupKey": "unlock_faction",
+      "cardStyle": "unlock_faction_card",
+      "titleKey": "notif.tpl.unlock_faction.title",
+      "bodyKey": "notif.tpl.unlock_faction.body",
+      "actions": ["open_app", "mark_map"]
+    },
+    {
+      "id": "tpl_unlock_workers",
+      "channelId": "ch_employees",
+      "priority": "high",
+      "groupKey": "unlock_workers",
+      "cardStyle": "unlock_roster_card",
+      "titleKey": "notif.tpl.unlock_workers.title",
+      "bodyKey": "notif.tpl.unlock_workers.body",
+      "actions": ["open_app", "dismiss"]
+    },
+    {
+      "id": "tpl_unlock_vehicle",
+      "channelId": "ch_unlocks",
+      "priority": "normal",
+      "groupKey": "unlock_vehicle",
+      "cardStyle": "unlock_blueprint_card",
+      "titleKey": "notif.tpl.unlock_vehicle.title",
+      "bodyKey": "notif.tpl.unlock_vehicle.body",
+      "actions": ["open_app", "dismiss"]
+    },
+    {
+      "id": "tpl_sms_incoming",
+      "channelId": "ch_messages",
+      "priority": "normal",
+      "groupKey": "sms_thread",
+      "cardStyle": "standard",
+      "titleKey": "notif.tpl.sms_incoming.title",
+      "bodyKey": "notif.tpl.sms_incoming.body",
+      "actions": ["reply", "dismiss"]
+    },
+    {
+      "id": "tpl_order_ready",
+      "channelId": "ch_orders",
+      "priority": "high",
+      "groupKey": "order_depot",
+      "cardStyle": "standard",
+      "titleKey": "notif.tpl.order_ready.title",
+      "bodyKey": "notif.tpl.order_ready.body",
+      "actions": ["mark_map", "open_app"]
+    },
+    {
+      "id": "tpl_bank_transfer",
+      "channelId": "ch_bank",
+      "priority": "normal",
+      "groupKey": "bank_tx",
+      "cardStyle": "standard",
+      "titleKey": "notif.tpl.bank_transfer.title",
+      "bodyKey": "notif.tpl.bank_transfer.body",
+      "actions": ["open_app", "dismiss"]
+    },
+    {
+      "id": "tpl_machine_batch",
+      "channelId": "ch_production",
+      "priority": "low",
+      "groupKey": "machine_batch",
+      "cardStyle": "compact",
+      "titleKey": "notif.tpl.machine_batch.title",
+      "bodyKey": "notif.tpl.machine_batch.body",
+      "actions": ["open_app", "dismiss"]
+    },
+    {
+      "id": "tpl_worker_alert",
+      "channelId": "ch_employees",
+      "priority": "high",
+      "groupKey": "worker_incident",
+      "cardStyle": "standard",
+      "titleKey": "notif.tpl.worker_alert.title",
+      "bodyKey": "notif.tpl.worker_alert.body",
+      "actions": ["reply", "pay_now", "open_app"]
+    },
+    {
+      "id": "tpl_faction_offer",
+      "channelId": "ch_factions",
+      "priority": "high",
+      "groupKey": "faction_deal",
+      "cardStyle": "standard",
+      "titleKey": "notif.tpl.faction_offer.title",
+      "bodyKey": "notif.tpl.faction_offer.body",
+      "actions": ["accept", "decline", "open_app"]
+    },
+    {
+      "id": "tpl_law_raid_warning",
+      "channelId": "ch_law_heat",
+      "priority": "emergency",
+      "groupKey": "law_emergency",
+      "cardStyle": "emergency_red",
+      "titleKey": "notif.tpl.law_raid.title",
+      "bodyKey": "notif.tpl.law_raid.body",
+      "actions": ["mark_map", "open_app"]
+    },
+    {
+      "id": "tpl_world_event_warning",
+      "channelId": "ch_world_events",
+      "priority": "high",
+      "groupKey": "world_event",
+      "cardStyle": "news_ticker",
+      "titleKey": "notif.tpl.world_event_warning.title",
+      "bodyKey": "notif.tpl.world_event_warning.body",
+      "actions": ["open_app", "mark_map"]
+    },
+    {
+      "id": "tpl_world_event_emergency",
+      "channelId": "ch_world_events",
+      "priority": "emergency",
+      "groupKey": "world_event_urgent",
+      "cardStyle": "emergency_red",
+      "titleKey": "notif.tpl.world_event_emergency.title",
+      "bodyKey": "notif.tpl.world_event_emergency.body",
+      "actions": ["mark_map", "open_app"]
+    },
+    {
+      "id": "tpl_system_status",
+      "channelId": "ch_system",
+      "priority": "low",
+      "groupKey": "system_status",
+      "cardStyle": "compact",
+      "titleKey": "notif.tpl.system_status.title",
+      "bodyKey": "notif.tpl.system_status.body",
+      "actions": ["dismiss"]
+    }
+  ]
+}

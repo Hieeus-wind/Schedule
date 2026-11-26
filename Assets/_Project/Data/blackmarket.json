@@ -1,0 +1,192 @@
+{
+  "version": "1.0.0",
+  "weeklyRotation": {
+    "rotationIntervalDays": 7,
+    "rotationDayOfWeek": "Monday",
+    "rotationHour": 22,
+    "signalBroadcastSmsId": "sms_bm_weekly_signal",
+    "stockRotationMinDays": 1,
+    "stockRotationMaxDays": 3
+  },
+  "locations": [
+    {
+      "id": "bm_loc_parking_garage",
+      "locationType": "parking_garage",
+      "nameKey": "blackmarket.loc.parking_garage.name",
+      "descKey": "blackmarket.loc.parking_garage.desc",
+      "districtId": "downtown",
+      "buildingModelId": "BLD_BM_ParkingGarage",
+      "doorId": "door_bm_fixer_hung",
+      "hostNpcId": "npc_fixer_hung",
+      "openHour": 21,
+      "closeHour": 4,
+      "signalLamp": {
+        "propModelId": "PROP_Signal_Lamp_Green",
+        "colorHex": "#22FF88",
+        "blinkPattern": "slow_pulse"
+      },
+      "graffitiMark": {
+        "decalId": "DECAL_BM_OwlStencil",
+        "hintKey": "blackmarket.loc.parking_garage.signal"
+      }
+    },
+    {
+      "id": "bm_loc_bar_backdoor",
+      "locationType": "bar_backdoor",
+      "nameKey": "blackmarket.loc.bar_backdoor.name",
+      "descKey": "blackmarket.loc.bar_backdoor.desc",
+      "districtId": "old_town",
+      "buildingModelId": "BLD_BM_BarBackdoor",
+      "doorId": "door_bm_fence_linh",
+      "hostNpcId": "npc_fence_linh",
+      "openHour": 20,
+      "closeHour": 3,
+      "signalLamp": {
+        "propModelId": "PROP_Signal_Lamp_Amber",
+        "colorHex": "#FFAA22",
+        "blinkPattern": "double_tap"
+      },
+      "graffitiMark": {
+        "decalId": "DECAL_BM_KeyChalk",
+        "hintKey": "blackmarket.loc.bar_backdoor.signal"
+      }
+    },
+    {
+      "id": "bm_loc_sewer_entrance",
+      "locationType": "sewer_entrance",
+      "nameKey": "blackmarket.loc.sewer_entrance.name",
+      "descKey": "blackmarket.loc.sewer_entrance.desc",
+      "districtId": "sewers",
+      "buildingModelId": "BLD_BM_SewerEntrance",
+      "doorId": "door_hq_alchemist_guild",
+      "hostNpcId": "npc_fixer_hung",
+      "openHour": 22,
+      "closeHour": 5,
+      "signalLamp": {
+        "propModelId": "PROP_Signal_Lamp_Violet",
+        "colorHex": "#AA44FF",
+        "blinkPattern": "steady_dim"
+      },
+      "graffitiMark": {
+        "decalId": "DECAL_BM_PipeArrow",
+        "hintKey": "blackmarket.loc.sewer_entrance.signal"
+      }
+    },
+    {
+      "id": "bm_loc_night_dock_warehouse",
+      "locationType": "night_dock_warehouse",
+      "nameKey": "blackmarket.loc.night_dock_warehouse.name",
+      "descKey": "blackmarket.loc.night_dock_warehouse.desc",
+      "districtId": "docks",
+      "buildingModelId": "BLD_BM_NightDockWarehouse",
+      "doorId": "door_hq_dock_pirates",
+      "hostNpcId": "npc_fence_linh",
+      "openHour": 22,
+      "closeHour": 4,
+      "signalLamp": {
+        "propModelId": "PROP_Signal_Lamp_Blue",
+        "colorHex": "#2299FF",
+        "blinkPattern": "morse_three"
+      },
+      "graffitiMark": {
+        "decalId": "DECAL_BM_AnchorTag",
+        "hintKey": "blackmarket.loc.night_dock_warehouse.signal"
+      }
+    },
+    {
+      "id": "bm_loc_abandoned_factory",
+      "locationType": "abandoned_factory",
+      "nameKey": "blackmarket.loc.abandoned_factory.name",
+      "descKey": "blackmarket.loc.abandoned_factory.desc",
+      "districtId": "industrial_east",
+      "buildingModelId": "BLD_BM_AbandonedFactory",
+      "doorId": "door_bm_broker_kane",
+      "hostNpcId": "npc_broker_kane",
+      "openHour": 21,
+      "closeHour": 5,
+      "signalLamp": {
+        "propModelId": "PROP_Signal_Lamp_Red",
+        "colorHex": "#FF3344",
+        "blinkPattern": "triple_flash"
+      },
+      "graffitiMark": {
+        "decalId": "DECAL_BM_GearSkull",
+        "hintKey": "blackmarket.loc.abandoned_factory.signal"
+      }
+    }
+  ],
+  "rotatingStockRules": {
+    "minRotationDays": 1,
+    "maxRotationDays": 3,
+    "slotsPerRotation": 6,
+    "rareSlotChance": 0.35,
+    "hotItemDiscountPercent": 30
+  },
+  "auctionConfig": {
+    "enabled": true,
+    "frequencyDays": 7,
+    "auctionDayOfWeek": "Friday",
+    "startHour": 23,
+    "durationMinutes": 45,
+    "minBidIncrementPercent": 10,
+    "entryFee": 500,
+    "antiSnipeExtendSeconds": 30,
+    "featuredLotTypes": ["rare_machine", "sealed_antique_crate", "exclusive_formula", "stolen_vehicle"]
+  },
+  "services": [
+    {
+      "id": "bribe_officer",
+      "nameKey": "blackmarket.service.bribe_officer.name",
+      "descKey": "blackmarket.service.bribe_officer.desc",
+      "providerNpcId": "npc_fixer_hung",
+      "baseCost": 2500,
+      "cooldownHours": 48,
+      "heatDelta": -25,
+      "successRate": 0.90
+    },
+    {
+      "id": "erase_evidence",
+      "nameKey": "blackmarket.service.erase_evidence.name",
+      "descKey": "blackmarket.service.erase_evidence.desc",
+      "providerNpcId": "npc_fixer_hung",
+      "baseCost": 4200,
+      "cooldownHours": 72,
+      "heatDelta": -40,
+      "clearsRaidWarrant": true,
+      "successRate": 0.85
+    },
+    {
+      "id": "serial_wash",
+      "nameKey": "blackmarket.service.serial_wash.name",
+      "descKey": "blackmarket.service.serial_wash.desc",
+      "providerNpcId": "npc_fence_linh",
+      "baseCost": 1800,
+      "cooldownHours": 12,
+      "removesHotFlag": true,
+      "durationHours": 6,
+      "successRate": 0.95
+    },
+    {
+      "id": "intel_buy",
+      "nameKey": "blackmarket.service.intel_buy.name",
+      "descKey": "blackmarket.service.intel_buy.desc",
+      "providerNpcId": "npc_fixer_hung",
+      "baseCost": 950,
+      "cooldownHours": 24,
+      "revealsPolicePatrolsHours": 24,
+      "revealsNextAuctionLots": true,
+      "successRate": 1.0
+    },
+    {
+      "id": "heavy_install_crew",
+      "nameKey": "blackmarket.service.heavy_install_crew.name",
+      "descKey": "blackmarket.service.heavy_install_crew.desc",
+      "providerNpcId": "npc_broker_kane",
+      "baseCost": 2200,
+      "cooldownHours": 12,
+      "installsHeavyMachines": true,
+      "noiseHeatGain": 5,
+      "successRate": 1.0
+    }
+  ]
+}

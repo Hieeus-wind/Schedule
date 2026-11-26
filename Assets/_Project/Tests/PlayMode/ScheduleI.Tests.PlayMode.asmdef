@@ -1,0 +1,17 @@
+{
+    "name": "ScheduleI.Tests.PlayMode",
+    "rootNamespace": "ScheduleI.Tests.PlayMode",
+    "references": [
+        "UnityEngine.TestRunner",
+        "ScheduleI.Runtime"
+    ],
+    "includePlatforms": [],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
+}

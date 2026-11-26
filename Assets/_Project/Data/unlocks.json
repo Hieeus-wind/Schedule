@@ -1,0 +1,465 @@
+{
+  "schemaVersion": "1.0.0",
+  "unlocks": [
+    {
+      "id": "unlock_starter",
+      "nameKey": "unlock.starter.name",
+      "descKey": "unlock.starter.desc",
+      "category": "system",
+      "requiredRank": 1,
+      "cost": 0,
+      "prerequisiteIds": [],
+      "notificationTemplateId": "tpl_unlock_starter"
+    },
+    {
+      "id": "unlock_rank_1",
+      "nameKey": "unlock.rank_1.name",
+      "descKey": "unlock.rank_1.desc",
+      "category": "rank",
+      "requiredRank": 1,
+      "cost": 0,
+      "prerequisiteIds": [],
+      "notificationTemplateId": "tpl_unlock_rank"
+    },
+    {
+      "id": "unlock_rank_2",
+      "nameKey": "unlock.rank_2.name",
+      "descKey": "unlock.rank_2.desc",
+      "category": "rank",
+      "requiredRank": 2,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_rank_1"],
+      "notificationTemplateId": "tpl_unlock_rank"
+    },
+    {
+      "id": "unlock_rank_3",
+      "nameKey": "unlock.rank_3.name",
+      "descKey": "unlock.rank_3.desc",
+      "category": "rank",
+      "requiredRank": 3,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_rank_2"],
+      "notificationTemplateId": "tpl_unlock_rank"
+    },
+    {
+      "id": "unlock_rank_4",
+      "nameKey": "unlock.rank_4.name",
+      "descKey": "unlock.rank_4.desc",
+      "category": "rank",
+      "requiredRank": 4,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_rank_3"],
+      "notificationTemplateId": "tpl_unlock_rank"
+    },
+    {
+      "id": "unlock_rank_5",
+      "nameKey": "unlock.rank_5.name",
+      "descKey": "unlock.rank_5.desc",
+      "category": "rank",
+      "requiredRank": 5,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_rank_4"],
+      "notificationTemplateId": "tpl_unlock_rank"
+    },
+    {
+      "id": "unlock_rank_6",
+      "nameKey": "unlock.rank_6.name",
+      "descKey": "unlock.rank_6.desc",
+      "category": "rank",
+      "requiredRank": 6,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_rank_5"],
+      "notificationTemplateId": "tpl_unlock_rank"
+    },
+    {
+      "id": "unlock_rank_7",
+      "nameKey": "unlock.rank_7.name",
+      "descKey": "unlock.rank_7.desc",
+      "category": "rank",
+      "requiredRank": 7,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_rank_6"],
+      "notificationTemplateId": "tpl_unlock_rank"
+    },
+    {
+      "id": "unlock_rank_8",
+      "nameKey": "unlock.rank_8.name",
+      "descKey": "unlock.rank_8.desc",
+      "category": "rank",
+      "requiredRank": 8,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_rank_7"],
+      "notificationTemplateId": "tpl_unlock_rank"
+    },
+    {
+      "id": "unlock_rank_9",
+      "nameKey": "unlock.rank_9.name",
+      "descKey": "unlock.rank_9.desc",
+      "category": "rank",
+      "requiredRank": 9,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_rank_8"],
+      "notificationTemplateId": "tpl_unlock_rank"
+    },
+    {
+      "id": "unlock_rank_10",
+      "nameKey": "unlock.rank_10.name",
+      "descKey": "unlock.rank_10.desc",
+      "category": "rank",
+      "requiredRank": 10,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_rank_9"],
+      "notificationTemplateId": "tpl_unlock_rank"
+    },
+    {
+      "id": "unlock_shops_legal",
+      "nameKey": "unlock.shops_legal.name",
+      "descKey": "unlock.shops_legal.desc",
+      "category": "shop",
+      "requiredRank": 1,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_starter"],
+      "notificationTemplateId": "tpl_unlock_app"
+    },
+    {
+      "id": "unlock_app_contracts",
+      "nameKey": "unlock.app_contracts.name",
+      "descKey": "unlock.app_contracts.desc",
+      "category": "app",
+      "requiredRank": 2,
+      "cost": 250,
+      "prerequisiteIds": ["unlock_rank_2"],
+      "notificationTemplateId": "tpl_unlock_app"
+    },
+    {
+      "id": "unlock_app_law_heat",
+      "nameKey": "unlock.app_law_heat.name",
+      "descKey": "unlock.app_law_heat.desc",
+      "category": "app",
+      "requiredRank": 2,
+      "cost": 200,
+      "prerequisiteIds": ["unlock_rank_2"],
+      "notificationTemplateId": "tpl_unlock_app"
+    },
+    {
+      "id": "unlock_app_properties",
+      "nameKey": "unlock.app_properties.name",
+      "descKey": "unlock.app_properties.desc",
+      "category": "app",
+      "requiredRank": 2,
+      "cost": 500,
+      "prerequisiteIds": ["unlock_rank_2"],
+      "notificationTemplateId": "tpl_unlock_app"
+    },
+    {
+      "id": "unlock_app_crew",
+      "nameKey": "unlock.app_crew.name",
+      "descKey": "unlock.app_crew.desc",
+      "category": "app",
+      "requiredRank": 2,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_rank_2"],
+      "notificationTemplateId": "tpl_unlock_app"
+    },
+    {
+      "id": "unlock_app_minigames",
+      "nameKey": "unlock.app_minigames.name",
+      "descKey": "unlock.app_minigames.desc",
+      "category": "app",
+      "requiredRank": 1,
+      "cost": 100,
+      "prerequisiteIds": ["unlock_starter"],
+      "notificationTemplateId": "tpl_unlock_app"
+    },
+    {
+      "id": "unlock_app_darknet",
+      "nameKey": "unlock.app_darknet.name",
+      "descKey": "unlock.app_darknet.desc",
+      "category": "app",
+      "requiredRank": 3,
+      "cost": 1200,
+      "prerequisiteIds": ["unlock_rank_3"],
+      "notificationTemplateId": "tpl_unlock_blackmarket"
+    },
+    {
+      "id": "unlock_app_market",
+      "nameKey": "unlock.app_market.name",
+      "descKey": "unlock.app_market.desc",
+      "category": "app",
+      "requiredRank": 3,
+      "cost": 800,
+      "prerequisiteIds": ["unlock_rank_3"],
+      "notificationTemplateId": "tpl_unlock_app"
+    },
+    {
+      "id": "unlock_app_production",
+      "nameKey": "unlock.app_production.name",
+      "descKey": "unlock.app_production.desc",
+      "category": "app",
+      "requiredRank": 4,
+      "cost": 1500,
+      "prerequisiteIds": ["unlock_rank_4"],
+      "notificationTemplateId": "tpl_unlock_app"
+    },
+    {
+      "id": "unlock_blackmarket",
+      "nameKey": "unlock.blackmarket.name",
+      "descKey": "unlock.blackmarket.desc",
+      "category": "blackmarket",
+      "requiredRank": 3,
+      "cost": 1000,
+      "prerequisiteIds": ["unlock_app_darknet"],
+      "notificationTemplateId": "tpl_unlock_blackmarket"
+    },
+    {
+      "id": "unlock_blackmarket_auctions",
+      "nameKey": "unlock.blackmarket_auctions.name",
+      "descKey": "unlock.blackmarket_auctions.desc",
+      "category": "blackmarket",
+      "requiredRank": 6,
+      "cost": 5000,
+      "prerequisiteIds": ["unlock_blackmarket", "unlock_rank_6"],
+      "notificationTemplateId": "tpl_unlock_blackmarket"
+    },
+    {
+      "id": "unlock_factions_diplomacy",
+      "nameKey": "unlock.factions_diplomacy.name",
+      "descKey": "unlock.factions_diplomacy.desc",
+      "category": "faction",
+      "requiredRank": 4,
+      "cost": 2000,
+      "prerequisiteIds": ["unlock_rank_4"],
+      "notificationTemplateId": "tpl_unlock_faction"
+    },
+    {
+      "id": "unlock_workers_basic",
+      "nameKey": "unlock.workers_basic.name",
+      "descKey": "unlock.workers_basic.desc",
+      "category": "worker",
+      "requiredRank": 3,
+      "cost": 1200,
+      "prerequisiteIds": ["unlock_rank_3"],
+      "notificationTemplateId": "tpl_unlock_workers"
+    },
+    {
+      "id": "unlock_workers_specialist",
+      "nameKey": "unlock.workers_specialist.name",
+      "descKey": "unlock.workers_specialist.desc",
+      "category": "worker",
+      "requiredRank": 6,
+      "cost": 4500,
+      "prerequisiteIds": ["unlock_workers_basic", "unlock_rank_6"],
+      "notificationTemplateId": "tpl_unlock_workers"
+    },
+    {
+      "id": "unlock_chain_verdis",
+      "nameKey": "unlock.chain_verdis.name",
+      "descKey": "unlock.chain_verdis.desc",
+      "category": "chain",
+      "requiredRank": 1,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_starter"],
+      "notificationTemplateId": "tpl_unlock_chain"
+    },
+    {
+      "id": "unlock_chain_energy_drink",
+      "nameKey": "unlock.chain_energy_drink.name",
+      "descKey": "unlock.chain_energy_drink.desc",
+      "category": "chain",
+      "requiredRank": 1,
+      "cost": 300,
+      "prerequisiteIds": ["unlock_starter"],
+      "notificationTemplateId": "tpl_unlock_chain"
+    },
+    {
+      "id": "unlock_chain_fishing",
+      "nameKey": "unlock.chain_fishing.name",
+      "descKey": "unlock.chain_fishing.desc",
+      "category": "chain",
+      "requiredRank": 1,
+      "cost": 250,
+      "prerequisiteIds": ["unlock_starter"],
+      "notificationTemplateId": "tpl_unlock_chain"
+    },
+    {
+      "id": "unlock_mixing_station",
+      "nameKey": "unlock.mixing_station.name",
+      "descKey": "unlock.mixing_station.desc",
+      "category": "chain",
+      "requiredRank": 2,
+      "cost": 800,
+      "prerequisiteIds": ["unlock_chain_verdis", "unlock_rank_2"],
+      "notificationTemplateId": "tpl_unlock_chain"
+    },
+    {
+      "id": "unlock_chain_powder",
+      "nameKey": "unlock.chain_powder.name",
+      "descKey": "unlock.chain_powder.desc",
+      "category": "chain",
+      "requiredRank": 3,
+      "cost": 1800,
+      "prerequisiteIds": ["unlock_rank_3"],
+      "notificationTemplateId": "tpl_unlock_chain"
+    },
+    {
+      "id": "unlock_chain_cigars",
+      "nameKey": "unlock.chain_cigars.name",
+      "descKey": "unlock.chain_cigars.desc",
+      "category": "chain",
+      "requiredRank": 3,
+      "cost": 1400,
+      "prerequisiteIds": ["unlock_rank_3"],
+      "notificationTemplateId": "tpl_unlock_chain"
+    },
+    {
+      "id": "unlock_chain_spirits",
+      "nameKey": "unlock.chain_spirits.name",
+      "descKey": "unlock.chain_spirits.desc",
+      "category": "chain",
+      "requiredRank": 4,
+      "cost": 2500,
+      "prerequisiteIds": ["unlock_rank_4"],
+      "notificationTemplateId": "tpl_unlock_chain"
+    },
+    {
+      "id": "unlock_chain_apparel",
+      "nameKey": "unlock.chain_apparel.name",
+      "descKey": "unlock.chain_apparel.desc",
+      "category": "chain",
+      "requiredRank": 4,
+      "cost": 2200,
+      "prerequisiteIds": ["unlock_rank_4"],
+      "notificationTemplateId": "tpl_unlock_chain"
+    },
+    {
+      "id": "unlock_chain_electronics",
+      "nameKey": "unlock.chain_electronics.name",
+      "descKey": "unlock.chain_electronics.desc",
+      "category": "chain",
+      "requiredRank": 5,
+      "cost": 3500,
+      "prerequisiteIds": ["unlock_rank_5"],
+      "notificationTemplateId": "tpl_unlock_chain"
+    },
+    {
+      "id": "unlock_chain_tablets",
+      "nameKey": "unlock.chain_tablets.name",
+      "descKey": "unlock.chain_tablets.desc",
+      "category": "chain",
+      "requiredRank": 6,
+      "cost": 5500,
+      "prerequisiteIds": ["unlock_chain_powder", "unlock_rank_6"],
+      "notificationTemplateId": "tpl_unlock_chain"
+    },
+    {
+      "id": "unlock_chain_antiques",
+      "nameKey": "unlock.chain_antiques.name",
+      "descKey": "unlock.chain_antiques.desc",
+      "category": "chain",
+      "requiredRank": 7,
+      "cost": 7000,
+      "prerequisiteIds": ["unlock_rank_7"],
+      "notificationTemplateId": "tpl_unlock_chain"
+    },
+    {
+      "id": "unlock_chain_crystal",
+      "nameKey": "unlock.chain_crystal.name",
+      "descKey": "unlock.chain_crystal.desc",
+      "category": "chain",
+      "requiredRank": 8,
+      "cost": 12000,
+      "prerequisiteIds": ["unlock_chain_tablets", "unlock_rank_8"],
+      "notificationTemplateId": "tpl_unlock_chain"
+    },
+    {
+      "id": "unlock_machines_t1",
+      "nameKey": "unlock.machines_t1.name",
+      "descKey": "unlock.machines_t1.desc",
+      "category": "machine",
+      "requiredRank": 1,
+      "cost": 0,
+      "prerequisiteIds": ["unlock_starter"],
+      "notificationTemplateId": "tpl_unlock_machine"
+    },
+    {
+      "id": "unlock_machines_t2",
+      "nameKey": "unlock.machines_t2.name",
+      "descKey": "unlock.machines_t2.desc",
+      "category": "machine",
+      "requiredRank": 3,
+      "cost": 2000,
+      "prerequisiteIds": ["unlock_machines_t1", "unlock_rank_3"],
+      "notificationTemplateId": "tpl_unlock_machine"
+    },
+    {
+      "id": "unlock_machines_t3",
+      "nameKey": "unlock.machines_t3.name",
+      "descKey": "unlock.machines_t3.desc",
+      "category": "machine",
+      "requiredRank": 6,
+      "cost": 6500,
+      "prerequisiteIds": ["unlock_machines_t2", "unlock_rank_6"],
+      "notificationTemplateId": "tpl_unlock_machine"
+    },
+    {
+      "id": "unlock_machines_t4",
+      "nameKey": "unlock.machines_t4.name",
+      "descKey": "unlock.machines_t4.desc",
+      "category": "machine",
+      "requiredRank": 9,
+      "cost": 18000,
+      "prerequisiteIds": ["unlock_machines_t3", "unlock_rank_9"],
+      "notificationTemplateId": "tpl_unlock_machine"
+    },
+    {
+      "id": "unlock_automation",
+      "nameKey": "unlock.automation.name",
+      "descKey": "unlock.automation.desc",
+      "category": "machine",
+      "requiredRank": 5,
+      "cost": 5000,
+      "prerequisiteIds": ["unlock_machines_t2", "unlock_rank_5"],
+      "notificationTemplateId": "tpl_unlock_machine"
+    },
+    {
+      "id": "unlock_heavy_logistics",
+      "nameKey": "unlock.heavy_logistics.name",
+      "descKey": "unlock.heavy_logistics.desc",
+      "category": "machine",
+      "requiredRank": 7,
+      "cost": 9000,
+      "prerequisiteIds": ["unlock_automation", "unlock_rank_7"],
+      "notificationTemplateId": "tpl_unlock_machine"
+    },
+    {
+      "id": "unlock_security_suite",
+      "nameKey": "unlock.security_suite.name",
+      "descKey": "unlock.security_suite.desc",
+      "category": "machine",
+      "requiredRank": 5,
+      "cost": 4000,
+      "prerequisiteIds": ["unlock_rank_5"],
+      "notificationTemplateId": "tpl_unlock_machine"
+    },
+    {
+      "id": "unlock_vehicles_tier1",
+      "nameKey": "unlock.vehicles_tier1.name",
+      "descKey": "unlock.vehicles_tier1.desc",
+      "category": "vehicle",
+      "requiredRank": 2,
+      "cost": 900,
+      "prerequisiteIds": ["unlock_rank_2"],
+      "notificationTemplateId": "tpl_unlock_vehicle"
+    },
+    {
+      "id": "unlock_vehicles_tier2",
+      "nameKey": "unlock.vehicles_tier2.name",
+      "descKey": "unlock.vehicles_tier2.desc",
+      "category": "vehicle",
+      "requiredRank": 5,
+      "cost": 4500,
+      "prerequisiteIds": ["unlock_vehicles_tier1", "unlock_rank_5"],
+      "notificationTemplateId": "tpl_unlock_vehicle"
+    }
+  ]
+}

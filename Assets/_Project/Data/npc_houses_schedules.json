@@ -1,0 +1,437 @@
+{
+  "version": "1.0.0",
+  "knockRules": {
+    "lateNightStartHour": 23,
+    "lateNightEndHour": 6,
+    "spamKnockThreshold": 4,
+    "spamKnockWindowSeconds": 12,
+    "lateNightHeatPenalty": 8,
+    "spamKnockTrustPenalty": -5
+  },
+  "houses": [
+    {
+      "doorId": "door_bm_fixer_hung",
+      "ownerNpcId": "npc_fixer_hung",
+      "districtId": "downtown",
+      "buildingType": "bm_parking_garage",
+      "buildingModelId": "BLD_BM_ParkingGarage",
+      "hasPeephole": true,
+      "doorNumber": "BM-01",
+      "windowLightHours": { "startHour": 20, "endHour": 4 },
+      "schedule": [
+        { "startHour": 0, "endHour": 4, "state": "Work" },
+        { "startHour": 4, "endHour": 12, "state": "Sleep" },
+        { "startHour": 12, "endHour": 18, "state": "Home" },
+        { "startHour": 18, "endHour": 20, "state": "Hangout" },
+        { "startHour": 20, "endHour": 24, "state": "Work" }
+      ]
+    },
+    {
+      "doorId": "door_bm_fence_linh",
+      "ownerNpcId": "npc_fence_linh",
+      "districtId": "old_town",
+      "buildingType": "bm_bar_backdoor",
+      "buildingModelId": "BLD_BM_BarBackdoor",
+      "hasPeephole": true,
+      "doorNumber": "BM-02",
+      "windowLightHours": { "startHour": 19, "endHour": 3 },
+      "schedule": [
+        { "startHour": 0, "endHour": 3, "state": "Work" },
+        { "startHour": 3, "endHour": 11, "state": "Sleep" },
+        { "startHour": 11, "endHour": 17, "state": "Home" },
+        { "startHour": 17, "endHour": 19, "state": "Hangout" },
+        { "startHour": 19, "endHour": 24, "state": "Work" }
+      ]
+    },
+    {
+      "doorId": "door_bm_broker_kane",
+      "ownerNpcId": "npc_broker_kane",
+      "districtId": "industrial_east",
+      "buildingType": "bm_abandoned_factory",
+      "buildingModelId": "BLD_BM_AbandonedFactory",
+      "hasPeephole": true,
+      "doorNumber": "BM-05",
+      "windowLightHours": { "startHour": 21, "endHour": 5 },
+      "schedule": [
+        { "startHour": 0, "endHour": 5, "state": "Work" },
+        { "startHour": 5, "endHour": 13, "state": "Sleep" },
+        { "startHour": 13, "endHour": 19, "state": "Home" },
+        { "startHour": 19, "endHour": 21, "state": "Hangout" },
+        { "startHour": 21, "endHour": 24, "state": "Work" }
+      ]
+    },
+    {
+      "doorId": "door_hq_italian_mafia",
+      "ownerNpcId": "npc_boss_mafia",
+      "districtId": "old_town",
+      "buildingType": "faction_italian_mafia",
+      "buildingModelId": "BLD_Faction_ItalianMafia",
+      "hasPeephole": true,
+      "doorNumber": "HQ-01",
+      "windowLightHours": { "startHour": 17, "endHour": 2 },
+      "schedule": [
+        { "startHour": 0, "endHour": 2, "state": "Work" },
+        { "startHour": 2, "endHour": 10, "state": "Sleep" },
+        { "startHour": 10, "endHour": 14, "state": "Home" },
+        { "startHour": 14, "endHour": 17, "state": "Hangout" },
+        { "startHour": 17, "endHour": 24, "state": "Work" }
+      ]
+    },
+    {
+      "doorId": "door_hq_mexico_cartel",
+      "ownerNpcId": "npc_boss_cartel",
+      "districtId": "highway_strip",
+      "buildingType": "faction_mexico_cartel",
+      "buildingModelId": "BLD_Faction_MexicoCartel",
+      "hasPeephole": true,
+      "doorNumber": "HQ-02",
+      "windowLightHours": { "startHour": 18, "endHour": 3 },
+      "schedule": [
+        { "startHour": 0, "endHour": 3, "state": "Work" },
+        { "startHour": 3, "endHour": 10, "state": "Sleep" },
+        { "startHour": 10, "endHour": 16, "state": "Work" },
+        { "startHour": 16, "endHour": 18, "state": "Hangout" },
+        { "startHour": 18, "endHour": 24, "state": "Home" }
+      ]
+    },
+    {
+      "doorId": "door_hq_street_gang",
+      "ownerNpcId": "npc_boss_street",
+      "districtId": "residential_north",
+      "buildingType": "faction_street_gang",
+      "buildingModelId": "BLD_Faction_StreetGang",
+      "hasPeephole": true,
+      "doorNumber": "HQ-03",
+      "windowLightHours": { "startHour": 19, "endHour": 4 },
+      "schedule": [
+        { "startHour": 0, "endHour": 4, "state": "Hangout" },
+        { "startHour": 4, "endHour": 12, "state": "Sleep" },
+        { "startHour": 12, "endHour": 16, "state": "Home" },
+        { "startHour": 16, "endHour": 24, "state": "Work" }
+      ]
+    },
+    {
+      "doorId": "door_hq_corporate_syndicate",
+      "ownerNpcId": "npc_boss_corp",
+      "districtId": "downtown",
+      "buildingType": "faction_corporate_syndicate",
+      "buildingModelId": "BLD_Faction_CorporateSyndicate",
+      "hasPeephole": true,
+      "doorNumber": "HQ-04",
+      "windowLightHours": { "startHour": 8, "endHour": 22 },
+      "schedule": [
+        { "startHour": 0, "endHour": 7, "state": "Sleep" },
+        { "startHour": 7, "endHour": 9, "state": "Home" },
+        { "startHour": 9, "endHour": 19, "state": "Work" },
+        { "startHour": 19, "endHour": 22, "state": "Hangout" },
+        { "startHour": 22, "endHour": 24, "state": "Home" }
+      ]
+    },
+    {
+      "doorId": "door_hq_dock_pirates",
+      "ownerNpcId": "npc_boss_dock",
+      "districtId": "docks",
+      "buildingType": "faction_dock_pirates",
+      "buildingModelId": "BLD_Faction_DockPirates",
+      "hasPeephole": true,
+      "doorNumber": "HQ-05",
+      "windowLightHours": { "startHour": 20, "endHour": 5 },
+      "schedule": [
+        { "startHour": 0, "endHour": 5, "state": "Work" },
+        { "startHour": 5, "endHour": 12, "state": "Sleep" },
+        { "startHour": 12, "endHour": 17, "state": "Hangout" },
+        { "startHour": 17, "endHour": 20, "state": "Home" },
+        { "startHour": 20, "endHour": 24, "state": "Work" }
+      ]
+    },
+    {
+      "doorId": "door_hq_corrupt_police",
+      "ownerNpcId": "npc_boss_cop",
+      "districtId": "downtown",
+      "buildingType": "faction_corrupt_police",
+      "buildingModelId": "BLD_Faction_CorruptPolice",
+      "hasPeephole": true,
+      "doorNumber": "HQ-06",
+      "windowLightHours": { "startHour": 18, "endHour": 23 },
+      "schedule": [
+        { "startHour": 0, "endHour": 6, "state": "Sleep" },
+        { "startHour": 6, "endHour": 8, "state": "Home" },
+        { "startHour": 8, "endHour": 18, "state": "Work" },
+        { "startHour": 18, "endHour": 21, "state": "Hangout" },
+        { "startHour": 21, "endHour": 24, "state": "Home" }
+      ]
+    },
+    {
+      "doorId": "door_hq_alchemist_guild",
+      "ownerNpcId": "npc_boss_syndicate",
+      "districtId": "sewers",
+      "buildingType": "faction_alchemist_guild",
+      "buildingModelId": "BLD_Faction_AlchemistGuild",
+      "hasPeephole": true,
+      "doorNumber": "HQ-07",
+      "windowLightHours": { "startHour": 0, "endHour": 24 },
+      "schedule": [
+        { "startHour": 0, "endHour": 4, "state": "Work" },
+        { "startHour": 4, "endHour": 11, "state": "Sleep" },
+        { "startHour": 11, "endHour": 18, "state": "Work" },
+        { "startHour": 18, "endHour": 21, "state": "Home" },
+        { "startHour": 21, "endHour": 24, "state": "Work" }
+      ]
+    },
+    {
+      "doorId": "door_story_mentor",
+      "ownerNpcId": "npc_story_mentor",
+      "districtId": "residential_north",
+      "buildingType": "res_bungalow",
+      "buildingModelId": "BLD_Res_Bungalow",
+      "hasPeephole": true,
+      "doorNumber": "101",
+      "windowLightHours": { "startHour": 18, "endHour": 23 },
+      "schedule": [
+        { "startHour": 0, "endHour": 7, "state": "Sleep" },
+        { "startHour": 7, "endHour": 13, "state": "Home" },
+        { "startHour": 13, "endHour": 17, "state": "Hangout" },
+        { "startHour": 17, "endHour": 23, "state": "Home" },
+        { "startHour": 23, "endHour": 24, "state": "Sleep" }
+      ]
+    },
+    {
+      "doorId": "door_story_lawyer",
+      "ownerNpcId": "npc_story_lawyer",
+      "districtId": "downtown",
+      "buildingType": "res_loft",
+      "buildingModelId": "BLD_Res_Loft",
+      "hasPeephole": false,
+      "doorNumber": "402",
+      "windowLightHours": { "startHour": 18, "endHour": 23 },
+      "schedule": [
+        { "startHour": 0, "endHour": 7, "state": "Sleep" },
+        { "startHour": 7, "endHour": 9, "state": "Home" },
+        { "startHour": 9, "endHour": 18, "state": "Work" },
+        { "startHour": 18, "endHour": 21, "state": "Hangout" },
+        { "startHour": 21, "endHour": 24, "state": "Home" }
+      ]
+    },
+    {
+      "doorId": "door_story_detective",
+      "ownerNpcId": "npc_story_detective",
+      "districtId": "old_town",
+      "buildingType": "res_apartment",
+      "buildingModelId": "BLD_Res_Apartment",
+      "hasPeephole": true,
+      "doorNumber": "2B",
+      "windowLightHours": { "startHour": 19, "endHour": 1 },
+      "schedule": [
+        { "startHour": 0, "endHour": 6, "state": "Sleep" },
+        { "startHour": 6, "endHour": 8, "state": "Home" },
+        { "startHour": 8, "endHour": 20, "state": "Work" },
+        { "startHour": 20, "endHour": 22, "state": "Hangout" },
+        { "startHour": 22, "endHour": 24, "state": "Home" }
+      ]
+    },
+    {
+      "doorId": "door_story_ally",
+      "ownerNpcId": "npc_story_ally",
+      "districtId": "chinatown_market",
+      "buildingType": "res_motel_unit",
+      "buildingModelId": "BLD_Res_MotelUnit",
+      "hasPeephole": true,
+      "doorNumber": "14",
+      "windowLightHours": { "startHour": 18, "endHour": 2 },
+      "schedule": [
+        { "startHour": 0, "endHour": 2, "state": "Hangout" },
+        { "startHour": 2, "endHour": 9, "state": "Sleep" },
+        { "startHour": 9, "endHour": 13, "state": "Home" },
+        { "startHour": 13, "endHour": 21, "state": "Work" },
+        { "startHour": 21, "endHour": 24, "state": "Home" }
+      ]
+    },
+    {
+      "doorId": "door_shop_garden",
+      "ownerNpcId": "npc_shop_garden",
+      "districtId": "residential_north",
+      "buildingType": "shop_garden_center",
+      "buildingModelId": "BLD_Shop_GardenCenter",
+      "hasPeephole": false,
+      "doorNumber": "S-01",
+      "windowLightHours": { "startHour": 7, "endHour": 20 },
+      "schedule": [
+        { "startHour": 0, "endHour": 6, "state": "Sleep" },
+        { "startHour": 6, "endHour": 8, "state": "Home" },
+        { "startHour": 8, "endHour": 19, "state": "Work" },
+        { "startHour": 19, "endHour": 21, "state": "Hangout" },
+        { "startHour": 21, "endHour": 24, "state": "Home" }
+      ]
+    },
+    {
+      "doorId": "door_shop_hardware",
+      "ownerNpcId": "npc_shop_hardware",
+      "districtId": "industrial_east",
+      "buildingType": "shop_hardware_store",
+      "buildingModelId": "BLD_Shop_HardwareStore",
+      "hasPeephole": false,
+      "doorNumber": "S-02",
+      "windowLightHours": { "startHour": 7, "endHour": 20 },
+      "schedule": [
+        { "startHour": 0, "endHour": 6, "state": "Sleep" },
+        { "startHour": 6, "endHour": 8, "state": "Home" },
+        { "startHour": 8, "endHour": 19, "state": "Work" },
+        { "startHour": 19, "endHour": 22, "state": "Home" },
+        { "startHour": 22, "endHour": 24, "state": "Sleep" }
+      ]
+    },
+    {
+      "doorId": "door_shop_electronics",
+      "ownerNpcId": "npc_shop_electronics",
+      "districtId": "downtown",
+      "buildingType": "shop_electronics_shop",
+      "buildingModelId": "BLD_Shop_ElectronicsShop",
+      "hasPeephole": false,
+      "doorNumber": "S-05",
+      "windowLightHours": { "startHour": 9, "endHour": 21 },
+      "schedule": [
+        { "startHour": 0, "endHour": 7, "state": "Sleep" },
+        { "startHour": 7, "endHour": 9, "state": "Home" },
+        { "startHour": 9, "endHour": 20, "state": "Work" },
+        { "startHour": 20, "endHour": 22, "state": "Hangout" },
+        { "startHour": 22, "endHour": 24, "state": "Home" }
+      ]
+    },
+    {
+      "doorId": "door_shop_pawn",
+      "ownerNpcId": "npc_shop_pawn",
+      "districtId": "old_town",
+      "buildingType": "shop_pawn_shop",
+      "buildingModelId": "BLD_Shop_PawnShop",
+      "hasPeephole": false,
+      "doorNumber": "S-09",
+      "windowLightHours": { "startHour": 9, "endHour": 21 },
+      "schedule": [
+        { "startHour": 0, "endHour": 8, "state": "Sleep" },
+        { "startHour": 8, "endHour": 10, "state": "Home" },
+        { "startHour": 10, "endHour": 20, "state": "Work" },
+        { "startHour": 20, "endHour": 23, "state": "Home" },
+        { "startHour": 23, "endHour": 24, "state": "Sleep" }
+      ]
+    },
+    {
+      "doorId": "door_shop_pharmacy",
+      "ownerNpcId": "npc_shop_pharmacy",
+      "districtId": "chinatown_market",
+      "buildingType": "shop_pharmacy_additives",
+      "buildingModelId": "BLD_Shop_PharmacyAdditives",
+      "hasPeephole": false,
+      "doorNumber": "S-11",
+      "windowLightHours": { "startHour": 8, "endHour": 22 },
+      "schedule": [
+        { "startHour": 0, "endHour": 7, "state": "Sleep" },
+        { "startHour": 7, "endHour": 9, "state": "Home" },
+        { "startHour": 9, "endHour": 21, "state": "Work" },
+        { "startHour": 21, "endHour": 23, "state": "Home" },
+        { "startHour": 23, "endHour": 24, "state": "Sleep" }
+      ]
+    },
+    {
+      "doorId": "door_res_marco",
+      "ownerNpcId": "npc_cust_marco",
+      "districtId": "residential_north",
+      "buildingType": "res_apartment",
+      "buildingModelId": "BLD_Res_Apartment",
+      "hasPeephole": false,
+      "doorNumber": "3A",
+      "windowLightHours": { "startHour": 18, "endHour": 23 },
+      "schedule": [
+        { "startHour": 0, "endHour": 7, "state": "Sleep" },
+        { "startHour": 7, "endHour": 9, "state": "Home" },
+        { "startHour": 9, "endHour": 17, "state": "Work" },
+        { "startHour": 17, "endHour": 20, "state": "Hangout" },
+        { "startHour": 20, "endHour": 24, "state": "Home" }
+      ]
+    },
+    {
+      "doorId": "door_res_chloe",
+      "ownerNpcId": "npc_cust_chloe",
+      "districtId": "old_town",
+      "buildingType": "res_townhouse",
+      "buildingModelId": "BLD_Res_Townhouse",
+      "hasPeephole": false,
+      "doorNumber": "18",
+      "windowLightHours": { "startHour": 19, "endHour": 1 },
+      "schedule": [
+        { "startHour": 0, "endHour": 8, "state": "Sleep" },
+        { "startHour": 8, "endHour": 12, "state": "Home" },
+        { "startHour": 12, "endHour": 18, "state": "Work" },
+        { "startHour": 18, "endHour": 22, "state": "Hangout" },
+        { "startHour": 22, "endHour": 24, "state": "Home" }
+      ]
+    },
+    {
+      "doorId": "door_res_devon",
+      "ownerNpcId": "npc_cust_devon",
+      "districtId": "highway_strip",
+      "buildingType": "res_motel_unit",
+      "buildingModelId": "BLD_Res_MotelUnit",
+      "hasPeephole": false,
+      "doorNumber": "09",
+      "windowLightHours": { "startHour": 20, "endHour": 2 },
+      "schedule": [
+        { "startHour": 0, "endHour": 2, "state": "Hangout" },
+        { "startHour": 2, "endHour": 10, "state": "Sleep" },
+        { "startHour": 10, "endHour": 14, "state": "Home" },
+        { "startHour": 14, "endHour": 20, "state": "Work" },
+        { "startHour": 20, "endHour": 24, "state": "Hangout" }
+      ]
+    },
+    {
+      "doorId": "door_res_mei",
+      "ownerNpcId": "npc_cust_mei",
+      "districtId": "downtown",
+      "buildingType": "res_loft",
+      "buildingModelId": "BLD_Res_Loft",
+      "hasPeephole": false,
+      "doorNumber": "604",
+      "windowLightHours": { "startHour": 18, "endHour": 23 },
+      "schedule": [
+        { "startHour": 0, "endHour": 6, "state": "Sleep" },
+        { "startHour": 6, "endHour": 8, "state": "Home" },
+        { "startHour": 8, "endHour": 18, "state": "Work" },
+        { "startHour": 18, "endHour": 20, "state": "Hangout" },
+        { "startHour": 20, "endHour": 24, "state": "Home" }
+      ]
+    },
+    {
+      "doorId": "door_res_tomas",
+      "ownerNpcId": "npc_cust_tomas",
+      "districtId": "docks",
+      "buildingType": "res_bungalow",
+      "buildingModelId": "BLD_Res_Bungalow",
+      "hasPeephole": false,
+      "doorNumber": "22",
+      "windowLightHours": { "startHour": 18, "endHour": 22 },
+      "schedule": [
+        { "startHour": 0, "endHour": 5, "state": "Sleep" },
+        { "startHour": 5, "endHour": 15, "state": "Work" },
+        { "startHour": 15, "endHour": 18, "state": "Hangout" },
+        { "startHour": 18, "endHour": 22, "state": "Home" },
+        { "startHour": 22, "endHour": 24, "state": "Sleep" }
+      ]
+    },
+    {
+      "doorId": "door_res_nadia",
+      "ownerNpcId": "npc_cust_nadia",
+      "districtId": "suburbs",
+      "buildingType": "res_villa",
+      "buildingModelId": "BLD_Res_Villa",
+      "hasPeephole": false,
+      "doorNumber": "74",
+      "windowLightHours": { "startHour": 18, "endHour": 23 },
+      "schedule": [
+        { "startHour": 0, "endHour": 7, "state": "Sleep" },
+        { "startHour": 7, "endHour": 11, "state": "Home" },
+        { "startHour": 11, "endHour": 16, "state": "Work" },
+        { "startHour": 16, "endHour": 19, "state": "Hangout" },
+        { "startHour": 19, "endHour": 24, "state": "Home" }
+      ]
+    }
+  ]
+}

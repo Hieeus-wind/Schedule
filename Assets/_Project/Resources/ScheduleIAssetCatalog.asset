@@ -1,0 +1,935 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 702400b4293d782498d889a593243427, type: 3}
+  m_Name: ScheduleIAssetCatalog
+  m_EditorClassIdentifier: ScheduleI.Runtime::ScheduleI.Core.ScheduleIAssetCatalog
+  audioClips:
+  - id: SFX_BlackMarket_Auction_Gavel
+    clip: {fileID: 8300000, guid: fa721a778bd922b4694bd7b58327f768, type: 3}
+  - id: SFX_Cash_Count_Paper
+    clip: {fileID: 8300000, guid: 92e29b00a4fd9754085d6f5ea7765fb2, type: 3}
+  - id: SFX_Depot_Brick_Slide
+    clip: {fileID: 8300000, guid: 2143d2d099db8eb4d894d75419dc72bc, type: 3}
+  - id: SFX_Depot_Drop_Item
+    clip: {fileID: 8300000, guid: ae1fa5485ac798541afaaa211a59a7a5, type: 3}
+  - id: SFX_Depot_Locker_Open
+    clip: {fileID: 8300000, guid: 927873350d69acd4583fb831a449d76d, type: 3}
+  - id: SFX_Depot_Manhole_Lift
+    clip: {fileID: 8300000, guid: 2f5b6f14f6e638a40911365118412504, type: 3}
+  - id: SFX_Depot_Safe_Beep
+    clip: {fileID: 8300000, guid: 49040bf7b4aa4ce4680037f0102d98be, type: 3}
+  - id: SFX_Depot_Trunk_Pop
+    clip: {fileID: 8300000, guid: 5a0c36064be8ee947bb1709481efa688, type: 3}
+  - id: SFX_Door_Angry_Shout
+    clip: {fileID: 8300000, guid: 806683604ee8ba9408305aad2085594b, type: 3}
+  - id: SFX_Door_Close_Latch
+    clip: {fileID: 8300000, guid: d6a1e68d3d37d9b44945a91311e9ef22, type: 3}
+  - id: SFX_Door_Knock_Metal
+    clip: {fileID: 8300000, guid: 6d653d26dd89a464fa8c523079097aad, type: 3}
+  - id: SFX_Door_Knock_Wood
+    clip: {fileID: 8300000, guid: a0e1e269a7ad15f49bdd60a139fc1912, type: 3}
+  - id: SFX_Door_Locked_Rattle
+    clip: {fileID: 8300000, guid: 19c058a209fc93b40b8b1200a52f74c5, type: 3}
+  - id: SFX_Door_Open_Creak
+    clip: {fileID: 8300000, guid: d2beac3c446efb043be651dbec9973d2, type: 3}
+  - id: SFX_Door_Peephole_Slide
+    clip: {fileID: 8300000, guid: 83c6d80e0c24cd244a83165157986061, type: 3}
+  - id: SFX_Door_Unlock_Bolt
+    clip: {fileID: 8300000, guid: 6ae5e760c3e40ed4fb52fc292888bd43, type: 3}
+  - id: SFX_Faction_Deal_Stamp
+    clip: {fileID: 8300000, guid: 53a929acdc8b4274691502534e13a993, type: 3}
+  - id: SFX_Farm_Harvest_Snip
+    clip: {fileID: 8300000, guid: 6d828735c59a378429fb1979b5f5e130, type: 3}
+  - id: SFX_Farm_Soil_Scoop
+    clip: {fileID: 8300000, guid: 449d851e5af667f41b5152b00f611d58, type: 3}
+  - id: SFX_Farm_Water_Pour
+    clip: {fileID: 8300000, guid: ea2d5f5fece51184593d4d5d53193ce4, type: 3}
+  - id: SFX_Fishing_Cast_Line
+    clip: {fileID: 8300000, guid: b71b68b40bc3bc0439cf3a8ba564337b, type: 3}
+  - id: SFX_Fishing_Catch_Splash
+    clip: {fileID: 8300000, guid: 557e0633d75fcc5409211565e60eb4ae, type: 3}
+  - id: SFX_Fishing_Reel_Click
+    clip: {fileID: 8300000, guid: 769a861066e0e55499eef141ebe4a23a, type: 3}
+  - id: SFX_Handcuffs_Click
+    clip: {fileID: 8300000, guid: db9a6533fa5289c4aa75e5be54db0bf6, type: 3}
+  - id: SFX_Loot_Rummage
+    clip: {fileID: 8300000, guid: c10fb5efde12c0d43abce06cb9c3b581, type: 3}
+  - id: SFX_Machine_Batch_Done
+    clip: {fileID: 8300000, guid: a19cf624469285b4c9e69b569f056d7f, type: 3}
+  - id: SFX_Machine_Fault_Buzz
+    clip: {fileID: 8300000, guid: ac21b8b2ba36e1142b98a96acf6c51df, type: 3}
+  - id: SFX_Machine_Loop_Hum
+    clip: {fileID: 8300000, guid: e82d964b308566846adeff27901b568d, type: 3}
+  - id: SFX_Machine_Power_Off
+    clip: {fileID: 8300000, guid: a99f0c1e12e33e0408215e06d26fabc4, type: 3}
+  - id: SFX_Machine_Power_On
+    clip: {fileID: 8300000, guid: 40fd8c76b43e5294994bc966bd171dfc, type: 3}
+  - id: SFX_Mix_Blend_Hum
+    clip: {fileID: 8300000, guid: 3e2c99ec1906e2b4eba34dd53d5e8d26, type: 3}
+  - id: SFX_Mix_Pour_Liquid
+    clip: {fileID: 8300000, guid: 19b88bb1b4be1284e96c9b8b51a1f0bf, type: 3}
+  - id: SFX_Mix_Powder_Shake
+    clip: {fileID: 8300000, guid: 42e70044b07c8b242837c2000f894c96, type: 3}
+  - id: SFX_Pack_Bag_Zip
+    clip: {fileID: 8300000, guid: 1f7f3df9923482b4d97970f52d546ee7, type: 3}
+  - id: SFX_Pack_Jar_Lid
+    clip: {fileID: 8300000, guid: d48362b39e5459b4697fc953581d4095, type: 3}
+  - id: SFX_Pack_Tape_Box
+    clip: {fileID: 8300000, guid: cd08324aef0e5f641bc1c8ffa99c5e81, type: 3}
+  - id: SFX_Phone_Alert_Emergency
+    clip: {fileID: 8300000, guid: acc4993496a7c2e4ca573b467d0b0a22, type: 3}
+  - id: SFX_Phone_Alert_High
+    clip: {fileID: 8300000, guid: f295e1c73d345da47ac575dc809a56f3, type: 3}
+  - id: SFX_Phone_Camera_Shutter
+    clip: {fileID: 8300000, guid: 8fa700808bde1a44386ae236ce8afc2b, type: 3}
+  - id: SFX_Phone_Lower
+    clip: {fileID: 8300000, guid: 19e46a236d208d14bb1d3734ad364224, type: 3}
+  - id: SFX_Phone_Notify_Low
+    clip: {fileID: 8300000, guid: 792c8578ee289444a9b3d59e72b36374, type: 3}
+  - id: SFX_Phone_Notify_Normal
+    clip: {fileID: 8300000, guid: 88871c8fedb61e7448bf050330b1ad62, type: 3}
+  - id: SFX_Phone_Raise
+    clip: {fileID: 8300000, guid: 672b56702cacbd94f8635bf450a06bdc, type: 3}
+  - id: SFX_Phone_Swipe
+    clip: {fileID: 8300000, guid: cf302f4f3eea72e46b99f69425b4296b, type: 3}
+  - id: SFX_Phone_Tap
+    clip: {fileID: 8300000, guid: bec18e388c7e66a4495587384772954f, type: 3}
+  - id: SFX_Phone_TossBurner
+    clip: {fileID: 8300000, guid: 0efe628ca47f9cc48bb68149b5fdf65b, type: 3}
+  - id: SFX_Police_Radio_Chatter
+    clip: {fileID: 8300000, guid: ccaf25757a651604ca00e3bdcf76561e, type: 3}
+  - id: SFX_Police_Siren_Distant
+    clip: {fileID: 8300000, guid: e5f7f965a5256474a90a3f4fffd18544, type: 3}
+  - id: SFX_Power_Blackout_Down
+    clip: {fileID: 8300000, guid: 05de32b0f467f73429c62f2bd5769058, type: 3}
+  - id: SFX_UI_Cash_Register
+    clip: {fileID: 8300000, guid: 6a7e50ec4b38e874ca458e9e9d46c755, type: 3}
+  - id: SFX_UI_Unlock_Card
+    clip: {fileID: 8300000, guid: 9a0246ba0cc27f8429f77ffcf340d88a, type: 3}
+  - id: SFX_Vehicle_Engine_Start
+    clip: {fileID: 8300000, guid: 2a408a25f8b624f46bedc6e243ba8828, type: 3}
+  - id: SFX_Vehicle_Horn_Short
+    clip: {fileID: 8300000, guid: c8a8466613172e742b51951e78ade64a, type: 3}
+  - id: SFX_Vehicle_Trunk_Slam
+    clip: {fileID: 8300000, guid: 9e58487419730ea4fbb8e414b6ab27bd, type: 3}
+  - id: SFX_Weather_Rain_Loop
+    clip: {fileID: 8300000, guid: ca0ac674a087fed459854da1789dc9d4, type: 3}
+  - id: SFX_Weather_Thunder_Clap
+    clip: {fileID: 8300000, guid: fdbcd011546827a42ba786fdbf4e7083, type: 3}
+  icons:
+  - id: ICON_App_Achievements
+    texture: {fileID: 2800000, guid: edcc0bced5dedc24dacef0162b2d9335, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Bank
+    texture: {fileID: 2800000, guid: de4f69dbc12e9ab4fb2c2465f6f6b03d, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Calendar
+    texture: {fileID: 2800000, guid: e67d0b4555d53f14f915b3100216cda8, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Camera
+    texture: {fileID: 2800000, guid: 4c610327f6efa7a449724f7327851dc9, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Contacts
+    texture: {fileID: 2800000, guid: a590d2ed135c555419b17f70c0cc07b4, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Contracts
+    texture: {fileID: 2800000, guid: c8814365999fb714fba4748ec6107746, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Crew
+    texture: {fileID: 2800000, guid: 987dd878c57e86c46b9fb3ce0b4c1719, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_DarkNet
+    texture: {fileID: 2800000, guid: ec12e4c66bd142445854a85e84fdb3e9, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Employees
+    texture: {fileID: 2800000, guid: 3a73e13ca19032c45b76a76ba60bf580, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Factions
+    texture: {fileID: 2800000, guid: 19a70abf33a69b34d84ee9d415df777b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Fishing
+    texture: {fileID: 2800000, guid: 97fd6d1921a566d4fa5b9423af92bc25, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Journal
+    texture: {fileID: 2800000, guid: 787f96b3fd7c1d64e8143cb15733df9b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_LawHeat
+    texture: {fileID: 2800000, guid: f7798efb84e48634fbb7ece3d614b466, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Map
+    texture: {fileID: 2800000, guid: 609b26b83707e374e8532168b7cab407, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Market
+    texture: {fileID: 2800000, guid: 5e454774b4b6f454ca1be225b489eb15, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Messages
+    texture: {fileID: 2800000, guid: 090f37fcfe153954ca60713cb35f0945, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_MiniGames
+    texture: {fileID: 2800000, guid: 36bd88fca7a3f9e498cc11402cfa5548, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Music
+    texture: {fileID: 2800000, guid: c2a560efae0d12443a8ddbc9e8ab6a05, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_News
+    texture: {fileID: 2800000, guid: 3d263477a00dc774d8e8a9b4c303b29c, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Notes
+    texture: {fileID: 2800000, guid: 936e682c9fd6e8845aa83605367e9153, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Ordering
+    texture: {fileID: 2800000, guid: c78c048b50c5bb944ae20bc9ddfc5f79, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Production
+    texture: {fileID: 2800000, guid: 5ebcdb2acf07e3148894004a15209cde, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Properties
+    texture: {fileID: 2800000, guid: ce7cc884b59adeb44a02491013b7659b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Settings
+    texture: {fileID: 2800000, guid: df1e920ff498c65429385429997d2deb, type: 3}
+    sprite: {fileID: 0}
+  - id: ICON_App_Weather
+    texture: {fileID: 2800000, guid: bd53237cae513fe49aeab6afab2220cb, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Crest_AlchemistGuild
+    texture: {fileID: 2800000, guid: 385e4881041e67449838dca3aaa9341d, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Crest_CorporateSyndicate
+    texture: {fileID: 2800000, guid: d257af8c0ea824e44943761c1afc8648, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Crest_CorruptPolice
+    texture: {fileID: 2800000, guid: 54c11accc32f09c4ab7222cee179627c, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Crest_DockPirates
+    texture: {fileID: 2800000, guid: 28b6de55bd90d454eb66dc82d54b1662, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Crest_ItalianMafia
+    texture: {fileID: 2800000, guid: 96b0c566355b8df4092085e6765ed53a, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Crest_MexicoCartel
+    texture: {fileID: 2800000, guid: 10112f64a289b884ab278fcb8e579e20, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Crest_StreetGang
+    texture: {fileID: 2800000, guid: c3b1fd029bc29cb4380414785bd0d706, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_BaggedVerdis
+    texture: {fileID: 2800000, guid: 31850aa0ef89d2c44a9223eb5ddb2098, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_BaggiePack
+    texture: {fileID: 2800000, guid: 344cf470765323b468f766882331347c, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_BarrelAgedSpirit
+    texture: {fileID: 2800000, guid: 17aff597b63f52746b494de2cb60c1f9, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_BlisterPack
+    texture: {fileID: 2800000, guid: c93f9e7da929fb440947e94e0841ebde, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_BlisterSheet
+    texture: {fileID: 2800000, guid: 89427eea135e5f042abe57410976824c, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_BottledSpirit
+    texture: {fileID: 2800000, guid: fd77e8fd5493b8540b8235ec0628fb42, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_BoxedApparel
+    texture: {fileID: 2800000, guid: 20c772df406c7ac41b416945cfe36299, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_BrokenConsole
+    texture: {fileID: 2800000, guid: 569cde8b0b6167d488ce6c09941e4a45, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_BrokenPhone
+    texture: {fileID: 2800000, guid: ee48635ca7fbb4047a6dd150a8eb2b21, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_BurnerPhone
+    texture: {fileID: 2800000, guid: 5ceead9c3e327314fb65e5c62a994bc0, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_CaffeineBlend
+    texture: {fileID: 2800000, guid: 28366a24883ac8a4b9d447d7ac86e23b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_CashEnvelope
+    texture: {fileID: 2800000, guid: 81208da0012a53743ae5e0a9ba4501bf, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_ChiliExtract
+    texture: {fileID: 2800000, guid: 88b620f17acf19f41b6b2af5cff1fb25, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_CigarBox
+    texture: {fileID: 2800000, guid: 2d11d09bf4adca84f84606bb32b2a821, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_CigarBoxEmpty
+    texture: {fileID: 2800000, guid: ff38b6e6084c9754e9aa06e57a4612ea, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_CigarWrapper
+    texture: {fileID: 2800000, guid: ea40bc8c97c88d6448c04c403e0c8bbc, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_CitrusZest
+    texture: {fileID: 2800000, guid: 2c16352b89b45c94e91cfa32a6c524d3, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_CleaningRag
+    texture: {fileID: 2800000, guid: 7cec2e302ebcfb442b0ee050695df6fe, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_ColorDyePellet
+    texture: {fileID: 2800000, guid: d68d5e8c2c698664e92df3baff7cbae4, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_CommonFish
+    texture: {fileID: 2800000, guid: ed4fb37b6b4157543b6dceca525eb9d5, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_CrystalPrecursor
+    texture: {fileID: 2800000, guid: a5cc425f103150241bb12abc02ea2b1e, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_CuredLeaf
+    texture: {fileID: 2800000, guid: 55214a7f7c81f46429266397d90363ea, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_CuredVerdis
+    texture: {fileID: 2800000, guid: 297ebea8f86024c4491cbbc78244837e, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_DamagedAntique
+    texture: {fileID: 2800000, guid: 6b92737cabf814d479e74b71d23b530c, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_DigitalScale
+    texture: {fileID: 2800000, guid: ca4b3b1442f75ec49bb3a0f319246820, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_DistilledSpirit
+    texture: {fileID: 2800000, guid: f1210907287b25c4bb373a508cace44c, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_DriedVerdis
+    texture: {fileID: 2800000, guid: 257ab1bc8e65d2e45856439bfb22ca95, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_DuctTape
+    texture: {fileID: 2800000, guid: a160aabb1aedec040baaf67792929906, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_EmberSpice
+    texture: {fileID: 2800000, guid: 020970f9775982b4caac9792a98b0959, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_EmptyBottle
+    texture: {fileID: 2800000, guid: 8a7cb484da6ade84a994d33fbab9cac2, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_EmptyCan
+    texture: {fileID: 2800000, guid: 22296ec2479e590479e3caa174623127, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_EnergyDrinkCan
+    texture: {fileID: 2800000, guid: 8a96706eacd4e63408194a05948a0416, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_EnergyDrinkCase
+    texture: {fileID: 2800000, guid: e558f11a976e1614084219c720c2f789, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_ExoticFish
+    texture: {fileID: 2800000, guid: b68254769e37f0f47b0da426888831a8, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_FabricDye
+    texture: {fileID: 2800000, guid: 87cf8592b01ca0c41ac4738f48e526db, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_FabricRoll
+    texture: {fileID: 2800000, guid: dfdae393eabf16449a7ac8a037c50fcf, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_FakeTag
+    texture: {fileID: 2800000, guid: 9ec421ca232f0f04da3bd718af77d3c8, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_FilletPack
+    texture: {fileID: 2800000, guid: 6d3380471eda7a441b879f4a6b4c8188, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_FilterSolvent
+    texture: {fileID: 2800000, guid: 609217d066a754e42a318de171f559fc, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_FishingBait
+    texture: {fileID: 2800000, guid: 4af88edbafa04914f9ae13da96ec7b9f, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_FishingRod
+    texture: {fileID: 2800000, guid: 692c1edb5ca3ffb478f3c92081c92e7d, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_FlavorSyrup
+    texture: {fileID: 2800000, guid: 0f8c5b29419995f469f9e4d6e4fc9832, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_FrostPowder
+    texture: {fileID: 2800000, guid: 2fd384360cae82f4184f5851b04a0bdf, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_FuelCanister
+    texture: {fileID: 2800000, guid: 155159948cd15a14590ddd06d330892c, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_GlassJar
+    texture: {fileID: 2800000, guid: 0256b1895b6e19647b4724badd984d3a, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_GoldLeaf
+    texture: {fileID: 2800000, guid: 4b306b5a5f7082f419a07618403efa8c, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_GrainMash
+    texture: {fileID: 2800000, guid: 1d26f365db59c2f458f5c913a91a43d2, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_GrowthFertilizer
+    texture: {fileID: 2800000, guid: 8b7209d575929b942b9b248f6c3e1c56, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_HandRolledCigar
+    texture: {fileID: 2800000, guid: 8afa6182cc8d5f1429df5be0a3724da9, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_HoneyGlaze
+    texture: {fileID: 2800000, guid: f6a527a517adcff47ba9f71a52899f3b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_JarredVerdis
+    texture: {fileID: 2800000, guid: 71d4c856203ab744ca23135a77d09b56, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_MicroChip
+    texture: {fileID: 2800000, guid: c352f7c0597f7804e862ae1c139deebf, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_MintEssence
+    texture: {fileID: 2800000, guid: dcc33eaabb3e68b4bb06495cef172050, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_MixedVerdis
+    texture: {fileID: 2800000, guid: 33191031f8d2c4043a8997fdbea7d047, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_NeonDust
+    texture: {fileID: 2800000, guid: 5dd4ca3442f6f494798968f1d0b54389, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_PackedCrystal
+    texture: {fileID: 2800000, guid: 96b6c2d72ac30e642b8e276e9b92f91d, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_PackedPowder
+    texture: {fileID: 2800000, guid: 7f870e5c779db3444a661cb9720139ff, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_PearlShell
+    texture: {fileID: 2800000, guid: d1bbb46740019fe42aba9c8a94c0f8d8, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_PhoneT1
+    texture: {fileID: 2800000, guid: c16d8189d8d51b0459310b49162e4eff, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_PhoneT2
+    texture: {fileID: 2800000, guid: 00d7531d45796b94093a6bfcdb5b66b8, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_PhoneT3
+    texture: {fileID: 2800000, guid: 89b17a8cf99bea44d8e05cbe6aed94ed, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_PottingSoil
+    texture: {fileID: 2800000, guid: 5b02d69a8d4cd1448b0047a5d9fe7ae9, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_PressedTablet
+    texture: {fileID: 2800000, guid: cc263fea452b37a4b8ca80db6e36bfe2, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_PruningShears
+    texture: {fileID: 2800000, guid: ad139a60a0dcbfd46866e5d0bda353e2, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_PureCrystal
+    texture: {fileID: 2800000, guid: c1178bfdf4ffe9a408a178eefbbba366, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_RareFish
+    texture: {fileID: 2800000, guid: 78be1663fc79c774f8e81b2e24dd9f6b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_RawCrystal
+    texture: {fileID: 2800000, guid: 953ada481595d0c4596c5569e013580e, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_RawMineralPowder
+    texture: {fileID: 2800000, guid: 3d93681fc057941459446036f8e97587, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_RawVerdis
+    texture: {fileID: 2800000, guid: 93c36f99b8a518b40abeaa36092e79a9, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_RefinedPowder
+    texture: {fileID: 2800000, guid: 127533b5e43cf6645a166ef596bbfd52, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_RefurbishedConsole
+    texture: {fileID: 2800000, guid: 027a89721e1ef8b47af9f7caa4803c21, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_RefurbishedPhone
+    texture: {fileID: 2800000, guid: 0eb7dfdc8353d534f98e62d9d6c7568d, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_ReplicaAntique
+    texture: {fileID: 2800000, guid: df66f40ec6b37f546a01e4ce6b7f0137, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_RestoredAntique
+    texture: {fileID: 2800000, guid: c97b5417bb9e5544d824e0c343852535, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_ShippingBox
+    texture: {fileID: 2800000, guid: e34d49d380fdef445847a61e56ab37b6, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_SolderKit
+    texture: {fileID: 2800000, guid: 9703c909e2a161f4a8bf37dbad2c3818, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_StitchedGarment
+    texture: {fileID: 2800000, guid: 1ad6fe59a98f2114d95f6973c6c88d78, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_TabletBinder
+    texture: {fileID: 2800000, guid: 6faf0e15393e36e4eaabfde12b89356b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_ThermalCatalyst
+    texture: {fileID: 2800000, guid: e80b8b772cf84a142a669e8c7b03ac68, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_VelvetOil
+    texture: {fileID: 2800000, guid: f2955d6dbbbe7784fb9499d141748f64, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_VerdisSeeds
+    texture: {fileID: 2800000, guid: cd454f750cf6dde40b8a84f69930e55b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_WateringCan
+    texture: {fileID: 2800000, guid: e574ceeb85ba816448ef48b28e4ef01a, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_WoodVarnish
+    texture: {fileID: 2800000, guid: 0c9898caba307af40b9edef2819c8409, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Item_YeastCulture
+    texture: {fileID: 2800000, guid: 379ba14141df275489121beb8378cd33, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_AnalogCCTV_T1
+    texture: {fileID: 2800000, guid: 13f3116fbe3043147b10158810885bde, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ArmoredFreightTruck_T4
+    texture: {fileID: 2800000, guid: 54b76708fa0e66a4796359803f06acab, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ArmoredPanicRoom_T4
+    texture: {fileID: 2800000, guid: dd8f0456c5aa1be468f9156ddca46da6, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_AutoBeverageLine_T2
+    texture: {fileID: 2800000, guid: c0b503bdd1209de45b23cd57ec60d43d, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_AutoCasePacker_T4
+    texture: {fileID: 2800000, guid: a9b2ed7cc11ce874a91fefd4eaab9853, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_AutonomousAGV_T3
+    texture: {fileID: 2800000, guid: 9a0031022fe237f4a80dfbeee670a9a3, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_BackupTurbineGen_T3
+    texture: {fileID: 2800000, guid: 0a71a548838e73a4b834fa167a3a565a, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_BeltMerger_T2
+    texture: {fileID: 2800000, guid: 8f8f3bdd22761274abcc5f5943dbbb26, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_BeltSplitter_T2
+    texture: {fileID: 2800000, guid: 3d508969c5fd5ae4bba97ea2f8e330e0, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_BenchCanSeamer_T1
+    texture: {fileID: 2800000, guid: 726e42ac9ffbb8f488e31410018f5caf, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_BiometricDropBox_T3
+    texture: {fileID: 2800000, guid: 1a63b7a146297214abf4da24fff6a3fc, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_BottlingBench_T1
+    texture: {fileID: 2800000, guid: 37f4a5bb8cce1734d93de00a18c711b1, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_CarbonFilter_T2
+    texture: {fileID: 2800000, guid: 6cc9188ca1cd77548ba7e7a735521bc5, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_CigarRollingBench_T1
+    texture: {fileID: 2800000, guid: a42c51ed0fe5d9b4292cdaca566c5899, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ClimateGreenhouse_T4
+    texture: {fileID: 2800000, guid: 4a61ef80b5ed48b498168100e6b6b9b8, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ClipGrowFan_T1
+    texture: {fileID: 2800000, guid: 058f552c670315047967812d1998243a, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ColumnRefluxStill_T2
+    texture: {fileID: 2800000, guid: c3fbeea122ac0da47b30dc39cee71bb7, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_CommercialBoxTruck_T3
+    texture: {fileID: 2800000, guid: b2f58d5b69e30314f869e3d003cd4984, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_CopperPotStill_T1
+    texture: {fileID: 2800000, guid: 21ba10f893223204fb1d131583491375, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_CourierMotorcycle_T2
+    texture: {fileID: 2800000, guid: 647a0f9eea82f8045a982e4d97ce487c, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_CrossCutShredder_T1
+    texture: {fileID: 2800000, guid: 921236e195fb08d4eab1708fc34dbc11, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_CrystalChamber_T3
+    texture: {fileID: 2800000, guid: c58ace11085b772468eeb16682e53175, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_CuringChamber_T3
+    texture: {fileID: 2800000, guid: f48788a583b1950409e15c81cee4021d, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_DigitalScaleStation_T1
+    texture: {fileID: 2800000, guid: c427e0eb1aec4ce4893e96199f95f857, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_DripSprinkler_T1
+    texture: {fileID: 2800000, guid: f6c699b76c87b0944bd68d79d95cebfa, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_DryingCabinet_T2
+    texture: {fileID: 2800000, guid: 2cb6fbe114956304dbea81e5b6bd0080, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_DryingRack_T1
+    texture: {fileID: 2800000, guid: 18de5b60557a71b4183e9d82d20ee069, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_DualDiePillPress_T3
+    texture: {fileID: 2800000, guid: 227d43e23c6d1ee45a88d11f5e948acb, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_EVChargingDock_T2
+    texture: {fileID: 2800000, guid: db50c16a06c2a724f8ac2e3ed46065ee, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ElectricForklift_T2
+    texture: {fileID: 2800000, guid: edd56ab999646f644a2982d06c2cd2b3, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ElectricMixer_T2
+    texture: {fileID: 2800000, guid: dabca009a72be7e48801b3f7ee42dd7a, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_EmbroideryLine_T2
+    texture: {fileID: 2800000, guid: b88fd146ed99ff04f9d6afc57a4462f3, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_FabricAirPot_T2
+    texture: {fileID: 2800000, guid: d3a445a5ca35d1242a5f6b785ee3ed3d, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_FactoryPLCPanel_T3
+    texture: {fileID: 2800000, guid: 894141bccc93de843886df37cfa41bed, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_FalseBottomStash_T1
+    texture: {fileID: 2800000, guid: f1e5e968dfab2064ab1265ee5a45e538, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_FishFilletTable_T1
+    texture: {fileID: 2800000, guid: c78cd86f3b7d8364ca2e842124a39b9b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_FluorescentLight_T2
+    texture: {fileID: 2800000, guid: 5fc3a394803178c48856425923216d57, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_FoldableEScooter_T1
+    texture: {fileID: 2800000, guid: 53b2690c0bd31f04a9cd742ee163e2db, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_FullSpecLED_T3
+    texture: {fileID: 2800000, guid: 0f4bcb67c157d2c41a683a7769eb96cd, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_GasGenerator_T1
+    texture: {fileID: 2800000, guid: add4befbd5a8df748bb02765f828094b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_GildingStudioBench_T2
+    texture: {fileID: 2800000, guid: e84ef9df42710da4ab41826dc83aa66c, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_GreenhousePod_T3
+    texture: {fileID: 2800000, guid: 34af748c09ecc85468cb0b1d27e07bac, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_GrowPot_T1
+    texture: {fileID: 2800000, guid: 049e26c1d1420bf4ea4a3d6661b52d74, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_GrowTent_T1
+    texture: {fileID: 2800000, guid: bb3b5727f7a411e4889a3ccb3b9f807b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_GuardDogKennel_T2
+    texture: {fileID: 2800000, guid: 69300ab0d7233cc4fadf855249692afa, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_HalogenLight_T1
+    texture: {fileID: 2800000, guid: 163ff5c3fcd8ac042882fda5fa95526e, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_HeavyCargoAGV_T4
+    texture: {fileID: 2800000, guid: 8bcb63cb9f73aa44ca7ab7934c4982bc, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_HeavyPalletRack_T2
+    texture: {fileID: 2800000, guid: b3daf2eaf5dc8d741b141da7bc112469, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_HiddenWallSafe_T1
+    texture: {fileID: 2800000, guid: 741a6e05769c5f841bd9865f69dad260, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_HighYieldSolarArray_T3
+    texture: {fileID: 2800000, guid: 0d87b1fc65e51734396ca2c5d8c06ecc, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_HydroNutrientPump_T3
+    texture: {fileID: 2800000, guid: 24b2e14e15ef4f64283f7949b19c19df, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_HydroTray8_T4
+    texture: {fileID: 2800000, guid: 618e4e6adbbd7424581eddc30bcc0f9a, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_IRMotionSensor_T1
+    texture: {fileID: 2800000, guid: e274eab5eefaad74687a6ce9d1d9ac4b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_IndustrialCarbonExtractor_T3
+    texture: {fileID: 2800000, guid: dcbe1584c417e764894abb09686f11c8, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_IndustrialPowerWall_T3
+    texture: {fileID: 2800000, guid: 09a42d8264d650b42ac8bb61a5edb560, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_InsulatedTent_T2
+    texture: {fileID: 2800000, guid: e4c2d98a4078a1540a5470066908a356, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_KeypadDropBox_T2
+    texture: {fileID: 2800000, guid: f15a99fea460cc247a9bcec483467e3a, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_LabCentrifuge_T3
+    texture: {fileID: 2800000, guid: 4bcabed9562a5fd4389ff38e5e33af25, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_LeverPillPress_T1
+    texture: {fileID: 2800000, guid: c5f4512438c96e84c9e92de92d99a786, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_LithiumBatteryPack_T2
+    texture: {fileID: 2800000, guid: e4540e275e6a08049875dec6c62be1bd, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_LoaderRobotArm_T3
+    texture: {fileID: 2800000, guid: 0fb0081c3bdb6264cb59881da0cf03d3, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ManualPalletJack_T1
+    texture: {fileID: 2800000, guid: d342451a40f13da4d8cf79df628380f6, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_MasterAutoMixer_T4
+    texture: {fileID: 2800000, guid: 747fd6ed1ff28304aa1c583b7b6be9c8, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_MasterBlisterPress_T4
+    texture: {fileID: 2800000, guid: cdb5b9e9bfeefd94ea9aedc1e01cadf1, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_MasterCigarPress_T2
+    texture: {fileID: 2800000, guid: 679308d38393a284b9dc54fc394e7871, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_MasterTelemetryPLC_T4
+    texture: {fileID: 2800000, guid: 1cdfa554685c90c4b8b889a34f50b483, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_MicroReflowStation_T2
+    texture: {fileID: 2800000, guid: ef4e3159f23da1a4db3d661f50b05da3, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_MistRail_T2
+    texture: {fileID: 2800000, guid: f64844475d5904c4f8f93885f278f9d6, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_MixingStation_T1
+    texture: {fileID: 2800000, guid: 83851352848eaf240ab13014054535b2, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_NightVisionPTZ_T2
+    texture: {fileID: 2800000, guid: 86a61362452dfa24780656c25db3d578, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_OakAgingBarrel_T1
+    texture: {fileID: 2800000, guid: 5d29af359599a0a4fadacf25c9b234b0, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_OpticalBeltFilter_T3
+    texture: {fileID: 2800000, guid: 2d835759781fa4d4aaa4dd6534248120, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_OzoneOdorScrubber_T2
+    texture: {fileID: 2800000, guid: f71cdcf74283d3946847de8899af42eb, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_PanelDeliveryVan_T2
+    texture: {fileID: 2800000, guid: c58176bd330be41448334448c19d4112, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_PlantBed4_T3
+    texture: {fileID: 2800000, guid: f3443d47b858aae4aa5c0a88d8513ffa, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_PowderSifter_T1
+    texture: {fileID: 2800000, guid: 34b12a4b26c48ce4d89af5b1e609af60, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_PoweredConveyor_T2
+    texture: {fileID: 2800000, guid: aa339957b7126c74cb95fdac29f089b0, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_PrecisionMixer_T3
+    texture: {fileID: 2800000, guid: 9968fc8be77ae7f428247cd59f2efce1, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_QuadBarrelRack_T2
+    texture: {fileID: 2800000, guid: 3393e789a9cb90447aa7084997bd7c0f, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_QuantumLEDArray_T4
+    texture: {fileID: 2800000, guid: 89447fab67c417743a0bc475329c56ae, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ReactionTank_T2
+    texture: {fileID: 2800000, guid: 297a3b13db8bce541aa2783de8635093, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ReinforcedSteelDoor_T2
+    texture: {fileID: 2800000, guid: 524c3c672b363b343a893c6fe47aab63, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ReinforcedVault_T2
+    texture: {fileID: 2800000, guid: 61b17f679058f574b9ff80988d91aa58, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ResidentialDropBox_T1
+    texture: {fileID: 2800000, guid: 0d3f96741aed6c14d87c6a8b896ae77d, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_RestorationBench_T1
+    texture: {fileID: 2800000, guid: c60f9f5b84aba0642b86035ad6a7a6fa, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_RollerConveyor_T1
+    texture: {fileID: 2800000, guid: edff1760b7e9ae84c9f6f6650ab9ac7b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_RooftopSolarPanel_T2
+    texture: {fileID: 2800000, guid: 1199b878936391f468bf84779beab78b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_RotaryPillPress_T2
+    texture: {fileID: 2800000, guid: 07004544eb477a34faab29b12ed20417, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_RotaryRefiner_T2
+    texture: {fileID: 2800000, guid: ac365dbca068a064da4f0d62978ab797, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_SewingTable_T1
+    texture: {fileID: 2800000, guid: 4879844e71188c5489dcd226d148072a, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_SilentDieselGen_T2
+    texture: {fileID: 2800000, guid: 93e1a4e25e88abf4fbec4a08d509eec6, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_SmartLoadBreaker_T2
+    texture: {fileID: 2800000, guid: d4fea7d163fcea040a79e976e68db6d8, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_SolderingBench_T1
+    texture: {fileID: 2800000, guid: ab5191a608325fd49ad7acea2077fadf, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_SpeedBagTable_T2
+    texture: {fileID: 2800000, guid: 365e345a5e928e44e844d3f1fff3c0aa, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_StealthCargoDrone_T4
+    texture: {fileID: 2800000, guid: 1eeb071e92f047945b0c1b18e2a40d8e, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_StealthCargoVan_T3
+    texture: {fileID: 2800000, guid: d8d5629d730f89a47bf730e20c37e779, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_SteelPrepBench_T2
+    texture: {fileID: 2800000, guid: 679c74e14260f0c4ebc3b95e527fb395, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_StreetSkateboard_T1
+    texture: {fileID: 2800000, guid: 839424587fb6e414bb8a8ca3d47625f9, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_SubPanelBreaker_T1
+    texture: {fileID: 2800000, guid: 207ea90e0de28414eb6076c3be3acce4, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ThermalCooker_T1
+    texture: {fileID: 2800000, guid: ab27c18460a7b284886574beaf239799, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_ThermalNeutralizer_T3
+    texture: {fileID: 2800000, guid: 7bdc708bced2c2143b6796fd06a34528, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_TwinCrystallizer_T4
+    texture: {fileID: 2800000, guid: 9c21fa26ae5f59a40b7f3f5b9d4d4454, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_TwinRobotArm_T4
+    texture: {fileID: 2800000, guid: 3b88f2d299cf6bc45917c625c4e8acd2, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_UtilityCargoBike_T1
+    texture: {fileID: 2800000, guid: d2fe52c198f9e9545b7da35933696bba, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_VacuumCentrifuge_T4
+    texture: {fileID: 2800000, guid: d8ecd003a39e8ad419ec7da4fb773988, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_VacuumHeatSealer_T3
+    texture: {fileID: 2800000, guid: 262a81f15c00dba4e918231acd087ceb, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_WireStorageShelf_T1
+    texture: {fileID: 2800000, guid: 2a7e0f903e795684fa2079c37da07cb0, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Mch_WoodPrepTable_T1
+    texture: {fileID: 2800000, guid: 7e3f43885b760b447aba7d7b2029dd97, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Boss_Cartel
+    texture: {fileID: 2800000, guid: a4d8fa176f5a3bc43a6ddae215a51542, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Boss_Cop
+    texture: {fileID: 2800000, guid: b50b2720498ceae4aa966a37a82839b9, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Boss_Corp
+    texture: {fileID: 2800000, guid: 727bdd86969a03e4db7409eb665297b0, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Boss_Dock
+    texture: {fileID: 2800000, guid: da7537884ac6af24f9ce7bc16a9d733e, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Boss_Mafia
+    texture: {fileID: 2800000, guid: 5d286ebb7698ae34592e462ab0cec3f2, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Boss_Street
+    texture: {fileID: 2800000, guid: ebc6508572d1cdb4aade4a3ef590644e, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Boss_Syndicate
+    texture: {fileID: 2800000, guid: 439d55c44db9e9848944588d2ddcb1eb, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Broker_Kane
+    texture: {fileID: 2800000, guid: 6591c29d2a87f954d8b536856bec6c72, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Cust_Chloe
+    texture: {fileID: 2800000, guid: 8a973868a0b2d644aad394b0ca4dadf9, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Cust_Devon
+    texture: {fileID: 2800000, guid: 0ab0f2d4b15d818418358221dc702a58, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Cust_Marco
+    texture: {fileID: 2800000, guid: dae861617ef8d16489b2c854d261bf23, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Cust_Mei
+    texture: {fileID: 2800000, guid: d52c3e29b03f09e42b3d5bafa652d6b7, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Cust_Nadia
+    texture: {fileID: 2800000, guid: 949d0f3cb09899b4a9c854ccd114508a, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Cust_Tomas
+    texture: {fileID: 2800000, guid: 2b15e42688b267348b86baff02762fcb, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Fence_Linh
+    texture: {fileID: 2800000, guid: a0e1b43c4977c314689efb1d7505c473, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Fixer_Hung
+    texture: {fileID: 2800000, guid: 7d079759db72497479424128432ab4f1, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Shop_Electronics
+    texture: {fileID: 2800000, guid: fe9c3538dc60a284088387124a037cb2, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Shop_Garden
+    texture: {fileID: 2800000, guid: 64947fdc15351654ca2320c89958f5fe, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Shop_Hardware
+    texture: {fileID: 2800000, guid: 6a6d37f73befd514da2430496b3f89fa, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Shop_Pawn
+    texture: {fileID: 2800000, guid: 17d8a4ef01ad06d4abb3bdeb33a67ed5, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Shop_Pharmacy
+    texture: {fileID: 2800000, guid: 950b601c390b2e14297fbe123969c67f, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Story_Ally
+    texture: {fileID: 2800000, guid: e9e9540053c74674a870ec4e639affa5, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Story_Detective
+    texture: {fileID: 2800000, guid: d64b9f883bac51e429ea62cac836944c, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Story_Lawyer
+    texture: {fileID: 2800000, guid: 2e4374e48c016d8408965c4fb66afc1f, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Story_Mentor
+    texture: {fileID: 2800000, guid: 88eedb36cd53bb44c961cb8d0a1bf3ab, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_01
+    texture: {fileID: 2800000, guid: 6750ac76d4f07df49bd038a36c9cdf81, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_02
+    texture: {fileID: 2800000, guid: 9f38ceda6ab41904683520290b2119c1, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_03
+    texture: {fileID: 2800000, guid: cc309c7da71f4e5408828d5ce2f4dc4e, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_04
+    texture: {fileID: 2800000, guid: 35bf852d62f3e7a45ab19640983b7e72, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_05
+    texture: {fileID: 2800000, guid: 31b4fe0079185f2449fc85fb737145f6, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_06
+    texture: {fileID: 2800000, guid: 8e30e06fd14648e44bea77a7585d2c5d, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_07
+    texture: {fileID: 2800000, guid: 758aa6597b7d65f45adfe8a6f13904a1, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_08
+    texture: {fileID: 2800000, guid: 068a3dcdb53d4d94e931f75095555b1b, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_09
+    texture: {fileID: 2800000, guid: 21922b39260d81d48aae6089ed0b7f34, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_10
+    texture: {fileID: 2800000, guid: 7b48bfea161f0644c959a98c0be332da, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_11
+    texture: {fileID: 2800000, guid: 1875ec247d6c88b458c323972bd3aada, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_12
+    texture: {fileID: 2800000, guid: 8c9aef7b9c59bab4dad25a6e4a248a65, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_13
+    texture: {fileID: 2800000, guid: b9772e62575e9a24a8eacb52f77e96da, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_14
+    texture: {fileID: 2800000, guid: ce93688dfd3a1b64d99c37a5d15acbf3, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_15
+    texture: {fileID: 2800000, guid: b9a2841379573844a808e7c076a264aa, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_16
+    texture: {fileID: 2800000, guid: 10f0402896f128a4988213d9362b69d0, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_17
+    texture: {fileID: 2800000, guid: 4c90a692e9a7ba5439b9e35ee9beb524, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_18
+    texture: {fileID: 2800000, guid: 79b638f1eb339d747a77ff2e1f2744f8, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_19
+    texture: {fileID: 2800000, guid: 137c3b7eb979e9c4ebb6ffa1d8829c26, type: 3}
+    sprite: {fileID: 0}
+  - id: ICO_Portrait_Worker_20
+    texture: {fileID: 2800000, guid: c67f7c06abaed714cadb2fc36f33c45e, type: 3}
+    sprite: {fileID: 0}

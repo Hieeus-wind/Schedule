@@ -1,0 +1,250 @@
+{
+  "version": "1.0.0",
+  "dailyOfferGenerator": {
+    "minOffersPerDay": 0,
+    "maxOffersPerDay": 3,
+    "refreshHour": 6,
+    "offerExpiryHours": 24,
+    "bonusOfferAtFriendly": 1,
+    "bonusOfferAtAllied": 1
+  },
+  "dealTypes": [
+    {
+      "id": "buy",
+      "nameKey": "faction_trade.type.buy.name",
+      "descKey": "faction_trade.type.buy.desc",
+      "minRepTier": "wary",
+      "repGainOnComplete": 3
+    },
+    {
+      "id": "wholesale_sell",
+      "nameKey": "faction_trade.type.wholesale_sell.name",
+      "descKey": "faction_trade.type.wholesale_sell.desc",
+      "minRepTier": "neutral",
+      "repGainOnComplete": 5
+    },
+    {
+      "id": "barter",
+      "nameKey": "faction_trade.type.barter.name",
+      "descKey": "faction_trade.type.barter.desc",
+      "minRepTier": "neutral",
+      "repGainOnComplete": 4
+    },
+    {
+      "id": "recurring_contract",
+      "nameKey": "faction_trade.type.recurring_contract.name",
+      "descKey": "faction_trade.type.recurring_contract.desc",
+      "minRepTier": "friendly",
+      "repGainOnComplete": 8
+    },
+    {
+      "id": "district_monopoly",
+      "nameKey": "faction_trade.type.district_monopoly.name",
+      "descKey": "faction_trade.type.district_monopoly.desc",
+      "minRepTier": "allied",
+      "repGainOnComplete": 12
+    },
+    {
+      "id": "turf_split",
+      "nameKey": "faction_trade.type.turf_split.name",
+      "descKey": "faction_trade.type.turf_split.desc",
+      "minRepTier": "friendly",
+      "repGainOnComplete": 7
+    },
+    {
+      "id": "protection",
+      "nameKey": "faction_trade.type.protection.name",
+      "descKey": "faction_trade.type.protection.desc",
+      "minRepTier": "neutral",
+      "repGainOnComplete": 4
+    },
+    {
+      "id": "buy_formula",
+      "nameKey": "faction_trade.type.buy_formula.name",
+      "descKey": "faction_trade.type.buy_formula.desc",
+      "minRepTier": "friendly",
+      "repGainOnComplete": 6
+    },
+    {
+      "id": "hire_service",
+      "nameKey": "faction_trade.type.hire_service.name",
+      "descKey": "faction_trade.type.hire_service.desc",
+      "minRepTier": "neutral",
+      "repGainOnComplete": 3
+    },
+    {
+      "id": "diplomatic_bribe",
+      "nameKey": "faction_trade.type.diplomatic_bribe.name",
+      "descKey": "faction_trade.type.diplomatic_bribe.desc",
+      "minRepTier": "hostile",
+      "repGainOnComplete": 15
+    }
+  ],
+  "sampleOffers": [
+    {
+      "id": "offer_mafia_01",
+      "factionId": "italian_mafia",
+      "dealType": "wholesale_sell",
+      "nameKey": "faction_trade.offer.mafia_01.name",
+      "descKey": "faction_trade.offer.mafia_01.desc",
+      "minRep": 0,
+      "cashValue": 4800,
+      "repDelta": 5,
+      "durationHours": 24
+    },
+    {
+      "id": "offer_mafia_02",
+      "factionId": "italian_mafia",
+      "dealType": "protection",
+      "nameKey": "faction_trade.offer.mafia_02.name",
+      "descKey": "faction_trade.offer.mafia_02.desc",
+      "minRep": 10,
+      "cashValue": 2500,
+      "repDelta": 4,
+      "durationHours": 168
+    },
+    {
+      "id": "offer_mafia_03",
+      "factionId": "italian_mafia",
+      "dealType": "district_monopoly",
+      "nameKey": "faction_trade.offer.mafia_03.name",
+      "descKey": "faction_trade.offer.mafia_03.desc",
+      "minRep": 60,
+      "cashValue": 18000,
+      "repDelta": 12,
+      "durationHours": 168
+    },
+    {
+      "id": "offer_cartel_01",
+      "factionId": "mexico_cartel",
+      "dealType": "buy",
+      "nameKey": "faction_trade.offer.cartel_01.name",
+      "descKey": "faction_trade.offer.cartel_01.desc",
+      "minRep": -10,
+      "cashValue": 3200,
+      "repDelta": 3,
+      "durationHours": 18
+    },
+    {
+      "id": "offer_cartel_02",
+      "factionId": "mexico_cartel",
+      "dealType": "recurring_contract",
+      "nameKey": "faction_trade.offer.cartel_02.name",
+      "descKey": "faction_trade.offer.cartel_02.desc",
+      "minRep": 25,
+      "cashValue": 12500,
+      "repDelta": 8,
+      "durationHours": 168
+    },
+    {
+      "id": "offer_street_01",
+      "factionId": "street_gang",
+      "dealType": "turf_split",
+      "nameKey": "faction_trade.offer.street_01.name",
+      "descKey": "faction_trade.offer.street_01.desc",
+      "minRep": 20,
+      "cashValue": 4000,
+      "repDelta": 7,
+      "durationHours": 72
+    },
+    {
+      "id": "offer_street_02",
+      "factionId": "street_gang",
+      "dealType": "barter",
+      "nameKey": "faction_trade.offer.street_02.name",
+      "descKey": "faction_trade.offer.street_02.desc",
+      "minRep": 0,
+      "cashValue": 1900,
+      "repDelta": 4,
+      "durationHours": 24
+    },
+    {
+      "id": "offer_corp_01",
+      "factionId": "corporate_syndicate",
+      "dealType": "hire_service",
+      "nameKey": "faction_trade.offer.corp_01.name",
+      "descKey": "faction_trade.offer.corp_01.desc",
+      "minRep": 0,
+      "cashValue": 6500,
+      "repDelta": 4,
+      "durationHours": 48
+    },
+    {
+      "id": "offer_corp_02",
+      "factionId": "corporate_syndicate",
+      "dealType": "recurring_contract",
+      "nameKey": "faction_trade.offer.corp_02.name",
+      "descKey": "faction_trade.offer.corp_02.desc",
+      "minRep": 30,
+      "cashValue": 14000,
+      "repDelta": 9,
+      "durationHours": 168
+    },
+    {
+      "id": "offer_dock_01",
+      "factionId": "dock_pirates",
+      "dealType": "barter",
+      "nameKey": "faction_trade.offer.dock_01.name",
+      "descKey": "faction_trade.offer.dock_01.desc",
+      "minRep": 0,
+      "cashValue": 3600,
+      "repDelta": 5,
+      "durationHours": 24
+    },
+    {
+      "id": "offer_dock_02",
+      "factionId": "dock_pirates",
+      "dealType": "wholesale_sell",
+      "nameKey": "faction_trade.offer.dock_02.name",
+      "descKey": "faction_trade.offer.dock_02.desc",
+      "minRep": 15,
+      "cashValue": 8200,
+      "repDelta": 6,
+      "durationHours": 36
+    },
+    {
+      "id": "offer_cop_01",
+      "factionId": "corrupt_police",
+      "dealType": "hire_service",
+      "nameKey": "faction_trade.offer.cop_01.name",
+      "descKey": "faction_trade.offer.cop_01.desc",
+      "minRep": -10,
+      "cashValue": 5000,
+      "repDelta": 4,
+      "durationHours": 24
+    },
+    {
+      "id": "offer_cop_02",
+      "factionId": "corrupt_police",
+      "dealType": "diplomatic_bribe",
+      "nameKey": "faction_trade.offer.cop_02.name",
+      "descKey": "faction_trade.offer.cop_02.desc",
+      "minRep": -100,
+      "cashValue": 12000,
+      "repDelta": 18,
+      "durationHours": 48
+    },
+    {
+      "id": "offer_guild_01",
+      "factionId": "alchemist_guild",
+      "dealType": "buy_formula",
+      "nameKey": "faction_trade.offer.guild_01.name",
+      "descKey": "faction_trade.offer.guild_01.desc",
+      "minRep": 20,
+      "cashValue": 9500,
+      "repDelta": 7,
+      "durationHours": 48
+    },
+    {
+      "id": "offer_guild_02",
+      "factionId": "alchemist_guild",
+      "dealType": "buy",
+      "nameKey": "faction_trade.offer.guild_02.name",
+      "descKey": "faction_trade.offer.guild_02.desc",
+      "minRep": 0,
+      "cashValue": 4200,
+      "repDelta": 4,
+      "durationHours": 24
+    }
+  ]
+}

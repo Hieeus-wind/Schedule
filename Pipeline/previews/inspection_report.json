@@ -1,0 +1,365 @@
+{
+  "rendered": [
+    {
+      "model_name": "Phone_Tier1",
+      "fbx_path": "Assets/_Project/Art/Models/Props/Phone_Tier1.fbx",
+      "visual_tris": 822,
+      "collider_tris": 0,
+      "total_tris": 822,
+      "mesh_names": [
+        "Phone_Tier1_Body",
+        "Screen_Quad"
+      ],
+      "collider_names": [],
+      "armature_names": [],
+      "bone_count": 0,
+      "empty_sockets": [],
+      "bbox_min_m": [
+        -0.0432,
+        -0.0072,
+        -0.0728
+      ],
+      "bbox_max_m": [
+        0.0432,
+        0.0115,
+        0.0875
+      ],
+      "bbox_size_m": [
+        0.0865,
+        0.0187,
+        0.1603
+      ],
+      "bbox_center_m": [
+        0.0,
+        0.0022,
+        0.0074
+      ],
+      "pivot_offset_from_bottom_center_m": [
+        -0.0,
+        -0.0022,
+        0.0728
+      ],
+      "preview_png": "Pipeline/previews/Phone_Tier1_4angle.png",
+      "preview_bytes": 1335110
+    },
+    {
+      "model_name": "FPS_Arms",
+      "fbx_path": "Assets/_Project/Art/Models/Characters/FPS_Arms.fbx",
+      "visual_tris": 1400,
+      "collider_tris": 0,
+      "total_tris": 1400,
+      "mesh_names": [
+        "FPS_Arms_Mesh"
+      ],
+      "collider_names": [],
+      "armature_names": [
+        "Armature_FPS"
+      ],
+      "bone_count": 21,
+      "empty_sockets": [
+        "Socket_Item_R",
+        "Socket_Phone_L"
+      ],
+      "bbox_min_m": [
+        -0.3173,
+        -0.5523,
+        -0.3966
+      ],
+      "bbox_max_m": [
+        0.3173,
+        0.0994,
+        -0.1593
+      ],
+      "bbox_size_m": [
+        0.6347,
+        0.6516,
+        0.2372
+      ],
+      "bbox_center_m": [
+        0.0,
+        -0.2265,
+        -0.278
+      ],
+      "pivot_offset_from_bottom_center_m": [
+        -0.0,
+        0.2265,
+        0.3966
+      ],
+      "preview_png": "Pipeline/previews/FPS_Arms_4angle.png",
+      "preview_bytes": 1325419
+    },
+    {
+      "model_name": "Depot_StationLocker",
+      "fbx_path": "Assets/_Project/Art/Models/Depots/Depot_StationLocker.fbx",
+      "visual_tris": 1664,
+      "collider_tris": 12,
+      "total_tris": 1676,
+      "mesh_names": [
+        "Base",
+        "Door_Pivot"
+      ],
+      "collider_names": [
+        "UCX_Depot_StationLocker"
+      ],
+      "armature_names": [],
+      "bone_count": 0,
+      "empty_sockets": [
+        "Loot_Anchor"
+      ],
+      "bbox_min_m": [
+        -0.29,
+        -0.311,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.29,
+        0.27,
+        1.795
+      ],
+      "bbox_size_m": [
+        0.58,
+        0.581,
+        1.795
+      ],
+      "bbox_center_m": [
+        0.0,
+        -0.0205,
+        0.8975
+      ],
+      "pivot_offset_from_bottom_center_m": [
+        -0.0,
+        0.0205,
+        0.0
+      ],
+      "preview_png": "Pipeline/previews/Depot_StationLocker_4angle.png",
+      "preview_bytes": 1535928
+    },
+    {
+      "model_name": "House_ApartmentModule_A",
+      "fbx_path": "Assets/_Project/Art/Models/Buildings/House_ApartmentModule_A.fbx",
+      "visual_tris": 3668,
+      "collider_tris": 0,
+      "total_tris": 3668,
+      "mesh_names": [
+        "Building_Facade",
+        "Door_Frame",
+        "Door_Number_Plate",
+        "Door_Pivot",
+        "Peephole_Slide",
+        "Window_Glow_Mesh"
+      ],
+      "collider_names": [],
+      "armature_names": [],
+      "bone_count": 0,
+      "empty_sockets": [
+        "Doorstep_Anchor",
+        "DropBox_Mount",
+        "Player_Knock_Anchor"
+      ],
+      "bbox_min_m": [
+        -2.29,
+        -1.37,
+        -0.0
+      ],
+      "bbox_max_m": [
+        2.29,
+        0.47,
+        3.8
+      ],
+      "bbox_size_m": [
+        4.58,
+        1.84,
+        3.8
+      ],
+      "bbox_center_m": [
+        0.0,
+        -0.45,
+        1.9
+      ],
+      "pivot_offset_from_bottom_center_m": [
+        -0.0,
+        0.45,
+        0.0
+      ],
+      "preview_png": "Pipeline/previews/House_ApartmentModule_A_4angle.png",
+      "preview_bytes": 1661684
+    },
+    {
+      "model_name": "Base_NPC",
+      "fbx_path": "Assets/_Project/Art/Models/Characters/Base_NPC.fbx",
+      "visual_tris": 3944,
+      "collider_tris": 0,
+      "total_tris": 3944,
+      "mesh_names": [
+        "Base_NPC_Mesh"
+      ],
+      "collider_names": [],
+      "armature_names": [
+        "Armature_Humanoid"
+      ],
+      "bone_count": 34,
+      "empty_sockets": [],
+      "bbox_min_m": [
+        -0.7663,
+        -0.184,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.7663,
+        0.174,
+        1.779
+      ],
+      "bbox_size_m": [
+        1.5327,
+        0.358,
+        1.779
+      ],
+      "bbox_center_m": [
+        0.0,
+        -0.005,
+        0.8895
+      ],
+      "pivot_offset_from_bottom_center_m": [
+        -0.0,
+        0.005,
+        -0.0
+      ],
+      "preview_png": "Pipeline/previews/Base_NPC_4angle.png",
+      "preview_bytes": 1551793
+    },
+    {
+      "model_name": "NPC_Special_BlackMarketFixer",
+      "fbx_path": "Assets/_Project/Art/Models/Characters/NPC_Special_BlackMarketFixer.fbx",
+      "visual_tris": 5380,
+      "collider_tris": 0,
+      "total_tris": 5380,
+      "mesh_names": [
+        "NPC_Special_BlackMarketFixer_Mesh"
+      ],
+      "collider_names": [],
+      "armature_names": [
+        "Armature_Humanoid"
+      ],
+      "bone_count": 34,
+      "empty_sockets": [],
+      "bbox_min_m": [
+        -0.7663,
+        -0.2233,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.7663,
+        0.2033,
+        1.8615
+      ],
+      "bbox_size_m": [
+        1.5327,
+        0.4266,
+        1.8615
+      ],
+      "bbox_center_m": [
+        0.0,
+        -0.01,
+        0.9308
+      ],
+      "pivot_offset_from_bottom_center_m": [
+        -0.0,
+        0.01,
+        -0.0
+      ],
+      "preview_png": "Pipeline/previews/NPC_Special_BlackMarketFixer_4angle.png",
+      "preview_bytes": 1545692
+    },
+    {
+      "model_name": "NPC_Special_MafiaBoss",
+      "fbx_path": "Assets/_Project/Art/Models/Characters/NPC_Special_MafiaBoss.fbx",
+      "visual_tris": 5236,
+      "collider_tris": 0,
+      "total_tris": 5236,
+      "mesh_names": [
+        "NPC_Special_MafiaBoss_Mesh"
+      ],
+      "collider_names": [],
+      "armature_names": [
+        "Armature_Humanoid"
+      ],
+      "bone_count": 34,
+      "empty_sockets": [],
+      "bbox_min_m": [
+        -0.7663,
+        -0.184,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.7663,
+        0.174,
+        1.8116
+      ],
+      "bbox_size_m": [
+        1.5327,
+        0.358,
+        1.8116
+      ],
+      "bbox_center_m": [
+        0.0,
+        -0.005,
+        0.9058
+      ],
+      "pivot_offset_from_bottom_center_m": [
+        -0.0,
+        0.005,
+        -0.0
+      ],
+      "preview_png": "Pipeline/previews/NPC_Special_MafiaBoss_4angle.png",
+      "preview_bytes": 1541132
+    },
+    {
+      "model_name": "MCH_MixingStation_T2",
+      "fbx_path": "Assets/_Project/Art/Models/Machines/MCH_MixingStation_T2.fbx",
+      "visual_tris": 2472,
+      "collider_tris": 0,
+      "total_tris": 2472,
+      "mesh_names": [
+        "MCH_MixingStation_T2_Body",
+        "Mixer_Blade_Pivot"
+      ],
+      "collider_names": [],
+      "armature_names": [],
+      "bone_count": 0,
+      "empty_sockets": [
+        "Input_Socket_01",
+        "Output_Socket_01",
+        "Power_Socket",
+        "Worker_Stand_Anchor"
+      ],
+      "bbox_min_m": [
+        -0.6259,
+        -0.4544,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.69,
+        0.495,
+        1.5
+      ],
+      "bbox_size_m": [
+        1.3159,
+        0.9494,
+        1.5
+      ],
+      "bbox_center_m": [
+        0.0321,
+        0.0203,
+        0.75
+      ],
+      "pivot_offset_from_bottom_center_m": [
+        -0.0321,
+        -0.0203,
+        0.0
+      ],
+      "preview_png": "Pipeline/previews/MCH_MixingStation_T2_4angle.png",
+      "preview_bytes": 1708205
+    }
+  ],
+  "missing": []
+}

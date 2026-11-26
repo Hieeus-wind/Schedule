@@ -1,0 +1,1282 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "verdis_seeds",
+      "nameKey": "item.verdis_seeds.name",
+      "descKey": "item.verdis_seeds.desc",
+      "category": "seed",
+      "chainId": "chain_verdis",
+      "basePrice": 18,
+      "stackSize": 50,
+      "weight": 0.05,
+      "iconId": "ICO_Item_VerdisSeeds",
+      "modelId": "PROP_VerdisSeeds",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "potting_soil",
+      "nameKey": "item.potting_soil.name",
+      "descKey": "item.potting_soil.desc",
+      "category": "raw_material",
+      "chainId": "chain_verdis",
+      "basePrice": 12,
+      "stackSize": 20,
+      "weight": 2.0,
+      "iconId": "ICO_Item_PottingSoil",
+      "modelId": "PROP_PottingSoil",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "growth_fertilizer",
+      "nameKey": "item.growth_fertilizer.name",
+      "descKey": "item.growth_fertilizer.desc",
+      "category": "raw_material",
+      "chainId": "chain_verdis",
+      "basePrice": 25,
+      "stackSize": 20,
+      "weight": 1.0,
+      "iconId": "ICO_Item_GrowthFertilizer",
+      "modelId": "PROP_GrowthFertilizer",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "raw_verdis",
+      "nameKey": "item.raw_verdis.name",
+      "descKey": "item.raw_verdis.desc",
+      "category": "intermediate",
+      "chainId": "chain_verdis",
+      "basePrice": 35,
+      "stackSize": 30,
+      "weight": 0.25,
+      "iconId": "ICO_Item_RawVerdis",
+      "modelId": "PROP_RawVerdis",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "dried_verdis",
+      "nameKey": "item.dried_verdis.name",
+      "descKey": "item.dried_verdis.desc",
+      "category": "intermediate",
+      "chainId": "chain_verdis",
+      "basePrice": 55,
+      "stackSize": 30,
+      "weight": 0.15,
+      "iconId": "ICO_Item_DriedVerdis",
+      "modelId": "PROP_DriedVerdis",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "cured_verdis",
+      "nameKey": "item.cured_verdis.name",
+      "descKey": "item.cured_verdis.desc",
+      "category": "intermediate",
+      "chainId": "chain_verdis",
+      "basePrice": 85,
+      "stackSize": 30,
+      "weight": 0.15,
+      "iconId": "ICO_Item_CuredVerdis",
+      "modelId": "PROP_CuredVerdis",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "mixed_verdis",
+      "nameKey": "item.mixed_verdis.name",
+      "descKey": "item.mixed_verdis.desc",
+      "category": "intermediate",
+      "chainId": "chain_verdis",
+      "basePrice": 120,
+      "stackSize": 30,
+      "weight": 0.18,
+      "iconId": "ICO_Item_MixedVerdis",
+      "modelId": "PROP_MixedVerdis",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "bagged_verdis",
+      "nameKey": "item.bagged_verdis.name",
+      "descKey": "item.bagged_verdis.desc",
+      "category": "finished_good",
+      "chainId": "chain_verdis",
+      "basePrice": 150,
+      "stackSize": 20,
+      "weight": 0.2,
+      "iconId": "ICO_Item_BaggedVerdis",
+      "modelId": "PROP_BaggedVerdis",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "jarred_verdis",
+      "nameKey": "item.jarred_verdis.name",
+      "descKey": "item.jarred_verdis.desc",
+      "category": "finished_good",
+      "chainId": "chain_verdis",
+      "basePrice": 260,
+      "stackSize": 12,
+      "weight": 0.5,
+      "iconId": "ICO_Item_JarredVerdis",
+      "modelId": "PROP_JarredVerdis",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "raw_mineral_powder",
+      "nameKey": "item.raw_mineral_powder.name",
+      "descKey": "item.raw_mineral_powder.desc",
+      "category": "raw_material",
+      "chainId": "chain_powder",
+      "basePrice": 40,
+      "stackSize": 30,
+      "weight": 0.5,
+      "iconId": "ICO_Item_RawMineralPowder",
+      "modelId": "PROP_RawMineralPowder",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "filter_solvent",
+      "nameKey": "item.filter_solvent.name",
+      "descKey": "item.filter_solvent.desc",
+      "category": "raw_material",
+      "chainId": "chain_powder",
+      "basePrice": 30,
+      "stackSize": 20,
+      "weight": 0.8,
+      "iconId": "ICO_Item_FilterSolvent",
+      "modelId": "PROP_FilterSolvent",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "refined_powder",
+      "nameKey": "item.refined_powder.name",
+      "descKey": "item.refined_powder.desc",
+      "category": "intermediate",
+      "chainId": "chain_powder",
+      "basePrice": 130,
+      "stackSize": 30,
+      "weight": 0.25,
+      "iconId": "ICO_Item_RefinedPowder",
+      "modelId": "PROP_RefinedPowder",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "packed_powder",
+      "nameKey": "item.packed_powder.name",
+      "descKey": "item.packed_powder.desc",
+      "category": "finished_good",
+      "chainId": "chain_powder",
+      "basePrice": 210,
+      "stackSize": 20,
+      "weight": 0.3,
+      "iconId": "ICO_Item_PackedPowder",
+      "modelId": "PROP_PackedPowder",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "crystal_precursor",
+      "nameKey": "item.crystal_precursor.name",
+      "descKey": "item.crystal_precursor.desc",
+      "category": "raw_material",
+      "chainId": "chain_crystal",
+      "basePrice": 75,
+      "stackSize": 20,
+      "weight": 0.6,
+      "iconId": "ICO_Item_CrystalPrecursor",
+      "modelId": "PROP_CrystalPrecursor",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "thermal_catalyst",
+      "nameKey": "item.thermal_catalyst.name",
+      "descKey": "item.thermal_catalyst.desc",
+      "category": "raw_material",
+      "chainId": "chain_crystal",
+      "basePrice": 55,
+      "stackSize": 20,
+      "weight": 0.4,
+      "iconId": "ICO_Item_ThermalCatalyst",
+      "modelId": "PROP_ThermalCatalyst",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "raw_crystal",
+      "nameKey": "item.raw_crystal.name",
+      "descKey": "item.raw_crystal.desc",
+      "category": "intermediate",
+      "chainId": "chain_crystal",
+      "basePrice": 180,
+      "stackSize": 20,
+      "weight": 0.35,
+      "iconId": "ICO_Item_RawCrystal",
+      "modelId": "PROP_RawCrystal",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "pure_crystal",
+      "nameKey": "item.pure_crystal.name",
+      "descKey": "item.pure_crystal.desc",
+      "category": "intermediate",
+      "chainId": "chain_crystal",
+      "basePrice": 290,
+      "stackSize": 20,
+      "weight": 0.3,
+      "iconId": "ICO_Item_PureCrystal",
+      "modelId": "PROP_PureCrystal",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "packed_crystal",
+      "nameKey": "item.packed_crystal.name",
+      "descKey": "item.packed_crystal.desc",
+      "category": "finished_good",
+      "chainId": "chain_crystal",
+      "basePrice": 390,
+      "stackSize": 15,
+      "weight": 0.35,
+      "iconId": "ICO_Item_PackedCrystal",
+      "modelId": "PROP_PackedCrystal",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "tablet_binder",
+      "nameKey": "item.tablet_binder.name",
+      "descKey": "item.tablet_binder.desc",
+      "category": "raw_material",
+      "chainId": "chain_tablets",
+      "basePrice": 35,
+      "stackSize": 30,
+      "weight": 0.4,
+      "iconId": "ICO_Item_TabletBinder",
+      "modelId": "PROP_TabletBinder",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "color_dye_pellet",
+      "nameKey": "item.color_dye_pellet.name",
+      "descKey": "item.color_dye_pellet.desc",
+      "category": "raw_material",
+      "chainId": "chain_tablets",
+      "basePrice": 20,
+      "stackSize": 40,
+      "weight": 0.1,
+      "iconId": "ICO_Item_ColorDyePellet",
+      "modelId": "PROP_ColorDyePellet",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "pressed_tablet",
+      "nameKey": "item.pressed_tablet.name",
+      "descKey": "item.pressed_tablet.desc",
+      "category": "intermediate",
+      "chainId": "chain_tablets",
+      "basePrice": 110,
+      "stackSize": 50,
+      "weight": 0.05,
+      "iconId": "ICO_Item_PressedTablet",
+      "modelId": "PROP_PressedTablet",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "blister_pack",
+      "nameKey": "item.blister_pack.name",
+      "descKey": "item.blister_pack.desc",
+      "category": "finished_good",
+      "chainId": "chain_tablets",
+      "basePrice": 240,
+      "stackSize": 20,
+      "weight": 0.15,
+      "iconId": "ICO_Item_BlisterPack",
+      "modelId": "PROP_BlisterPack",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "empty_can",
+      "nameKey": "item.empty_can.name",
+      "descKey": "item.empty_can.desc",
+      "category": "packaging",
+      "chainId": "chain_energy_drink",
+      "basePrice": 3,
+      "stackSize": 100,
+      "weight": 0.05,
+      "iconId": "ICO_Item_EmptyCan",
+      "modelId": "PROP_EmptyCan",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "flavor_syrup",
+      "nameKey": "item.flavor_syrup.name",
+      "descKey": "item.flavor_syrup.desc",
+      "category": "raw_material",
+      "chainId": "chain_energy_drink",
+      "basePrice": 22,
+      "stackSize": 20,
+      "weight": 1.2,
+      "iconId": "ICO_Item_FlavorSyrup",
+      "modelId": "PROP_FlavorSyrup",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "caffeine_blend",
+      "nameKey": "item.caffeine_blend.name",
+      "descKey": "item.caffeine_blend.desc",
+      "category": "raw_material",
+      "chainId": "chain_energy_drink",
+      "basePrice": 28,
+      "stackSize": 25,
+      "weight": 0.4,
+      "iconId": "ICO_Item_CaffeineBlend",
+      "modelId": "PROP_CaffeineBlend",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "energy_drink_can",
+      "nameKey": "item.energy_drink_can.name",
+      "descKey": "item.energy_drink_can.desc",
+      "category": "finished_good",
+      "chainId": "chain_energy_drink",
+      "basePrice": 14,
+      "stackSize": 24,
+      "weight": 0.35,
+      "iconId": "ICO_Item_EnergyDrinkCan",
+      "modelId": "PROP_EnergyDrinkCan",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "energy_drink_case",
+      "nameKey": "item.energy_drink_case.name",
+      "descKey": "item.energy_drink_case.desc",
+      "category": "finished_good",
+      "chainId": "chain_energy_drink",
+      "basePrice": 160,
+      "stackSize": 6,
+      "weight": 4.2,
+      "iconId": "ICO_Item_EnergyDrinkCase",
+      "modelId": "PROP_EnergyDrinkCase",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "grain_mash",
+      "nameKey": "item.grain_mash.name",
+      "descKey": "item.grain_mash.desc",
+      "category": "raw_material",
+      "chainId": "chain_spirits",
+      "basePrice": 32,
+      "stackSize": 20,
+      "weight": 2.5,
+      "iconId": "ICO_Item_GrainMash",
+      "modelId": "PROP_GrainMash",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "yeast_culture",
+      "nameKey": "item.yeast_culture.name",
+      "descKey": "item.yeast_culture.desc",
+      "category": "raw_material",
+      "chainId": "chain_spirits",
+      "basePrice": 16,
+      "stackSize": 30,
+      "weight": 0.2,
+      "iconId": "ICO_Item_YeastCulture",
+      "modelId": "PROP_YeastCulture",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "empty_bottle",
+      "nameKey": "item.empty_bottle.name",
+      "descKey": "item.empty_bottle.desc",
+      "category": "packaging",
+      "chainId": "chain_spirits",
+      "basePrice": 8,
+      "stackSize": 24,
+      "weight": 0.4,
+      "iconId": "ICO_Item_EmptyBottle",
+      "modelId": "PROP_EmptyBottle",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "distilled_spirit",
+      "nameKey": "item.distilled_spirit.name",
+      "descKey": "item.distilled_spirit.desc",
+      "category": "intermediate",
+      "chainId": "chain_spirits",
+      "basePrice": 95,
+      "stackSize": 12,
+      "weight": 1.0,
+      "iconId": "ICO_Item_DistilledSpirit",
+      "modelId": "PROP_DistilledSpirit",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "barrel_aged_spirit",
+      "nameKey": "item.barrel_aged_spirit.name",
+      "descKey": "item.barrel_aged_spirit.desc",
+      "category": "intermediate",
+      "chainId": "chain_spirits",
+      "basePrice": 190,
+      "stackSize": 12,
+      "weight": 1.0,
+      "iconId": "ICO_Item_BarrelAgedSpirit",
+      "modelId": "PROP_BarrelAgedSpirit",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "bottled_spirit",
+      "nameKey": "item.bottled_spirit.name",
+      "descKey": "item.bottled_spirit.desc",
+      "category": "finished_good",
+      "chainId": "chain_spirits",
+      "basePrice": 275,
+      "stackSize": 12,
+      "weight": 1.2,
+      "iconId": "ICO_Item_BottledSpirit",
+      "modelId": "PROP_BottledSpirit",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "cured_leaf",
+      "nameKey": "item.cured_leaf.name",
+      "descKey": "item.cured_leaf.desc",
+      "category": "raw_material",
+      "chainId": "chain_cigars",
+      "basePrice": 28,
+      "stackSize": 30,
+      "weight": 0.3,
+      "iconId": "ICO_Item_CuredLeaf",
+      "modelId": "PROP_CuredLeaf",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "cigar_wrapper",
+      "nameKey": "item.cigar_wrapper.name",
+      "descKey": "item.cigar_wrapper.desc",
+      "category": "raw_material",
+      "chainId": "chain_cigars",
+      "basePrice": 15,
+      "stackSize": 40,
+      "weight": 0.1,
+      "iconId": "ICO_Item_CigarWrapper",
+      "modelId": "PROP_CigarWrapper",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "hand_rolled_cigar",
+      "nameKey": "item.hand_rolled_cigar.name",
+      "descKey": "item.hand_rolled_cigar.desc",
+      "category": "intermediate",
+      "chainId": "chain_cigars",
+      "basePrice": 65,
+      "stackSize": 25,
+      "weight": 0.08,
+      "iconId": "ICO_Item_HandRolledCigar",
+      "modelId": "PROP_HandRolledCigar",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "cigar_box",
+      "nameKey": "item.cigar_box.name",
+      "descKey": "item.cigar_box.desc",
+      "category": "finished_good",
+      "chainId": "chain_cigars",
+      "basePrice": 340,
+      "stackSize": 10,
+      "weight": 0.8,
+      "iconId": "ICO_Item_CigarBox",
+      "modelId": "PROP_CigarBox",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "fabric_roll",
+      "nameKey": "item.fabric_roll.name",
+      "descKey": "item.fabric_roll.desc",
+      "category": "raw_material",
+      "chainId": "chain_apparel",
+      "basePrice": 38,
+      "stackSize": 15,
+      "weight": 1.8,
+      "iconId": "ICO_Item_FabricRoll",
+      "modelId": "PROP_FabricRoll",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "fabric_dye",
+      "nameKey": "item.fabric_dye.name",
+      "descKey": "item.fabric_dye.desc",
+      "category": "raw_material",
+      "chainId": "chain_apparel",
+      "basePrice": 18,
+      "stackSize": 25,
+      "weight": 0.5,
+      "iconId": "ICO_Item_FabricDye",
+      "modelId": "PROP_FabricDye",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "fake_tag",
+      "nameKey": "item.fake_tag.name",
+      "descKey": "item.fake_tag.desc",
+      "category": "raw_material",
+      "chainId": "chain_apparel",
+      "basePrice": 14,
+      "stackSize": 50,
+      "weight": 0.02,
+      "iconId": "ICO_Item_FakeTag",
+      "modelId": "PROP_FakeTag",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "stitched_garment",
+      "nameKey": "item.stitched_garment.name",
+      "descKey": "item.stitched_garment.desc",
+      "category": "intermediate",
+      "chainId": "chain_apparel",
+      "basePrice": 115,
+      "stackSize": 15,
+      "weight": 0.6,
+      "iconId": "ICO_Item_StitchedGarment",
+      "modelId": "PROP_StitchedGarment",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "boxed_apparel",
+      "nameKey": "item.boxed_apparel.name",
+      "descKey": "item.boxed_apparel.desc",
+      "category": "finished_good",
+      "chainId": "chain_apparel",
+      "basePrice": 220,
+      "stackSize": 10,
+      "weight": 0.9,
+      "iconId": "ICO_Item_BoxedApparel",
+      "modelId": "PROP_BoxedApparel",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "broken_phone",
+      "nameKey": "item.broken_phone.name",
+      "descKey": "item.broken_phone.desc",
+      "category": "raw_material",
+      "chainId": "chain_electronics",
+      "basePrice": 60,
+      "stackSize": 10,
+      "weight": 0.25,
+      "iconId": "ICO_Item_BrokenPhone",
+      "modelId": "PROP_BrokenPhone",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "broken_console",
+      "nameKey": "item.broken_console.name",
+      "descKey": "item.broken_console.desc",
+      "category": "raw_material",
+      "chainId": "chain_electronics",
+      "basePrice": 110,
+      "stackSize": 5,
+      "weight": 2.2,
+      "iconId": "ICO_Item_BrokenConsole",
+      "modelId": "PROP_BrokenConsole",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "solder_kit",
+      "nameKey": "item.solder_kit.name",
+      "descKey": "item.solder_kit.desc",
+      "category": "tool",
+      "chainId": "chain_electronics",
+      "basePrice": 35,
+      "stackSize": 10,
+      "weight": 0.5,
+      "iconId": "ICO_Item_SolderKit",
+      "modelId": "PROP_SolderKit",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "micro_chip",
+      "nameKey": "item.micro_chip.name",
+      "descKey": "item.micro_chip.desc",
+      "category": "raw_material",
+      "chainId": "chain_electronics",
+      "basePrice": 45,
+      "stackSize": 30,
+      "weight": 0.05,
+      "iconId": "ICO_Item_MicroChip",
+      "modelId": "PROP_MicroChip",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "refurbished_phone",
+      "nameKey": "item.refurbished_phone.name",
+      "descKey": "item.refurbished_phone.desc",
+      "category": "finished_good",
+      "chainId": "chain_electronics",
+      "basePrice": 240,
+      "stackSize": 10,
+      "weight": 0.25,
+      "iconId": "ICO_Item_RefurbishedPhone",
+      "modelId": "PROP_RefurbishedPhone",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "refurbished_console",
+      "nameKey": "item.refurbished_console.name",
+      "descKey": "item.refurbished_console.desc",
+      "category": "finished_good",
+      "chainId": "chain_electronics",
+      "basePrice": 410,
+      "stackSize": 5,
+      "weight": 2.2,
+      "iconId": "ICO_Item_RefurbishedConsole",
+      "modelId": "PROP_RefurbishedConsole",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "damaged_antique",
+      "nameKey": "item.damaged_antique.name",
+      "descKey": "item.damaged_antique.desc",
+      "category": "raw_material",
+      "chainId": "chain_antiques",
+      "basePrice": 95,
+      "stackSize": 5,
+      "weight": 1.5,
+      "iconId": "ICO_Item_DamagedAntique",
+      "modelId": "PROP_DamagedAntique",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "wood_varnish",
+      "nameKey": "item.wood_varnish.name",
+      "descKey": "item.wood_varnish.desc",
+      "category": "raw_material",
+      "chainId": "chain_antiques",
+      "basePrice": 26,
+      "stackSize": 20,
+      "weight": 0.7,
+      "iconId": "ICO_Item_WoodVarnish",
+      "modelId": "PROP_WoodVarnish",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "gold_leaf",
+      "nameKey": "item.gold_leaf.name",
+      "descKey": "item.gold_leaf.desc",
+      "category": "raw_material",
+      "chainId": "chain_antiques",
+      "basePrice": 80,
+      "stackSize": 20,
+      "weight": 0.05,
+      "iconId": "ICO_Item_GoldLeaf",
+      "modelId": "PROP_GoldLeaf",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "restored_antique",
+      "nameKey": "item.restored_antique.name",
+      "descKey": "item.restored_antique.desc",
+      "category": "finished_good",
+      "chainId": "chain_antiques",
+      "basePrice": 360,
+      "stackSize": 5,
+      "weight": 1.5,
+      "iconId": "ICO_Item_RestoredAntique",
+      "modelId": "PROP_RestoredAntique",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "replica_antique",
+      "nameKey": "item.replica_antique.name",
+      "descKey": "item.replica_antique.desc",
+      "category": "finished_good",
+      "chainId": "chain_antiques",
+      "basePrice": 280,
+      "stackSize": 5,
+      "weight": 1.4,
+      "iconId": "ICO_Item_ReplicaAntique",
+      "modelId": "PROP_ReplicaAntique",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "fishing_bait",
+      "nameKey": "item.fishing_bait.name",
+      "descKey": "item.fishing_bait.desc",
+      "category": "raw_material",
+      "chainId": "chain_fishing",
+      "basePrice": 8,
+      "stackSize": 50,
+      "weight": 0.1,
+      "iconId": "ICO_Item_FishingBait",
+      "modelId": "PROP_FishingBait",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "fishing_rod",
+      "nameKey": "item.fishing_rod.name",
+      "descKey": "item.fishing_rod.desc",
+      "category": "tool",
+      "chainId": "chain_fishing",
+      "basePrice": 90,
+      "stackSize": 1,
+      "weight": 1.2,
+      "iconId": "ICO_Item_FishingRod",
+      "modelId": "PROP_FishingRod",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "common_fish",
+      "nameKey": "item.common_fish.name",
+      "descKey": "item.common_fish.desc",
+      "category": "fishing",
+      "chainId": "chain_fishing",
+      "basePrice": 24,
+      "stackSize": 20,
+      "weight": 0.8,
+      "iconId": "ICO_Item_CommonFish",
+      "modelId": "PROP_CommonFish",
+      "sources": [
+        "loot",
+        "production"
+      ]
+    },
+    {
+      "id": "rare_fish",
+      "nameKey": "item.rare_fish.name",
+      "descKey": "item.rare_fish.desc",
+      "category": "fishing",
+      "chainId": "chain_fishing",
+      "basePrice": 85,
+      "stackSize": 10,
+      "weight": 1.4,
+      "iconId": "ICO_Item_RareFish",
+      "modelId": "PROP_RareFish",
+      "sources": [
+        "loot",
+        "production"
+      ]
+    },
+    {
+      "id": "exotic_fish",
+      "nameKey": "item.exotic_fish.name",
+      "descKey": "item.exotic_fish.desc",
+      "category": "fishing",
+      "chainId": "chain_fishing",
+      "basePrice": 220,
+      "stackSize": 5,
+      "weight": 2.0,
+      "iconId": "ICO_Item_ExoticFish",
+      "modelId": "PROP_ExoticFish",
+      "sources": [
+        "loot",
+        "production"
+      ]
+    },
+    {
+      "id": "pearl_shell",
+      "nameKey": "item.pearl_shell.name",
+      "descKey": "item.pearl_shell.desc",
+      "category": "fishing",
+      "chainId": "chain_fishing",
+      "basePrice": 310,
+      "stackSize": 10,
+      "weight": 0.3,
+      "iconId": "ICO_Item_PearlShell",
+      "modelId": "PROP_PearlShell",
+      "sources": [
+        "loot"
+      ]
+    },
+    {
+      "id": "fillet_pack",
+      "nameKey": "item.fillet_pack.name",
+      "descKey": "item.fillet_pack.desc",
+      "category": "finished_good",
+      "chainId": "chain_fishing",
+      "basePrice": 125,
+      "stackSize": 15,
+      "weight": 0.9,
+      "iconId": "ICO_Item_FilletPack",
+      "modelId": "PROP_FilletPack",
+      "sources": [
+        "production"
+      ]
+    },
+    {
+      "id": "watering_can",
+      "nameKey": "item.watering_can.name",
+      "descKey": "item.watering_can.desc",
+      "category": "tool",
+      "chainId": "chain_none",
+      "basePrice": 30,
+      "stackSize": 1,
+      "weight": 1.0,
+      "iconId": "ICO_Item_WateringCan",
+      "modelId": "PROP_WateringCan",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "pruning_shears",
+      "nameKey": "item.pruning_shears.name",
+      "descKey": "item.pruning_shears.desc",
+      "category": "tool",
+      "chainId": "chain_none",
+      "basePrice": 40,
+      "stackSize": 1,
+      "weight": 0.4,
+      "iconId": "ICO_Item_PruningShears",
+      "modelId": "PROP_PruningShears",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "digital_scale",
+      "nameKey": "item.digital_scale.name",
+      "descKey": "item.digital_scale.desc",
+      "category": "tool",
+      "chainId": "chain_none",
+      "basePrice": 65,
+      "stackSize": 1,
+      "weight": 0.5,
+      "iconId": "ICO_Item_DigitalScale",
+      "modelId": "PROP_DigitalScale",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "baggie_pack",
+      "nameKey": "item.baggie_pack.name",
+      "descKey": "item.baggie_pack.desc",
+      "category": "packaging",
+      "chainId": "chain_none",
+      "basePrice": 10,
+      "stackSize": 50,
+      "weight": 0.1,
+      "iconId": "ICO_Item_BaggiePack",
+      "modelId": "PROP_BaggiePack",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "glass_jar",
+      "nameKey": "item.glass_jar.name",
+      "descKey": "item.glass_jar.desc",
+      "category": "packaging",
+      "chainId": "chain_none",
+      "basePrice": 15,
+      "stackSize": 24,
+      "weight": 0.4,
+      "iconId": "ICO_Item_GlassJar",
+      "modelId": "PROP_GlassJar",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "shipping_box",
+      "nameKey": "item.shipping_box.name",
+      "descKey": "item.shipping_box.desc",
+      "category": "packaging",
+      "chainId": "chain_none",
+      "basePrice": 12,
+      "stackSize": 20,
+      "weight": 0.35,
+      "iconId": "ICO_Item_ShippingBox",
+      "modelId": "PROP_ShippingBox",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "blister_sheet",
+      "nameKey": "item.blister_sheet.name",
+      "descKey": "item.blister_sheet.desc",
+      "category": "packaging",
+      "chainId": "chain_none",
+      "basePrice": 14,
+      "stackSize": 40,
+      "weight": 0.08,
+      "iconId": "ICO_Item_BlisterSheet",
+      "modelId": "PROP_BlisterSheet",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "cigar_box_empty",
+      "nameKey": "item.cigar_box_empty.name",
+      "descKey": "item.cigar_box_empty.desc",
+      "category": "packaging",
+      "chainId": "chain_none",
+      "basePrice": 22,
+      "stackSize": 15,
+      "weight": 0.45,
+      "iconId": "ICO_Item_CigarBoxEmpty",
+      "modelId": "PROP_CigarBoxEmpty",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "cash_envelope",
+      "nameKey": "item.cash_envelope.name",
+      "descKey": "item.cash_envelope.desc",
+      "category": "supply",
+      "chainId": "chain_none",
+      "basePrice": 5,
+      "stackSize": 50,
+      "weight": 0.02,
+      "iconId": "ICO_Item_CashEnvelope",
+      "modelId": "PROP_CashEnvelope",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "burner_phone",
+      "nameKey": "item.burner_phone.name",
+      "descKey": "item.burner_phone.desc",
+      "category": "device",
+      "chainId": "chain_none",
+      "basePrice": 75,
+      "stackSize": 5,
+      "weight": 0.18,
+      "iconId": "ICO_Item_BurnerPhone",
+      "modelId": "PROP_BurnerPhone",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "phone_t1",
+      "nameKey": "item.phone_t1.name",
+      "descKey": "item.phone_t1.desc",
+      "category": "device",
+      "chainId": "chain_none",
+      "basePrice": 200,
+      "stackSize": 1,
+      "weight": 0.2,
+      "iconId": "ICO_Item_PhoneT1",
+      "modelId": "PROP_PhoneT1",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "phone_t2",
+      "nameKey": "item.phone_t2.name",
+      "descKey": "item.phone_t2.desc",
+      "category": "device",
+      "chainId": "chain_none",
+      "basePrice": 650,
+      "stackSize": 1,
+      "weight": 0.2,
+      "iconId": "ICO_Item_PhoneT2",
+      "modelId": "PROP_PhoneT2",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "phone_t3",
+      "nameKey": "item.phone_t3.name",
+      "descKey": "item.phone_t3.desc",
+      "category": "device",
+      "chainId": "chain_none",
+      "basePrice": 1500,
+      "stackSize": 1,
+      "weight": 0.22,
+      "iconId": "ICO_Item_PhoneT3",
+      "modelId": "PROP_PhoneT3",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "cleaning_rag",
+      "nameKey": "item.cleaning_rag.name",
+      "descKey": "item.cleaning_rag.desc",
+      "category": "supply",
+      "chainId": "chain_none",
+      "basePrice": 8,
+      "stackSize": 30,
+      "weight": 0.1,
+      "iconId": "ICO_Item_CleaningRag",
+      "modelId": "PROP_CleaningRag",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "fuel_canister",
+      "nameKey": "item.fuel_canister.name",
+      "descKey": "item.fuel_canister.desc",
+      "category": "supply",
+      "chainId": "chain_none",
+      "basePrice": 35,
+      "stackSize": 10,
+      "weight": 3.0,
+      "iconId": "ICO_Item_FuelCanister",
+      "modelId": "PROP_FuelCanister",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "duct_tape",
+      "nameKey": "item.duct_tape.name",
+      "descKey": "item.duct_tape.desc",
+      "category": "supply",
+      "chainId": "chain_none",
+      "basePrice": 12,
+      "stackSize": 20,
+      "weight": 0.25,
+      "iconId": "ICO_Item_DuctTape",
+      "modelId": "PROP_DuctTape",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "mint_essence",
+      "nameKey": "item.mint_essence.name",
+      "descKey": "item.mint_essence.desc",
+      "category": "additive",
+      "chainId": "chain_additives",
+      "basePrice": 30,
+      "stackSize": 30,
+      "weight": 0.2,
+      "iconId": "ICO_Item_MintEssence",
+      "modelId": "PROP_MintEssence",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "chili_extract",
+      "nameKey": "item.chili_extract.name",
+      "descKey": "item.chili_extract.desc",
+      "category": "additive",
+      "chainId": "chain_additives",
+      "basePrice": 34,
+      "stackSize": 30,
+      "weight": 0.2,
+      "iconId": "ICO_Item_ChiliExtract",
+      "modelId": "PROP_ChiliExtract",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "neon_dust",
+      "nameKey": "item.neon_dust.name",
+      "descKey": "item.neon_dust.desc",
+      "category": "additive",
+      "chainId": "chain_additives",
+      "basePrice": 58,
+      "stackSize": 30,
+      "weight": 0.15,
+      "iconId": "ICO_Item_NeonDust",
+      "modelId": "PROP_NeonDust",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "velvet_oil",
+      "nameKey": "item.velvet_oil.name",
+      "descKey": "item.velvet_oil.desc",
+      "category": "additive",
+      "chainId": "chain_additives",
+      "basePrice": 46,
+      "stackSize": 30,
+      "weight": 0.25,
+      "iconId": "ICO_Item_VelvetOil",
+      "modelId": "PROP_VelvetOil",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "citrus_zest",
+      "nameKey": "item.citrus_zest.name",
+      "descKey": "item.citrus_zest.desc",
+      "category": "additive",
+      "chainId": "chain_additives",
+      "basePrice": 28,
+      "stackSize": 30,
+      "weight": 0.2,
+      "iconId": "ICO_Item_CitrusZest",
+      "modelId": "PROP_CitrusZest",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "honey_glaze",
+      "nameKey": "item.honey_glaze.name",
+      "descKey": "item.honey_glaze.desc",
+      "category": "additive",
+      "chainId": "chain_additives",
+      "basePrice": 36,
+      "stackSize": 30,
+      "weight": 0.3,
+      "iconId": "ICO_Item_HoneyGlaze",
+      "modelId": "PROP_HoneyGlaze",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "frost_powder",
+      "nameKey": "item.frost_powder.name",
+      "descKey": "item.frost_powder.desc",
+      "category": "additive",
+      "chainId": "chain_additives",
+      "basePrice": 52,
+      "stackSize": 30,
+      "weight": 0.18,
+      "iconId": "ICO_Item_FrostPowder",
+      "modelId": "PROP_FrostPowder",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "ember_spice",
+      "nameKey": "item.ember_spice.name",
+      "descKey": "item.ember_spice.desc",
+      "category": "additive",
+      "chainId": "chain_additives",
+      "basePrice": 48,
+      "stackSize": 30,
+      "weight": 0.2,
+      "iconId": "ICO_Item_EmberSpice",
+      "modelId": "PROP_EmberSpice",
+      "sources": [
+        "shop"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "schemaVersion": "1.0.0",
+  "lootTables": [
+    {
+      "id": "dumpster",
+      "nameKey": "loot.dumpster.name",
+      "descKey": "loot.dumpster.desc",
+      "respawnHours": 12,
+      "minRolls": 1,
+      "maxRolls": 3,
+      "riskHeat": 2,
+      "modelId": "PROP_Loot_Dumpster",
+      "entries": [
+        { "itemId": "empty_can", "weight": 30, "minQty": 2, "maxQty": 6 },
+        { "itemId": "baggie_pack", "weight": 20, "minQty": 1, "maxQty": 3 },
+        { "itemId": "glass_jar", "weight": 15, "minQty": 1, "maxQty": 2 },
+        { "itemId": "broken_phone", "weight": 15, "minQty": 1, "maxQty": 1 },
+        { "itemId": "shipping_box", "weight": 12, "minQty": 1, "maxQty": 2 },
+        { "itemId": "burner_phone", "weight": 8, "minQty": 1, "maxQty": 1 }
+      ]
+    },
+    {
+      "id": "warehouse",
+      "nameKey": "loot.warehouse.name",
+      "descKey": "loot.warehouse.desc",
+      "respawnHours": 24,
+      "minRolls": 2,
+      "maxRolls": 4,
+      "riskHeat": 8,
+      "modelId": "PROP_Loot_WarehouseCrate",
+      "entries": [
+        { "itemId": "shipping_box", "weight": 22, "minQty": 2, "maxQty": 5 },
+        { "itemId": "fabric_roll", "weight": 18, "minQty": 1, "maxQty": 3 },
+        { "itemId": "fabric_dye", "weight": 15, "minQty": 1, "maxQty": 2 },
+        { "itemId": "flavor_syrup", "weight": 15, "minQty": 1, "maxQty": 3 },
+        { "itemId": "grain_mash", "weight": 15, "minQty": 1, "maxQty": 3 },
+        { "itemId": "raw_mineral_powder", "weight": 15, "minQty": 1, "maxQty": 2 }
+      ]
+    },
+    {
+      "id": "dock_container",
+      "nameKey": "loot.dock_container.name",
+      "descKey": "loot.dock_container.desc",
+      "respawnHours": 36,
+      "minRolls": 2,
+      "maxRolls": 5,
+      "riskHeat": 14,
+      "modelId": "PROP_Loot_DockContainer",
+      "entries": [
+        { "itemId": "micro_chip", "weight": 20, "minQty": 1, "maxQty": 3 },
+        { "itemId": "broken_console", "weight": 18, "minQty": 1, "maxQty": 2 },
+        { "itemId": "cured_leaf", "weight": 18, "minQty": 2, "maxQty": 4 },
+        { "itemId": "fake_tag", "weight": 16, "minQty": 2, "maxQty": 6 },
+        { "itemId": "gold_leaf", "weight": 10, "minQty": 1, "maxQty": 2 },
+        { "itemId": "crystal_precursor", "weight": 10, "minQty": 1, "maxQty": 2 },
+        { "itemId": "common_fish", "weight": 12, "minQty": 1, "maxQty": 3 },
+        { "itemId": "rare_fish", "weight": 8, "minQty": 1, "maxQty": 2 },
+        { "itemId": "exotic_fish", "weight": 5, "minQty": 1, "maxQty": 1 },
+        { "itemId": "pearl_shell", "weight": 5, "minQty": 1, "maxQty": 2 }
+      ]
+    },
+    {
+      "id": "sewer",
+      "nameKey": "loot.sewer.name",
+      "descKey": "loot.sewer.desc",
+      "respawnHours": 24,
+      "minRolls": 1,
+      "maxRolls": 3,
+      "riskHeat": 5,
+      "modelId": "PROP_Loot_SewerStash",
+      "entries": [
+        { "itemId": "fishing_bait", "weight": 25, "minQty": 2, "maxQty": 6 },
+        { "itemId": "cash_envelope", "weight": 18, "minQty": 1, "maxQty": 2 },
+        { "itemId": "neon_dust", "weight": 18, "minQty": 1, "maxQty": 2 },
+        { "itemId": "tablet_binder", "weight": 15, "minQty": 1, "maxQty": 2 },
+        { "itemId": "crystal_precursor", "weight": 12, "minQty": 1, "maxQty": 1 },
+        { "itemId": "damaged_antique", "weight": 12, "minQty": 1, "maxQty": 1 }
+      ]
+    },
+    {
+      "id": "abandoned_house",
+      "nameKey": "loot.abandoned_house.name",
+      "descKey": "loot.abandoned_house.desc",
+      "respawnHours": 24,
+      "minRolls": 2,
+      "maxRolls": 4,
+      "riskHeat": 6,
+      "modelId": "PROP_Loot_OldChest",
+      "entries": [
+        { "itemId": "damaged_antique", "weight": 22, "minQty": 1, "maxQty": 2 },
+        { "itemId": "wood_varnish", "weight": 18, "minQty": 1, "maxQty": 2 },
+        { "itemId": "verdis_seeds", "weight": 18, "minQty": 1, "maxQty": 3 },
+        { "itemId": "glass_jar", "weight": 16, "minQty": 1, "maxQty": 3 },
+        { "itemId": "watering_can", "weight": 14, "minQty": 1, "maxQty": 1 },
+        { "itemId": "honey_glaze", "weight": 12, "minQty": 1, "maxQty": 2 }
+      ]
+    },
+    {
+      "id": "alley_stash",
+      "nameKey": "loot.alley_stash.name",
+      "descKey": "loot.alley_stash.desc",
+      "respawnHours": 18,
+      "minRolls": 1,
+      "maxRolls": 3,
+      "riskHeat": 10,
+      "modelId": "PROP_Loot_AlleyBag",
+      "entries": [
+        { "itemId": "burner_phone", "weight": 22, "minQty": 1, "maxQty": 1 },
+        { "itemId": "cash_envelope", "weight": 20, "minQty": 1, "maxQty": 2 },
+        { "itemId": "baggie_pack", "weight": 18, "minQty": 2, "maxQty": 5 },
+        { "itemId": "raw_verdis", "weight": 16, "minQty": 1, "maxQty": 3 },
+        { "itemId": "mint_essence", "weight": 10, "minQty": 1, "maxQty": 2 },
+        { "itemId": "chili_extract", "weight": 10, "minQty": 1, "maxQty": 2 },
+        { "itemId": "frost_powder", "weight": 8, "minQty": 1, "maxQty": 2 }
+      ]
+    },
+    {
+      "id": "garage",
+      "nameKey": "loot.garage.name",
+      "descKey": "loot.garage.desc",
+      "respawnHours": 24,
+      "minRolls": 2,
+      "maxRolls": 4,
+      "riskHeat": 7,
+      "modelId": "PROP_Loot_GarageToolbox",
+      "entries": [
+        { "itemId": "solder_kit", "weight": 22, "minQty": 1, "maxQty": 2 },
+        { "itemId": "pruning_shears", "weight": 18, "minQty": 1, "maxQty": 1 },
+        { "itemId": "potting_soil", "weight": 18, "minQty": 1, "maxQty": 3 },
+        { "itemId": "growth_fertilizer", "weight": 16, "minQty": 1, "maxQty": 2 },
+        { "itemId": "wood_varnish", "weight": 12, "minQty": 1, "maxQty": 2 },
+        { "itemId": "digital_scale", "weight": 10, "minQty": 1, "maxQty": 1 },
+        { "itemId": "duct_tape", "weight": 14, "minQty": 1, "maxQty": 3 }
+      ]
+    },
+    {
+      "id": "construction_site",
+      "nameKey": "loot.construction_site.name",
+      "descKey": "loot.construction_site.desc",
+      "respawnHours": 24,
+      "minRolls": 2,
+      "maxRolls": 4,
+      "riskHeat": 9,
+      "modelId": "PROP_Loot_SitePallet",
+      "entries": [
+        { "itemId": "raw_mineral_powder", "weight": 25, "minQty": 1, "maxQty": 3 },
+        { "itemId": "potting_soil", "weight": 20, "minQty": 2, "maxQty": 4 },
+        { "itemId": "solder_kit", "weight": 15, "minQty": 1, "maxQty": 2 },
+        { "itemId": "shipping_box", "weight": 15, "minQty": 1, "maxQty": 3 },
+        { "itemId": "caffeine_blend", "weight": 13, "minQty": 1, "maxQty": 2 },
+        { "itemId": "tablet_binder", "weight": 12, "minQty": 1, "maxQty": 2 }
+      ]
+    },
+    {
+      "id": "office_ruin",
+      "nameKey": "loot.office_ruin.name",
+      "descKey": "loot.office_ruin.desc",
+      "respawnHours": 24,
+      "minRolls": 2,
+      "maxRolls": 4,
+      "riskHeat": 6,
+      "modelId": "PROP_Loot_FilingCabinet",
+      "entries": [
+        { "itemId": "broken_phone", "weight": 24, "minQty": 1, "maxQty": 2 },
+        { "itemId": "micro_chip", "weight": 20, "minQty": 1, "maxQty": 2 },
+        { "itemId": "cash_envelope", "weight": 18, "minQty": 1, "maxQty": 2 },
+        { "itemId": "digital_scale", "weight": 14, "minQty": 1, "maxQty": 1 },
+        { "itemId": "velvet_oil", "weight": 12, "minQty": 1, "maxQty": 2 },
+        { "itemId": "citrus_zest", "weight": 12, "minQty": 1, "maxQty": 2 }
+      ]
+    },
+    {
+      "id": "train_yard",
+      "nameKey": "loot.train_yard.name",
+      "descKey": "loot.train_yard.desc",
+      "respawnHours": 36,
+      "minRolls": 2,
+      "maxRolls": 5,
+      "riskHeat": 12,
+      "modelId": "PROP_Loot_FreightCar",
+      "entries": [
+        { "itemId": "grain_mash", "weight": 20, "minQty": 2, "maxQty": 4 },
+        { "itemId": "fabric_roll", "weight": 18, "minQty": 1, "maxQty": 3 },
+        { "itemId": "cured_leaf", "weight": 18, "minQty": 1, "maxQty": 3 },
+        { "itemId": "broken_console", "weight": 16, "minQty": 1, "maxQty": 2 },
+        { "itemId": "gold_leaf", "weight": 10, "minQty": 1, "maxQty": 2 },
+        { "itemId": "crystal_precursor", "weight": 10, "minQty": 1, "maxQty": 2 },
+        { "itemId": "common_fish", "weight": 12, "minQty": 1, "maxQty": 3 },
+        { "itemId": "rare_fish", "weight": 8, "minQty": 1, "maxQty": 2 },
+        { "itemId": "exotic_fish", "weight": 5, "minQty": 1, "maxQty": 1 },
+        { "itemId": "pearl_shell", "weight": 5, "minQty": 1, "maxQty": 2 }
+      ]
+    }
+  ]
+}

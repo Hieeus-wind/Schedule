@@ -1,0 +1,175 @@
+{
+  "version": "1.0.0",
+  "templates": [
+    {
+      "id": "sms_deal_street_offer",
+      "category": "deal",
+      "bodyKey": "sms.deal_street_offer.body",
+      "quickReplies": [
+        { "id": "accept", "labelKey": "sms.reply.accept_deal", "action": "accept_order", "trustDelta": 2 },
+        { "id": "haggle", "labelKey": "sms.reply.haggle_up", "action": "counter_price_up", "trustDelta": 0 },
+        { "id": "decline", "labelKey": "sms.reply.decline_polite", "action": "decline_order", "trustDelta": -1 }
+      ]
+    },
+    {
+      "id": "sms_deal_regular_order",
+      "category": "deal",
+      "bodyKey": "sms.deal_regular_order.body",
+      "quickReplies": [
+        { "id": "accept", "labelKey": "sms.reply.confirm_depot", "action": "accept_order", "trustDelta": 3 },
+        { "id": "haggle", "labelKey": "sms.reply.ask_bonus", "action": "counter_price_up", "trustDelta": 0 },
+        { "id": "delay", "labelKey": "sms.reply.ask_more_time", "action": "extend_window", "trustDelta": -1 },
+        { "id": "decline", "labelKey": "sms.reply.out_of_stock", "action": "decline_order", "trustDelta": -2 }
+      ]
+    },
+    {
+      "id": "sms_deal_rush_request",
+      "category": "deal",
+      "bodyKey": "sms.deal_rush_request.body",
+      "quickReplies": [
+        { "id": "accept_rush", "labelKey": "sms.reply.accept_rush", "action": "accept_order", "trustDelta": 5 },
+        { "id": "rush_fee", "labelKey": "sms.reply.demand_rush_fee", "action": "counter_price_up", "trustDelta": -1 },
+        { "id": "decline", "labelKey": "sms.reply.too_tight", "action": "decline_order", "trustDelta": -2 }
+      ]
+    },
+    {
+      "id": "sms_deal_bulk_contract",
+      "category": "deal",
+      "bodyKey": "sms.deal_bulk_contract.body",
+      "quickReplies": [
+        { "id": "accept", "labelKey": "sms.reply.lock_bulk", "action": "accept_order", "trustDelta": 4 },
+        { "id": "split_drop", "labelKey": "sms.reply.split_two_drops", "action": "request_split", "trustDelta": 0 },
+        { "id": "decline", "labelKey": "sms.reply.pass_bulk", "action": "decline_order", "trustDelta": -3 }
+      ]
+    },
+    {
+      "id": "sms_deal_stealth_drop",
+      "category": "deal",
+      "bodyKey": "sms.deal_stealth_drop.body",
+      "quickReplies": [
+        { "id": "accept", "labelKey": "sms.reply.confirm_dead_drop", "action": "accept_order", "trustDelta": 4 },
+        { "id": "decline", "labelKey": "sms.reply.too_hot", "action": "decline_order", "trustDelta": -1 }
+      ]
+    },
+    {
+      "id": "sms_deal_vip_request",
+      "category": "deal",
+      "bodyKey": "sms.deal_vip_request.body",
+      "quickReplies": [
+        { "id": "accept", "labelKey": "sms.reply.vip_confirmed", "action": "accept_order", "trustDelta": 6 },
+        { "id": "upsell", "labelKey": "sms.reply.offer_top_grade", "action": "counter_price_up", "trustDelta": 1 },
+        { "id": "decline", "labelKey": "sms.reply.decline_vip", "action": "decline_order", "trustDelta": -4 }
+      ]
+    },
+    {
+      "id": "sms_deal_faction_proxy",
+      "category": "deal",
+      "bodyKey": "sms.deal_faction_proxy.body",
+      "quickReplies": [
+        { "id": "accept", "labelKey": "sms.reply.accept_faction_drop", "action": "accept_order", "trustDelta": 6 },
+        { "id": "ask_escort", "labelKey": "sms.reply.request_safe_crate", "action": "request_faction_crate", "trustDelta": 0 },
+        { "id": "decline", "labelKey": "sms.reply.decline_faction_drop", "action": "decline_order", "trustDelta": -5 }
+      ]
+    },
+    {
+      "id": "sms_deal_haggle_start",
+      "category": "haggle",
+      "bodyKey": "sms.deal_haggle_start.body",
+      "quickReplies": [
+        { "id": "firm", "labelKey": "sms.reply.hold_firm", "action": "haggle_firm", "trustDelta": -1 },
+        { "id": "meet_half", "labelKey": "sms.reply.meet_halfway", "action": "haggle_compromise", "trustDelta": 2 },
+        { "id": "sweeten", "labelKey": "sms.reply.add_bonus_unit", "action": "haggle_sweeten", "trustDelta": 4 },
+        { "id": "walk", "labelKey": "sms.reply.walk_away", "action": "decline_order", "trustDelta": -3 }
+      ]
+    },
+    {
+      "id": "sms_deal_haggle_counter",
+      "category": "haggle",
+      "bodyKey": "sms.deal_haggle_counter.body",
+      "quickReplies": [
+        { "id": "accept_counter", "labelKey": "sms.reply.deal_closed", "action": "accept_order", "trustDelta": 2 },
+        { "id": "final_offer", "labelKey": "sms.reply.final_offer", "action": "haggle_final", "trustDelta": -2 },
+        { "id": "cancel", "labelKey": "sms.reply.cancel_deal", "action": "decline_order", "trustDelta": -3 }
+      ]
+    },
+    {
+      "id": "sms_worker_sick_leave",
+      "category": "worker_event",
+      "bodyKey": "sms.worker_sick_leave.body",
+      "quickReplies": [
+        { "id": "paid_rest", "labelKey": "sms.reply.approve_paid_leave", "action": "worker_paid_leave", "trustDelta": 8 },
+        { "id": "unpaid_rest", "labelKey": "sms.reply.approve_unpaid_leave", "action": "worker_unpaid_leave", "trustDelta": 0 },
+        { "id": "deny", "labelKey": "sms.reply.order_to_work", "action": "worker_force_shift", "trustDelta": -12 }
+      ]
+    },
+    {
+      "id": "sms_worker_raise_demand",
+      "category": "worker_event",
+      "bodyKey": "sms.worker_raise_demand.body",
+      "quickReplies": [
+        { "id": "grant_full", "labelKey": "sms.reply.grant_raise", "action": "worker_grant_raise", "trustDelta": 10 },
+        { "id": "grant_half", "labelKey": "sms.reply.offer_small_bonus", "action": "worker_partial_raise", "trustDelta": 3 },
+        { "id": "refuse", "labelKey": "sms.reply.refuse_raise", "action": "worker_refuse_raise", "trustDelta": -10 },
+        { "id": "fire", "labelKey": "sms.reply.terminate_worker", "action": "worker_fire", "trustDelta": -20 }
+      ]
+    },
+    {
+      "id": "sms_worker_strike",
+      "category": "worker_event",
+      "bodyKey": "sms.worker_strike.body",
+      "quickReplies": [
+        { "id": "pay_backpay", "labelKey": "sms.reply.pay_plus_bonus", "action": "worker_resolve_strike", "trustDelta": 6 },
+        { "id": "negotiate", "labelKey": "sms.reply.promise_next_cycle", "action": "worker_delay_strike", "trustDelta": -4 },
+        { "id": "replace", "labelKey": "sms.reply.dismiss_strikers", "action": "worker_fire_strikers", "trustDelta": -25 }
+      ]
+    },
+    {
+      "id": "sms_worker_theft",
+      "category": "worker_event",
+      "bodyKey": "sms.worker_theft.body",
+      "quickReplies": [
+        { "id": "dock_pay", "labelKey": "sms.reply.dock_wages", "action": "worker_dock_pay", "trustDelta": -5 },
+        { "id": "fire_quietly", "labelKey": "sms.reply.fire_immediately", "action": "worker_fire", "trustDelta": -15 },
+        { "id": "warn", "labelKey": "sms.reply.final_warning", "action": "worker_warn", "trustDelta": 2 }
+      ]
+    },
+    {
+      "id": "sms_worker_arrested",
+      "category": "worker_event",
+      "bodyKey": "sms.worker_arrested.body",
+      "quickReplies": [
+        { "id": "post_bail", "labelKey": "sms.reply.send_lawyer_bail", "action": "worker_post_bail", "trustDelta": 15 },
+        { "id": "bribe_release", "labelKey": "sms.reply.call_corrupt_cop", "action": "worker_bribe_release", "trustDelta": 10 },
+        { "id": "cut_ties", "labelKey": "sms.reply.cut_ties_burn", "action": "worker_cut_ties", "trustDelta": -30 }
+      ]
+    },
+    {
+      "id": "sms_worker_hush_money",
+      "category": "worker_event",
+      "bodyKey": "sms.worker_hush_money.body",
+      "quickReplies": [
+        { "id": "pay_hush", "labelKey": "sms.reply.pay_hush_money", "action": "worker_pay_hush", "trustDelta": 5 },
+        { "id": "negotiate_half", "labelKey": "sms.reply.offer_half_now", "action": "worker_negotiate_hush", "trustDelta": -3 },
+        { "id": "refuse_hush", "labelKey": "sms.reply.refuse_blackmail", "action": "worker_refuse_hush", "trustDelta": -20 }
+      ]
+    },
+    {
+      "id": "sms_bm_weekly_signal",
+      "category": "blackmarket",
+      "bodyKey": "sms.bm_weekly_signal.body",
+      "quickReplies": [
+        { "id": "pin_map", "labelKey": "sms.reply.mark_signal_map", "action": "pin_blackmarket_location", "trustDelta": 1 },
+        { "id": "ask_stock", "labelKey": "sms.reply.request_stock_list", "action": "preview_blackmarket_stock", "trustDelta": 0 }
+      ]
+    },
+    {
+      "id": "sms_faction_offer_ping",
+      "category": "faction",
+      "bodyKey": "sms.faction_offer_ping.body",
+      "quickReplies": [
+        { "id": "open_ledger", "labelKey": "sms.reply.open_faction_offer", "action": "open_faction_app", "trustDelta": 1 },
+        { "id": "later", "labelKey": "sms.reply.check_later", "action": "dismiss_notification", "trustDelta": 0 }
+      ]
+    }
+  ]
+}

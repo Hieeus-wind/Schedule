@@ -1,0 +1,233 @@
+{
+  "version": "1.0.0",
+  "payrollRules": {
+    "payCycleDays": 7,
+    "latePayGraceHours": 24,
+    "latePayMoralePenalty": -20,
+    "latePayStrikeChance": 0.35,
+    "methods": [
+      {
+        "id": "depot_cash_envelope",
+        "nameKey": "payroll.depot_cash_envelope.name",
+        "heatRiskPerPay": 0.02,
+        "requiresDepotDrop": true,
+        "feePercent": 0.0,
+        "loyaltyBonus": 2
+      },
+      {
+        "id": "bank_transfer",
+        "nameKey": "payroll.bank_transfer.name",
+        "heatRiskPerPay": 0.12,
+        "requiresDepotDrop": false,
+        "feePercent": 0.05,
+        "loyaltyBonus": 0
+      }
+    ]
+  },
+  "backgroundCheckRules": {
+    "levels": [
+      {
+        "id": "none",
+        "nameKey": "bgcheck.none.name",
+        "cost": 0,
+        "durationHours": 0,
+        "informantDetectChance": 0.0,
+        "spyDetectChance": 0.0
+      },
+      {
+        "id": "basic",
+        "nameKey": "bgcheck.basic.name",
+        "cost": 350,
+        "durationHours": 6,
+        "informantDetectChance": 0.55,
+        "spyDetectChance": 0.45
+      },
+      {
+        "id": "deep",
+        "nameKey": "bgcheck.deep.name",
+        "cost": 1200,
+        "durationHours": 18,
+        "informantDetectChance": 0.92,
+        "spyDetectChance": 0.88
+      }
+    ]
+  },
+  "roles": [
+    {
+      "id": "grower",
+      "nameKey": "worker.role.grower.name",
+      "descKey": "worker.role.grower.desc",
+      "dailyWage": 180,
+      "unlockRank": 1,
+      "workAnimId": "ANIM_NPC_Water_Plant",
+      "hiringChannelIds": ["street_flyer", "job_board_app", "bar_referral"],
+      "baseInformantChance": 0.08,
+      "baseSpyChance": 0.05
+    },
+    {
+      "id": "trimmer",
+      "nameKey": "worker.role.trimmer.name",
+      "descKey": "worker.role.trimmer.desc",
+      "dailyWage": 160,
+      "unlockRank": 1,
+      "workAnimId": "ANIM_NPC_Pack_Table",
+      "hiringChannelIds": ["street_flyer", "job_board_app", "bar_referral"],
+      "baseInformantChance": 0.09,
+      "baseSpyChance": 0.05
+    },
+    {
+      "id": "mixer",
+      "nameKey": "worker.role.mixer.name",
+      "descKey": "worker.role.mixer.desc",
+      "dailyWage": 260,
+      "unlockRank": 3,
+      "workAnimId": "ANIM_NPC_Operate_Machine",
+      "hiringChannelIds": ["darknet_forum", "blackmarket_fixer", "faction_vouch"],
+      "baseInformantChance": 0.12,
+      "baseSpyChance": 0.10
+    },
+    {
+      "id": "packer",
+      "nameKey": "worker.role.packer.name",
+      "descKey": "worker.role.packer.desc",
+      "dailyWage": 170,
+      "unlockRank": 1,
+      "workAnimId": "ANIM_NPC_Pack_Table",
+      "hiringChannelIds": ["street_flyer", "job_board_app", "bar_referral"],
+      "baseInformantChance": 0.08,
+      "baseSpyChance": 0.06
+    },
+    {
+      "id": "courier",
+      "nameKey": "worker.role.courier.name",
+      "descKey": "worker.role.courier.desc",
+      "dailyWage": 220,
+      "unlockRank": 2,
+      "workAnimId": "ANIM_NPC_Interact_Depot",
+      "hiringChannelIds": ["street_flyer", "bar_referral", "faction_vouch"],
+      "baseInformantChance": 0.14,
+      "baseSpyChance": 0.09
+    },
+    {
+      "id": "technician",
+      "nameKey": "worker.role.technician.name",
+      "descKey": "worker.role.technician.desc",
+      "dailyWage": 310,
+      "unlockRank": 3,
+      "workAnimId": "ANIM_NPC_Operate_Machine",
+      "hiringChannelIds": ["job_board_app", "darknet_forum", "blackmarket_fixer"],
+      "baseInformantChance": 0.10,
+      "baseSpyChance": 0.08
+    },
+    {
+      "id": "cleaner",
+      "nameKey": "worker.role.cleaner.name",
+      "descKey": "worker.role.cleaner.desc",
+      "dailyWage": 150,
+      "unlockRank": 1,
+      "workAnimId": "ANIM_NPC_Idle",
+      "hiringChannelIds": ["street_flyer", "job_board_app"],
+      "baseInformantChance": 0.06,
+      "baseSpyChance": 0.04
+    },
+    {
+      "id": "guard",
+      "nameKey": "worker.role.guard.name",
+      "descKey": "worker.role.guard.desc",
+      "dailyWage": 290,
+      "unlockRank": 3,
+      "workAnimId": "ANIM_NPC_Idle",
+      "hiringChannelIds": ["bar_referral", "faction_vouch", "blackmarket_fixer"],
+      "baseInformantChance": 0.11,
+      "baseSpyChance": 0.12
+    },
+    {
+      "id": "scout",
+      "nameKey": "worker.role.scout.name",
+      "descKey": "worker.role.scout.desc",
+      "dailyWage": 210,
+      "unlockRank": 2,
+      "workAnimId": "ANIM_NPC_Phone_Hold_UpperBody",
+      "hiringChannelIds": ["street_flyer", "bar_referral", "darknet_forum"],
+      "baseInformantChance": 0.15,
+      "baseSpyChance": 0.14
+    },
+    {
+      "id": "accountant",
+      "nameKey": "worker.role.accountant.name",
+      "descKey": "worker.role.accountant.desc",
+      "dailyWage": 380,
+      "unlockRank": 4,
+      "workAnimId": "ANIM_NPC_Phone_Hold_UpperBody",
+      "hiringChannelIds": ["job_board_app", "darknet_forum", "faction_vouch"],
+      "baseInformantChance": 0.13,
+      "baseSpyChance": 0.11
+    },
+    {
+      "id": "shift_manager",
+      "nameKey": "worker.role.shift_manager.name",
+      "descKey": "worker.role.shift_manager.desc",
+      "dailyWage": 340,
+      "unlockRank": 4,
+      "workAnimId": "ANIM_NPC_Phone_Hold_UpperBody",
+      "hiringChannelIds": ["job_board_app", "bar_referral", "faction_vouch"],
+      "baseInformantChance": 0.09,
+      "baseSpyChance": 0.10
+    },
+    {
+      "id": "driver",
+      "nameKey": "worker.role.driver.name",
+      "descKey": "worker.role.driver.desc",
+      "dailyWage": 270,
+      "unlockRank": 3,
+      "workAnimId": "ANIM_NPC_Carry",
+      "hiringChannelIds": ["bar_referral", "faction_vouch", "blackmarket_fixer"],
+      "baseInformantChance": 0.10,
+      "baseSpyChance": 0.09
+    },
+    {
+      "id": "hacker",
+      "nameKey": "worker.role.hacker.name",
+      "descKey": "worker.role.hacker.desc",
+      "dailyWage": 450,
+      "unlockRank": 5,
+      "workAnimId": "ANIM_NPC_Operate_Machine",
+      "hiringChannelIds": ["darknet_forum", "blackmarket_fixer"],
+      "baseInformantChance": 0.16,
+      "baseSpyChance": 0.15
+    },
+    {
+      "id": "broker_assistant",
+      "nameKey": "worker.role.broker_assistant.name",
+      "descKey": "worker.role.broker_assistant.desc",
+      "dailyWage": 360,
+      "unlockRank": 5,
+      "workAnimId": "ANIM_NPC_Phone_Hold_UpperBody",
+      "hiringChannelIds": ["faction_vouch", "blackmarket_fixer"],
+      "baseInformantChance": 0.08,
+      "baseSpyChance": 0.12
+    }
+  ],
+  "visualVariants": [
+    { "id": "worker_var_01", "modelId": "NPC_Worker_01", "portraitIconId": "ICO_Portrait_Worker_01", "outfitStyle": "greenhouse_overalls" },
+    { "id": "worker_var_02", "modelId": "NPC_Worker_02", "portraitIconId": "ICO_Portrait_Worker_02", "outfitStyle": "warehouse_vest" },
+    { "id": "worker_var_03", "modelId": "NPC_Worker_03", "portraitIconId": "ICO_Portrait_Worker_03", "outfitStyle": "lab_apron" },
+    { "id": "worker_var_04", "modelId": "NPC_Worker_04", "portraitIconId": "ICO_Portrait_Worker_04", "outfitStyle": "courier_hoodie" },
+    { "id": "worker_var_05", "modelId": "NPC_Worker_05", "portraitIconId": "ICO_Portrait_Worker_05", "outfitStyle": "mechanic_jumpsuit" },
+    { "id": "worker_var_06", "modelId": "NPC_Worker_06", "portraitIconId": "ICO_Portrait_Worker_06", "outfitStyle": "janitor_uniform" },
+    { "id": "worker_var_07", "modelId": "NPC_Worker_07", "portraitIconId": "ICO_Portrait_Worker_07", "outfitStyle": "security_bomber" },
+    { "id": "worker_var_08", "modelId": "NPC_Worker_08", "portraitIconId": "ICO_Portrait_Worker_08", "outfitStyle": "street_windbreaker" },
+    { "id": "worker_var_09", "modelId": "NPC_Worker_09", "portraitIconId": "ICO_Portrait_Worker_09", "outfitStyle": "office_shirt" },
+    { "id": "worker_var_10", "modelId": "NPC_Worker_10", "portraitIconId": "ICO_Portrait_Worker_10", "outfitStyle": "foreman_hardhat" },
+    { "id": "worker_var_11", "modelId": "NPC_Worker_11", "portraitIconId": "ICO_Portrait_Worker_11", "outfitStyle": "trucker_flannel" },
+    { "id": "worker_var_12", "modelId": "NPC_Worker_12", "portraitIconId": "ICO_Portrait_Worker_12", "outfitStyle": "cyber_hoodie" },
+    { "id": "worker_var_13", "modelId": "NPC_Worker_13", "portraitIconId": "ICO_Portrait_Worker_13", "outfitStyle": "broker_blazer" },
+    { "id": "worker_var_14", "modelId": "NPC_Worker_14", "portraitIconId": "ICO_Portrait_Worker_14", "outfitStyle": "garden_gloves" },
+    { "id": "worker_var_15", "modelId": "NPC_Worker_15", "portraitIconId": "ICO_Portrait_Worker_15", "outfitStyle": "packing_smock" },
+    { "id": "worker_var_16", "modelId": "NPC_Worker_16", "portraitIconId": "ICO_Portrait_Worker_16", "outfitStyle": "night_courier_pack" },
+    { "id": "worker_var_17", "modelId": "NPC_Worker_17", "portraitIconId": "ICO_Portrait_Worker_17", "outfitStyle": "hazmat_lite" },
+    { "id": "worker_var_18", "modelId": "NPC_Worker_18", "portraitIconId": "ICO_Portrait_Worker_18", "outfitStyle": "dock_raincoat" },
+    { "id": "worker_var_19", "modelId": "NPC_Worker_19", "portraitIconId": "ICO_Portrait_Worker_19", "outfitStyle": "tactical_vest" },
+    { "id": "worker_var_20", "modelId": "NPC_Worker_20", "portraitIconId": "ICO_Portrait_Worker_20", "outfitStyle": "casual_cap" }
+  ]
+}

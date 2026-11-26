@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="ScheduleI.Runtime.csproj" />
+  <Project Path="ScheduleI.Editor.csproj" />
+  <Project Path="ScheduleI.Tests.EditMode.csproj" />
+  <Project Path="ScheduleI.Tests.PlayMode.csproj" />
+</Solution>

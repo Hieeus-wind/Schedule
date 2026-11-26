@@ -1,0 +1,1052 @@
+{
+  "version": 1,
+  "recipes": [
+    {
+      "id": "rec_grow_verdis",
+      "nameKey": "recipe.rec_grow_verdis.name",
+      "descKey": "recipe.rec_grow_verdis.desc",
+      "chainId": "chain_verdis",
+      "stationCategory": "cultivation",
+      "inputs": [
+        {
+          "itemId": "verdis_seeds",
+          "qty": 1
+        },
+        {
+          "itemId": "potting_soil",
+          "qty": 1
+        },
+        {
+          "itemId": "growth_fertilizer",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "raw_verdis",
+          "qty": 4
+        }
+      ],
+      "durationSeconds": 180,
+      "qualityBase": 1,
+      "smellDelta": 15,
+      "heatDelta": 5,
+      "noiseDelta": 2,
+      "unlockRank": 1
+    },
+    {
+      "id": "rec_dry_verdis",
+      "nameKey": "recipe.rec_dry_verdis.name",
+      "descKey": "recipe.rec_dry_verdis.desc",
+      "chainId": "chain_verdis",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "raw_verdis",
+          "qty": 4
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "dried_verdis",
+          "qty": 4
+        }
+      ],
+      "durationSeconds": 90,
+      "qualityBase": 2,
+      "smellDelta": 20,
+      "heatDelta": 4,
+      "noiseDelta": 3,
+      "unlockRank": 1
+    },
+    {
+      "id": "rec_cure_verdis",
+      "nameKey": "recipe.rec_cure_verdis.name",
+      "descKey": "recipe.rec_cure_verdis.desc",
+      "chainId": "chain_verdis",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "dried_verdis",
+          "qty": 4
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "cured_verdis",
+          "qty": 4
+        }
+      ],
+      "durationSeconds": 120,
+      "qualityBase": 3,
+      "smellDelta": 12,
+      "heatDelta": 3,
+      "noiseDelta": 2,
+      "unlockRank": 2
+    },
+    {
+      "id": "rec_mix_verdis",
+      "nameKey": "recipe.rec_mix_verdis.name",
+      "descKey": "recipe.rec_mix_verdis.desc",
+      "chainId": "chain_verdis",
+      "stationCategory": "mixing",
+      "inputs": [
+        {
+          "itemId": "cured_verdis",
+          "qty": 2
+        },
+        {
+          "itemId": "mint_essence",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "mixed_verdis",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 45,
+      "qualityBase": 3,
+      "smellDelta": 18,
+      "heatDelta": 6,
+      "noiseDelta": 8,
+      "unlockRank": 2
+    },
+    {
+      "id": "rec_bag_verdis",
+      "nameKey": "recipe.rec_bag_verdis.name",
+      "descKey": "recipe.rec_bag_verdis.desc",
+      "chainId": "chain_verdis",
+      "stationCategory": "packaging",
+      "inputs": [
+        {
+          "itemId": "cured_verdis",
+          "qty": 2
+        },
+        {
+          "itemId": "baggie_pack",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "bagged_verdis",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 25,
+      "qualityBase": 2,
+      "smellDelta": 5,
+      "heatDelta": 2,
+      "noiseDelta": 3,
+      "unlockRank": 1
+    },
+    {
+      "id": "rec_bag_mixed_verdis",
+      "nameKey": "recipe.rec_bag_mixed_verdis.name",
+      "descKey": "recipe.rec_bag_mixed_verdis.desc",
+      "chainId": "chain_verdis",
+      "stationCategory": "packaging",
+      "inputs": [
+        {
+          "itemId": "mixed_verdis",
+          "qty": 2
+        },
+        {
+          "itemId": "baggie_pack",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "bagged_verdis",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 25,
+      "qualityBase": 4,
+      "smellDelta": 6,
+      "heatDelta": 2,
+      "noiseDelta": 3,
+      "unlockRank": 2
+    },
+    {
+      "id": "rec_jar_verdis",
+      "nameKey": "recipe.rec_jar_verdis.name",
+      "descKey": "recipe.rec_jar_verdis.desc",
+      "chainId": "chain_verdis",
+      "stationCategory": "packaging",
+      "inputs": [
+        {
+          "itemId": "mixed_verdis",
+          "qty": 3
+        },
+        {
+          "itemId": "glass_jar",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "jarred_verdis",
+          "qty": 1
+        }
+      ],
+      "durationSeconds": 30,
+      "qualityBase": 4,
+      "smellDelta": 4,
+      "heatDelta": 2,
+      "noiseDelta": 3,
+      "unlockRank": 3
+    },
+    {
+      "id": "rec_refine_powder",
+      "nameKey": "recipe.rec_refine_powder.name",
+      "descKey": "recipe.rec_refine_powder.desc",
+      "chainId": "chain_powder",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "raw_mineral_powder",
+          "qty": 2
+        },
+        {
+          "itemId": "filter_solvent",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "refined_powder",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 110,
+      "qualityBase": 2,
+      "smellDelta": 22,
+      "heatDelta": 10,
+      "noiseDelta": 18,
+      "unlockRank": 3
+    },
+    {
+      "id": "rec_pack_powder",
+      "nameKey": "recipe.rec_pack_powder.name",
+      "descKey": "recipe.rec_pack_powder.desc",
+      "chainId": "chain_powder",
+      "stationCategory": "packaging",
+      "inputs": [
+        {
+          "itemId": "refined_powder",
+          "qty": 2
+        },
+        {
+          "itemId": "baggie_pack",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "packed_powder",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 30,
+      "qualityBase": 3,
+      "smellDelta": 6,
+      "heatDelta": 3,
+      "noiseDelta": 4,
+      "unlockRank": 3
+    },
+    {
+      "id": "rec_cook_crystal",
+      "nameKey": "recipe.rec_cook_crystal.name",
+      "descKey": "recipe.rec_cook_crystal.desc",
+      "chainId": "chain_crystal",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "crystal_precursor",
+          "qty": 2
+        },
+        {
+          "itemId": "thermal_catalyst",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "raw_crystal",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 150,
+      "qualityBase": 2,
+      "smellDelta": 45,
+      "heatDelta": 35,
+      "noiseDelta": 25,
+      "unlockRank": 5
+    },
+    {
+      "id": "rec_purify_crystal",
+      "nameKey": "recipe.rec_purify_crystal.name",
+      "descKey": "recipe.rec_purify_crystal.desc",
+      "chainId": "chain_crystal",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "raw_crystal",
+          "qty": 2
+        },
+        {
+          "itemId": "filter_solvent",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "pure_crystal",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 140,
+      "qualityBase": 4,
+      "smellDelta": 35,
+      "heatDelta": 25,
+      "noiseDelta": 20,
+      "unlockRank": 6
+    },
+    {
+      "id": "rec_pack_crystal",
+      "nameKey": "recipe.rec_pack_crystal.name",
+      "descKey": "recipe.rec_pack_crystal.desc",
+      "chainId": "chain_crystal",
+      "stationCategory": "packaging",
+      "inputs": [
+        {
+          "itemId": "pure_crystal",
+          "qty": 2
+        },
+        {
+          "itemId": "glass_jar",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "packed_crystal",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 35,
+      "qualityBase": 4,
+      "smellDelta": 10,
+      "heatDelta": 5,
+      "noiseDelta": 4,
+      "unlockRank": 6
+    },
+    {
+      "id": "rec_press_tablet",
+      "nameKey": "recipe.rec_press_tablet.name",
+      "descKey": "recipe.rec_press_tablet.desc",
+      "chainId": "chain_tablets",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "refined_powder",
+          "qty": 1
+        },
+        {
+          "itemId": "tablet_binder",
+          "qty": 2
+        },
+        {
+          "itemId": "color_dye_pellet",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "pressed_tablet",
+          "qty": 6
+        }
+      ],
+      "durationSeconds": 80,
+      "qualityBase": 3,
+      "smellDelta": 12,
+      "heatDelta": 10,
+      "noiseDelta": 28,
+      "unlockRank": 4
+    },
+    {
+      "id": "rec_blister_tablet",
+      "nameKey": "recipe.rec_blister_tablet.name",
+      "descKey": "recipe.rec_blister_tablet.desc",
+      "chainId": "chain_tablets",
+      "stationCategory": "packaging",
+      "inputs": [
+        {
+          "itemId": "pressed_tablet",
+          "qty": 6
+        },
+        {
+          "itemId": "blister_sheet",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "blister_pack",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 35,
+      "qualityBase": 3,
+      "smellDelta": 4,
+      "heatDelta": 4,
+      "noiseDelta": 10,
+      "unlockRank": 4
+    },
+    {
+      "id": "rec_can_energy_drink",
+      "nameKey": "recipe.rec_can_energy_drink.name",
+      "descKey": "recipe.rec_can_energy_drink.desc",
+      "chainId": "chain_energy_drink",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "empty_can",
+          "qty": 6
+        },
+        {
+          "itemId": "flavor_syrup",
+          "qty": 1
+        },
+        {
+          "itemId": "caffeine_blend",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "energy_drink_can",
+          "qty": 6
+        }
+      ],
+      "durationSeconds": 60,
+      "qualityBase": 2,
+      "smellDelta": 5,
+      "heatDelta": 6,
+      "noiseDelta": 16,
+      "unlockRank": 1
+    },
+    {
+      "id": "rec_case_energy_drink",
+      "nameKey": "recipe.rec_case_energy_drink.name",
+      "descKey": "recipe.rec_case_energy_drink.desc",
+      "chainId": "chain_energy_drink",
+      "stationCategory": "packaging",
+      "inputs": [
+        {
+          "itemId": "energy_drink_can",
+          "qty": 12
+        },
+        {
+          "itemId": "shipping_box",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "energy_drink_case",
+          "qty": 1
+        }
+      ],
+      "durationSeconds": 25,
+      "qualityBase": 3,
+      "smellDelta": 1,
+      "heatDelta": 1,
+      "noiseDelta": 5,
+      "unlockRank": 2
+    },
+    {
+      "id": "rec_distill_spirit",
+      "nameKey": "recipe.rec_distill_spirit.name",
+      "descKey": "recipe.rec_distill_spirit.desc",
+      "chainId": "chain_spirits",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "grain_mash",
+          "qty": 2
+        },
+        {
+          "itemId": "yeast_culture",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "distilled_spirit",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 130,
+      "qualityBase": 2,
+      "smellDelta": 24,
+      "heatDelta": 20,
+      "noiseDelta": 12,
+      "unlockRank": 3
+    },
+    {
+      "id": "rec_age_spirit",
+      "nameKey": "recipe.rec_age_spirit.name",
+      "descKey": "recipe.rec_age_spirit.desc",
+      "chainId": "chain_spirits",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "distilled_spirit",
+          "qty": 2
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "barrel_aged_spirit",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 240,
+      "qualityBase": 4,
+      "smellDelta": 10,
+      "heatDelta": 2,
+      "noiseDelta": 1,
+      "unlockRank": 4
+    },
+    {
+      "id": "rec_bottle_spirit",
+      "nameKey": "recipe.rec_bottle_spirit.name",
+      "descKey": "recipe.rec_bottle_spirit.desc",
+      "chainId": "chain_spirits",
+      "stationCategory": "packaging",
+      "inputs": [
+        {
+          "itemId": "barrel_aged_spirit",
+          "qty": 2
+        },
+        {
+          "itemId": "empty_bottle",
+          "qty": 2
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "bottled_spirit",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 35,
+      "qualityBase": 4,
+      "smellDelta": 4,
+      "heatDelta": 2,
+      "noiseDelta": 5,
+      "unlockRank": 4
+    },
+    {
+      "id": "rec_roll_cigar",
+      "nameKey": "recipe.rec_roll_cigar.name",
+      "descKey": "recipe.rec_roll_cigar.desc",
+      "chainId": "chain_cigars",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "cured_leaf",
+          "qty": 2
+        },
+        {
+          "itemId": "cigar_wrapper",
+          "qty": 2
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "hand_rolled_cigar",
+          "qty": 4
+        }
+      ],
+      "durationSeconds": 70,
+      "qualityBase": 3,
+      "smellDelta": 14,
+      "heatDelta": 2,
+      "noiseDelta": 4,
+      "unlockRank": 2
+    },
+    {
+      "id": "rec_box_cigar",
+      "nameKey": "recipe.rec_box_cigar.name",
+      "descKey": "recipe.rec_box_cigar.desc",
+      "chainId": "chain_cigars",
+      "stationCategory": "packaging",
+      "inputs": [
+        {
+          "itemId": "hand_rolled_cigar",
+          "qty": 5
+        },
+        {
+          "itemId": "cigar_box_empty",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "cigar_box",
+          "qty": 1
+        }
+      ],
+      "durationSeconds": 30,
+      "qualityBase": 4,
+      "smellDelta": 4,
+      "heatDelta": 1,
+      "noiseDelta": 3,
+      "unlockRank": 3
+    },
+    {
+      "id": "rec_stitch_garment",
+      "nameKey": "recipe.rec_stitch_garment.name",
+      "descKey": "recipe.rec_stitch_garment.desc",
+      "chainId": "chain_apparel",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "fabric_roll",
+          "qty": 1
+        },
+        {
+          "itemId": "fabric_dye",
+          "qty": 1
+        },
+        {
+          "itemId": "fake_tag",
+          "qty": 2
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "stitched_garment",
+          "qty": 2
+        }
+      ],
+      "durationSeconds": 95,
+      "qualityBase": 2,
+      "smellDelta": 6,
+      "heatDelta": 6,
+      "noiseDelta": 22,
+      "unlockRank": 3
+    },
+    {
+      "id": "rec_box_apparel",
+      "nameKey": "recipe.rec_box_apparel.name",
+      "descKey": "recipe.rec_box_apparel.desc",
+      "chainId": "chain_apparel",
+      "stationCategory": "packaging",
+      "inputs": [
+        {
+          "itemId": "stitched_garment",
+          "qty": 2
+        },
+        {
+          "itemId": "shipping_box",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "boxed_apparel",
+          "qty": 1
+        }
+      ],
+      "durationSeconds": 25,
+      "qualityBase": 3,
+      "smellDelta": 1,
+      "heatDelta": 1,
+      "noiseDelta": 4,
+      "unlockRank": 3
+    },
+    {
+      "id": "rec_repair_phone",
+      "nameKey": "recipe.rec_repair_phone.name",
+      "descKey": "recipe.rec_repair_phone.desc",
+      "chainId": "chain_electronics",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "broken_phone",
+          "qty": 1
+        },
+        {
+          "itemId": "micro_chip",
+          "qty": 1
+        },
+        {
+          "itemId": "solder_kit",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "refurbished_phone",
+          "qty": 1
+        }
+      ],
+      "durationSeconds": 85,
+      "qualityBase": 3,
+      "smellDelta": 8,
+      "heatDelta": 12,
+      "noiseDelta": 10,
+      "unlockRank": 4
+    },
+    {
+      "id": "rec_repair_console",
+      "nameKey": "recipe.rec_repair_console.name",
+      "descKey": "recipe.rec_repair_console.desc",
+      "chainId": "chain_electronics",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "broken_console",
+          "qty": 1
+        },
+        {
+          "itemId": "micro_chip",
+          "qty": 2
+        },
+        {
+          "itemId": "solder_kit",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "refurbished_console",
+          "qty": 1
+        }
+      ],
+      "durationSeconds": 120,
+      "qualityBase": 4,
+      "smellDelta": 10,
+      "heatDelta": 15,
+      "noiseDelta": 12,
+      "unlockRank": 5
+    },
+    {
+      "id": "rec_restore_antique",
+      "nameKey": "recipe.rec_restore_antique.name",
+      "descKey": "recipe.rec_restore_antique.desc",
+      "chainId": "chain_antiques",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "damaged_antique",
+          "qty": 1
+        },
+        {
+          "itemId": "wood_varnish",
+          "qty": 1
+        },
+        {
+          "itemId": "gold_leaf",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "restored_antique",
+          "qty": 1
+        }
+      ],
+      "durationSeconds": 140,
+      "qualityBase": 4,
+      "smellDelta": 12,
+      "heatDelta": 4,
+      "noiseDelta": 8,
+      "unlockRank": 5
+    },
+    {
+      "id": "rec_forge_antique",
+      "nameKey": "recipe.rec_forge_antique.name",
+      "descKey": "recipe.rec_forge_antique.desc",
+      "chainId": "chain_antiques",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "damaged_antique",
+          "qty": 1
+        },
+        {
+          "itemId": "wood_varnish",
+          "qty": 1
+        },
+        {
+          "itemId": "duct_tape",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "replica_antique",
+          "qty": 1
+        }
+      ],
+      "durationSeconds": 90,
+      "qualityBase": 2,
+      "smellDelta": 10,
+      "heatDelta": 3,
+      "noiseDelta": 8,
+      "unlockRank": 4
+    },
+    {
+      "id": "rec_catch_common_fish",
+      "nameKey": "recipe.rec_catch_common_fish.name",
+      "descKey": "recipe.rec_catch_common_fish.desc",
+      "chainId": "chain_fishing",
+      "stationCategory": "fishing",
+      "inputs": [
+        {
+          "itemId": "fishing_bait",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "common_fish",
+          "qty": 1
+        }
+      ],
+      "durationSeconds": 30,
+      "qualityBase": 1,
+      "smellDelta": 4,
+      "heatDelta": 0,
+      "noiseDelta": 1,
+      "unlockRank": 1
+    },
+    {
+      "id": "rec_catch_rare_fish",
+      "nameKey": "recipe.rec_catch_rare_fish.name",
+      "descKey": "recipe.rec_catch_rare_fish.desc",
+      "chainId": "chain_fishing",
+      "stationCategory": "fishing",
+      "inputs": [
+        {
+          "itemId": "fishing_bait",
+          "qty": 2
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "rare_fish",
+          "qty": 1
+        }
+      ],
+      "durationSeconds": 45,
+      "qualityBase": 3,
+      "smellDelta": 5,
+      "heatDelta": 0,
+      "noiseDelta": 1,
+      "unlockRank": 3
+    },
+    {
+      "id": "rec_catch_exotic_fish",
+      "nameKey": "recipe.rec_catch_exotic_fish.name",
+      "descKey": "recipe.rec_catch_exotic_fish.desc",
+      "chainId": "chain_fishing",
+      "stationCategory": "fishing",
+      "inputs": [
+        {
+          "itemId": "fishing_bait",
+          "qty": 3
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "exotic_fish",
+          "qty": 1
+        }
+      ],
+      "durationSeconds": 60,
+      "qualityBase": 4,
+      "smellDelta": 6,
+      "heatDelta": 0,
+      "noiseDelta": 1,
+      "unlockRank": 6
+    },
+    {
+      "id": "rec_fillet_fish",
+      "nameKey": "recipe.rec_fillet_fish.name",
+      "descKey": "recipe.rec_fillet_fish.desc",
+      "chainId": "chain_fishing",
+      "stationCategory": "processing",
+      "inputs": [
+        {
+          "itemId": "common_fish",
+          "qty": 2
+        },
+        {
+          "itemId": "baggie_pack",
+          "qty": 1
+        }
+      ],
+      "outputs": [
+        {
+          "itemId": "fillet_pack",
+          "qty": 1
+        }
+      ],
+      "durationSeconds": 40,
+      "qualityBase": 3,
+      "smellDelta": 14,
+      "heatDelta": 1,
+      "noiseDelta": 6,
+      "unlockRank": 2
+    }
+  ],
+  "mixingRules": [
+    {
+      "id": "mix_rule_mint",
+      "additiveItemId": "mint_essence",
+      "validBaseItems": [
+        "cured_verdis",
+        "mixed_verdis",
+        "refined_powder",
+        "pressed_tablet",
+        "energy_drink_can"
+      ],
+      "qualityBonus": 1,
+      "colorTintHex": "#52E5A8",
+      "priceMultiplier": 1.18,
+      "namePrefixKey": "mix.prefix.cool_mint",
+      "nameSuffixKey": "mix.suffix.breeze",
+      "effectTag": "refreshing",
+      "smellModifier": -5
+    },
+    {
+      "id": "mix_rule_chili",
+      "additiveItemId": "chili_extract",
+      "validBaseItems": [
+        "cured_verdis",
+        "mixed_verdis",
+        "refined_powder",
+        "pure_crystal",
+        "pressed_tablet"
+      ],
+      "qualityBonus": 1,
+      "colorTintHex": "#E84A3C",
+      "priceMultiplier": 1.22,
+      "namePrefixKey": "mix.prefix.blazing",
+      "nameSuffixKey": "mix.suffix.kick",
+      "effectTag": "spicy_rush",
+      "smellModifier": 6
+    },
+    {
+      "id": "mix_rule_neon",
+      "additiveItemId": "neon_dust",
+      "validBaseItems": [
+        "mixed_verdis",
+        "refined_powder",
+        "pure_crystal",
+        "pressed_tablet"
+      ],
+      "qualityBonus": 2,
+      "colorTintHex": "#B84DFF",
+      "priceMultiplier": 1.38,
+      "namePrefixKey": "mix.prefix.neon",
+      "nameSuffixKey": "mix.suffix.glow",
+      "effectTag": "luminescent",
+      "smellModifier": 8
+    },
+    {
+      "id": "mix_rule_velvet",
+      "additiveItemId": "velvet_oil",
+      "validBaseItems": [
+        "cured_verdis",
+        "mixed_verdis",
+        "refined_powder",
+        "distilled_spirit"
+      ],
+      "qualityBonus": 2,
+      "colorTintHex": "#8F4E7A",
+      "priceMultiplier": 1.3,
+      "namePrefixKey": "mix.prefix.velvet",
+      "nameSuffixKey": "mix.suffix.smooth",
+      "effectTag": "silky",
+      "smellModifier": -3
+    },
+    {
+      "id": "mix_rule_citrus",
+      "additiveItemId": "citrus_zest",
+      "validBaseItems": [
+        "cured_verdis",
+        "mixed_verdis",
+        "pressed_tablet",
+        "energy_drink_can"
+      ],
+      "qualityBonus": 1,
+      "colorTintHex": "#FFD23F",
+      "priceMultiplier": 1.15,
+      "namePrefixKey": "mix.prefix.zesty",
+      "nameSuffixKey": "mix.suffix.spark",
+      "effectTag": "tangy",
+      "smellModifier": -4
+    },
+    {
+      "id": "mix_rule_honey",
+      "additiveItemId": "honey_glaze",
+      "validBaseItems": [
+        "cured_verdis",
+        "mixed_verdis",
+        "hand_rolled_cigar",
+        "distilled_spirit"
+      ],
+      "qualityBonus": 1,
+      "colorTintHex": "#F4A236",
+      "priceMultiplier": 1.24,
+      "namePrefixKey": "mix.prefix.golden",
+      "nameSuffixKey": "mix.suffix.nectar",
+      "effectTag": "sweet_finish",
+      "smellModifier": -2
+    },
+    {
+      "id": "mix_rule_frost",
+      "additiveItemId": "frost_powder",
+      "validBaseItems": [
+        "refined_powder",
+        "pure_crystal",
+        "pressed_tablet",
+        "energy_drink_can"
+      ],
+      "qualityBonus": 2,
+      "colorTintHex": "#66D9FF",
+      "priceMultiplier": 1.35,
+      "namePrefixKey": "mix.prefix.arctic",
+      "nameSuffixKey": "mix.suffix.chill",
+      "effectTag": "cryo_crisp",
+      "smellModifier": -6
+    },
+    {
+      "id": "mix_rule_ember",
+      "additiveItemId": "ember_spice",
+      "validBaseItems": [
+        "cured_verdis",
+        "pure_crystal",
+        "hand_rolled_cigar",
+        "barrel_aged_spirit"
+      ],
+      "qualityBonus": 2,
+      "colorTintHex": "#FF6B2B",
+      "priceMultiplier": 1.32,
+      "namePrefixKey": "mix.prefix.ember",
+      "nameSuffixKey": "mix.suffix.reserve",
+      "effectTag": "smoky_warmth",
+      "smellModifier": 5
+    }
+  ]
+}

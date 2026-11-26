@@ -1,0 +1,217 @@
+{
+  "version": "1.0.0",
+  "reputationRange": {
+    "min": -100,
+    "max": 100
+  },
+  "reputationTiers": [
+    {
+      "id": "hostile",
+      "nameKey": "faction.tier.hostile",
+      "minRep": -100,
+      "maxRep": -50,
+      "priceMultiplier": 1.6,
+      "embargoActive": true
+    },
+    {
+      "id": "wary",
+      "nameKey": "faction.tier.wary",
+      "minRep": -49,
+      "maxRep": -10,
+      "priceMultiplier": 1.25,
+      "embargoActive": false
+    },
+    {
+      "id": "neutral",
+      "nameKey": "faction.tier.neutral",
+      "minRep": -9,
+      "maxRep": 19,
+      "priceMultiplier": 1.0,
+      "embargoActive": false
+    },
+    {
+      "id": "friendly",
+      "nameKey": "faction.tier.friendly",
+      "minRep": 20,
+      "maxRep": 59,
+      "priceMultiplier": 0.9,
+      "embargoActive": false
+    },
+    {
+      "id": "allied",
+      "nameKey": "faction.tier.allied",
+      "minRep": 60,
+      "maxRep": 100,
+      "priceMultiplier": 0.78,
+      "embargoActive": false
+    }
+  ],
+  "embargoRules": {
+    "triggerRepThreshold": -50,
+    "liftRepThreshold": -25,
+    "blocksFactionTrade": true,
+    "blocksFactionDepots": true,
+    "depotAmbushChance": 0.35,
+    "heatSpilloverMultiplier": 1.4,
+    "diplomaticBribeBaseCost": 15000,
+    "cooldownDaysAfterLift": 3
+  },
+  "factions": [
+    {
+      "id": "italian_mafia",
+      "nameKey": "faction.italian_mafia.name",
+      "descKey": "faction.italian_mafia.desc",
+      "bossNpcId": "npc_boss_mafia",
+      "bossPersonality": "proud",
+      "hqDistrictId": "old_town",
+      "hqBuildingModelId": "BLD_Faction_ItalianMafia",
+      "crestIconId": "ICO_Crest_ItalianMafia",
+      "uiThemeId": "velvet_gold_ledger",
+      "startingRep": 0,
+      "specialty": "aged_spirits_cigars_protection",
+      "controlledDepots": ["depot_old_town_04", "depot_old_town_05"]
+    },
+    {
+      "id": "mexico_cartel",
+      "nameKey": "faction.mexico_cartel.name",
+      "descKey": "faction.mexico_cartel.desc",
+      "bossNpcId": "npc_boss_cartel",
+      "bossPersonality": "impatient",
+      "hqDistrictId": "highway_strip",
+      "hqBuildingModelId": "BLD_Faction_MexicoCartel",
+      "crestIconId": "ICO_Crest_MexicoCartel",
+      "uiThemeId": "desert_stencil_freight",
+      "startingRep": -5,
+      "specialty": "bulk_verdis_powder_freight",
+      "controlledDepots": ["depot_highway_04", "depot_rail_yard_01"]
+    },
+    {
+      "id": "street_gang",
+      "nameKey": "faction.street_gang.name",
+      "descKey": "faction.street_gang.desc",
+      "bossNpcId": "npc_boss_street",
+      "bossPersonality": "greedy",
+      "hqDistrictId": "residential_north",
+      "hqBuildingModelId": "BLD_Faction_StreetGang",
+      "crestIconId": "ICO_Crest_StreetGang",
+      "uiThemeId": "graffiti_grunge",
+      "startingRep": 5,
+      "specialty": "street_distribution_apparel",
+      "controlledDepots": ["depot_res_north_03", "depot_ind_east_02"]
+    },
+    {
+      "id": "corporate_syndicate",
+      "nameKey": "faction.corporate_syndicate.name",
+      "descKey": "faction.corporate_syndicate.desc",
+      "bossNpcId": "npc_boss_corp",
+      "bossPersonality": "cold",
+      "hqDistrictId": "downtown",
+      "hqBuildingModelId": "BLD_Faction_CorporateSyndicate",
+      "crestIconId": "ICO_Crest_CorporateSyndicate",
+      "uiThemeId": "clean_corporate_audit",
+      "startingRep": 0,
+      "specialty": "laundering_electronics_energy_drinks",
+      "controlledDepots": ["depot_downtown_04", "depot_suburbs_04"]
+    },
+    {
+      "id": "dock_pirates",
+      "nameKey": "faction.dock_pirates.name",
+      "descKey": "faction.dock_pirates.desc",
+      "bossNpcId": "npc_boss_dock",
+      "bossPersonality": "pragmatic",
+      "hqDistrictId": "docks",
+      "hqBuildingModelId": "BLD_Faction_DockPirates",
+      "crestIconId": "ICO_Crest_DockPirates",
+      "uiThemeId": "maritime_manifest",
+      "startingRep": 0,
+      "specialty": "smuggling_antiques_fish_crates",
+      "controlledDepots": ["depot_docks_01", "depot_docks_04"]
+    },
+    {
+      "id": "corrupt_police",
+      "nameKey": "faction.corrupt_police.name",
+      "descKey": "faction.corrupt_police.desc",
+      "bossNpcId": "npc_boss_cop",
+      "bossPersonality": "cautious",
+      "hqDistrictId": "downtown",
+      "hqBuildingModelId": "BLD_Faction_CorruptPolice",
+      "crestIconId": "ICO_Crest_CorruptPolice",
+      "uiThemeId": "confidential_police_dossier",
+      "startingRep": -10,
+      "specialty": "heat_reduction_raid_intel_evidence",
+      "controlledDepots": ["depot_downtown_01", "depot_chinatown_04"]
+    },
+    {
+      "id": "alchemist_guild",
+      "nameKey": "faction.alchemist_guild.name",
+      "descKey": "faction.alchemist_guild.desc",
+      "bossNpcId": "npc_boss_syndicate",
+      "bossPersonality": "paranoid",
+      "hqDistrictId": "sewers",
+      "hqBuildingModelId": "BLD_Faction_AlchemistGuild",
+      "crestIconId": "ICO_Crest_AlchemistGuild",
+      "uiThemeId": "dark_underground_terminal",
+      "startingRep": 0,
+      "specialty": "fictional_formulas_crystal_tablets",
+      "controlledDepots": ["depot_sewers_03", "depot_sewers_04"]
+    }
+  ],
+  "dominoMatrix": {
+    "italian_mafia": {
+      "mexico_cartel": -0.35,
+      "street_gang": -0.25,
+      "corporate_syndicate": 0.20,
+      "dock_pirates": 0.15,
+      "corrupt_police": 0.25,
+      "alchemist_guild": -0.10
+    },
+    "mexico_cartel": {
+      "italian_mafia": -0.35,
+      "street_gang": 0.20,
+      "corporate_syndicate": -0.25,
+      "dock_pirates": 0.10,
+      "corrupt_police": -0.30,
+      "alchemist_guild": 0.25
+    },
+    "street_gang": {
+      "italian_mafia": -0.25,
+      "mexico_cartel": 0.20,
+      "corporate_syndicate": -0.30,
+      "dock_pirates": 0.10,
+      "corrupt_police": -0.40,
+      "alchemist_guild": 0.15
+    },
+    "corporate_syndicate": {
+      "italian_mafia": 0.20,
+      "mexico_cartel": -0.25,
+      "street_gang": -0.30,
+      "dock_pirates": -0.15,
+      "corrupt_police": 0.35,
+      "alchemist_guild": 0.10
+    },
+    "dock_pirates": {
+      "italian_mafia": 0.15,
+      "mexico_cartel": 0.10,
+      "street_gang": 0.10,
+      "corporate_syndicate": -0.15,
+      "corrupt_police": -0.25,
+      "alchemist_guild": 0.20
+    },
+    "corrupt_police": {
+      "italian_mafia": 0.25,
+      "mexico_cartel": -0.30,
+      "street_gang": -0.40,
+      "corporate_syndicate": 0.35,
+      "dock_pirates": -0.25,
+      "alchemist_guild": -0.20
+    },
+    "alchemist_guild": {
+      "italian_mafia": -0.10,
+      "mexico_cartel": 0.25,
+      "street_gang": 0.15,
+      "corporate_syndicate": 0.10,
+      "dock_pirates": 0.20,
+      "corrupt_police": -0.20
+    }
+  }
+}

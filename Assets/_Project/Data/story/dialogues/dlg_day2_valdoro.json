@@ -1,0 +1,184 @@
+{
+  "id": "dlg_day2_valdoro",
+  "version": "5.0.0",
+  "uiThemeId": "theme_velvet_gold",
+  "tone": "peaky_blinders",
+  "entryNodeId": "n1_don_dinner",
+  "nodeCount": 3,
+  "nodes": [
+    {
+      "id": "n1_don_dinner",
+      "speakerNpcId": "npc_boss_mafia",
+      "portraitExpression": "calm",
+      "textKey": "dlg.dlg_day2_valdoro.n1_don_dinner.text",
+      "textEn": "Sit. Pour the red. Fifteen thousand in clean bills, on time, and half of Old Town is whispering about your 'Blue Mist'. Uncle Tam raised wolves, not sheep.",
+      "textVi": "Ngồi xuống. Rót vang đi. Mười lăm ngàn đúng hẹn, lại thêm nửa Phố Cổ đang xì xào về dòng 'Sương Lam' của cậu. Chú Tám nuôi sói, không nuôi cừu.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day2_valdoro.n1_don_dinner.c1",
+          "labelEn": "We respect Old Town, Don Aurelio. Let's talk wholesale partnership.",
+          "labelVi": "Tụi tôi tôn trọng Phố Cổ, Don Aurelio. Hãy bàn chuyện hợp tác cung ứng.",
+          "nextNodeId": "n2_lucia_corridor",
+          "effects": {
+            "trust": {
+              "npc_boss_mafia": 15
+            },
+            "fame": 0,
+            "reputation": {
+              "italian_mafia": 15
+            },
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day2_valdoro.n1_don_dinner.c2",
+          "labelEn": "Our debt is cleared. From tonight, we set our own price.",
+          "labelVi": "Nợ đã xong. Từ tối nay, tụi tôi tự định giá hàng của mình.",
+          "nextNodeId": "n2_lucia_corridor",
+          "effects": {
+            "trust": {},
+            "fame": 12,
+            "reputation": {
+              "italian_mafia": -5
+            },
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_day2_valdoro.n1_don_dinner.c3",
+          "labelEn": "If you want out of the streets, Don, let us run distribution cleanly.",
+          "labelVi": "Nếu ông muốn rút êm khỏi giới ngầm, cứ để tụi tôi lo đầu phân phối sạch sẽ.",
+          "nextNodeId": "n2_lucia_corridor",
+          "effects": {
+            "trust": {
+              "npc_boss_mafia": 20
+            },
+            "fame": 8,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_lucia_corridor",
+      "speakerNpcId": "npc_hero_lucia_valdoro",
+      "portraitExpression": "intense",
+      "textKey": "dlg.dlg_day2_valdoro.n2_lucia_corridor.text",
+      "textEn": "My brother sees a charming supplier. I see a liability. The debt is paid, yes — now hand over Uncle Tam's Meridian Ledger before someone burns your garage to ash.",
+      "textVi": "Anh tôi thấy một đối tác lịch sự. Tôi thấy một mối họa. Món nợ xong rồi — giờ trả lại cuốn Sổ Cái của Chú Tám trước khi gara của cậu hóa tro.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day2_valdoro.n2_lucia_corridor.c1",
+          "labelEn": "We don't have the pages, Lucia. Somebody tore them out.",
+          "labelVi": "Tụi tôi không giữ các trang sổ, Lucia. Có người đã xé sạch rồi.",
+          "nextNodeId": "n3_vance_garage",
+          "effects": {
+            "trust": {
+              "npc_hero_lucia_valdoro": -5
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day2_valdoro.n2_lucia_corridor.c2",
+          "labelEn": "Threaten our family again and Old Town buys from nobody.",
+          "labelVi": "Đe dọa nhà tôi thêm lần nữa thì Phố Cổ đừng hòng có hàng bán.",
+          "nextNodeId": "n3_vance_garage",
+          "effects": {
+            "trust": {},
+            "fame": 10,
+            "reputation": {
+              "italian_mafia": -10
+            },
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_day2_valdoro.n2_lucia_corridor.c3",
+          "labelEn": "Help us find who took the pages, and maybe we split the leverage.",
+          "labelVi": "Giúp tìm kẻ lấy các trang sổ, biết đâu ta chia nhau quân bài.",
+          "nextNodeId": "n3_vance_garage",
+          "effects": {
+            "trust": {
+              "npc_hero_lucia_valdoro": 10
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n3_vance_garage",
+      "speakerNpcId": "npc_story_detective",
+      "portraitExpression": "friendly_sharp",
+      "textKey": "dlg.dlg_day2_valdoro.n3_vance_garage.text",
+      "textEn": "Morning, neighbor! Carburetor's rattling again... huh. Funny shade of rich potting soil under your workbench. Growing prize orchids in a repair shop?",
+      "textVi": "Chào hàng xóm! Bộ chế hòa khí lại kêu... ủa, đất trồng dưới gầm bàn nhìn xịn phết nhỉ. Tiệm sửa xe mà trồng lan quý sao?",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day2_valdoro.n3_vance_garage.c1",
+          "labelEn": "Basil and tomatoes for Chef Linh down the block, Officer.",
+          "labelVi": "Trồng húng quế với cà chua cho Bếp trưởng Linh cuối phố thôi, anh cảnh sát.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_detective": 5
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day2_valdoro.n3_vance_garage.c2",
+          "labelEn": "Keep your eyes on the carburetor, Mr. Vance. It'll be ready at five.",
+          "labelVi": "Cứ lo cái bộ chế hòa khí đi anh Vance. Năm giờ chiều xong.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 5
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_day2_valdoro.n3_vance_garage.c3",
+          "labelEn": "Coffee's fresh if you want to wait — my uncle loved gardening.",
+          "labelVi": "Cà phê mới pha đấy, chú tôi trước mê làm vườn lắm.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_detective": 10
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    }
+  ]
+}

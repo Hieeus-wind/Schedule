@@ -1,0 +1,814 @@
+{
+  "version": "5.0.0",
+  "totalRegulars": 12,
+  "totalDoorstepEvents": 41,
+  "regulars": [
+    {
+      "npcId": "npc_hero_danny",
+      "nameKey": "npc.npc_reg_danny.name",
+      "nameEn": "Danny",
+      "nameVi": "Danny (Sinh viên cao học)",
+      "isAdult": true,
+      "districtId": "maple_suburbs",
+      "occupation": "grad_student",
+      "favoriteEffects": [
+        "efx_bright_glow",
+        "efx_focus"
+      ],
+      "dialogueId": "dlg_regulars_doorstep",
+      "events": [
+        {
+          "id": "EVT_NPC_REG_DANNY_01",
+          "step": 1,
+          "requiredTrust": 0,
+          "titleKey": "regular.npc_reg_danny.evt1.title",
+          "titleEn": "Late-Night Thesis Fuel",
+          "descKey": "regular.npc_reg_danny.evt1.desc",
+          "descVi": "Cần hàng giữ tỉnh táo viết luận án lúc 2 giờ sáng.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 600,
+            "trustDelta": 20,
+            "fameDelta": 3
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_DANNY_02",
+          "step": 2,
+          "requiredTrust": 20,
+          "titleKey": "regular.npc_reg_danny.evt2.title",
+          "titleEn": "Glowing & Weightless",
+          "descKey": "regular.npc_reg_danny.evt2.desc",
+          "descVi": "Đòi công thức trộn dị biệt: vừa 'Sáng rực' vừa 'Nhẹ tênh'.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1200,
+            "trustDelta": 20,
+            "fameDelta": 6
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_DANNY_03",
+          "step": 3,
+          "requiredTrust": 40,
+          "titleKey": "regular.npc_reg_danny.evt3.title",
+          "titleEn": "The Knockoff Scare",
+          "descKey": "regular.npc_reg_danny.evt3.desc",
+          "descVi": "Bị trúng hàng giả của Gấu Xám — khoảnh khắc thức tỉnh lương tâm.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1800,
+            "trustDelta": 20,
+            "fameDelta": 9
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_DANNY_04",
+          "step": 4,
+          "requiredTrust": 60,
+          "titleKey": "regular.npc_reg_danny.evt4.title",
+          "titleEn": "Clean Graduation",
+          "descKey": "regular.npc_reg_danny.evt4.desc",
+          "descVi": "Tốt nghiệp và tặng bạn bản vẽ nâng cấp đèn trồng Verdis.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 2400,
+            "trustDelta": 20,
+            "fameDelta": 12
+          }
+        }
+      ]
+    },
+    {
+      "npcId": "npc_hero_fiona",
+      "nameKey": "npc.npc_reg_fiona.name",
+      "nameEn": "Fiona",
+      "nameVi": "Fiona (Nghệ sĩ gốm)",
+      "isAdult": true,
+      "districtId": "green_river_apts",
+      "occupation": "ceramic_artist",
+      "favoriteEffects": [
+        "efx_weightless",
+        "efx_euphoria"
+      ],
+      "dialogueId": "dlg_regulars_doorstep",
+      "events": [
+        {
+          "id": "EVT_NPC_REG_FIONA_01",
+          "step": 1,
+          "requiredTrust": 0,
+          "titleKey": "regular.npc_reg_fiona.evt1.title",
+          "titleEn": "Midnight Kiln Inspiration",
+          "descKey": "regular.npc_reg_fiona.evt1.desc",
+          "descVi": "Đặt mẫu Verdis hương hoa để lấy cảm hứng nặn gốm.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 600,
+            "trustDelta": 20,
+            "fameDelta": 3
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_FIONA_02",
+          "step": 2,
+          "requiredTrust": 20,
+          "titleKey": "regular.npc_reg_fiona.evt2.title",
+          "titleEn": "Lost Sketchbook",
+          "descKey": "regular.npc_reg_fiona.evt2.desc",
+          "descVi": "Nhờ tìm cuốn sổ phác thảo bỏ quên ở quán cà phê Phố Cổ.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1200,
+            "trustDelta": 20,
+            "fameDelta": 6
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_FIONA_03",
+          "step": 3,
+          "requiredTrust": 40,
+          "titleKey": "regular.npc_reg_fiona.evt3.title",
+          "titleEn": "Gallery Opening Party",
+          "descKey": "regular.npc_reg_fiona.evt3.desc",
+          "descVi": "Mời bạn dự triển lãm tranh gốm và giới thiệu 3 khách VIP Đồi Vàng.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1800,
+            "trustDelta": 20,
+            "fameDelta": 9
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_FIONA_04",
+          "step": 4,
+          "requiredTrust": 60,
+          "titleKey": "regular.npc_reg_fiona.evt4.title",
+          "titleEn": "Too Far Gone",
+          "descKey": "regular.npc_reg_fiona.evt4.desc",
+          "descVi": "Cảnh báo khi Fiona dùng quá liều — chọn giảm liều khuyên nghỉ hay bán tiếp.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 2400,
+            "trustDelta": 20,
+            "fameDelta": 12
+          }
+        }
+      ]
+    },
+    {
+      "npcId": "npc_hero_gus",
+      "nameKey": "npc.npc_reg_gus.name",
+      "nameEn": "Gus",
+      "nameVi": "Gus (Cựu thủy thủ nghỉ hưu)",
+      "isAdult": true,
+      "districtId": "maple_suburbs",
+      "occupation": "retired_sailor",
+      "favoriteEffects": [
+        "efx_warm_rush",
+        "efx_calm_sleep"
+      ],
+      "dialogueId": "dlg_regulars_doorstep",
+      "events": [
+        {
+          "id": "EVT_NPC_REG_GUS_01",
+          "step": 1,
+          "requiredTrust": 0,
+          "titleKey": "regular.npc_reg_gus.evt1.title",
+          "titleEn": "Achy Sea Knees",
+          "descKey": "regular.npc_reg_gus.evt1.desc",
+          "descVi": "Mua thảo mộc dịu nhẹ giảm nhức mỏi mỗi tối trời mưa.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 600,
+            "trustDelta": 20,
+            "fameDelta": 3
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_GUS_02",
+          "step": 2,
+          "requiredTrust": 20,
+          "titleKey": "regular.npc_reg_gus.evt2.title",
+          "titleEn": "Missing Brass Compass",
+          "descKey": "regular.npc_reg_gus.evt2.desc",
+          "descVi": "Nhờ tìm chiếc la bàn đồng rơi gần bến phà Cảng Meridian.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1200,
+            "trustDelta": 20,
+            "fameDelta": 6
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_GUS_03",
+          "step": 3,
+          "requiredTrust": 40,
+          "titleKey": "regular.npc_reg_gus.evt3.title",
+          "titleEn": "Old Sea Stories",
+          "descKey": "regular.npc_reg_gus.evt3.desc",
+          "descVi": "Tiết lộ vị trí một bãi câu cá hiếm và mẹo tránh chốt cảnh sát cầu thép.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1800,
+            "trustDelta": 20,
+            "fameDelta": 9
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_GUS_04",
+          "step": 4,
+          "requiredTrust": 60,
+          "titleKey": "regular.npc_reg_gus.evt4.title",
+          "titleEn": "Porch Toast",
+          "descKey": "regular.npc_reg_gus.evt4.desc",
+          "descVi": "Mời bạn uống rượu ủ cùng hàng xóm Ngoại ô, tăng mạnh Trust khu vực.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 2400,
+            "trustDelta": 20,
+            "fameDelta": 12
+          }
+        }
+      ]
+    },
+    {
+      "npcId": "npc_reg_tomas",
+      "nameKey": "npc.npc_reg_tomas.name",
+      "nameEn": "Tomas",
+      "nameVi": "Tomas (Tài xế xe tải đêm)",
+      "isAdult": true,
+      "districtId": "forge_industrial",
+      "occupation": "night_trucker",
+      "favoriteEffects": [
+        "efx_swiftness",
+        "efx_focus"
+      ],
+      "dialogueId": "dlg_regulars_doorstep",
+      "events": [
+        {
+          "id": "EVT_NPC_REG_TOMAS_01",
+          "step": 1,
+          "requiredTrust": 0,
+          "titleKey": "regular.npc_reg_tomas.evt1.title",
+          "titleEn": "Cross-County Espresso",
+          "descKey": "regular.npc_reg_tomas.evt1.desc",
+          "descVi": "Đặt nước tăng lực vỏ bọc pha đặc biệt cho ca lái xuyên đêm.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 600,
+            "trustDelta": 20,
+            "fameDelta": 3
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_TOMAS_02",
+          "step": 2,
+          "requiredTrust": 20,
+          "titleKey": "regular.npc_reg_tomas.evt2.title",
+          "titleEn": "Flat Tire Favor",
+          "descKey": "regular.npc_reg_tomas.evt2.desc",
+          "descVi": "Nhờ mang bộ vá lốp tới bãi đậu Lò Rèn đổi lấy tin lộ trình chốt chặn.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1200,
+            "trustDelta": 20,
+            "fameDelta": 6
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_TOMAS_03",
+          "step": 3,
+          "requiredTrust": 40,
+          "titleKey": "regular.npc_reg_tomas.evt3.title",
+          "titleEn": "Smuggler'sCB Radio",
+          "descKey": "regular.npc_reg_tomas.evt3.desc",
+          "descVi": "Tặng bạn bộ đàm bắt sóng cảnh sát giúp cảnh báo sớm 30 giây.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1800,
+            "trustDelta": 20,
+            "fameDelta": 9
+          }
+        }
+      ]
+    },
+    {
+      "npcId": "npc_reg_chloe",
+      "nameKey": "npc.npc_reg_chloe.name",
+      "nameEn": "Chloe",
+      "nameVi": "Chloe (DJ Phố Neon)",
+      "isAdult": true,
+      "districtId": "neon_strip",
+      "occupation": "club_dj",
+      "favoriteEffects": [
+        "efx_bright_glow",
+        "efx_euphoria"
+      ],
+      "dialogueId": "dlg_regulars_doorstep",
+      "events": [
+        {
+          "id": "EVT_NPC_REG_CHLOE_01",
+          "step": 1,
+          "requiredTrust": 0,
+          "titleKey": "regular.npc_reg_chloe.evt1.title",
+          "titleEn": "Soundcheck Special",
+          "descKey": "regular.npc_reg_chloe.evt1.desc",
+          "descVi": "Đặt hàng hộp màu neon cho buổi diễn cuối tuần tại Phố Neon.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 600,
+            "trustDelta": 20,
+            "fameDelta": 3
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_CHLOE_02",
+          "step": 2,
+          "requiredTrust": 20,
+          "titleKey": "regular.npc_reg_chloe.evt2.title",
+          "titleEn": "Stolen Turntable Needle",
+          "descKey": "regular.npc_reg_chloe.evt2.desc",
+          "descVi": "Nhờ lấy lại kim đĩa than từ tiệm cầm đồ Phố Cổ.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1200,
+            "trustDelta": 20,
+            "fameDelta": 6
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_CHLOE_03",
+          "step": 3,
+          "requiredTrust": 40,
+          "titleKey": "regular.npc_reg_chloe.evt3.title",
+          "titleEn": "VIP Booth Shoutout",
+          "descKey": "regular.npc_reg_chloe.evt3.desc",
+          "descVi": "Quảng bá tên thương hiệu của bạn trên loa club, tăng mạnh Tiếng tăm.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1800,
+            "trustDelta": 20,
+            "fameDelta": 9
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_CHLOE_04",
+          "step": 4,
+          "requiredTrust": 60,
+          "titleKey": "regular.npc_reg_chloe.evt4.title",
+          "titleEn": "Afterparty Recovery",
+          "descKey": "regular.npc_reg_chloe.evt4.desc",
+          "descVi": "Nhờ pha trà giải mệt cho cả ê-kíp sau đêm diễn quá đà.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 2400,
+            "trustDelta": 20,
+            "fameDelta": 12
+          }
+        }
+      ]
+    },
+    {
+      "npcId": "npc_reg_bernard",
+      "nameKey": "npc.npc_reg_bernard.name",
+      "nameEn": "Bernard",
+      "nameVi": "Bernard (Kế toán thuế về hưu)",
+      "isAdult": true,
+      "districtId": "old_town",
+      "occupation": "retired_auditor",
+      "favoriteEffects": [
+        "efx_focus",
+        "efx_calm_sleep"
+      ],
+      "dialogueId": "dlg_regulars_doorstep",
+      "events": [
+        {
+          "id": "EVT_NPC_REG_BERNARD_01",
+          "step": 1,
+          "requiredTrust": 0,
+          "titleKey": "regular.npc_reg_bernard.evt1.title",
+          "titleEn": "Crossword Companion",
+          "descKey": "regular.npc_reg_bernard.evt1.desc",
+          "descVi": "Mua lá Verdis êm dịu giúp tập trung giải ô chữ mỗi chiều.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 600,
+            "trustDelta": 20,
+            "fameDelta": 3
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_BERNARD_02",
+          "step": 2,
+          "requiredTrust": 20,
+          "titleKey": "regular.npc_reg_bernard.evt2.title",
+          "titleEn": "Old Tax Code Book",
+          "descKey": "regular.npc_reg_bernard.evt2.desc",
+          "descVi": "Đổi cuốn sách luật thuế cũ lấy mẻ hàng 3 sao — giảm 5% rủi ro kiểm toán.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1200,
+            "trustDelta": 20,
+            "fameDelta": 6
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_BERNARD_03",
+          "step": 3,
+          "requiredTrust": 40,
+          "titleKey": "regular.npc_reg_bernard.evt3.title",
+          "titleEn": "Coffee & Numbers",
+          "descKey": "regular.npc_reg_bernard.evt3.desc",
+          "descVi": "Chỉ bạn mẹo chia hóa đơn tiệm giặt vỏ bọc không bao giờ bị soi.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1800,
+            "trustDelta": 20,
+            "fameDelta": 9
+          }
+        }
+      ]
+    },
+    {
+      "npcId": "npc_reg_maya",
+      "nameKey": "npc.npc_reg_maya.name",
+      "nameEn": "Maya",
+      "nameVi": "Maya (Thợ xăm Xóm Tôn)",
+      "isAdult": true,
+      "districtId": "tin_slums",
+      "occupation": "tattoo_artist",
+      "favoriteEffects": [
+        "efx_warm_rush",
+        "efx_bright_glow"
+      ],
+      "dialogueId": "dlg_regulars_doorstep",
+      "events": [
+        {
+          "id": "EVT_NPC_REG_MAYA_01",
+          "step": 1,
+          "requiredTrust": 0,
+          "titleKey": "regular.npc_reg_maya.evt1.title",
+          "titleEn": "Steady Hand Mix",
+          "descKey": "regular.npc_reg_maya.evt1.desc",
+          "descVi": "Đặt loại trộn giúp tay vững khi xăm hình chi tiết.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 600,
+            "trustDelta": 20,
+            "fameDelta": 3
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_MAYA_02",
+          "step": 2,
+          "requiredTrust": 20,
+          "titleKey": "regular.npc_reg_maya.evt2.title",
+          "titleEn": "Rare Pigment Delivery",
+          "descKey": "regular.npc_reg_maya.evt2.desc",
+          "descVi": "Nhờ lấy hộp mực màu từ Chợ Đêm Cầu Vòm.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1200,
+            "trustDelta": 20,
+            "fameDelta": 6
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_MAYA_03",
+          "step": 3,
+          "requiredTrust": 40,
+          "titleKey": "regular.npc_reg_maya.evt3.title",
+          "titleEn": "Underground Street Cred",
+          "descKey": "regular.npc_reg_maya.evt3.desc",
+          "descVi": "Giới thiệu bạn với nhóm khách sộp Xóm Tôn và tặng áo khoác độ.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1800,
+            "trustDelta": 20,
+            "fameDelta": 9
+          }
+        }
+      ]
+    },
+    {
+      "npcId": "npc_reg_arthur",
+      "nameKey": "npc.npc_reg_arthur.name",
+      "nameEn": "Arthur",
+      "nameVi": "Arthur (Thủ thư Đại học)",
+      "isAdult": true,
+      "districtId": "university_hospital",
+      "occupation": "librarian",
+      "favoriteEffects": [
+        "efx_focus",
+        "efx_weightless"
+      ],
+      "dialogueId": "dlg_regulars_doorstep",
+      "events": [
+        {
+          "id": "EVT_NPC_REG_ARTHUR_01",
+          "step": 1,
+          "requiredTrust": 0,
+          "titleKey": "regular.npc_reg_arthur.evt1.title",
+          "titleEn": "Quiet Shelves",
+          "descKey": "regular.npc_reg_arthur.evt1.desc",
+          "descVi": "Đặt túi nhỏ hương gỗ thông không mùi để dùng ngoài giờ làm.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 600,
+            "trustDelta": 20,
+            "fameDelta": 3
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_ARTHUR_02",
+          "step": 2,
+          "requiredTrust": 20,
+          "titleKey": "regular.npc_reg_arthur.evt2.title",
+          "titleEn": "Overdue Rare Tome",
+          "descKey": "regular.npc_reg_arthur.evt2.desc",
+          "descVi": "Nhờ đòi lại cuốn sách lịch sử Cảng Meridian từ một tay chơi Phố Neon.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1200,
+            "trustDelta": 20,
+            "fameDelta": 6
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_ARTHUR_03",
+          "step": 3,
+          "requiredTrust": 40,
+          "titleKey": "regular.npc_reg_arthur.evt3.title",
+          "titleEn": "Archive Key Copy",
+          "descKey": "regular.npc_reg_arthur.evt3.desc",
+          "descVi": "Cho bạn chìa khóa phụ phòng tư liệu cũ chứa manh mối Trang Sổ Cái.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1800,
+            "trustDelta": 20,
+            "fameDelta": 9
+          }
+        }
+      ]
+    },
+    {
+      "npcId": "npc_reg_rosa",
+      "nameKey": "npc.npc_reg_rosa.name",
+      "nameEn": "Rosa",
+      "nameVi": "Rosa (Chủ tiệm hoa)",
+      "isAdult": true,
+      "districtId": "greenfield_farms",
+      "occupation": "florist",
+      "favoriteEffects": [
+        "efx_weightless",
+        "efx_bright_glow"
+      ],
+      "dialogueId": "dlg_regulars_doorstep",
+      "events": [
+        {
+          "id": "EVT_NPC_REG_ROSA_01",
+          "step": 1,
+          "requiredTrust": 0,
+          "titleKey": "regular.npc_reg_rosa.evt1.title",
+          "titleEn": "Botanical Exchange",
+          "descKey": "regular.npc_reg_rosa.evt1.desc",
+          "descVi": "Trao đổi đất hữu cơ cao cấp lấy mẫu sản phẩm thương hiệu của bạn.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 600,
+            "trustDelta": 20,
+            "fameDelta": 3
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_ROSA_02",
+          "step": 2,
+          "requiredTrust": 20,
+          "titleKey": "regular.npc_reg_rosa.evt2.title",
+          "titleEn": "Withered Greenhouse",
+          "descKey": "regular.npc_reg_rosa.evt2.desc",
+          "descVi": "Nhờ bạn dùng bình tưới và kỹ năng chăm cây cứu vườn lan trước lễ hội.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1200,
+            "trustDelta": 20,
+            "fameDelta": 6
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_ROSA_03",
+          "step": 3,
+          "requiredTrust": 40,
+          "titleKey": "regular.npc_reg_rosa.evt3.title",
+          "titleEn": "Floral Scent Mask",
+          "descKey": "regular.npc_reg_rosa.evt3.desc",
+          "descVi": "Tặng bạn công thức túi thơm hoa oải hương giảm mùi lộ cho xưởng.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1800,
+            "trustDelta": 20,
+            "fameDelta": 9
+          }
+        }
+      ]
+    },
+    {
+      "npcId": "npc_reg_hector",
+      "nameKey": "npc.npc_reg_hector.name",
+      "nameEn": "Hector",
+      "nameVi": "Hector (Đầu bếp xe đẩy)",
+      "isAdult": true,
+      "districtId": "meridian_port",
+      "occupation": "food_truck_chef",
+      "favoriteEffects": [
+        "efx_swiftness",
+        "efx_warm_rush"
+      ],
+      "dialogueId": "dlg_regulars_doorstep",
+      "events": [
+        {
+          "id": "EVT_NPC_REG_HECTOR_01",
+          "step": 1,
+          "requiredTrust": 0,
+          "titleKey": "regular.npc_reg_hector.evt1.title",
+          "titleEn": "Dockside Rush Hour",
+          "descKey": "regular.npc_reg_hector.evt1.desc",
+          "descVi": "Đặt gói tăng tốc chuẩn bị 100 phần ăn cho công nhân tan ca cảng.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 600,
+            "trustDelta": 20,
+            "fameDelta": 3
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_HECTOR_02",
+          "step": 2,
+          "requiredTrust": 20,
+          "titleKey": "regular.npc_reg_hector.evt2.title",
+          "titleEn": "Fresh Catch Trade",
+          "descKey": "regular.npc_reg_hector.evt2.desc",
+          "descVi": "Đổi cá tươi câu được lấy công thức món ăn tăng buff nấu tại nhà.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1200,
+            "trustDelta": 20,
+            "fameDelta": 6
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_HECTOR_03",
+          "step": 3,
+          "requiredTrust": 40,
+          "titleKey": "regular.npc_reg_hector.evt3.title",
+          "titleEn": "Midnight Pier Feast",
+          "descKey": "regular.npc_reg_hector.evt3.desc",
+          "descVi": "Mời cả nhóm co-op ăn miễn phí và chia sẻ tin tàu container sắp cập bến.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1800,
+            "trustDelta": 20,
+            "fameDelta": 9
+          }
+        }
+      ]
+    },
+    {
+      "npcId": "npc_reg_nadia",
+      "nameKey": "npc.npc_reg_nadia.name",
+      "nameEn": "Nadia",
+      "nameVi": "Nadia (Nhà sưu tầm đồng hồ)",
+      "isAdult": true,
+      "districtId": "golden_hills",
+      "occupation": "watch_collector",
+      "favoriteEffects": [
+        "efx_focus",
+        "efx_euphoria"
+      ],
+      "dialogueId": "dlg_regulars_doorstep",
+      "events": [
+        {
+          "id": "EVT_NPC_REG_NADIA_01",
+          "step": 1,
+          "requiredTrust": 0,
+          "titleKey": "regular.npc_reg_nadia.evt1.title",
+          "titleEn": "Discreet Mansion Drop",
+          "descKey": "regular.npc_reg_nadia.evt1.desc",
+          "descVi": "Yêu cầu giao hàng tinh tế qua hộp thư Đồi Vàng, trả giá gấp đôi.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 600,
+            "trustDelta": 20,
+            "fameDelta": 3
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_NADIA_02",
+          "step": 2,
+          "requiredTrust": 20,
+          "titleKey": "regular.npc_reg_nadia.evt2.title",
+          "titleEn": "Missing Mainspring",
+          "descKey": "regular.npc_reg_nadia.evt2.desc",
+          "descVi": "Nhờ mua linh kiện đồng hồ cổ ở Chợ Đêm Ngầm.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1200,
+            "trustDelta": 20,
+            "fameDelta": 6
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_NADIA_03",
+          "step": 3,
+          "requiredTrust": 40,
+          "titleKey": "regular.npc_reg_nadia.evt3.title",
+          "titleEn": "Golden Hills Referral",
+          "descKey": "regular.npc_reg_nadia.evt3.desc",
+          "descVi": "Giới thiệu bạn vào danh sách khách kín của 5 biệt thự Đồi Vàng.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1800,
+            "trustDelta": 20,
+            "fameDelta": 9
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_NADIA_04",
+          "step": 4,
+          "requiredTrust": 60,
+          "titleKey": "regular.npc_reg_nadia.evt4.title",
+          "titleEn": "Collector's Gift",
+          "descKey": "regular.npc_reg_nadia.evt4.desc",
+          "descVi": "Tặng chiếc đồng hồ cổ trưng bày trong tủ kính căn hộ.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 2400,
+            "trustDelta": 20,
+            "fameDelta": 12
+          }
+        }
+      ]
+    },
+    {
+      "npcId": "npc_reg_sammy",
+      "nameKey": "npc.npc_reg_sammy.name",
+      "nameEn": "Sammy",
+      "nameVi": "Sammy (Nhạc công đường phố)",
+      "isAdult": true,
+      "districtId": "salt_rock_village",
+      "occupation": "street_musician",
+      "favoriteEffects": [
+        "efx_euphoria",
+        "efx_weightless"
+      ],
+      "dialogueId": "dlg_regulars_doorstep",
+      "events": [
+        {
+          "id": "EVT_NPC_REG_SAMMY_01",
+          "step": 1,
+          "requiredTrust": 0,
+          "titleKey": "regular.npc_reg_sammy.evt1.title",
+          "titleEn": "Sunset Guitar",
+          "descKey": "regular.npc_reg_sammy.evt1.desc",
+          "descVi": "Đặt mẫu nhẹ nhàng cho buổi đàn hát trên cầu gỗ Làng Chài.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 600,
+            "trustDelta": 20,
+            "fameDelta": 3
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_SAMMY_02",
+          "step": 2,
+          "requiredTrust": 20,
+          "titleKey": "regular.npc_reg_sammy.evt2.title",
+          "titleEn": "Broken Strings",
+          "descKey": "regular.npc_reg_sammy.evt2.desc",
+          "descVi": "Nhờ mang bộ dây đàn từ Trung tâm Thương mại về Làng Chài.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1200,
+            "trustDelta": 20,
+            "fameDelta": 6
+          }
+        },
+        {
+          "id": "EVT_NPC_REG_SAMMY_03",
+          "step": 3,
+          "requiredTrust": 40,
+          "titleKey": "regular.npc_reg_sammy.evt3.title",
+          "titleEn": "Ballad of Meridian",
+          "descKey": "regular.npc_reg_sammy.evt3.desc",
+          "descVi": "Sáng tác bản nhạc vui về thương hiệu của bạn, giảm Heat khu vực ven biển.",
+          "triggerType": "doorstep_knock",
+          "rewards": {
+            "dirtyCash": 1800,
+            "trustDelta": 20,
+            "fameDelta": 9
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "version": "5.0.0",
+  "maxConcurrentEffects": 3,
+  "volumeBlendSeconds": {
+    "fadeIn": 0.8,
+    "fadeOut": 1.1
+  },
+  "offVehicleMaxSpeedCapMs": 6.5,
+  "overdoseRule": {
+    "concurrentOrDoseThreshold": 4,
+    "hospitalFee": 1200,
+    "hospitalDistrictId": "university_hospital",
+    "clearsEffectsOnWake": true,
+    "toleranceDecayHours": 12
+  },
+  "accessibility": {
+    "disableSensitiveVisualEffectsOption": true,
+    "safeMaxChromaticAberration": 0.05,
+    "safeMaxLensDistortion": 0.02
+  },
+  "effects": [
+    {
+      "id": "eff_quick_step",
+      "nameKey": "effect.eff_quick_step.name",
+      "descKey": "effect.eff_quick_step.desc",
+      "polarity": "positive",
+      "durationSeconds": 120,
+      "statModifiers": {
+        "moveSpeedBonus": 0.04,
+        "staminaRegen": 0.25
+      },
+      "urpVolumeParams": {
+        "bloom": 0.35,
+        "chromaticAberration": 0.08,
+        "vignette": 0.12,
+        "saturation": 18,
+        "hueShift": 4,
+        "lensDistortion": 0.04
+      },
+      "audioFilter": {
+        "lowPassHz": 18000,
+        "reverbMix": 0.05
+      },
+      "npcSuspicionDelta": 6
+    },
+    {
+      "id": "eff_sharp_focus",
+      "nameKey": "effect.eff_sharp_focus.name",
+      "descKey": "effect.eff_sharp_focus.desc",
+      "polarity": "positive",
+      "durationSeconds": 150,
+      "statModifiers": {
+        "minigameWindowBonus": 0.12,
+        "craftingQualityBonus": 0.06
+      },
+      "urpVolumeParams": {
+        "bloom": 0.2,
+        "chromaticAberration": 0.0,
+        "vignette": 0.18,
+        "saturation": 10,
+        "hueShift": -6,
+        "lensDistortion": 0.0
+      },
+      "audioFilter": {
+        "lowPassHz": 20000,
+        "reverbMix": 0.02
+      },
+      "npcSuspicionDelta": 4
+    },
+    {
+      "id": "eff_feather_light",
+      "nameKey": "effect.eff_feather_light.name",
+      "descKey": "effect.eff_feather_light.desc",
+      "polarity": "positive",
+      "durationSeconds": 120,
+      "statModifiers": {
+        "jumpBoost": 0.1,
+        "fallDamageReduction": 0.25
+      },
+      "urpVolumeParams": {
+        "bloom": 0.45,
+        "chromaticAberration": 0.12,
+        "vignette": 0.08,
+        "saturation": 14,
+        "hueShift": 12,
+        "lensDistortion": -0.06
+      },
+      "audioFilter": {
+        "lowPassHz": 15000,
+        "reverbMix": 0.18
+      },
+      "npcSuspicionDelta": 8
+    },
+    {
+      "id": "eff_neon_glow",
+      "nameKey": "effect.eff_neon_glow.name",
+      "descKey": "effect.eff_neon_glow.desc",
+      "polarity": "cosmetic_positive",
+      "durationSeconds": 180,
+      "statModifiers": {
+        "nightVisionBoost": 0.3,
+        "haggleCharmBonus": 0.08
+      },
+      "urpVolumeParams": {
+        "bloom": 0.85,
+        "chromaticAberration": 0.28,
+        "vignette": 0.15,
+        "saturation": 42,
+        "hueShift": 28,
+        "lensDistortion": 0.08
+      },
+      "audioFilter": {
+        "lowPassHz": 14000,
+        "reverbMix": 0.25
+      },
+      "npcSuspicionDelta": 15
+    },
+    {
+      "id": "eff_euphoria_rush",
+      "nameKey": "effect.eff_euphoria_rush.name",
+      "descKey": "effect.eff_euphoria_rush.desc",
+      "polarity": "positive",
+      "durationSeconds": 110,
+      "statModifiers": {
+        "haggleCharmBonus": 0.14,
+        "staminaRegen": 0.2
+      },
+      "urpVolumeParams": {
+        "bloom": 0.72,
+        "chromaticAberration": 0.22,
+        "vignette": 0.1,
+        "saturation": 35,
+        "hueShift": 16,
+        "lensDistortion": 0.06
+      },
+      "audioFilter": {
+        "lowPassHz": 16000,
+        "reverbMix": 0.22
+      },
+      "npcSuspicionDelta": 14
+    },
+    {
+      "id": "eff_velvet_drowsy",
+      "nameKey": "effect.eff_velvet_drowsy.name",
+      "descKey": "effect.eff_velvet_drowsy.desc",
+      "polarity": "mixed",
+      "durationSeconds": 130,
+      "statModifiers": {
+        "moveSpeedBonus": -0.08,
+        "stressReduction": 0.4
+      },
+      "urpVolumeParams": {
+        "bloom": 0.3,
+        "chromaticAberration": 0.15,
+        "vignette": 0.38,
+        "saturation": -18,
+        "hueShift": -14,
+        "lensDistortion": -0.1
+      },
+      "audioFilter": {
+        "lowPassHz": 6500,
+        "reverbMix": 0.38
+      },
+      "npcSuspicionDelta": 12
+    },
+    {
+      "id": "eff_fiery_flush",
+      "nameKey": "effect.eff_fiery_flush.name",
+      "descKey": "effect.eff_fiery_flush.desc",
+      "polarity": "mixed",
+      "durationSeconds": 100,
+      "statModifiers": {
+        "staminaRegen": 0.3,
+        "carrySlowReduction": 0.15
+      },
+      "urpVolumeParams": {
+        "bloom": 0.55,
+        "chromaticAberration": 0.18,
+        "vignette": 0.25,
+        "saturation": 26,
+        "hueShift": -18,
+        "lensDistortion": 0.1
+      },
+      "audioFilter": {
+        "lowPassHz": 13000,
+        "reverbMix": 0.12
+      },
+      "npcSuspicionDelta": 11
+    },
+    {
+      "id": "eff_disorient_sway",
+      "nameKey": "effect.eff_disorient_sway.name",
+      "descKey": "effect.eff_disorient_sway.desc",
+      "polarity": "negative",
+      "durationSeconds": 90,
+      "statModifiers": {
+        "cameraSway": 0.35,
+        "minigameWindowBonus": -0.15
+      },
+      "urpVolumeParams": {
+        "bloom": 0.6,
+        "chromaticAberration": 0.48,
+        "vignette": 0.42,
+        "saturation": 12,
+        "hueShift": 45,
+        "lensDistortion": 0.22
+      },
+      "audioFilter": {
+        "lowPassHz": 4800,
+        "reverbMix": 0.55
+      },
+      "npcSuspicionDelta": 22
+    },
+    {
+      "id": "eff_cool_breeze",
+      "nameKey": "effect.eff_cool_breeze.name",
+      "descKey": "effect.eff_cool_breeze.desc",
+      "polarity": "positive",
+      "durationSeconds": 140,
+      "statModifiers": {
+        "heatDecayBonus": 0.15,
+        "stressReduction": 0.2
+      },
+      "urpVolumeParams": {
+        "bloom": 0.25,
+        "chromaticAberration": 0.04,
+        "vignette": 0.1,
+        "saturation": 8,
+        "hueShift": -12,
+        "lensDistortion": 0.0
+      },
+      "audioFilter": {
+        "lowPassHz": 19000,
+        "reverbMix": 0.08
+      },
+      "npcSuspicionDelta": 3
+    },
+    {
+      "id": "eff_vivid_chroma",
+      "nameKey": "effect.eff_vivid_chroma.name",
+      "descKey": "effect.eff_vivid_chroma.desc",
+      "polarity": "cosmetic_positive",
+      "durationSeconds": 150,
+      "statModifiers": {
+        "lootHighlightRangeBonus": 0.25
+      },
+      "urpVolumeParams": {
+        "bloom": 0.68,
+        "chromaticAberration": 0.2,
+        "vignette": 0.05,
+        "saturation": 50,
+        "hueShift": 34,
+        "lensDistortion": 0.04
+      },
+      "audioFilter": {
+        "lowPassHz": 16500,
+        "reverbMix": 0.16
+      },
+      "npcSuspicionDelta": 10
+    },
+    {
+      "id": "eff_silver_tongue",
+      "nameKey": "effect.eff_silver_tongue.name",
+      "descKey": "effect.eff_silver_tongue.desc",
+      "polarity": "positive",
+      "durationSeconds": 160,
+      "statModifiers": {
+        "haggleCharmBonus": 0.18,
+        "negotiationPatienceBonus": 1
+      },
+      "urpVolumeParams": {
+        "bloom": 0.4,
+        "chromaticAberration": 0.06,
+        "vignette": 0.14,
+        "saturation": 16,
+        "hueShift": 8,
+        "lensDistortion": 0.0
+      },
+      "audioFilter": {
+        "lowPassHz": 18500,
+        "reverbMix": 0.1
+      },
+      "npcSuspicionDelta": 5
+    },
+    {
+      "id": "eff_iron_nerves",
+      "nameKey": "effect.eff_iron_nerves.name",
+      "descKey": "effect.eff_iron_nerves.desc",
+      "polarity": "positive",
+      "durationSeconds": 150,
+      "statModifiers": {
+        "lockpickStabilityBonus": 0.15,
+        "fishingBarStability": 0.12
+      },
+      "urpVolumeParams": {
+        "bloom": 0.18,
+        "chromaticAberration": 0.02,
+        "vignette": 0.22,
+        "saturation": -6,
+        "hueShift": -4,
+        "lensDistortion": 0.0
+      },
+      "audioFilter": {
+        "lowPassHz": 17500,
+        "reverbMix": 0.05
+      },
+      "npcSuspicionDelta": 4
+    },
+    {
+      "id": "eff_azure_mist",
+      "nameKey": "effect.eff_azure_mist.name",
+      "descKey": "effect.eff_azure_mist.desc",
+      "polarity": "signature",
+      "durationSeconds": 180,
+      "statModifiers": {
+        "craftingQualityBonus": 0.1,
+        "haggleCharmBonus": 0.12,
+        "minigameWindowBonus": 0.08
+      },
+      "urpVolumeParams": {
+        "bloom": 0.62,
+        "chromaticAberration": 0.16,
+        "vignette": 0.14,
+        "saturation": 24,
+        "hueShift": -22,
+        "lensDistortion": -0.05
+      },
+      "audioFilter": {
+        "lowPassHz": 14500,
+        "reverbMix": 0.28
+      },
+      "npcSuspicionDelta": 12
+    },
+    {
+      "id": "eff_tunnel_vision",
+      "nameKey": "effect.eff_tunnel_vision.name",
+      "descKey": "effect.eff_tunnel_vision.desc",
+      "polarity": "mixed",
+      "durationSeconds": 95,
+      "statModifiers": {
+        "minigameWindowBonus": 0.1,
+        "fovNarrowPercent": 0.12
+      },
+      "urpVolumeParams": {
+        "bloom": 0.25,
+        "chromaticAberration": 0.24,
+        "vignette": 0.55,
+        "saturation": -10,
+        "hueShift": -8,
+        "lensDistortion": 0.14
+      },
+      "audioFilter": {
+        "lowPassHz": 7200,
+        "reverbMix": 0.3
+      },
+      "npcSuspicionDelta": 13
+    },
+    {
+      "id": "eff_iron_stamina",
+      "nameKey": "effect.eff_iron_stamina.name",
+      "descKey": "effect.eff_iron_stamina.desc",
+      "polarity": "positive",
+      "durationSeconds": 160,
+      "statModifiers": {
+        "staminaRegen": 0.35,
+        "carrySlowReduction": 0.2
+      },
+      "urpVolumeParams": {
+        "bloom": 0.32,
+        "chromaticAberration": 0.06,
+        "vignette": 0.15,
+        "saturation": 14,
+        "hueShift": 6,
+        "lensDistortion": 0.02
+      },
+      "audioFilter": {
+        "lowPassHz": 17000,
+        "reverbMix": 0.06
+      },
+      "npcSuspicionDelta": 5
+    },
+    {
+      "id": "eff_static_buzz",
+      "nameKey": "effect.eff_static_buzz.name",
+      "descKey": "effect.eff_static_buzz.desc",
+      "polarity": "mixed",
+      "durationSeconds": 105,
+      "statModifiers": {
+        "moveSpeedBonus": 0.03,
+        "cameraSway": 0.15
+      },
+      "urpVolumeParams": {
+        "bloom": 0.52,
+        "chromaticAberration": 0.34,
+        "vignette": 0.26,
+        "saturation": 22,
+        "hueShift": -30,
+        "lensDistortion": 0.12
+      },
+      "audioFilter": {
+        "lowPassHz": 9500,
+        "reverbMix": 0.34
+      },
+      "npcSuspicionDelta": 16
+    }
+  ]
+}

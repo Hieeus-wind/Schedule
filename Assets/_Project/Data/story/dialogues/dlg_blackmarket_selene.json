@@ -1,0 +1,110 @@
+{
+  "id": "dlg_blackmarket_selene",
+  "version": "5.0.0",
+  "uiThemeId": "theme_dark_terminal",
+  "tone": "peaky_blinders_underground",
+  "entryNodeId": "n1_peephole",
+  "nodeCount": 2,
+  "nodes": [
+    {
+      "id": "n1_peephole",
+      "speakerNpcId": "npc_boss_syndicate",
+      "portraitExpression": "mysterious",
+      "textKey": "dlg.dlg_blackmarket_selene.n1_peephole.text",
+      "textEn": "The peephole slides open. No passwords here — passwords leak. Either Hùng Máy vouched for your blood, or your street Trust and Fame speak loud enough. Step inside the Underground Night Market.",
+      "textVi": "Ô mắt thần trượt mở. Ở đây không dùng mật khẩu — mật khẩu luôn bị lộ. Hoặc Hùng Máy bảo lãnh cho cậu, hoặc Trust và Tiếng tăm của cậu đủ nặng ký. Bước vào Chợ Đêm Ngầm đi.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_blackmarket_selene.n1_peephole.c1",
+          "labelEn": "Hùng Máy sent us. We're here for clean business and rare gear.",
+          "labelVi": "Hùng Máy giới thiệu tụi tôi. Tới đây làm ăn sòng phẳng và tìm hàng hiếm.",
+          "nextNodeId": "n2_selene_rules",
+          "effects": {
+            "trust": {
+              "npc_boss_syndicate": 15
+            },
+            "fame": 0,
+            "reputation": {
+              "alchemist_guild": 10
+            },
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_blackmarket_selene.n1_peephole.c2",
+          "labelEn": "Our Blue Mist reputation precedes us. Show me the rotating stock.",
+          "labelVi": "Tiếng tăm Sương Lam của tụi tôi đủ bảo chứng. Cho xem hàng xoay vòng đi.",
+          "nextNodeId": "n2_selene_rules",
+          "effects": {
+            "trust": {
+              "npc_boss_syndicate": 10
+            },
+            "fame": 10,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_blackmarket_selene.n1_peephole.c3",
+          "labelEn": "What happens to rats who betray the Crossroads?",
+          "labelVi": "Kẻ phản bội Hội Ngã Tư sẽ ra sao?",
+          "nextNodeId": "n2_selene_rules",
+          "effects": {
+            "trust": {
+              "npc_boss_syndicate": 5
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_selene_rules",
+      "speakerNpcId": "npc_boss_syndicate",
+      "portraitExpression": "cool",
+      "textKey": "dlg.dlg_blackmarket_selene.n2_selene_rules.text",
+      "textEn": "Three rules: respect the five rotating mobile stalls, scrub every hot serial number before patrols scan you, and never snitch — blacklist is permanent.",
+      "textVi": "Ba quy tắc: tôn trọng 5 điểm chợ di động xoay vòng, rửa sạch số seri máy nóng trước khi cảnh sát quét, và tuyệt đối không chỉ điểm — vào sổ đen là đóng cửa vĩnh viễn.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_blackmarket_selene.n2_selene_rules.c1",
+          "labelEn": "Fair rules. Open the broker terminal.",
+          "labelVi": "Luật sòng phẳng. Mở bảng giao dịch đi.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_boss_syndicate": 10
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_blackmarket_selene.n2_selene_rules.c2",
+          "labelEn": "Tell me about the Underground Poker table in back.",
+          "labelVi": "Kể thêm về bàn Xì tố Ngầm phía sau đi.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {},
+            "fame": 5,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    }
+  ]
+}

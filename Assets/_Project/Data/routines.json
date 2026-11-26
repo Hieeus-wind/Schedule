@@ -1,0 +1,512 @@
+{
+  "version": "5.0.0",
+  "dayCycleHours": 24,
+  "cityPulseMilestones": [
+    {
+      "hour": 6,
+      "event": "wake_up",
+      "windowGlow": true,
+      "descKey": "routine.milestone.wake"
+    },
+    {
+      "hour": 7,
+      "event": "commute_start",
+      "windowGlow": false,
+      "descKey": "routine.milestone.commute"
+    },
+    {
+      "hour": 12,
+      "event": "lunch_rush",
+      "windowGlow": false,
+      "descKey": "routine.milestone.lunch"
+    },
+    {
+      "hour": 17,
+      "event": "evening_shop_errands",
+      "windowGlow": false,
+      "descKey": "routine.milestone.shop"
+    },
+    {
+      "hour": 19,
+      "event": "leisure_and_home",
+      "windowGlow": true,
+      "descKey": "routine.milestone.leisure"
+    },
+    {
+      "hour": 23,
+      "event": "lights_out_sleep",
+      "windowGlow": false,
+      "descKey": "routine.milestone.sleep"
+    }
+  ],
+  "routines": [
+    {
+      "id": "rtn_day_office",
+      "nameKey": "routine.day_office.name",
+      "blocks": [
+        {
+          "startHour": 0,
+          "endHour": 6,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        },
+        {
+          "startHour": 6,
+          "endHour": 7,
+          "state": "Wake",
+          "locationTag": "Home",
+          "windowGlow": true
+        },
+        {
+          "startHour": 7,
+          "endHour": 8.5,
+          "state": "Commute",
+          "locationTag": "Transit",
+          "windowGlow": false
+        },
+        {
+          "startHour": 8.5,
+          "endHour": 12,
+          "state": "Work",
+          "locationTag": "WorkAnchor",
+          "windowGlow": false
+        },
+        {
+          "startHour": 12,
+          "endHour": 13,
+          "state": "Lunch",
+          "locationTag": "Restaurant",
+          "windowGlow": false
+        },
+        {
+          "startHour": 13,
+          "endHour": 17,
+          "state": "Work",
+          "locationTag": "WorkAnchor",
+          "windowGlow": false
+        },
+        {
+          "startHour": 17,
+          "endHour": 19,
+          "state": "Shop",
+          "locationTag": "Supermarket",
+          "windowGlow": false
+        },
+        {
+          "startHour": 19,
+          "endHour": 23,
+          "state": "LeisureOrHome",
+          "locationTag": "Home",
+          "windowGlow": true
+        },
+        {
+          "startHour": 23,
+          "endHour": 24,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        }
+      ]
+    },
+    {
+      "id": "rtn_dock_shift",
+      "nameKey": "routine.dock_shift.name",
+      "blocks": [
+        {
+          "startHour": 0,
+          "endHour": 5,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        },
+        {
+          "startHour": 5,
+          "endHour": 6,
+          "state": "Wake",
+          "locationTag": "Home",
+          "windowGlow": true
+        },
+        {
+          "startHour": 6,
+          "endHour": 7,
+          "state": "Commute",
+          "locationTag": "Transit",
+          "windowGlow": false
+        },
+        {
+          "startHour": 7,
+          "endHour": 12,
+          "state": "Work",
+          "locationTag": "WorkAnchor",
+          "windowGlow": false
+        },
+        {
+          "startHour": 12,
+          "endHour": 13,
+          "state": "Lunch",
+          "locationTag": "HarborPub",
+          "windowGlow": false
+        },
+        {
+          "startHour": 13,
+          "endHour": 16,
+          "state": "Work",
+          "locationTag": "WorkAnchor",
+          "windowGlow": false
+        },
+        {
+          "startHour": 16,
+          "endHour": 18,
+          "state": "Shop",
+          "locationTag": "Market",
+          "windowGlow": false
+        },
+        {
+          "startHour": 18,
+          "endHour": 22,
+          "state": "LeisureOrHome",
+          "locationTag": "PubOrHome",
+          "windowGlow": true
+        },
+        {
+          "startHour": 22,
+          "endHour": 24,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        }
+      ]
+    },
+    {
+      "id": "rtn_night_owl",
+      "nameKey": "routine.night_owl.name",
+      "blocks": [
+        {
+          "startHour": 0,
+          "endHour": 3,
+          "state": "LeisureOrHome",
+          "locationTag": "NightMarket",
+          "windowGlow": true
+        },
+        {
+          "startHour": 3,
+          "endHour": 11,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        },
+        {
+          "startHour": 11,
+          "endHour": 12,
+          "state": "Wake",
+          "locationTag": "Home",
+          "windowGlow": false
+        },
+        {
+          "startHour": 12,
+          "endHour": 14,
+          "state": "Lunch",
+          "locationTag": "Cafe",
+          "windowGlow": false
+        },
+        {
+          "startHour": 14,
+          "endHour": 18,
+          "state": "Shop",
+          "locationTag": "Street",
+          "windowGlow": false
+        },
+        {
+          "startHour": 18,
+          "endHour": 24,
+          "state": "Work",
+          "locationTag": "NightVenue",
+          "windowGlow": true
+        }
+      ]
+    },
+    {
+      "id": "rtn_fisher_early",
+      "nameKey": "routine.fisher_early.name",
+      "blocks": [
+        {
+          "startHour": 0,
+          "endHour": 4.5,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        },
+        {
+          "startHour": 4.5,
+          "endHour": 5.5,
+          "state": "Wake",
+          "locationTag": "Home",
+          "windowGlow": true
+        },
+        {
+          "startHour": 5.5,
+          "endHour": 11.5,
+          "state": "Work",
+          "locationTag": "PierAnchor",
+          "windowGlow": false
+        },
+        {
+          "startHour": 11.5,
+          "endHour": 13,
+          "state": "Lunch",
+          "locationTag": "SeafoodStall",
+          "windowGlow": false
+        },
+        {
+          "startHour": 13,
+          "endHour": 17,
+          "state": "LeisureOrHome",
+          "locationTag": "Home",
+          "windowGlow": false
+        },
+        {
+          "startHour": 17,
+          "endHour": 19,
+          "state": "Shop",
+          "locationTag": "Market",
+          "windowGlow": false
+        },
+        {
+          "startHour": 19,
+          "endHour": 21.5,
+          "state": "LeisureOrHome",
+          "locationTag": "Home",
+          "windowGlow": true
+        },
+        {
+          "startHour": 21.5,
+          "endHour": 24,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        }
+      ]
+    },
+    {
+      "id": "rtn_adult_student",
+      "nameKey": "routine.adult_student.name",
+      "blocks": [
+        {
+          "startHour": 0,
+          "endHour": 7.5,
+          "state": "Sleep",
+          "locationTag": "DormHome",
+          "windowGlow": false
+        },
+        {
+          "startHour": 7.5,
+          "endHour": 8.5,
+          "state": "Wake",
+          "locationTag": "DormHome",
+          "windowGlow": false
+        },
+        {
+          "startHour": 8.5,
+          "endHour": 12,
+          "state": "Work",
+          "locationTag": "CampusAnchor",
+          "windowGlow": false
+        },
+        {
+          "startHour": 12,
+          "endHour": 13.5,
+          "state": "Lunch",
+          "locationTag": "Canteen",
+          "windowGlow": false
+        },
+        {
+          "startHour": 13.5,
+          "endHour": 17,
+          "state": "Work",
+          "locationTag": "LibraryAnchor",
+          "windowGlow": false
+        },
+        {
+          "startHour": 17,
+          "endHour": 19,
+          "state": "Shop",
+          "locationTag": "Supermarket",
+          "windowGlow": false
+        },
+        {
+          "startHour": 19,
+          "endHour": 23.5,
+          "state": "LeisureOrHome",
+          "locationTag": "NeonOrDorm",
+          "windowGlow": true
+        },
+        {
+          "startHour": 23.5,
+          "endHour": 24,
+          "state": "Sleep",
+          "locationTag": "DormHome",
+          "windowGlow": false
+        }
+      ]
+    },
+    {
+      "id": "rtn_shopkeeper",
+      "nameKey": "routine.shopkeeper.name",
+      "blocks": [
+        {
+          "startHour": 0,
+          "endHour": 6,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        },
+        {
+          "startHour": 6,
+          "endHour": 7.5,
+          "state": "Wake",
+          "locationTag": "Home",
+          "windowGlow": true
+        },
+        {
+          "startHour": 7.5,
+          "endHour": 12,
+          "state": "Work",
+          "locationTag": "ShopCounter",
+          "windowGlow": false
+        },
+        {
+          "startHour": 12,
+          "endHour": 13,
+          "state": "Lunch",
+          "locationTag": "ShopCounter",
+          "windowGlow": false
+        },
+        {
+          "startHour": 13,
+          "endHour": 19.5,
+          "state": "Work",
+          "locationTag": "ShopCounter",
+          "windowGlow": false
+        },
+        {
+          "startHour": 19.5,
+          "endHour": 22.5,
+          "state": "LeisureOrHome",
+          "locationTag": "Home",
+          "windowGlow": true
+        },
+        {
+          "startHour": 22.5,
+          "endHour": 24,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        }
+      ]
+    },
+    {
+      "id": "rtn_farm_worker",
+      "nameKey": "routine.farm_worker.name",
+      "blocks": [
+        {
+          "startHour": 0,
+          "endHour": 5.5,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        },
+        {
+          "startHour": 5.5,
+          "endHour": 6.5,
+          "state": "Wake",
+          "locationTag": "Home",
+          "windowGlow": true
+        },
+        {
+          "startHour": 6.5,
+          "endHour": 12,
+          "state": "Work",
+          "locationTag": "FarmField",
+          "windowGlow": false
+        },
+        {
+          "startHour": 12,
+          "endHour": 13.5,
+          "state": "Lunch",
+          "locationTag": "FarmHouse",
+          "windowGlow": false
+        },
+        {
+          "startHour": 13.5,
+          "endHour": 17.5,
+          "state": "Work",
+          "locationTag": "BarnAnchor",
+          "windowGlow": false
+        },
+        {
+          "startHour": 17.5,
+          "endHour": 22,
+          "state": "LeisureOrHome",
+          "locationTag": "Home",
+          "windowGlow": true
+        },
+        {
+          "startHour": 22,
+          "endHour": 24,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        }
+      ]
+    },
+    {
+      "id": "rtn_hospital_shift",
+      "nameKey": "routine.hospital_shift.name",
+      "blocks": [
+        {
+          "startHour": 0,
+          "endHour": 6,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        },
+        {
+          "startHour": 6,
+          "endHour": 7,
+          "state": "Wake",
+          "locationTag": "Home",
+          "windowGlow": true
+        },
+        {
+          "startHour": 7,
+          "endHour": 19,
+          "state": "Work",
+          "locationTag": "HospitalAnchor",
+          "windowGlow": false
+        },
+        {
+          "startHour": 19,
+          "endHour": 20,
+          "state": "Shop",
+          "locationTag": "Supermarket",
+          "windowGlow": false
+        },
+        {
+          "startHour": 20,
+          "endHour": 23,
+          "state": "LeisureOrHome",
+          "locationTag": "Home",
+          "windowGlow": true
+        },
+        {
+          "startHour": 23,
+          "endHour": 24,
+          "state": "Sleep",
+          "locationTag": "Home",
+          "windowGlow": false
+        }
+      ]
+    }
+  ]
+}

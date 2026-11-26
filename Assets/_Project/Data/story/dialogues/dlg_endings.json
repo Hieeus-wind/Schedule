@@ -1,0 +1,208 @@
+{
+  "id": "dlg_endings",
+  "version": "5.0.0",
+  "uiThemeId": "theme_cinematic_story",
+  "tone": "peaky_blinders_breaking_bad_finale",
+  "entryNodeId": "n1_verdict",
+  "nodeCount": 3,
+  "nodes": [
+    {
+      "id": "n1_verdict",
+      "speakerNpcId": "npc_story_mentor",
+      "portraitExpression": "solemn",
+      "textKey": "dlg.dlg_endings.n1_verdict.text",
+      "textEn": "All twelve columns of Meridian's sins sit in your hands. Every ally you saved, every boss you crossed, every page you found led to this exact second. What is the Family's Verdict?",
+      "textVi": "Toàn bộ tội lỗi của Cảng Meridian đang nằm trong tay tụi bay. Mọi đồng minh đã cứu, mọi ông trùm đã đấu, mọi trang sổ đã tìm đều dẫn tới khoảnh khắc này. Phán quyết của Gia đình là gì?",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_endings.n1_verdict.c1",
+          "labelEn": "[Ending 1: The Clean Ledger] Hand the Ledger to Jade & Mira live on air.",
+          "labelVi": "[Kết 1: Công Lý] Giao trọn Sổ Cái cho Jade & Mira lên sóng trực tiếp.",
+          "nextNodeId": "n2_epilogue_confirm",
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "ending_selected_clean_ledger"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_endings.n1_verdict.c2",
+          "labelEn": "[Ending 2: The Kingpin] Burn the Ledger, keep the copies, take Meridian's throne.",
+          "labelVi": "[Kết 2: Trùm Thành Phố] Đốt Sổ Cái, giữ bản sao khống chế và lên ngôi.",
+          "nextNodeId": "n2_epilogue_confirm",
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "ending_selected_kingpin"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_endings.n1_verdict.c3",
+          "labelEn": "[Ending 3: The Tycoon] Sell the Ledger to Helix and legalize a billion-dollar empire.",
+          "labelVi": "[Kết 3: Doanh Nhân] Bán Sổ Cái cho Helix, hợp pháp hóa tập đoàn tỷ đô.",
+          "nextNodeId": "n2_epilogue_confirm",
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "ending_selected_tycoon"
+            ],
+            "heatDelta": 0
+          },
+          "requiresFlags": [
+            "flag_helix_deal_open"
+          ]
+        },
+        {
+          "id": "c4",
+          "labelKey": "dlg.dlg_endings.n1_verdict.c4",
+          "labelEn": "[More Fates...] Consider Vance, Saltrock Village, Split Crew, or Secret Paths.",
+          "labelVi": "[Xem thêm định mệnh...] Cân nhắc Vance, Làng Chài, Chia rẽ, hoặc Kết Ẩn.",
+          "nextNodeId": "n1_verdict_more",
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n1_verdict_more",
+      "speakerNpcId": "npc_story_mentor",
+      "portraitExpression": "solemn",
+      "textKey": "dlg.dlg_endings.n1_verdict_more.text",
+      "textEn": "There are quieter roads — and wilder ones. Choose carefully; Meridian will remember this night forever.",
+      "textVi": "Còn những con đường bình yên hơn — hoặc điên rồ hơn. Chọn kỹ đi; Cảng Meridian sẽ nhớ đêm nay mãi mãi.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_endings.n1_verdict_more.c1",
+          "labelEn": "[Ending 4: The Turncoat] Sign Detective Vance's witness deal and sweep the syndicates.",
+          "labelVi": "[Kết 4: Cộng Sự] Ký thỏa thuận nhân chứng với Thám tử Vance.",
+          "nextNodeId": "n2_epilogue_confirm",
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "ending_selected_turncoat"
+            ],
+            "heatDelta": 0
+          },
+          "requiresFlags": [
+            "flag_vance_ally"
+          ]
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_endings.n1_verdict_more.c2",
+          "labelEn": "[Ending 5: The Quiet Life] Retire to Saltrock Village with Ông Bảo & Chef Linh.",
+          "labelVi": "[Kết 5: Bình Yên] Về Làng Chài Đá Muối mở quán hải sản & du thuyền câu cá.",
+          "nextNodeId": "n2_epilogue_confirm",
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "ending_selected_quiet_life"
+            ],
+            "heatDelta": 0
+          },
+          "requiresFlags": [
+            "flag_saved_saltrock"
+          ]
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_endings.n1_verdict_more.c3",
+          "labelEn": "[Ending 6: Fractured Blood] Split the crew across the Blue River.",
+          "labelVi": "[Kết 6: Chia Rẽ] Tách nhóm làm hai phe hai bên Sông Lam.",
+          "nextNodeId": "n2_epilogue_confirm",
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "ending_selected_fractured_blood"
+            ],
+            "heatDelta": 0
+          },
+          "requiresFlags": [
+            "flag_crew_fractured"
+          ]
+        },
+        {
+          "id": "c4",
+          "labelKey": "dlg.dlg_endings.n1_verdict_more.c4",
+          "labelEn": "[Secret Endings] Trigger Uncle Tam Returns (12/12 Pages) or Sewer King!",
+          "labelVi": "[Kết Thúc Ẩn] Kích hoạt Chú Tám Trở Về (12/12 Trang) hoặc Vua Cống Ngầm!",
+          "nextNodeId": "n2_epilogue_confirm",
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "ending_selected_secret"
+            ],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_epilogue_confirm",
+      "speakerNpcId": "npc_story_mentor",
+      "portraitExpression": "proud",
+      "textKey": "dlg.dlg_endings.n2_epilogue_confirm.text",
+      "textEn": "It is done. Watch the sun rise over Meridian Port — and remember, after the credits roll, the city is still yours to rule in Post-Game Freeplay.",
+      "textVi": "Xong rồi. Ngắm bình minh lên trên Cảng Meridian đi — và nhớ rằng sau Credits, cả thành phố vẫn mở rộng chờ tụi bay chinh phục trong Post-Game Freeplay.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_endings.n2_epilogue_confirm.c1",
+          "labelEn": "Roll Credits & Enter Post-Game Freeplay.",
+          "labelVi": "Chạy Credits & Bước vào Post-Game Freeplay.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {},
+            "fame": 50,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_endings.n2_epilogue_confirm.c2",
+          "labelEn": "One last look at the Ledger before sunrise.",
+          "labelVi": "Nhìn lại Sổ Cái lần cuối trước bình minh.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_mentor": 20
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    }
+  ]
+}

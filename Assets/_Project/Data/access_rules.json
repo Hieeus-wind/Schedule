@@ -1,0 +1,336 @@
+{
+  "schemaVersion": "5.0.0",
+  "usesPassword": false,
+  "globalPolicy": {
+    "usesPassword": false,
+    "passwordSystemDeprecated": true,
+    "requireReferralOrTrustFame": true,
+    "defaultMinTrust": 60,
+    "defaultMinFame": 40,
+    "blacklistPermanentlyBlocks": true
+  },
+  "rules": [
+    {
+      "id": "access_underground_night_market",
+      "targetId": "market_underground_night",
+      "nameKey": "access.underground_night_market.name",
+      "usesPassword": false,
+      "peepholeEnabled": true,
+      "peepholeAnimId": "NPC_Door_Peek_Suspicious",
+      "entryConditionMode": "OR",
+      "referralOption": {
+        "enabled": true,
+        "validReferrerNpcIds": [
+          "npc_fixer_hung",
+          "npc_boss_syndicate",
+          "npc_boss_street",
+          "npc_boss_dock"
+        ],
+        "escortRequiredFirstVisit": true,
+        "firstVisitPriceMultiplier": 1.15
+      },
+      "reputationOption": {
+        "enabled": true,
+        "minTrust": 60,
+        "minFame": 40,
+        "escortRequiredFirstVisit": false,
+        "firstVisitPriceMultiplier": 1.0
+      },
+      "blacklistPolicy": {
+        "permanentlyBlocked": true,
+        "triggers": [
+          "betrayal",
+          "police_informant",
+          "attacked_guard",
+          "exposed_market_location"
+        ]
+      },
+      "dialogues": {
+        "grantedReferralKey": "access.underground.granted_referral",
+        "grantedRepKey": "access.underground.granted_rep",
+        "deniedKey": "access.underground.denied_no_vouch",
+        "blacklistedKey": "access.underground.blacklisted_permanent"
+      }
+    },
+    {
+      "id": "access_hq_valdoro",
+      "targetId": "hq_italian_mafia",
+      "factionId": "italian_mafia",
+      "nameKey": "access.access_hq_valdoro.name",
+      "usesPassword": false,
+      "peepholeEnabled": true,
+      "peepholeAnimId": "NPC_Door_Peek_Suspicious",
+      "entryConditionMode": "OR",
+      "referralOption": {
+        "enabled": true,
+        "validReferrerNpcIds": [
+          "npc_boss_mafia",
+          "npc_story_lucia"
+        ],
+        "escortRequiredFirstVisit": true,
+        "firstVisitPriceMultiplier": 1.1
+      },
+      "reputationOption": {
+        "enabled": true,
+        "minTrust": 60,
+        "minFame": 40,
+        "escortRequiredFirstVisit": false,
+        "firstVisitPriceMultiplier": 1.0
+      },
+      "blacklistPolicy": {
+        "permanentlyBlocked": true,
+        "triggers": [
+          "faction_betrayal",
+          "police_informant",
+          "killed_faction_member"
+        ]
+      },
+      "dialogues": {
+        "grantedReferralKey": "access.access_hq_valdoro.granted_referral",
+        "grantedRepKey": "access.access_hq_valdoro.granted_rep",
+        "deniedKey": "access.access_hq_valdoro.denied",
+        "blacklistedKey": "access.access_hq_valdoro.blacklisted"
+      }
+    },
+    {
+      "id": "access_hq_sierra_roja",
+      "targetId": "hq_mexico_cartel",
+      "factionId": "mexico_cartel",
+      "nameKey": "access.access_hq_sierra_roja.name",
+      "usesPassword": false,
+      "peepholeEnabled": true,
+      "peepholeAnimId": "NPC_Door_Peek_Suspicious",
+      "entryConditionMode": "OR",
+      "referralOption": {
+        "enabled": true,
+        "validReferrerNpcIds": [
+          "npc_boss_cartel",
+          "npc_fixer_hung"
+        ],
+        "escortRequiredFirstVisit": true,
+        "firstVisitPriceMultiplier": 1.1
+      },
+      "reputationOption": {
+        "enabled": true,
+        "minTrust": 60,
+        "minFame": 40,
+        "escortRequiredFirstVisit": false,
+        "firstVisitPriceMultiplier": 1.0
+      },
+      "blacklistPolicy": {
+        "permanentlyBlocked": true,
+        "triggers": [
+          "faction_betrayal",
+          "police_informant",
+          "killed_faction_member"
+        ]
+      },
+      "dialogues": {
+        "grantedReferralKey": "access.access_hq_sierra_roja.granted_referral",
+        "grantedRepKey": "access.access_hq_sierra_roja.granted_rep",
+        "deniedKey": "access.access_hq_sierra_roja.denied",
+        "blacklistedKey": "access.access_hq_sierra_roja.blacklisted"
+      }
+    },
+    {
+      "id": "access_hq_neon_rats",
+      "targetId": "hq_street_gang",
+      "factionId": "street_gang",
+      "nameKey": "access.access_hq_neon_rats.name",
+      "usesPassword": false,
+      "peepholeEnabled": true,
+      "peepholeAnimId": "NPC_Door_Peek_Suspicious",
+      "entryConditionMode": "OR",
+      "referralOption": {
+        "enabled": true,
+        "validReferrerNpcIds": [
+          "npc_boss_street",
+          "npc_fixer_hung"
+        ],
+        "escortRequiredFirstVisit": true,
+        "firstVisitPriceMultiplier": 1.1
+      },
+      "reputationOption": {
+        "enabled": true,
+        "minTrust": 50,
+        "minFame": 30,
+        "escortRequiredFirstVisit": false,
+        "firstVisitPriceMultiplier": 1.0
+      },
+      "blacklistPolicy": {
+        "permanentlyBlocked": true,
+        "triggers": [
+          "faction_betrayal",
+          "police_informant",
+          "killed_faction_member"
+        ]
+      },
+      "dialogues": {
+        "grantedReferralKey": "access.access_hq_neon_rats.granted_referral",
+        "grantedRepKey": "access.access_hq_neon_rats.granted_rep",
+        "deniedKey": "access.access_hq_neon_rats.denied",
+        "blacklistedKey": "access.access_hq_neon_rats.blacklisted"
+      }
+    },
+    {
+      "id": "access_hq_helix",
+      "targetId": "hq_corporate_syndicate",
+      "factionId": "corporate_syndicate",
+      "nameKey": "access.access_hq_helix.name",
+      "usesPassword": false,
+      "peepholeEnabled": true,
+      "peepholeAnimId": "NPC_Door_Peek_Suspicious",
+      "entryConditionMode": "OR",
+      "referralOption": {
+        "enabled": true,
+        "validReferrerNpcIds": [
+          "npc_boss_corp",
+          "npc_story_mira"
+        ],
+        "escortRequiredFirstVisit": true,
+        "firstVisitPriceMultiplier": 1.1
+      },
+      "reputationOption": {
+        "enabled": true,
+        "minTrust": 65,
+        "minFame": 50,
+        "escortRequiredFirstVisit": false,
+        "firstVisitPriceMultiplier": 1.0
+      },
+      "blacklistPolicy": {
+        "permanentlyBlocked": true,
+        "triggers": [
+          "faction_betrayal",
+          "police_informant",
+          "killed_faction_member"
+        ]
+      },
+      "dialogues": {
+        "grantedReferralKey": "access.access_hq_helix.granted_referral",
+        "grantedRepKey": "access.access_hq_helix.granted_rep",
+        "deniedKey": "access.access_hq_helix.denied",
+        "blacklistedKey": "access.access_hq_helix.blacklisted"
+      }
+    },
+    {
+      "id": "access_hq_dock_union",
+      "targetId": "hq_dock_pirates",
+      "factionId": "dock_pirates",
+      "nameKey": "access.access_hq_dock_union.name",
+      "usesPassword": false,
+      "peepholeEnabled": true,
+      "peepholeAnimId": "NPC_Door_Peek_Suspicious",
+      "entryConditionMode": "OR",
+      "referralOption": {
+        "enabled": true,
+        "validReferrerNpcIds": [
+          "npc_boss_dock",
+          "npc_story_ong_bao"
+        ],
+        "escortRequiredFirstVisit": true,
+        "firstVisitPriceMultiplier": 1.1
+      },
+      "reputationOption": {
+        "enabled": true,
+        "minTrust": 55,
+        "minFame": 35,
+        "escortRequiredFirstVisit": false,
+        "firstVisitPriceMultiplier": 1.0
+      },
+      "blacklistPolicy": {
+        "permanentlyBlocked": true,
+        "triggers": [
+          "faction_betrayal",
+          "police_informant",
+          "killed_faction_member"
+        ]
+      },
+      "dialogues": {
+        "grantedReferralKey": "access.access_hq_dock_union.granted_referral",
+        "grantedRepKey": "access.access_hq_dock_union.granted_rep",
+        "deniedKey": "access.access_hq_dock_union.denied",
+        "blacklistedKey": "access.access_hq_dock_union.blacklisted"
+      }
+    },
+    {
+      "id": "access_hq_blue_line",
+      "targetId": "hq_corrupt_police",
+      "factionId": "corrupt_police",
+      "nameKey": "access.access_hq_blue_line.name",
+      "usesPassword": false,
+      "peepholeEnabled": true,
+      "peepholeAnimId": "NPC_Door_Peek_Suspicious",
+      "entryConditionMode": "OR",
+      "referralOption": {
+        "enabled": true,
+        "validReferrerNpcIds": [
+          "npc_boss_cop",
+          "npc_fixer_hung"
+        ],
+        "escortRequiredFirstVisit": true,
+        "firstVisitPriceMultiplier": 1.1
+      },
+      "reputationOption": {
+        "enabled": true,
+        "minTrust": 60,
+        "minFame": 40,
+        "escortRequiredFirstVisit": false,
+        "firstVisitPriceMultiplier": 1.0
+      },
+      "blacklistPolicy": {
+        "permanentlyBlocked": true,
+        "triggers": [
+          "faction_betrayal",
+          "police_informant",
+          "killed_faction_member"
+        ]
+      },
+      "dialogues": {
+        "grantedReferralKey": "access.access_hq_blue_line.granted_referral",
+        "grantedRepKey": "access.access_hq_blue_line.granted_rep",
+        "deniedKey": "access.access_hq_blue_line.denied",
+        "blacklistedKey": "access.access_hq_blue_line.blacklisted"
+      }
+    },
+    {
+      "id": "access_hq_crossroads",
+      "targetId": "hq_alchemist_guild",
+      "factionId": "alchemist_guild",
+      "nameKey": "access.access_hq_crossroads.name",
+      "usesPassword": false,
+      "peepholeEnabled": true,
+      "peepholeAnimId": "NPC_Door_Peek_Suspicious",
+      "entryConditionMode": "OR",
+      "referralOption": {
+        "enabled": true,
+        "validReferrerNpcIds": [
+          "npc_boss_syndicate",
+          "npc_fixer_hung"
+        ],
+        "escortRequiredFirstVisit": true,
+        "firstVisitPriceMultiplier": 1.1
+      },
+      "reputationOption": {
+        "enabled": true,
+        "minTrust": 60,
+        "minFame": 40,
+        "escortRequiredFirstVisit": false,
+        "firstVisitPriceMultiplier": 1.0
+      },
+      "blacklistPolicy": {
+        "permanentlyBlocked": true,
+        "triggers": [
+          "faction_betrayal",
+          "police_informant",
+          "killed_faction_member"
+        ]
+      },
+      "dialogues": {
+        "grantedReferralKey": "access.access_hq_crossroads.granted_referral",
+        "grantedRepKey": "access.access_hq_crossroads.granted_rep",
+        "deniedKey": "access.access_hq_crossroads.denied",
+        "blacklistedKey": "access.access_hq_crossroads.blacklisted"
+      }
+    }
+  ]
+}

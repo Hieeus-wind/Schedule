@@ -1,0 +1,114 @@
+{
+  "id": "dlg_day3_courtroom",
+  "version": "5.0.0",
+  "uiThemeId": "theme_cinematic_story",
+  "tone": "breaking_bad_peaky_blinders",
+  "entryNodeId": "n1_mira_cell",
+  "nodeCount": 2,
+  "nodes": [
+    {
+      "id": "n1_mira_cell",
+      "speakerNpcId": "npc_story_lawyer",
+      "portraitExpression": "confident",
+      "textKey": "dlg.dlg_day3_courtroom.n1_mira_cell.text",
+      "textEn": "Mira Okonkwo, defense counsel. That checkpoint stop was a textbook fishing expedition — no warrant for a sealed cargo van. Play this smart in front of the judge and you walk before dinner.",
+      "textVi": "Mira Okonkwo, luật sư bào chữa. Cú chặn xe vừa rồi là bẫy kiểm tra không có lệnh khám khoang kín. Nghe tôi trước tòa thì cậu ra ngoài trước bữa tối.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day3_courtroom.n1_mira_cell.c1",
+          "labelEn": "Challenge the illegal search warrant head-on.",
+          "labelVi": "Đánh thẳng vào lỗ hổng không có lệnh khám xe.",
+          "nextNodeId": "n2_mira_retainer",
+          "effects": {
+            "trust": {
+              "npc_story_lawyer": 10
+            },
+            "fame": 6,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day3_courtroom.n1_mira_cell.c2",
+          "labelEn": "Point out the hidden compartment wasn't listed on the chain of custody.",
+          "labelVi": "Chỉ ra lỗi biên bản niêm phong tang vật của cảnh sát.",
+          "nextNodeId": "n2_mira_retainer",
+          "effects": {
+            "trust": {
+              "npc_story_lawyer": 15
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": -10
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_day3_courtroom.n1_mira_cell.c3",
+          "labelEn": "Offer a clean fine settlement and keep our front business name out of record.",
+          "labelVi": "Thương lượng nộp phạt sạch để giữ tên doanh nghiệp vỏ bọc khỏi hồ sơ.",
+          "nextNodeId": "n2_mira_retainer",
+          "effects": {
+            "trust": {
+              "npc_story_lawyer": 5
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_mira_retainer",
+      "speakerNpcId": "npc_story_lawyer",
+      "portraitExpression": "calculating",
+      "textKey": "dlg.dlg_day3_courtroom.n2_mira_retainer.text",
+      "textEn": "Case dismissed on procedural error. Now, if you want to survive Meridian's sharks, you need a permanent counselor who sees every invoice — clean and dirty. Are we all-in?",
+      "textVi": "Tòa bác hồ sơ vì sai thủ tục. Giờ nếu muốn sống sót giữa bầy cá mập Meridian, cậu cần một luật sư nắm trọn sổ sách — cả sạch lẫn bẩn. Có tin tôi hoàn toàn không?",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day3_courtroom.n2_mira_retainer.c1",
+          "labelEn": "You're on full retainer, Mira. Open books.",
+          "labelVi": "Cô làm cố vấn toàn phần, Mira. Mở sổ cho cô xem.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_lawyer": 25
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "flag_mira_trusted"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day3_courtroom.n2_mira_retainer.c2",
+          "labelEn": "Courtroom work only. Our backroom stays ours.",
+          "labelVi": "Chỉ việc trên tòa thôi. Hậu trường vẫn là của tụi tôi.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_lawyer": -10
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "flag_mira_guarded"
+            ],
+            "heatDelta": 0
+          }
+        }
+      ]
+    }
+  ]
+}

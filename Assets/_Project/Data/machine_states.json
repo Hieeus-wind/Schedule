@@ -1,0 +1,156 @@
+{
+  "version": "5.0.0",
+  "requiresManualLoadBeforeRun": true,
+  "manualQualityRange": [
+    0.0,
+    1.0
+  ],
+  "workerAutoQualityRange": [
+    0.6,
+    0.85
+  ],
+  "states": [
+    {
+      "id": "Idle",
+      "nameKey": "machine.state.idle.name",
+      "descKey": "machine.state.idle.desc",
+      "allowedTransitions": [
+        "Loaded",
+        "NoPower",
+        "NoWater",
+        "Broken"
+      ],
+      "powerDrawMultiplier": 0.05,
+      "noiseMultiplier": 0.0,
+      "smellMultiplier": 0.0,
+      "indicatorColorHex": "#64748B",
+      "promptKey": "machine.prompt.load_inputs"
+    },
+    {
+      "id": "Loaded",
+      "nameKey": "machine.state.loaded.name",
+      "descKey": "machine.state.loaded.desc",
+      "allowedTransitions": [
+        "Running",
+        "Idle",
+        "NoPower",
+        "NoWater",
+        "Broken"
+      ],
+      "powerDrawMultiplier": 0.15,
+      "noiseMultiplier": 0.1,
+      "smellMultiplier": 0.2,
+      "indicatorColorHex": "#38BDF8",
+      "promptKey": "machine.prompt.start_process"
+    },
+    {
+      "id": "Running",
+      "nameKey": "machine.state.running.name",
+      "descKey": "machine.state.running.desc",
+      "allowedTransitions": [
+        "Done",
+        "NoPower",
+        "NoWater",
+        "Jam",
+        "Overheat",
+        "Broken"
+      ],
+      "powerDrawMultiplier": 1.0,
+      "noiseMultiplier": 1.0,
+      "smellMultiplier": 1.0,
+      "indicatorColorHex": "#22C55E",
+      "promptKey": "machine.prompt.monitor_or_minigame"
+    },
+    {
+      "id": "Done",
+      "nameKey": "machine.state.done.name",
+      "descKey": "machine.state.done.desc",
+      "allowedTransitions": [
+        "Collected",
+        "Idle"
+      ],
+      "powerDrawMultiplier": 0.1,
+      "noiseMultiplier": 0.05,
+      "smellMultiplier": 0.4,
+      "indicatorColorHex": "#FACC15",
+      "promptKey": "machine.prompt.collect_output"
+    },
+    {
+      "id": "Collected",
+      "nameKey": "machine.state.collected.name",
+      "descKey": "machine.state.collected.desc",
+      "allowedTransitions": [
+        "Idle"
+      ],
+      "autoResetToIdleSeconds": 0.5,
+      "powerDrawMultiplier": 0.05,
+      "noiseMultiplier": 0.0,
+      "smellMultiplier": 0.0,
+      "indicatorColorHex": "#94A3B8",
+      "promptKey": "machine.prompt.ready"
+    }
+  ],
+  "faults": [
+    {
+      "id": "NoPower",
+      "nameKey": "machine.fault.no_power.name",
+      "descKey": "machine.fault.no_power.desc",
+      "severity": "medium",
+      "pausesProgress": true,
+      "destroysBatchAfterSeconds": 0,
+      "heatDelta": 0,
+      "smellDelta": 0,
+      "recoveryAction": "restore_grid_or_generator",
+      "indicatorColorHex": "#F59E0B"
+    },
+    {
+      "id": "NoWater",
+      "nameKey": "machine.fault.no_water.name",
+      "descKey": "machine.fault.no_water.desc",
+      "severity": "medium",
+      "pausesProgress": true,
+      "destroysBatchAfterSeconds": 300,
+      "heatDelta": 0,
+      "smellDelta": 0,
+      "recoveryAction": "refill_water_tank_or_can",
+      "indicatorColorHex": "#0EA5E9"
+    },
+    {
+      "id": "Jam",
+      "nameKey": "machine.fault.jam.name",
+      "descKey": "machine.fault.jam.desc",
+      "severity": "high",
+      "pausesProgress": true,
+      "destroysBatchAfterSeconds": 180,
+      "heatDelta": 2,
+      "smellDelta": 4,
+      "recoveryAction": "pull_unjam_lever_minigame",
+      "indicatorColorHex": "#F97316"
+    },
+    {
+      "id": "Overheat",
+      "nameKey": "machine.fault.overheat.name",
+      "descKey": "machine.fault.overheat.desc",
+      "severity": "critical",
+      "pausesProgress": true,
+      "destroysBatchAfterSeconds": 60,
+      "heatDelta": 12,
+      "smellDelta": 25,
+      "recoveryAction": "vent_valve_cooldown",
+      "indicatorColorHex": "#EF4444"
+    },
+    {
+      "id": "Broken",
+      "nameKey": "machine.fault.broken.name",
+      "descKey": "machine.fault.broken.desc",
+      "severity": "critical",
+      "pausesProgress": true,
+      "destroysBatchAfterSeconds": 0,
+      "heatDelta": 0,
+      "smellDelta": 5,
+      "recoveryAction": "repair_with_toolkit_or_technician",
+      "repairCostPercentOfMachine": 0.15,
+      "indicatorColorHex": "#DC2626"
+    }
+  ]
+}

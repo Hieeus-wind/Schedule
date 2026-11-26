@@ -676,3 +676,981 @@ PROP_WateringCan,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_WateringCan
 PROP_WoodVarnish,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_WoodVarnish.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
 PROP_YeastCulture,model_3d,prop,Assets/_Project/Art/Models/Props/PROP_YeastCulture.fbx,300-1000,"Low-poly stylized prop, UV mapped to palette_main.png, Bevel 1-2 seg",ready
 palette_main,texture,material_palette,Assets/_Project/Art/Materials/palette_main.png,N/A,"512x512 16x16 color palette atlas, Filter=Point, Compression=None",ready
+TEX_Palette_Main,texture_2d,material_atlas,Assets/_Project/Art/Materials/palette_main.png,N/A,"512x512 16x16 palette atlas (Point, No Compression)",ready
+TEX_Trim_Urban_v2,texture_2d,material_trim,Assets/_Project/Art/Materials/trim_urban_v2.png,N/A,"1024x1024 urban trim sheet (brick, wood, metal, door trim, signage)",ready
+INT_SmallShop,model_3d,interior_pocket,Assets/_Project/Art/Models/Interiors/INT_SmallShop.fbx,4000-12000,"Interior Pocket 1: Small Shop (Hardware/Pawn/Fish/Fabric), y=-500 baked lighting",ready
+INT_MediumShop,model_3d,interior_pocket,Assets/_Project/Art/Models/Interiors/INT_MediumShop.fbx,4000-12000,"Interior Pocket 2: Medium Shop (Garden/Electronics/Liquor/AutoParts), y=-500 baked lighting",ready
+INT_Supermarket,model_3d,interior_pocket,Assets/_Project/Art/Models/Interiors/INT_Supermarket.fbx,4000-12000,"Interior Pocket 3: Large Supermarket with shelves, baskets, checkout & cameras",ready
+INT_Restaurant,model_3d,interior_pocket,Assets/_Project/Art/Models/Interiors/INT_Restaurant.fbx,4000-12000,"Interior Pocket 4: Sit-down Restaurant (8 cuisine variants, 36 dishes)",ready
+INT_Cafe,model_3d,interior_pocket,Assets/_Project/Art/Models/Interiors/INT_Cafe.fbx,4000-12000,Interior Pocket 5: Meridian Cafe interior pocket,ready
+INT_BarClubPub,model_3d,interior_pocket,Assets/_Project/Art/Models/Interiors/INT_BarClubPub.fbx,4000-12000,Interior Pocket 6: Bar / Club / Peaky Pub with darts & pool,ready
+INT_ClothingStore,model_3d,interior_pocket,Assets/_Project/Art/Models/Interiors/INT_ClothingStore.fbx,4000-12000,Interior Pocket 7: Clothing Store with try-on mirror,ready
+INT_Barbershop,model_3d,interior_pocket,Assets/_Project/Art/Models/Interiors/INT_Barbershop.fbx,4000-12000,Interior Pocket 8: Barbershop with styling chair & gossip NPC,ready
+INT_Bank,model_3d,interior_pocket,Assets/_Project/Art/Models/Interiors/INT_Bank.fbx,4000-12000,Interior Pocket 9: MetroBank branch interior pocket,ready
+INT_PlayerHomeWorkshop,model_3d,interior_pocket,Assets/_Project/Art/Models/Interiors/INT_PlayerHomeWorkshop.fbx,4000-12000,"Interior Pocket 10: Player Apartment / Workshop with bed, mirror & Drop Box",ready
+INT_NightMarket_ArchBridge,model_3d,interior_pocket,Assets/_Project/Art/Models/Interiors/INT_NightMarket_ArchBridge.fbx,4000-12000,"Interior Pocket 11: Arch Bridge Public Night Market (40 stalls, 18:00-04:00)",ready
+INT_NightMarket_Underground,model_3d,interior_pocket,Assets/_Project/Art/Models/Interiors/INT_NightMarket_Underground.fbx,4000-12000,"Interior Pocket 12: Underground Black Market (Fixer, Auctions, Serial Scrub)",ready
+CHAR_Accessory_01,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Accessory_01.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Accessory_02,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Accessory_02.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Accessory_03,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Accessory_03.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Accessory_04,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Accessory_04.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Accessory_05,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Accessory_05.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Accessory_06,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Accessory_06.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Accessory_07,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Accessory_07.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Accessory_08,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Accessory_08.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Accessory_09,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Accessory_09.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Accessory_10,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Accessory_10.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bag_01,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bag_01.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bag_02,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bag_02.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bag_03,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bag_03.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bag_04,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bag_04.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bag_05,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bag_05.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bag_06,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bag_06.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bag_07,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bag_07.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bag_08,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bag_08.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Beard_01,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Beard_01.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Beard_02,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Beard_02.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Beard_03,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Beard_03.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Beard_04,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Beard_04.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Beard_05,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Beard_05.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Beard_06,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Beard_06.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Beard_07,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Beard_07.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Beard_08,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Beard_08.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Beard_09,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Beard_09.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Beard_10,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Beard_10.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Bottom_01,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_01.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_02,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_02.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_03,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_03.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_04,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_04.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_05,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_05.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_06,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_06.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_07,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_07.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_08,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_08.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_09,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_09.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_10,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_10.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_11,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_11.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_12,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_12.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_13,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_13.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_14,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_14.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_15,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_15.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_16,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_16.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_17,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_17.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_18,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_18.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_19,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_19.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Bottom_20,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Bottom_20.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Glasses_01,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Glasses_01.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Glasses_02,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Glasses_02.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Glasses_03,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Glasses_03.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Glasses_04,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Glasses_04.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Glasses_05,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Glasses_05.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Glasses_06,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Glasses_06.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Glasses_07,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Glasses_07.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Glasses_08,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Glasses_08.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Hair_01,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_01.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_02,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_02.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_03,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_03.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_04,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_04.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_05,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_05.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_06,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_06.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_07,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_07.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_08,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_08.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_09,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_09.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_10,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_10.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_11,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_11.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_12,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_12.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_13,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_13.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_14,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_14.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_15,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_15.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_16,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_16.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_17,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_17.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_18,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_18.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_19,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_19.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_20,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_20.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_21,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_21.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_22,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_22.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_23,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_23.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hair_24,model_3d,character_hair,Assets/_Project/Art/Models/Characters/Hair/CHAR_Hair_24.fbx,300-1200,"Art V2 sculpted 3D low-poly hair/beard block (<0.60 vol/bbox, Vertex Color AO)",ready
+CHAR_Hat_01,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Hat_01.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Hat_02,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Hat_02.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Hat_03,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Hat_03.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Hat_04,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Hat_04.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Hat_05,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Hat_05.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Hat_06,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Hat_06.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Hat_07,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Hat_07.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Hat_08,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Hat_08.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Hat_09,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Hat_09.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Hat_10,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Hat_10.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Hat_11,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Hat_11.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Hat_12,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Hat_12.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Shoes_01,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Shoes_01.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Shoes_02,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Shoes_02.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Shoes_03,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Shoes_03.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Shoes_04,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Shoes_04.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Shoes_05,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Shoes_05.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Shoes_06,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Shoes_06.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Shoes_07,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Shoes_07.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Shoes_08,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Shoes_08.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Shoes_09,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Shoes_09.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Shoes_10,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Shoes_10.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_01,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_01.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_02,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_02.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_03,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_03.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_04,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_04.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_05,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_05.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_06,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_06.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_07,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_07.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_08,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_08.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_09,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_09.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_10,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_10.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_11,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_11.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_12,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_12.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_13,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_13.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_14,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_14.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_15,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_15.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_16,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_16.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_17,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_17.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_18,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_18.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_19,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_19.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_20,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_20.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_21,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_21.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_22,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_22.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_23,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_23.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_24,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_24.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_25,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_25.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_26,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_26.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_27,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_27.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_28,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_28.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_29,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_29.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+CHAR_Top_30,model_3d,character_clothing,Assets/_Project/Art/Models/Characters/Clothing/CHAR_Top_30.fbx,400-1500,Art V2 modular clothing piece sharing Base_NPC_V2 skeleton (Skinned Mesh Combine),ready
+DoorUnit_Apartment_Metal,model_3d,housekit_doorunit,Assets/_Project/Art/Models/Buildings/DoorUnit_Apartment_Metal.fbx,1500-3500,"Art V2 detached DoorUnit (Door_Pivot, Peephole_Slide, Foyer 1.5m, Window_Glow_Mesh)",ready
+DoorUnit_Faction_Vault,model_3d,housekit_doorunit,Assets/_Project/Art/Models/Buildings/DoorUnit_Faction_Vault.fbx,1500-3500,"Art V2 detached DoorUnit (Door_Pivot, Peephole_Slide, Foyer 1.5m, Window_Glow_Mesh)",ready
+DoorUnit_Industrial_Hatch,model_3d,housekit_doorunit,Assets/_Project/Art/Models/Buildings/DoorUnit_Industrial_Hatch.fbx,1500-3500,"Art V2 detached DoorUnit (Door_Pivot, Peephole_Slide, Foyer 1.5m, Window_Glow_Mesh)",ready
+DoorUnit_Peephole_Underground,model_3d,housekit_doorunit,Assets/_Project/Art/Models/Buildings/DoorUnit_Peephole_Underground.fbx,1500-3500,"Art V2 detached DoorUnit (Door_Pivot, Peephole_Slide, Foyer 1.5m, Window_Glow_Mesh)",ready
+DoorUnit_Reinforced_Steel,model_3d,housekit_doorunit,Assets/_Project/Art/Models/Buildings/DoorUnit_Reinforced_Steel.fbx,1500-3500,"Art V2 detached DoorUnit (Door_Pivot, Peephole_Slide, Foyer 1.5m, Window_Glow_Mesh)",ready
+DoorUnit_Rusty_Tin,model_3d,housekit_doorunit,Assets/_Project/Art/Models/Buildings/DoorUnit_Rusty_Tin.fbx,1500-3500,"Art V2 detached DoorUnit (Door_Pivot, Peephole_Slide, Foyer 1.5m, Window_Glow_Mesh)",ready
+DoorUnit_Shop_Glass,model_3d,housekit_doorunit,Assets/_Project/Art/Models/Buildings/DoorUnit_Shop_Glass.fbx,1500-3500,"Art V2 detached DoorUnit (Door_Pivot, Peephole_Slide, Foyer 1.5m, Window_Glow_Mesh)",ready
+DoorUnit_Villa_Double,model_3d,housekit_doorunit,Assets/_Project/Art/Models/Buildings/DoorUnit_Villa_Double.fbx,1500-3500,"Art V2 detached DoorUnit (Door_Pivot, Peephole_Slide, Foyer 1.5m, Window_Glow_Mesh)",ready
+DoorUnit_Wood_A,model_3d,housekit_doorunit,Assets/_Project/Art/Models/Buildings/DoorUnit_Wood_A.fbx,1500-3500,"Art V2 detached DoorUnit (Door_Pivot, Peephole_Slide, Foyer 1.5m, Window_Glow_Mesh)",ready
+DoorUnit_Wood_B,model_3d,housekit_doorunit,Assets/_Project/Art/Models/Buildings/DoorUnit_Wood_B.fbx,1500-3500,"Art V2 detached DoorUnit (Door_Pivot, Peephole_Slide, Foyer 1.5m, Window_Glow_Mesh)",ready
+HK2_Porch_ConcreteCorridor,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Porch_ConcreteCorridor.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Porch_GlassTerrace,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Porch_GlassTerrace.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Porch_SteelStoop,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Porch_SteelStoop.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Porch_TinAwning,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Porch_TinAwning.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Porch_WoodVeranda,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Porch_WoodVeranda.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Porch_WroughtIron,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Porch_WroughtIron.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_ACUnit,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_ACUnit.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_BillboardLight,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_BillboardLight.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_ChimneyBrick,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_ChimneyBrick.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_Clothesline,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_Clothesline.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_Drainpipe,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_Drainpipe.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_FabricAwning,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_FabricAwning.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_FireEscape,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_FireEscape.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_FishingNetRack,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_FishingNetRack.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_FlagBanner,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_FlagBanner.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_FlowerBox,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_FlowerBox.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_GraffitiDecal,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_GraffitiDecal.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_IvyVines,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_IvyVines.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_LanternString,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_LanternString.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_MailboxWall,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_MailboxWall.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_MeterBox,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_MeterBox.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_NeonSignHoriz,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_NeonSignHoriz.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_NeonSignVert,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_NeonSignVert.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_SatelliteDish,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_SatelliteDish.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_SiloPipe,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_SiloPipe.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_SolarPanel,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_SolarPanel.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_VentDuct,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_VentDuct.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_WallCam,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_WallCam.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_WaterTank,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_WaterTank.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Prop_WoodShutter,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Prop_WoodShutter.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Roof_BarnGambrel,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Roof_BarnGambrel.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Roof_CorrugatedShed,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Roof_CorrugatedShed.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Roof_FlatParapet,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Roof_FlatParapet.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Roof_GlassModern,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Roof_GlassModern.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Roof_MansardSlate,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Roof_MansardSlate.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Roof_TiledGable,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Roof_TiledGable.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Win_AptSliding,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Win_AptSliding.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Win_ArchedVintage,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Win_ArchedVintage.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Win_BarredAlley,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Win_BarredAlley.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Win_ColonialShutter,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Win_ColonialShutter.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Win_IndustrialGrid,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Win_IndustrialGrid.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Win_ModernCurtain,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Win_ModernCurtain.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Win_ShopDisplay,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Win_ShopDisplay.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_Win_SuburbanBay,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_Win_SuburbanBay.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_downtown_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_downtown_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_downtown_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_downtown_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_downtown_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_downtown_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_downtown_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_downtown_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_downtown_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_downtown_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_downtown_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_downtown_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_downtown_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_downtown_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_downtown_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_downtown_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_downtown_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_downtown_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_downtown_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_downtown_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_downtown_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_downtown_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_downtown_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_downtown_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_forge_industrial_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_forge_industrial_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_forge_industrial_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_forge_industrial_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_forge_industrial_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_forge_industrial_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_forge_industrial_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_forge_industrial_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_forge_industrial_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_forge_industrial_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_forge_industrial_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_forge_industrial_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_forge_industrial_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_forge_industrial_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_forge_industrial_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_forge_industrial_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_forge_industrial_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_forge_industrial_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_forge_industrial_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_forge_industrial_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_forge_industrial_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_forge_industrial_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_forge_industrial_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_forge_industrial_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_golden_hills_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_golden_hills_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_golden_hills_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_golden_hills_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_golden_hills_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_golden_hills_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_golden_hills_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_golden_hills_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_golden_hills_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_golden_hills_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_golden_hills_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_golden_hills_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_golden_hills_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_golden_hills_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_golden_hills_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_golden_hills_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_golden_hills_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_golden_hills_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_golden_hills_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_golden_hills_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_golden_hills_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_golden_hills_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_golden_hills_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_golden_hills_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_green_river_apts_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_green_river_apts_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_green_river_apts_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_green_river_apts_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_green_river_apts_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_green_river_apts_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_green_river_apts_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_green_river_apts_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_green_river_apts_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_green_river_apts_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_green_river_apts_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_green_river_apts_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_green_river_apts_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_green_river_apts_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_green_river_apts_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_green_river_apts_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_green_river_apts_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_green_river_apts_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_green_river_apts_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_green_river_apts_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_green_river_apts_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_green_river_apts_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_green_river_apts_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_green_river_apts_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_greenfield_farms_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_greenfield_farms_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_greenfield_farms_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_greenfield_farms_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_greenfield_farms_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_greenfield_farms_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_greenfield_farms_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_greenfield_farms_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_greenfield_farms_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_greenfield_farms_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_greenfield_farms_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_greenfield_farms_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_greenfield_farms_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_greenfield_farms_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_greenfield_farms_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_greenfield_farms_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_greenfield_farms_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_greenfield_farms_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_greenfield_farms_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_greenfield_farms_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_greenfield_farms_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_greenfield_farms_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_greenfield_farms_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_greenfield_farms_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_lighthouse_island_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_lighthouse_island_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_lighthouse_island_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_lighthouse_island_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_lighthouse_island_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_lighthouse_island_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_lighthouse_island_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_lighthouse_island_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_lighthouse_island_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_lighthouse_island_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_lighthouse_island_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_lighthouse_island_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_lighthouse_island_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_lighthouse_island_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_lighthouse_island_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_lighthouse_island_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_lighthouse_island_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_lighthouse_island_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_lighthouse_island_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_lighthouse_island_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_lighthouse_island_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_lighthouse_island_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_lighthouse_island_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_lighthouse_island_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_maple_suburbs_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_maple_suburbs_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_maple_suburbs_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_maple_suburbs_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_maple_suburbs_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_maple_suburbs_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_maple_suburbs_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_maple_suburbs_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_maple_suburbs_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_maple_suburbs_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_maple_suburbs_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_maple_suburbs_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_maple_suburbs_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_maple_suburbs_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_maple_suburbs_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_maple_suburbs_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_maple_suburbs_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_maple_suburbs_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_maple_suburbs_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_maple_suburbs_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_maple_suburbs_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_maple_suburbs_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_maple_suburbs_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_maple_suburbs_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meadow_airfield_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meadow_airfield_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meadow_airfield_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meadow_airfield_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meadow_airfield_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meadow_airfield_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meadow_airfield_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meadow_airfield_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meadow_airfield_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meadow_airfield_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meadow_airfield_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meadow_airfield_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meadow_airfield_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meadow_airfield_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meadow_airfield_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meadow_airfield_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meadow_airfield_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meadow_airfield_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meadow_airfield_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meadow_airfield_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meadow_airfield_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meadow_airfield_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meadow_airfield_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meadow_airfield_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meridian_port_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meridian_port_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meridian_port_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meridian_port_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meridian_port_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meridian_port_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meridian_port_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meridian_port_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meridian_port_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meridian_port_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meridian_port_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meridian_port_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meridian_port_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meridian_port_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meridian_port_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meridian_port_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meridian_port_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meridian_port_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meridian_port_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meridian_port_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meridian_port_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meridian_port_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_meridian_port_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_meridian_port_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_neon_strip_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_neon_strip_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_neon_strip_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_neon_strip_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_neon_strip_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_neon_strip_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_neon_strip_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_neon_strip_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_neon_strip_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_neon_strip_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_neon_strip_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_neon_strip_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_neon_strip_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_neon_strip_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_neon_strip_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_neon_strip_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_neon_strip_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_neon_strip_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_neon_strip_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_neon_strip_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_neon_strip_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_neon_strip_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_neon_strip_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_neon_strip_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_old_town_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_old_town_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_old_town_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_old_town_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_old_town_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_old_town_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_old_town_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_old_town_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_old_town_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_old_town_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_old_town_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_old_town_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_pine_forest_mine_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_pine_forest_mine_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_pine_forest_mine_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_pine_forest_mine_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_pine_forest_mine_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_pine_forest_mine_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_pine_forest_mine_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_pine_forest_mine_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_pine_forest_mine_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_pine_forest_mine_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_pine_forest_mine_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_pine_forest_mine_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_pine_forest_mine_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_pine_forest_mine_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_pine_forest_mine_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_pine_forest_mine_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_pine_forest_mine_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_pine_forest_mine_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_pine_forest_mine_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_pine_forest_mine_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_pine_forest_mine_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_pine_forest_mine_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_pine_forest_mine_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_pine_forest_mine_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_salt_rock_village_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_salt_rock_village_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_salt_rock_village_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_salt_rock_village_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_salt_rock_village_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_salt_rock_village_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_salt_rock_village_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_salt_rock_village_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_salt_rock_village_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_salt_rock_village_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_salt_rock_village_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_salt_rock_village_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_salt_rock_village_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_salt_rock_village_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_salt_rock_village_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_salt_rock_village_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_salt_rock_village_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_salt_rock_village_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_salt_rock_village_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_salt_rock_village_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_salt_rock_village_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_salt_rock_village_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_salt_rock_village_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_salt_rock_village_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_tin_slums_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_tin_slums_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_tin_slums_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_tin_slums_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_tin_slums_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_tin_slums_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_tin_slums_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_tin_slums_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_tin_slums_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_tin_slums_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_tin_slums_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_tin_slums_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_tin_slums_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_tin_slums_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_tin_slums_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_tin_slums_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_tin_slums_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_tin_slums_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_tin_slums_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_tin_slums_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_tin_slums_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_tin_slums_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_tin_slums_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_tin_slums_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_underground_network_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_underground_network_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_underground_network_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_underground_network_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_underground_network_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_underground_network_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_underground_network_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_underground_network_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_underground_network_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_underground_network_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_underground_network_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_underground_network_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_underground_network_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_underground_network_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_underground_network_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_underground_network_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_underground_network_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_underground_network_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_underground_network_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_underground_network_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_underground_network_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_underground_network_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_underground_network_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_underground_network_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_university_hospital_Body_01,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_university_hospital_Body_01.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_university_hospital_Body_02,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_university_hospital_Body_02.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_university_hospital_Body_03,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_university_hospital_Body_03.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_university_hospital_Body_04,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_university_hospital_Body_04.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_university_hospital_Body_05,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_university_hospital_Body_05.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_university_hospital_Body_06,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_university_hospital_Body_06.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_university_hospital_Body_07,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_university_hospital_Body_07.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_university_hospital_Body_08,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_university_hospital_Body_08.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_university_hospital_Body_09,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_university_hospital_Body_09.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_university_hospital_Body_10,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_university_hospital_Body_10.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_university_hospital_Body_11,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_university_hospital_Body_11.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+HK2_university_hospital_Body_12,model_3d,housekit_v2,Assets/_Project/Art/Models/Buildings/HK2_university_hospital_Body_12.fbx,3000-12000,"Art V2 HouseKit v2 modular piece (Bevel 2-3 seg, Vertex Color AO, Trim_Urban_v2)",ready
+ICO_Cloth_Accessory_01,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Accessory_01.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Accessory_02,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Accessory_02.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Accessory_03,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Accessory_03.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Accessory_04,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Accessory_04.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Accessory_05,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Accessory_05.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Accessory_06,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Accessory_06.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Accessory_07,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Accessory_07.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Accessory_08,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Accessory_08.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Accessory_09,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Accessory_09.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Accessory_10,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Accessory_10.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bag_01,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bag_01.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bag_02,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bag_02.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bag_03,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bag_03.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bag_04,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bag_04.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bag_05,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bag_05.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bag_06,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bag_06.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bag_07,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bag_07.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bag_08,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bag_08.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_01,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_01.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_02,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_02.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_03,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_03.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_04,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_04.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_05,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_05.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_06,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_06.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_07,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_07.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_08,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_08.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_09,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_09.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_10,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_10.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_11,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_11.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_12,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_12.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_13,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_13.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_14,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_14.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_15,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_15.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_16,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_16.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_17,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_17.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_18,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_18.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_19,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_19.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Bottom_20,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Bottom_20.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Glasses_01,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Glasses_01.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Glasses_02,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Glasses_02.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Glasses_03,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Glasses_03.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Glasses_04,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Glasses_04.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Glasses_05,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Glasses_05.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Glasses_06,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Glasses_06.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Glasses_07,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Glasses_07.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Glasses_08,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Glasses_08.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Hat_01,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Hat_01.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Hat_02,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Hat_02.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Hat_03,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Hat_03.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Hat_04,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Hat_04.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Hat_05,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Hat_05.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Hat_06,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Hat_06.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Hat_07,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Hat_07.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Hat_08,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Hat_08.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Hat_09,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Hat_09.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Hat_10,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Hat_10.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Hat_11,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Hat_11.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Hat_12,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Hat_12.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Shoes_01,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Shoes_01.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Shoes_02,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Shoes_02.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Shoes_03,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Shoes_03.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Shoes_04,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Shoes_04.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Shoes_05,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Shoes_05.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Shoes_06,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Shoes_06.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Shoes_07,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Shoes_07.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Shoes_08,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Shoes_08.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Shoes_09,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Shoes_09.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Shoes_10,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Shoes_10.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_01,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_01.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_02,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_02.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_03,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_03.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_04,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_04.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_05,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_05.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_06,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_06.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_07,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_07.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_08,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_08.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_09,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_09.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_10,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_10.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_11,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_11.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_12,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_12.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_13,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_13.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_14,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_14.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_15,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_15.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_16,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_16.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_17,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_17.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_18,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_18.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_19,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_19.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_20,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_20.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_21,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_21.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_22,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_22.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_23,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_23.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_24,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_24.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_25,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_25.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_26,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_26.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_27,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_27.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_28,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_28.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_29,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_29.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Cloth_Top_30,icon_2d,icon_clothing,Assets/_Project/Art/Icons/ICO_Cloth_Top_30.png,N/A,256x256 stylized PNG icon (clothing.json),ready
+ICO_Fish_AmberGrouper,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_AmberGrouper.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_BlackCod,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_BlackCod.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_BlueCrab,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_BlueCrab.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_BridgeBream,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_BridgeBream.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_CopperSalmon,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_CopperSalmon.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_CrimsonTuna,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_CrimsonTuna.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_DockMackerel,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_DockMackerel.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_EmeraldWrasse,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_EmeraldWrasse.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_FarmTilapia,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_FarmTilapia.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_FoundryLoach,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_FoundryLoach.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_GhostSquid,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_GhostSquid.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_GoldenKoi,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_GoldenKoi.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_GreenAnchovy,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_GreenAnchovy.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_HarborFlounder,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_HarborFlounder.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_HarborOctopus,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_HarborOctopus.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_HarborSardine,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_HarborSardine.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_IvorySturgeon,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_IvorySturgeon.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_JadeRay,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_JadeRay.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_LamCarp,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_LamCarp.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_LanternAngler,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_LanternAngler.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_LegGoldenHarborKing,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_LegGoldenHarborKing.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_LegLamRiverDragon,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_LegLamRiverDragon.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_LegMeridianLeviathan,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_LegMeridianLeviathan.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_LegSaltRockEmperor,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_LegSaltRockEmperor.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_LegSewerCrownEel,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_LegSewerCrownEel.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_MeridianSeabass,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_MeridianSeabass.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_MoonJelly,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_MoonJelly.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_MudCatfish,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_MudCatfish.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_NeonEel,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_NeonEel.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_PineTrout,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_PineTrout.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_PipeCrawfish,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_PipeCrawfish.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_RedSnapper,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_RedSnapper.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_RiverPerch,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_RiverPerch.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_RockLobster,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_RockLobster.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_RustBarbel,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_RustBarbel.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_SaltGoby,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_SaltGoby.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_SaltManta,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_SaltManta.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_SewerBlindfish,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_SewerBlindfish.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_SilverMullet,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_SilverMullet.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_SilverPike,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_SilverPike.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_StormBarracuda,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_StormBarracuda.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_SunDorado,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_SunDorado.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_SwordMarlin,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_SwordMarlin.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_TigerPrawn,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_TigerPrawn.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Fish_VelvetSnapper,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Fish_VelvetSnapper.png,N/A,256x256 stylized PNG icon (fish.json),ready
+ICO_Food_ApplePieSlice,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_ApplePieSlice.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_ArtisanSteakFrites,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_ArtisanSteakFrites.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_BrickOvenPizza,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_BrickOvenPizza.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_CarneAsadaTacos,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_CarneAsadaTacos.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_CharcoalYakitori,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_CharcoalYakitori.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_ClamChowderBowl,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_ClamChowderBowl.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_ColdBrewTonic,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_ColdBrewTonic.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_CrabNoodleSoup,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_CrabNoodleSoup.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_CrabPlatter,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_CrabPlatter.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Food_CrispyBanhMi,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_CrispyBanhMi.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_CrispyGyoza,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_CrispyGyoza.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_DoubleSmashBurger,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_DoubleSmashBurger.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_EspressoDoppio,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_EspressoDoppio.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_FishAndChips,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Food_FishAndChips.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_GarlicButterPrawns,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_GarlicButterPrawns.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_GingerAlePint,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_GingerAlePint.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_GrilledSeabass,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_GrilledSeabass.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_HarborSashimiSet,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_HarborSashimiSet.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_HorchataCooler,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_HorchataCooler.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_IcedMilkCoffee,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_IcedMilkCoffee.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_JalapenoCornSoup,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_JalapenoCornSoup.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_LemongrassRice,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_LemongrassRice.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_LoadedChiliFries,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_LoadedChiliFries.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_MaplePancakeStack,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_MaplePancakeStack.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_MatchaHighballMocktail,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_MatchaHighballMocktail.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_MeridianPho,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_MeridianPho.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_MidnightRamen,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_MidnightRamen.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_PretzelBeerCheese,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_PretzelBeerCheese.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_QuinoaPowerBowl,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_QuinoaPowerBowl.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_RisottoNero,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_RisottoNero.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_SaltRockCrabPlatter,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_SaltRockCrabPlatter.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_SearedSalmonPlate,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_SearedSalmonPlate.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_ShepherdsPie,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_ShepherdsPie.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_SmokedMackerelSkewers,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_SmokedMackerelSkewers.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_SmokyEnchiladas,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_SmokyEnchiladas.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_TiramisuClassic,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_TiramisuClassic.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Food_TrufflePasta,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_TrufflePasta.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Food_ValdoroTrufflePasta,icon_2d,icon_food,Assets/_Project/Art/Icons/ICO_Food_ValdoroTrufflePasta.png,N/A,256x256 stylized PNG icon (foods.json),ready
+ICO_Item_AntiqueCompass,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_AntiqueCompass.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_AntiqueVase,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_AntiqueVase.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_BaitGlowLure,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_BaitGlowLure.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_BaitLegendary,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_BaitLegendary.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_BaitShrimp,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_BaitShrimp.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_BaitWorm,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_BaitWorm.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_BugDetector,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_BugDetector.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_BulkyCrate,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_BulkyCrate.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_CrabTrap,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_CrabTrap.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_DartsSet,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_DartsSet.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_DiceSet,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_DiceSet.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_HotwireKit,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_HotwireKit.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_LegendaryFishTrophy,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Item_LegendaryFishTrophy.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_LockpickKit,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_LockpickKit.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_PokerDeck,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_PokerDeck.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_Rod_T1,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_Rod_T1.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_Rod_T2,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_Rod_T2.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_Rod_T3,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_Rod_T3.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_Rod_T4,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_Rod_T4.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_SerialGrinder,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_SerialGrinder.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_WateringCan_T1,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_WateringCan_T1.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_WateringCan_T2,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_WateringCan_T2.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Item_WateringCan_T3,icon_2d,icon_item,Assets/_Project/Art/Icons/ICO_Item_WateringCan_T3.png,N/A,256x256 stylized PNG icon (items.json),ready
+ICO_Portrait_Hero_ChefLinh,icon_2d,icon_portrait,Assets/_Project/Art/Icons/ICO_Portrait_Hero_ChefLinh.png,N/A,256x256 stylized PNG icon (special_npcs.json),ready
+ICO_Portrait_Hero_Danny,icon_2d,icon_portrait,Assets/_Project/Art/Icons/ICO_Portrait_Hero_Danny.png,N/A,256x256 stylized PNG icon (special_npcs.json),ready
+ICO_Portrait_Hero_DrPriya,icon_2d,icon_portrait,Assets/_Project/Art/Icons/ICO_Portrait_Hero_DrPriya.png,N/A,256x256 stylized PNG icon (special_npcs.json),ready
+ICO_Portrait_Hero_Fiona,icon_2d,icon_portrait,Assets/_Project/Art/Icons/ICO_Portrait_Hero_Fiona.png,N/A,256x256 stylized PNG icon (special_npcs.json),ready
+ICO_Portrait_Hero_GreyBears,icon_2d,icon_portrait,Assets/_Project/Art/Icons/ICO_Portrait_Hero_GreyBears.png,N/A,256x256 stylized PNG icon (special_npcs.json),ready
+ICO_Portrait_Hero_Gus,icon_2d,icon_portrait,Assets/_Project/Art/Icons/ICO_Portrait_Hero_Gus.png,N/A,256x256 stylized PNG icon (special_npcs.json),ready
+ICO_Portrait_Hero_LuciaValdoro,icon_2d,icon_portrait,Assets/_Project/Art/Icons/ICO_Portrait_Hero_LuciaValdoro.png,N/A,256x256 stylized PNG icon (special_npcs.json),ready
+ICO_Portrait_Hero_MarcusFade,icon_2d,icon_portrait,Assets/_Project/Art/Icons/ICO_Portrait_Hero_MarcusFade.png,N/A,256x256 stylized PNG icon (special_npcs.json),ready
+ICO_Portrait_Hero_MayorCalloway,icon_2d,icon_portrait,Assets/_Project/Art/Icons/ICO_Portrait_Hero_MayorCalloway.png,N/A,256x256 stylized PNG icon (special_npcs.json),ready
+ICO_Portrait_Hero_OngBao,icon_2d,icon_portrait,Assets/_Project/Art/Icons/ICO_Portrait_Hero_OngBao.png,N/A,256x256 stylized PNG icon (special_npcs.json),ready
+ICO_Veh_ArmoredVan,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_ArmoredVan.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_Bicycle,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_Bicycle.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_BoxTruck,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_BoxTruck.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_CityBus,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_CityBus.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_EBike,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_EBike.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_FactionCustom,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_FactionCustom.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_FishingTrawler,icon_2d,icon_fish,Assets/_Project/Art/Icons/ICO_Veh_FishingTrawler.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_Hatchback,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_Hatchback.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_Helicopter,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_Helicopter.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_LuxurySedan,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_LuxurySedan.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_Moped,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_Moped.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_Motorcycle,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_Motorcycle.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_Pickup,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_Pickup.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_SUV,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_SUV.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_Scooter,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_Scooter.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_Sedan,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_Sedan.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_Skateboard,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_Skateboard.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_SmallBoat,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_SmallBoat.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_Speedboat,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_Speedboat.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_SportsCar,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_SportsCar.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_Taxi,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_Taxi.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+ICO_Veh_Van,icon_2d,icon_vehicle,Assets/_Project/Art/Icons/ICO_Veh_Van.png,N/A,256x256 stylized PNG icon (vehicles.json),ready
+NPC_Special_Hero_ChefLinh,model_3d,character_hero,Assets/_Project/Art/Models/Characters/NPC_Special_Hero_ChefLinh.fbx,6000-9000,"Art V2 Hero NPC (<0.60 vol/bbox, sculpted face/hair, Vertex Color AO, Humanoid rig)",ready
+NPC_Special_Hero_Danny,model_3d,character_hero,Assets/_Project/Art/Models/Characters/NPC_Special_Hero_Danny.fbx,6000-9000,"Art V2 Hero NPC (<0.60 vol/bbox, sculpted face/hair, Vertex Color AO, Humanoid rig)",ready
+NPC_Special_Hero_DrPriya,model_3d,character_hero,Assets/_Project/Art/Models/Characters/NPC_Special_Hero_DrPriya.fbx,6000-9000,"Art V2 Hero NPC (<0.60 vol/bbox, sculpted face/hair, Vertex Color AO, Humanoid rig)",ready
+NPC_Special_Hero_Fiona,model_3d,character_hero,Assets/_Project/Art/Models/Characters/NPC_Special_Hero_Fiona.fbx,6000-9000,"Art V2 Hero NPC (<0.60 vol/bbox, sculpted face/hair, Vertex Color AO, Humanoid rig)",ready
+NPC_Special_Hero_GreyBears,model_3d,character_hero,Assets/_Project/Art/Models/Characters/NPC_Special_Hero_GreyBears.fbx,6000-9000,"Art V2 Hero NPC (<0.60 vol/bbox, sculpted face/hair, Vertex Color AO, Humanoid rig)",ready
+NPC_Special_Hero_Gus,model_3d,character_hero,Assets/_Project/Art/Models/Characters/NPC_Special_Hero_Gus.fbx,6000-9000,"Art V2 Hero NPC (<0.60 vol/bbox, sculpted face/hair, Vertex Color AO, Humanoid rig)",ready
+NPC_Special_Hero_LuciaValdoro,model_3d,character_hero,Assets/_Project/Art/Models/Characters/NPC_Special_Hero_LuciaValdoro.fbx,6000-9000,"Art V2 Hero NPC (<0.60 vol/bbox, sculpted face/hair, Vertex Color AO, Humanoid rig)",ready
+NPC_Special_Hero_MarcusFade,model_3d,character_hero,Assets/_Project/Art/Models/Characters/NPC_Special_Hero_MarcusFade.fbx,6000-9000,"Art V2 Hero NPC (<0.60 vol/bbox, sculpted face/hair, Vertex Color AO, Humanoid rig)",ready
+NPC_Special_Hero_MayorCalloway,model_3d,character_hero,Assets/_Project/Art/Models/Characters/NPC_Special_Hero_MayorCalloway.fbx,6000-9000,"Art V2 Hero NPC (<0.60 vol/bbox, sculpted face/hair, Vertex Color AO, Humanoid rig)",ready
+NPC_Special_Hero_OngBao,model_3d,character_hero,Assets/_Project/Art/Models/Characters/NPC_Special_Hero_OngBao.fbx,6000-9000,"Art V2 Hero NPC (<0.60 vol/bbox, sculpted face/hair, Vertex Color AO, Humanoid rig)",ready
+PROP_AFrameChalkboardMenu,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_AFrameChalkboardMenu.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_AbandonedSubwayBench,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_AbandonedSubwayBench.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_AirWaterPumpStation,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_AirWaterPumpStation.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_AircraftWheelChockSet,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_AircraftWheelChockSet.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_AnchorRustedIron,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_AnchorRustedIron.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Antique_Compass,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Antique_Compass.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Antique_Vase,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Antique_Vase.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ArcadeClawMachineStreet,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ArcadeClawMachineStreet.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_AtmBankKiosk,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_AtmBankKiosk.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BaggageCartTrolley,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BaggageCartTrolley.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BaitBucketPlastic,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BaitBucketPlastic.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Bait_GlowLure,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Bait_GlowLure.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Bait_LegendaryChum,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Bait_LegendaryChum.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Bait_Shrimp,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Bait_Shrimp.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Bait_Worm,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Bait_Worm.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BalloonDartBoothFrame,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BalloonDartBoothFrame.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BarbedWireGate,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BarbedWireGate.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BeerKegStack,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BeerKegStack.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BenchCastIronOldtown,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BenchCastIronOldtown.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BenchConcreteModern,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BenchConcreteModern.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BenchWoodSlat,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BenchWoodSlat.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BikeRackSteel,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BikeRackSteel.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BillboardHighwayLarge,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BillboardHighwayLarge.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BlackmarketCrateSealed,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BlackmarketCrateSealed.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BollardLightModern,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BollardLightModern.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BollardSteelFixed,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BollardSteelFixed.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BronzeStatuePedestal,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BronzeStatuePedestal.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BulkyMachineCrate,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BulkyMachineCrate.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BuoyChannelMarker,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BuoyChannelMarker.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BusStopBenchSign,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BusStopBenchSign.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_BusStopShelterGlass,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_BusStopShelterGlass.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_CableSpoolWoodLarge,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_CableSpoolWoodLarge.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_CableTrayOverhead,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_CableTrayOverhead.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_CafeBistroTableSet,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_CafeBistroTableSet.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_CampfireStoneRing,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_CampfireStoneRing.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_CctvCameraPole,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_CctvCameraPole.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ChainLinkFencePanel,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ChainLinkFencePanel.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ChessTablePark,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ChessTablePark.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_CoastalBoulderMossy,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_CoastalBoulderMossy.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_CommunityNoticeBoard,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_CommunityNoticeBoard.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ConcreteJerseyBarrier,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ConcreteJerseyBarrier.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ConstructionBarricadeHorse,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ConstructionBarricadeHorse.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_CrabTrap,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_CrabTrap.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_CrabTrapCageStack,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_CrabTrapCageStack.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_CrosswalkStripeSet,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_CrosswalkStripeSet.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_DjSpeakerStackStreet,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_DjSpeakerStackStreet.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_DockTireFender,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_DockTireFender.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_DrainageSluiceGate,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_DrainageSluiceGate.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_DriftwoodLogCluster,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_DriftwoodLogCluster.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ElectricalTransformerBox,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ElectricalTransformerBox.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_EvChargerPillar,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_EvChargerPillar.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FallenPineLogMossy,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FallenPineLogMossy.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FarmWaterTrough,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FarmWaterTrough.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FerryTicketKiosk,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FerryTicketKiosk.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FireHydrantRed,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FireHydrantRed.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FishIceCoolerBox,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FishIceCoolerBox.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Fish_Legendary,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Fish_Legendary.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Fish_LegendaryTrophy,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Fish_LegendaryTrophy.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Fish_Standard,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Fish_Standard.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FishingNetDryingFrame,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FishingNetDryingFrame.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FishingRod_T1,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FishingRod_T1.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FishingRod_T2,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FishingRod_T2.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FishingRod_T3,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FishingRod_T3.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FishingRod_T4,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FishingRod_T4.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FloodlightTowerPort,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FloodlightTowerPort.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FoldingMarketTable,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FoldingMarketTable.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Food_Bowl,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Food_Bowl.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Food_Dish,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Food_Dish.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Food_Plate,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Food_Plate.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Food_Platter,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Food_Platter.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ForkliftParkedProp,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ForkliftParkedProp.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_FuelStorageTankHoriz,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_FuelStorageTankHoriz.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_GantryCraneBaseBumper,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_GantryCraneBaseBumper.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_GardenHoseReel,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_GardenHoseReel.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_GardenSolarStakeLight,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_GardenSolarStakeLight.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_GazeboTimber,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_GazeboTimber.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_GolfFlagPinCup,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_GolfFlagPinCup.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_GraffitiStencilArrow,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_GraffitiStencilArrow.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_HarborBeaconPost,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_HarborBeaconPost.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_HarborCustomsSign,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_HarborCustomsSign.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_HarborMooringBollard,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_HarborMooringBollard.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_HayBaleRound,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_HayBaleRound.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_HayBaleSquareStack,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_HayBaleSquareStack.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_HelipadWindsock,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_HelipadWindsock.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_HospitalCrossWayfinder,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_HospitalCrossWayfinder.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_IbcChemicalToteCage,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_IbcChemicalToteCage.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_IndustrialPipeManifold,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_IndustrialPipeManifold.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_LawnGnomeOrnament,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_LawnGnomeOrnament.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_LifePreserverRingPost,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_LifePreserverRingPost.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_LighthouseFoghornTower,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_LighthouseFoghornTower.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ManholeCoverIron,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ManholeCoverIron.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_MarketStallCanopyBlue,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_MarketStallCanopyBlue.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_MarketStallCanopyRed,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_MarketStallCanopyRed.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_MetroEntranceStair,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_MetroEntranceStair.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_MineCartRustedRail,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_MineCartRustedRail.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_MineTimberSupportBeam,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_MineTimberSupportBeam.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_NeonArchPortal,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_NeonArchPortal.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_NeonDragonArchSign,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_NeonDragonArchSign.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_NeonOpenWindowSign,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_NeonOpenWindowSign.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_NewspaperDispenserBox,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_NewspaperDispenserBox.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_NightMarketLanternPole,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_NightMarketLanternPole.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_NoParkingSign,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_NoParkingSign.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_OneWayArrowSign,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_OneWayArrowSign.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_OutdoorAcCompressorGround,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_OutdoorAcCompressorGround.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ParcelLockerStation,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ParcelLockerStation.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ParkingMeterSingle,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ParkingMeterSingle.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ParkingPayKiosk,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ParkingPayKiosk.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PatioUmbrellaTable,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PatioUmbrellaTable.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PhoneChargingKiosk,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PhoneChargingKiosk.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PicnicTableTimber,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PicnicTableTimber.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PlanterBoxConcrete,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PlanterBoxConcrete.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PlasticStoolCluster,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PlasticStoolCluster.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PoliceCallBox,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PoliceCallBox.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PoolLoungerChair,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PoolLoungerChair.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PortableGeneratorStall,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PortableGeneratorStall.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PostMailboxBlue,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PostMailboxBlue.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PowerLineCableSpan,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PowerLineCableSpan.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PrivatePropertyGateSign,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PrivatePropertyGateSign.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ProduceCrateDisplay,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ProduceCrateDisplay.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PropaneCageRack,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PropaneCageRack.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_PublicPayphoneBooth,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_PublicPayphoneBooth.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_RedCarpetRunner,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_RedCarpetRunner.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ResidentialMailboxPost,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ResidentialMailboxPost.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_RingTossBoothFrame,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_RingTossBoothFrame.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_RopeCoilHemp,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_RopeCoilHemp.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_RunwayEdgeMarkerLight,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_RunwayEdgeMarkerLight.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ScarecrowPost,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ScarecrowPost.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ScrapMetalPile,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ScrapMetalPile.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_SeaCaveLanternStake,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_SeaCaveLanternStake.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_SewerIronGrateGate,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_SewerIronGrateGate.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_SewerPipeValveWheel,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_SewerPipeValveWheel.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ShippingContainer20ftRed,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ShippingContainer20ftRed.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ShippingContainer40ftBlue,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ShippingContainer40ftBlue.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_ShippingContainerYellow,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_ShippingContainerYellow.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_SmugglerCrateTarped,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_SmugglerCrateTarped.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_SpeedBumpRubber,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_SpeedBumpRubber.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_SpeedLimitSign,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_SpeedLimitSign.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_StackedCarTires,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_StackedCarTires.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_StackedFirewoodPile,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_StackedFirewoodPile.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_SteelCatwalkStairs,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_SteelCatwalkStairs.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_SteelGuardrailSegment,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_SteelGuardrailSegment.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_SteelOilDrum55gal,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_SteelOilDrum55gal.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_StoneFountainPlaza,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_StoneFountainPlaza.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_StopSignOctagonal,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_StopSignOctagonal.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_StormDrainGrate,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_StormDrainGrate.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_StreetFoodCartNoodle,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_StreetFoodCartNoodle.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_StreetNameSignpost,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_StreetNameSignpost.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_StreetlightIndustrialSodium,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_StreetlightIndustrialSodium.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_StreetlightModernLed,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_StreetlightModernLed.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_StreetlightVintageIron,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_StreetlightVintageIron.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_StreetlightWoodenRural,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_StreetlightWoodenRural.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_StringLightsOverhead,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_StringLightsOverhead.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_SubwayLineMapBoard,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_SubwayLineMapBoard.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_SubwayTilePillar,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_SubwayTilePillar.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_SubwayTurnstileRusted,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_SubwayTurnstileRusted.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_TaxiStandSign,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_TaxiStandSign.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_TelecomJunctionCabinet,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_TelecomJunctionCabinet.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Tool_BugDetector,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Tool_BugDetector.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Tool_DartsSet,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Tool_DartsSet.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Tool_DiceSet,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Tool_DiceSet.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Tool_HotwireKit,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Tool_HotwireKit.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Tool_LockpickKit,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Tool_LockpickKit.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Tool_PokerDeck,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Tool_PokerDeck.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Tool_SerialGrinder,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Tool_SerialGrinder.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_TractorParkedVintage,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_TractorParkedVintage.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_TrafficConeOrange,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_TrafficConeOrange.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_TrafficLightPole,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_TrafficLightPole.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_TrailMapKioskWood,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_TrailMapKioskWood.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Trash_LargeDumpster,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Trash_LargeDumpster.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Trash_PublicSteel,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Trash_PublicSteel.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Trash_RecyclingCluster,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Trash_RecyclingCluster.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_Trash_WheeledPlastic,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_Trash_WheeledPlastic.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_TunnelAmberCageLamp,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_TunnelAmberCageLamp.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_UndergroundWaterPump,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_UndergroundWaterPump.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_UtilityPoleWoodWires,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_UtilityPoleWoodWires.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_VelvetRopeStanchion,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_VelvetRopeStanchion.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_VendingMachineDrinks,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_VendingMachineDrinks.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_VendingMachineSnacks,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_VendingMachineSnacks.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_WarningHighVoltageSign,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_WarningHighVoltageSign.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_WaterFountainTap,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_WaterFountainTap.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_WhitePicketFenceSeg,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_WhitePicketFenceSeg.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_WildHerbForagePatch,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_WildHerbForagePatch.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_WoodenCargoPalletStack,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_WoodenCargoPalletStack.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_WoodenCrateSeat,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_WoodenCrateSeat.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_WoodenPierPiling,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_WoodenPierPiling.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_WoodenPostRailFence,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_WoodenPostRailFence.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_WoodenRowboatBeached,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_WoodenRowboatBeached.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+PROP_WoodenWagonWheel,model_3d,street_furniture,Assets/_Project/Art/Models/Props/Street/PROP_WoodenWagonWheel.fbx,300-2000,"Art V2 street furniture prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO)",ready
+Tool_WateringCan_T1,model_3d,prop_item,Assets/_Project/Art/Models/Props/Tool_WateringCan_T1.fbx,300-900,"Art V2 stylized prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO, items.json)",ready
+Tool_WateringCan_T2,model_3d,prop_item,Assets/_Project/Art/Models/Props/Tool_WateringCan_T2.fbx,300-900,"Art V2 stylized prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO, items.json)",ready
+Tool_WateringCan_T3,model_3d,prop_item,Assets/_Project/Art/Models/Props/Tool_WateringCan_T3.fbx,300-900,"Art V2 stylized prop (<0.82 vol/bbox, Bevel 2-3 seg, Vertex Color AO, items.json)",ready
+VEH_ArmoredVan_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_ArmoredVan_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_Bicycle_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_Bicycle_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_BoxTruck_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_BoxTruck_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_CityBus_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_CityBus_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_EBike_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_EBike_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_FactionCustom_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_FactionCustom_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_FishingTrawler_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_FishingTrawler_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_Hatchback_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_Hatchback_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_Helicopter_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_Helicopter_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_LuxurySedan_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_LuxurySedan_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_Moped_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_Moped_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_Motorcycle_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_Motorcycle_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_Pickup_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_Pickup_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_SUV_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_SUV_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_Scooter_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_Scooter_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_Sedan_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_Sedan_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_Skateboard_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_Skateboard_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_SmallBoat_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_SmallBoat_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_Speedboat_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_Speedboat_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_SportsCar_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_SportsCar_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_Taxi_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_Taxi_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+VEH_Van_A,model_3d,vehicle_v41,Assets/_Project/Art/Models/Vehicles/VEH_Van_A.fbx,3000-9000,"Art V2 V4.1 Vehicle with detached wheels, Door_Driver_Pivot, Trunk_Pivot, Socket_Seat_*",ready
+ANIM_Locomotion_Walk_F,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_Walk_F.fbx,N/A,30 FPS In-Place Baked NLA - 8-way walk forward,ready
+ANIM_Locomotion_Walk_B,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_Walk_B.fbx,N/A,30 FPS In-Place Baked NLA - 8-way walk backward,ready
+ANIM_Locomotion_Walk_L,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_Walk_L.fbx,N/A,30 FPS In-Place Baked NLA - 8-way strafe left,ready
+ANIM_Locomotion_Walk_R,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_Walk_R.fbx,N/A,30 FPS In-Place Baked NLA - 8-way strafe right,ready
+ANIM_Locomotion_Run_F,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_Run_F.fbx,N/A,30 FPS In-Place Baked NLA - 8-way run forward,ready
+ANIM_Locomotion_Sprint_F,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_Sprint_F.fbx,N/A,30 FPS In-Place Baked NLA - sprint forward (<=6.2 m/s),ready
+ANIM_Locomotion_TurnInPlace_L,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_TurnInPlace_L.fbx,N/A,30 FPS In-Place Baked NLA - turn in place left,ready
+ANIM_Locomotion_TurnInPlace_R,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_TurnInPlace_R.fbx,N/A,30 FPS In-Place Baked NLA - turn in place right,ready
+ANIM_Locomotion_Crouch_Idle,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_Crouch_Idle.fbx,N/A,30 FPS In-Place Baked NLA - crouch idle,ready
+ANIM_Locomotion_Crouch_Walk,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_Crouch_Walk.fbx,N/A,30 FPS In-Place Baked NLA - crouch walk (1.9 m/s),ready
+ANIM_Locomotion_Jump,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_Jump.fbx,N/A,30 FPS In-Place Baked NLA - jump takeoff,ready
+ANIM_Locomotion_Fall,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_Fall.fbx,N/A,30 FPS In-Place Baked NLA - mid-air fall loop,ready
+ANIM_Locomotion_Land_Light,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_Land_Light.fbx,N/A,30 FPS In-Place Baked NLA - light landing,ready
+ANIM_Locomotion_Land_Heavy,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_Land_Heavy.fbx,N/A,30 FPS In-Place Baked NLA - heavy landing,ready
+ANIM_Locomotion_StairClimb,animation,anim_locomotion,Assets/_Project/Art/Animations/ANIM_Locomotion_StairClimb.fbx,N/A,30 FPS In-Place Baked NLA - stair climb with Foot IK,ready
+ANIM_Veh_Skate_Push,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Skate_Push.fbx,N/A,30 FPS Baked NLA - skateboard push mounted,ready
+ANIM_Veh_Skate_Ride,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Skate_Ride.fbx,N/A,30 FPS Baked NLA - skateboard ride stance,ready
+ANIM_Veh_Skate_Brake,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Skate_Brake.fbx,N/A,30 FPS Baked NLA - skateboard foot brake,ready
+ANIM_Veh_Skate_Ollie,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Skate_Ollie.fbx,N/A,30 FPS Baked NLA - skateboard ollie hop,ready
+ANIM_Veh_Skate_Bail,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Skate_Bail.fbx,N/A,30 FPS Baked NLA - skateboard bail dismount,ready
+ANIM_Veh_Scooter_Push,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Scooter_Push.fbx,N/A,30 FPS Baked NLA - kick scooter push,ready
+ANIM_Veh_Scooter_Ride,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Scooter_Ride.fbx,N/A,30 FPS Baked NLA - kick scooter ride,ready
+ANIM_Veh_Scooter_Brake,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Scooter_Brake.fbx,N/A,30 FPS Baked NLA - kick scooter brake,ready
+ANIM_Veh_Scooter_Bail,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Scooter_Bail.fbx,N/A,30 FPS Baked NLA - kick scooter bail,ready
+ANIM_Veh_Bike_Ride,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Bike_Ride.fbx,N/A,30 FPS Baked NLA - bicycle / e-bike pedal loop,ready
+ANIM_Veh_Car_OpenDoor,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Car_OpenDoor.fbx,N/A,30 FPS Baked NLA - open car door,ready
+ANIM_Veh_Car_Enter,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Car_Enter.fbx,N/A,30 FPS Baked NLA - enter driver/passenger seat,ready
+ANIM_Veh_Car_Ignition,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Car_Ignition.fbx,N/A,30 FPS Baked NLA - turn ignition key,ready
+ANIM_Veh_Car_Drive,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Car_Drive.fbx,N/A,30 FPS Baked NLA - seated steering wheel drive loop,ready
+ANIM_Veh_Car_Exit,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Car_Exit.fbx,N/A,30 FPS Baked NLA - exit vehicle to walk mode,ready
+ANIM_Veh_Boat_Steer,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Boat_Steer.fbx,N/A,30 FPS Baked NLA - boat helm steering loop,ready
+ANIM_Veh_Heli_Pilot,animation,anim_vehicle,Assets/_Project/Art/Animations/ANIM_Veh_Heli_Pilot.fbx,N/A,30 FPS Baked NLA - helicopter cyclic & collective pilot loop,ready
+ANIM_Hold_OneHandSmall_Idle,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Hold_OneHandSmall_Idle.fbx,N/A,30 FPS UpperBody Mask - OneHandSmall idle,ready
+ANIM_Hold_OneHandSmall_Walk,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Hold_OneHandSmall_Walk.fbx,N/A,30 FPS UpperBody Mask - OneHandSmall walk,ready
+ANIM_Hold_OneHandTool_Idle,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Hold_OneHandTool_Idle.fbx,N/A,30 FPS UpperBody Mask - OneHandTool idle,ready
+ANIM_Hold_OneHandTool_Walk,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Hold_OneHandTool_Walk.fbx,N/A,30 FPS UpperBody Mask - OneHandTool walk,ready
+ANIM_Hold_Bag_Idle,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Hold_Bag_Idle.fbx,N/A,30 FPS UpperBody Mask - Bag carry idle,ready
+ANIM_Hold_Bag_Walk,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Hold_Bag_Walk.fbx,N/A,30 FPS UpperBody Mask - Bag carry walk,ready
+ANIM_Hold_Drink_Idle,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Hold_Drink_Idle.fbx,N/A,30 FPS UpperBody Mask - Drink hold idle,ready
+ANIM_Hold_Drink_Walk,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Hold_Drink_Walk.fbx,N/A,30 FPS UpperBody Mask - Drink hold walk,ready
+ANIM_Hold_Rod_Idle,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Hold_Rod_Idle.fbx,N/A,30 FPS UpperBody Mask - Fishing rod idle,ready
+ANIM_Hold_Rod_Walk,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Hold_Rod_Walk.fbx,N/A,30 FPS UpperBody Mask - Fishing rod walk,ready
+ANIM_Interact_Pickup_Low,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Interact_Pickup_Low.fbx,N/A,30 FPS Baked NLA - pickup item from floor,ready
+ANIM_Interact_Pickup_Mid,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Interact_Pickup_Mid.fbx,N/A,30 FPS Baked NLA - pickup item from counter,ready
+ANIM_Interact_Throw,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Interact_Throw.fbx,N/A,30 FPS Baked NLA - throw handheld item,ready
+ANIM_Interact_CoopHandoff,animation,anim_hold,Assets/_Project/Art/Animations/ANIM_Interact_CoopHandoff.fbx,N/A,30 FPS Baked NLA - pass item to co-op teammate,ready
+ANIM_Prod_PourSoil,animation,anim_production,Assets/_Project/Art/Animations/ANIM_Prod_PourSoil.fbx,N/A,30 FPS Baked NLA - pour soil into grow pot,ready
+ANIM_Prod_PlantSeed,animation,anim_production,Assets/_Project/Art/Animations/ANIM_Prod_PlantSeed.fbx,N/A,30 FPS Baked NLA - plant fictional Verdis seed,ready
+ANIM_Prod_RefillWaterCan,animation,anim_production,Assets/_Project/Art/Animations/ANIM_Prod_RefillWaterCan.fbx,N/A,30 FPS Baked NLA - refill watering can at tap,ready
+ANIM_Prod_HangDry,animation,anim_production,Assets/_Project/Art/Animations/ANIM_Prod_HangDry.fbx,N/A,30 FPS Baked NLA - hang harvest on drying rack,ready
+ANIM_Prod_BurpCureJar,animation,anim_production,Assets/_Project/Art/Animations/ANIM_Prod_BurpCureJar.fbx,N/A,30 FPS Baked NLA - open curing jar to vent,ready
+ANIM_Prod_StirMix,animation,anim_production,Assets/_Project/Art/Animations/ANIM_Prod_StirMix.fbx,N/A,30 FPS Baked NLA - stir Mixing Station batch,ready
+ANIM_Prod_PressLever,animation,anim_production,Assets/_Project/Art/Animations/ANIM_Prod_PressLever.fbx,N/A,30 FPS Baked NLA - pull tablet/brick press lever,ready
+ANIM_Prod_DistillValve,animation,anim_production,Assets/_Project/Art/Animations/ANIM_Prod_DistillValve.fbx,N/A,30 FPS Baked NLA - tune distiller pressure valve,ready
+ANIM_Prod_HeatSeal,animation,anim_production,Assets/_Project/Art/Animations/ANIM_Prod_HeatSeal.fbx,N/A,30 FPS Baked NLA - swipe heat-sealer on pouch,ready
+ANIM_Prod_ApplyLabel,animation,anim_production,Assets/_Project/Art/Animations/ANIM_Prod_ApplyLabel.fbx,N/A,30 FPS Baked NLA - apply custom brand label,ready
+ANIM_Fish_Cast,animation,anim_fishing,Assets/_Project/Art/Animations/ANIM_Fish_Cast.fbx,N/A,30 FPS Baked NLA - cast fishing rod,ready
+ANIM_Fish_Wait,animation,anim_fishing,Assets/_Project/Art/Animations/ANIM_Fish_Wait.fbx,N/A,30 FPS Baked NLA - waiting for bite loop,ready
+ANIM_Fish_HookYank,animation,anim_fishing,Assets/_Project/Art/Animations/ANIM_Fish_HookYank.fbx,N/A,30 FPS Baked NLA - 0.6s bite window yank,ready
+ANIM_Fish_ReelTug,animation,anim_fishing,Assets/_Project/Art/Animations/ANIM_Fish_ReelTug.fbx,N/A,30 FPS Baked NLA - vertical bar reel tug loop,ready
+ANIM_Fish_TrophyHold,animation,anim_fishing,Assets/_Project/Art/Animations/ANIM_Fish_TrophyHold.fbx,N/A,30 FPS Baked NLA - hold caught fish trophy,ready
+ANIM_Fish_Miss,animation,anim_fishing,Assets/_Project/Art/Animations/ANIM_Fish_Miss.fbx,N/A,30 FPS Baked NLA - missed fish recoil,ready
+ANIM_SelfUse_Consume,animation,anim_life,Assets/_Project/Art/Animations/ANIM_SelfUse_Consume.fbx,N/A,30 FPS Baked NLA - discreet fictional product self-use,ready
+ANIM_SelfUse_ReactBlink,animation,anim_life,Assets/_Project/Art/Animations/ANIM_SelfUse_ReactBlink.fbx,N/A,30 FPS Baked NLA - effect onset head-shake & blink,ready
+ANIM_SelfUse_Stagger,animation,anim_life,Assets/_Project/Art/Animations/ANIM_SelfUse_Stagger.fbx,N/A,30 FPS Baked NLA - heavy effect stagger loop,ready
+ANIM_Life_BasketCarry,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_BasketCarry.fbx,N/A,30 FPS Baked NLA - two-hand supermarket basket,ready
+ANIM_Life_PayWallet,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_PayWallet.fbx,N/A,30 FPS Baked NLA - pull wallet and pay cashier,ready
+ANIM_Life_TryClothes,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_TryClothes.fbx,N/A,30 FPS Baked NLA - inspect outfit in mirror,ready
+ANIM_Life_BarberSit,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_BarberSit.fbx,N/A,30 FPS Baked NLA - sit in barbershop chair,ready
+ANIM_Life_EatDrink,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_EatDrink.fbx,N/A,30 FPS Baked NLA - eat restaurant meal / drink,ready
+ANIM_Life_CookPan,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_CookPan.fbx,N/A,30 FPS Baked NLA - toss frying pan cooking minigame,ready
+ANIM_Life_Sit,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_Sit.fbx,N/A,30 FPS Baked NLA - seated idle loop,ready
+ANIM_Life_Sleep,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_Sleep.fbx,N/A,30 FPS Baked NLA - sleep in bed day-summary,ready
+ANIM_Life_Talk_A,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_Talk_A.fbx,N/A,30 FPS Baked NLA - conversational gesture A,ready
+ANIM_Life_Talk_B,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_Talk_B.fbx,N/A,30 FPS Baked NLA - conversational gesture B,ready
+ANIM_Life_Argue,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_Argue.fbx,N/A,30 FPS Baked NLA - heated argument gesture,ready
+ANIM_Life_Sweep,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_Sweep.fbx,N/A,30 FPS Baked NLA - street/shop broom sweep,ready
+ANIM_Life_Cashier,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Life_Cashier.fbx,N/A,30 FPS Baked NLA - cashier register scan,ready
+ANIM_Law_Startle,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Law_Startle.fbx,N/A,30 FPS Baked NLA - startled reaction,ready
+ANIM_Law_Handcuffed,animation,anim_life,Assets/_Project/Art/Animations/ANIM_Law_Handcuffed.fbx,N/A,30 FPS Baked NLA - handcuffed walk/idle,ready
+ANIM_Emote_Wave,animation,anim_emote,Assets/_Project/Art/Animations/ANIM_Emote_Wave.fbx,N/A,30 FPS Baked NLA - co-op wave emote,ready
+ANIM_Emote_Laugh,animation,anim_emote,Assets/_Project/Art/Animations/ANIM_Emote_Laugh.fbx,N/A,30 FPS Baked NLA - co-op laugh emote,ready
+ANIM_Emote_ThumbsUp,animation,anim_emote,Assets/_Project/Art/Animations/ANIM_Emote_ThumbsUp.fbx,N/A,30 FPS Baked NLA - co-op thumbs up emote,ready
+NPC_Broker_Idle_Paranoid,animation,anim_special,Assets/_Project/Art/Animations/NPC_Broker_Idle_Paranoid.fbx,N/A,30 FPS Baked NLA - Fixer/Broker paranoid idle,ready
+NPC_Boss_Idle_Aristocrat,animation,anim_special,Assets/_Project/Art/Animations/NPC_Boss_Idle_Aristocrat.fbx,N/A,30 FPS Baked NLA - Valdoro aristocrat idle,ready
+NPC_Boss_Idle_Enforcer,animation,anim_special,Assets/_Project/Art/Animations/NPC_Boss_Idle_Enforcer.fbx,N/A,30 FPS Baked NLA - Sierra Roja enforcer idle,ready
+NPC_Boss_Idle_Street,animation,anim_special,Assets/_Project/Art/Animations/NPC_Boss_Idle_Street.fbx,N/A,30 FPS Baked NLA - Neon Rats street boss idle,ready
+NPC_Boss_Idle_Corporate,animation,anim_special,Assets/_Project/Art/Animations/NPC_Boss_Idle_Corporate.fbx,N/A,30 FPS Baked NLA - Helix corporate audit idle,ready
+NPC_Boss_Idle_Dock,animation,anim_special,Assets/_Project/Art/Animations/NPC_Boss_Idle_Dock.fbx,N/A,30 FPS Baked NLA - Dockers Guild captain idle,ready
+NPC_CorruptCop_Idle,animation,anim_special,Assets/_Project/Art/Animations/NPC_CorruptCop_Idle.fbx,N/A,30 FPS Baked NLA - Blue Line corrupt cop idle,ready
+NPC_Story_Explain,animation,anim_special,Assets/_Project/Art/Animations/NPC_Story_Explain.fbx,N/A,30 FPS Baked NLA - Cinematic story mentor explain,ready
+NPC_Story_Warn,animation,anim_special,Assets/_Project/Art/Animations/NPC_Story_Warn.fbx,N/A,30 FPS Baked NLA - Cinematic story warning gesture,ready
+NPC_Door_Slam_Angry,animation,anim_special,Assets/_Project/Art/Animations/NPC_Door_Slam_Angry.fbx,N/A,30 FPS Baked NLA - Angry resident door slam,ready
+SFX_Fish_Cast_Splash,audio_sfx,sfx,Assets/_Project/Audio/SFX_Fish_Cast_Splash.wav,N/A,Fishing rod cast and bobber splash (-14 LUFS),ready
+SFX_Fish_Bite_Alert,audio_sfx,sfx,Assets/_Project/Audio/SFX_Fish_Bite_Alert.wav,N/A,Crisp 0.6s fish bite chime (-14 LUFS),ready
+SFX_Fish_Reel_Click,audio_sfx,sfx,Assets/_Project/Audio/SFX_Fish_Reel_Click.wav,N/A,Fishing reel drag click loop (-14 LUFS),ready
+SFX_Fish_Catch_Fanfare,audio_sfx,sfx,Assets/_Project/Audio/SFX_Fish_Catch_Fanfare.wav,N/A,Trophy fish catch jingle (-14 LUFS),ready
+SFX_Fish_Legendary_Sting,audio_sfx,sfx,Assets/_Project/Audio/SFX_Fish_Legendary_Sting.wav,N/A,Legendary fish dramatic sting (-14 LUFS),ready
+SFX_MG_Lockpick_Click,audio_sfx,sfx,Assets/_Project/Audio/SFX_MG_Lockpick_Click.wav,N/A,Lockpick pin tumbler click (-14 LUFS),ready
+SFX_MG_Safe_Unlock,audio_sfx,sfx,Assets/_Project/Audio/SFX_MG_Safe_Unlock.wav,N/A,Heavy safe bolts retracting (-14 LUFS),ready
+SFX_MG_BugSweep_Beep,audio_sfx,sfx,Assets/_Project/Audio/SFX_MG_BugSweep_Beep.wav,N/A,RF bug detector proximity beep (-14 LUFS),ready
+SFX_MG_BugSweep_Found,audio_sfx,sfx,Assets/_Project/Audio/SFX_MG_BugSweep_Found.wav,N/A,Hidden listening bug neutralized (-14 LUFS),ready
+SFX_MG_SerialGrinder_Sparks,audio_sfx,sfx,Assets/_Project/Audio/SFX_MG_SerialGrinder_Sparks.wav,N/A,Rotary grinder scrubbing hot serial (-14 LUFS),ready
+SFX_MG_Court_Gavel,audio_sfx,sfx,Assets/_Project/Audio/SFX_MG_Court_Gavel.wav,N/A,Courtroom judge gavel strike (-14 LUFS),ready
+SFX_MG_Poker_Chips,audio_sfx,sfx,Assets/_Project/Audio/SFX_MG_Poker_Chips.wav,N/A,Underground poker chip clink (-14 LUFS),ready
+SFX_MG_Dice_Roll,audio_sfx,sfx,Assets/_Project/Audio/SFX_MG_Dice_Roll.wav,N/A,Pub dice cup rattle and roll (-14 LUFS),ready
+SFX_MG_Darts_Thud,audio_sfx,sfx,Assets/_Project/Audio/SFX_MG_Darts_Thud.wav,N/A,Dart hitting cork board (-14 LUFS),ready
+SFX_MG_Cook_Sizzle,audio_sfx,sfx,Assets/_Project/Audio/SFX_MG_Cook_Sizzle.wav,N/A,Skillet cooking sizzle (-14 LUFS),ready
+SFX_MG_Audit_Stamp,audio_sfx,sfx,Assets/_Project/Audio/SFX_MG_Audit_Stamp.wav,N/A,Ledger audit ink stamp (-14 LUFS),ready
+SFX_Veh_Skate_Roll,audio_sfx,sfx,Assets/_Project/Audio/SFX_Veh_Skate_Roll.ogg,N/A,Skateboard urethane wheels on asphalt (-14 LUFS),ready
+SFX_Veh_Scooter_Bell,audio_sfx,sfx,Assets/_Project/Audio/SFX_Veh_Scooter_Bell.wav,N/A,Kick scooter / bicycle bell (-14 LUFS),ready
+SFX_Veh_Ignition_Start,audio_sfx,sfx,Assets/_Project/Audio/SFX_Veh_Ignition_Start.wav,N/A,Car engine starter crank and catch (-14 LUFS),ready
+SFX_Veh_Engine_Idle,audio_sfx,sfx,Assets/_Project/Audio/SFX_Veh_Engine_Idle.ogg,N/A,Car engine idle loop (-14 LUFS),ready
+SFX_Veh_Horn_Honk,audio_sfx,sfx,Assets/_Project/Audio/SFX_Veh_Horn_Honk.wav,N/A,Vehicle horn honk (-14 LUFS),ready
+SFX_Veh_Trunk_Open,audio_sfx,sfx,Assets/_Project/Audio/SFX_Veh_Trunk_Open.wav,N/A,Car trunk latch and lift (-14 LUFS),ready
+SFX_Veh_Boat_Motor,audio_sfx,sfx,Assets/_Project/Audio/SFX_Veh_Boat_Motor.ogg,N/A,Outboard boat motor hum (-14 LUFS),ready
+SFX_Veh_Heli_Rotor,audio_sfx,sfx,Assets/_Project/Audio/SFX_Veh_Heli_Rotor.ogg,N/A,Helicopter rotor thump loop (-14 LUFS),ready
+SFX_TrashBin_Lid_Open,audio_sfx,sfx,Assets/_Project/Audio/SFX_TrashBin_Lid_Open.wav,N/A,Trash bin / dumpster lid creak (-14 LUFS),ready
+SFX_WaterCan_Refill,audio_sfx,sfx,Assets/_Project/Audio/SFX_WaterCan_Refill.wav,N/A,Watering can refilling from tap (-14 LUFS),ready
+SFX_Shears_Snip,audio_sfx,sfx,Assets/_Project/Audio/SFX_Shears_Snip.wav,N/A,Harvest shears snipping Verdis stem (-14 LUFS),ready
+SFX_Door_Slam_Angry,audio_sfx,sfx,Assets/_Project/Audio/SFX_Door_Slam_Angry.wav,N/A,Heavy angry resident door slam (-14 LUFS),ready
+AMB_Meridian_Harbor,audio_ambient,ambient,Assets/_Project/Audio/AMB_Meridian_Harbor.ogg,N/A,"Meridian Port gulls, foghorn & waves (-14 LUFS)",ready
+AMB_Meridian_Storm_Cat12,audio_ambient,ambient,Assets/_Project/Audio/AMB_Meridian_Storm_Cat12.ogg,N/A,Category 12 Meridian Storm gale & thunder (-14 LUFS),ready
+AMB_NightMarket_Crowd,audio_ambient,ambient,Assets/_Project/Audio/AMB_NightMarket_Crowd.ogg,N/A,Arch Bridge Night Market bustle (-14 LUFS),ready
+AMB_Underbelly_Sewers,audio_ambient,ambient,Assets/_Project/Audio/AMB_Underbelly_Sewers.ogg,N/A,Underground sewer echo & drips (-14 LUFS),ready
+AMB_Radio_MeridianFM,audio_ambient,ambient,Assets/_Project/Audio/AMB_Radio_MeridianFM.ogg,N/A,Meridian FM stylized lo-fi jazz/noir radio (-14 LUFS),ready
+SFX_Ledger_Page_Found,audio_sfx,sfx,Assets/_Project/Audio/SFX_Ledger_Page_Found.wav,N/A,Meridian Ledger page discovery chord (-14 LUFS),ready

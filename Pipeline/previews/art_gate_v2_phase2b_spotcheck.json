@@ -1,0 +1,370 @@
+{
+  "gate_version": "V5_Art_V2",
+  "total_models": 8,
+  "passed_count": 8,
+  "failed_count": 0,
+  "all_passed": true,
+  "results": [
+    {
+      "model_name": "VEH_SportsCar_A",
+      "fbx_path": "Assets/_Project/Art/Models/Vehicles/VEH_SportsCar_A.fbx",
+      "asset_class": "vehicle",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 6664,
+      "tri_budget": [
+        3000,
+        9000
+      ],
+      "volume_ratio": 0.379,
+      "max_volume_ratio": 0.82,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 7,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5322
+      },
+      "min_z_m": 0.0,
+      "bbox_size_m": [
+        2.08,
+        4.5383,
+        1.195
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [
+        "Socket_Seat_01",
+        "Socket_Seat_02",
+        "Socket_Seat_03",
+        "Socket_Seat_Driver",
+        "Trunk_Storage_Anchor"
+      ],
+      "mesh_names": [
+        "Door_Driver_Pivot",
+        "Trunk_Pivot",
+        "VEH_SportsCar_A",
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "VEH_Helicopter_A",
+      "fbx_path": "Assets/_Project/Art/Models/Vehicles/VEH_Helicopter_A.fbx",
+      "asset_class": "vehicle",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 3712,
+      "tri_budget": [
+        3000,
+        9000
+      ],
+      "volume_ratio": 0.0472,
+      "max_volume_ratio": 0.82,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 5,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5322
+      },
+      "min_z_m": -0.0,
+      "bbox_size_m": [
+        6.69,
+        7.9934,
+        2.99
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [
+        "Socket_Seat_01",
+        "Socket_Seat_02",
+        "Socket_Seat_03",
+        "Socket_Seat_Driver",
+        "Trunk_Storage_Anchor"
+      ],
+      "mesh_names": [
+        "Door_Driver_Pivot",
+        "Main_Rotor_Pivot",
+        "Tail_Rotor_Pivot",
+        "Trunk_Pivot",
+        "VEH_Helicopter_A"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "NPC_Special_Hero_ChefLinh",
+      "fbx_path": "Assets/_Project/Art/Models/Characters/NPC_Special_Hero_ChefLinh.fbx",
+      "asset_class": "hero_npc",
+      "owner": "@v5-art-chars",
+      "passed": true,
+      "visual_tris": 6956,
+      "tri_budget": [
+        6000,
+        9000
+      ],
+      "volume_ratio": 0.1286,
+      "max_volume_ratio": 0.6,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 1,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.6436
+      },
+      "min_z_m": 0.0,
+      "bbox_size_m": [
+        1.5321,
+        0.4152,
+        1.96
+      ],
+      "bone_count": 34,
+      "shape_keys": [
+        "Basis",
+        "Expr_Angry",
+        "Expr_Happy",
+        "Expr_Neutral",
+        "Expr_Scared",
+        "Expr_Sleepy",
+        "Expr_Suspicious"
+      ],
+      "empty_sockets": [],
+      "mesh_names": [
+        "NPC_Special_Hero_ChefLinh_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "NPC_Special_Hero_DrPriya",
+      "fbx_path": "Assets/_Project/Art/Models/Characters/NPC_Special_Hero_DrPriya.fbx",
+      "asset_class": "hero_npc",
+      "owner": "@v5-art-chars",
+      "passed": true,
+      "visual_tris": 7158,
+      "tri_budget": [
+        6000,
+        9000
+      ],
+      "volume_ratio": 0.1069,
+      "max_volume_ratio": 0.6,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 1,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.6436
+      },
+      "min_z_m": 0.0,
+      "bbox_size_m": [
+        1.5321,
+        0.358,
+        1.7861
+      ],
+      "bone_count": 34,
+      "shape_keys": [
+        "Basis",
+        "Expr_Angry",
+        "Expr_Happy",
+        "Expr_Neutral",
+        "Expr_Scared",
+        "Expr_Sleepy",
+        "Expr_Suspicious"
+      ],
+      "empty_sockets": [],
+      "mesh_names": [
+        "NPC_Special_Hero_DrPriya_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "HK2_old_town_Body_01",
+      "fbx_path": "Assets/_Project/Art/Models/Buildings/HK2_old_town_Body_01.fbx",
+      "asset_class": "building",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 6532,
+      "tri_budget": [
+        3000,
+        12000
+      ],
+      "volume_ratio": 0.5663,
+      "max_volume_ratio": 0.82,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 2,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5322
+      },
+      "min_z_m": -0.0,
+      "bbox_size_m": [
+        6.2456,
+        5.539,
+        11.73
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [
+        "DoorUnit_Mount"
+      ],
+      "mesh_names": [
+        "HK2_old_town_Body_01",
+        "Window_Glow_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "DoorUnit_Faction_Vault",
+      "fbx_path": "Assets/_Project/Art/Models/Buildings/DoorUnit_Faction_Vault.fbx",
+      "asset_class": "door_unit",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 1640,
+      "tri_budget": [
+        300,
+        4500
+      ],
+      "volume_ratio": 0.1273,
+      "max_volume_ratio": 0.82,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 6,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5322
+      },
+      "min_z_m": -0.0,
+      "bbox_size_m": [
+        1.44,
+        2.26,
+        2.86
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [
+        "Doorstep_Anchor",
+        "DropBox_Mount",
+        "Player_Knock_Anchor"
+      ],
+      "mesh_names": [
+        "Door_Frame",
+        "Door_Number_Plate",
+        "Door_Pivot",
+        "Foyer",
+        "Peephole_Slide",
+        "Window_Glow_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "PROP_Trash_LargeDumpster",
+      "fbx_path": "Assets/_Project/Art/Models/Props/Street/PROP_Trash_LargeDumpster.fbx",
+      "asset_class": "prop",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 376,
+      "tri_budget": [
+        300,
+        900
+      ],
+      "volume_ratio": 0.7058,
+      "max_volume_ratio": 0.82,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 2,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5149
+      },
+      "min_z_m": -0.0,
+      "bbox_size_m": [
+        2.008,
+        1.1811,
+        1.325
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [
+        "Loot_Anchor"
+      ],
+      "mesh_names": [
+        "Lid_Pivot",
+        "PROP_Trash_LargeDumpster"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "Tool_WateringCan_T2",
+      "fbx_path": "Assets/_Project/Art/Models/Props/Tool_WateringCan_T2.fbx",
+      "asset_class": "small_prop",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 582,
+      "tri_budget": [
+        300,
+        900
+      ],
+      "volume_ratio": 0.1506,
+      "max_volume_ratio": 0.82,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 2,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5207
+      },
+      "min_z_m": -0.0,
+      "bbox_size_m": [
+        0.2429,
+        0.6842,
+        0.3895
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [
+        "Grip_Anchor",
+        "Spout_Tip_Anchor"
+      ],
+      "mesh_names": [
+        "Tool_WateringCan_T2",
+        "Water_Level_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    }
+  ]
+}

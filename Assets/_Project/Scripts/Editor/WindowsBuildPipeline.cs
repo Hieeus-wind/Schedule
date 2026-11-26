@@ -70,6 +70,9 @@ namespace ScheduleI.Editor
             }
             EditorBuildSettings.scenes = editorScenes;
 
+            // Ensure the Resources asset catalog exists and is up to date before BuildPlayer starts
+            ScheduleIBuildContent.RebuildAssetCatalog();
+
             BuildPlayerOptions buildOptions = new BuildPlayerOptions
             {
                 scenes = validScenes.ToArray(),

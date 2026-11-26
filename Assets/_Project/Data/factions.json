@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "5.0.0",
   "reputationRange": {
     "min": -100,
     "max": 100
@@ -66,10 +66,26 @@
       "hqDistrictId": "old_town",
       "hqBuildingModelId": "BLD_Faction_ItalianMafia",
       "crestIconId": "ICO_Crest_ItalianMafia",
-      "uiThemeId": "velvet_gold_ledger",
+      "uiThemeId": "theme_velvet_gold",
       "startingRep": 0,
       "specialty": "aged_spirits_cigars_protection",
-      "controlledDepots": ["depot_old_town_04", "depot_old_town_05"]
+      "controlledDepots": [
+        "depot_old_town_04",
+        "depot_old_town_05"
+      ],
+      "v5NameVi": "Gia tộc Valdoro",
+      "v5NameEn": "Valdoro Family",
+      "legacyUiThemeId": "velvet_gold_ledger",
+      "bossDisplayName": "Don Aurelio Valdoro",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "exclusiveVehicleId": "veh_faction_custom"
     },
     {
       "id": "mexico_cartel",
@@ -77,13 +93,29 @@
       "descKey": "faction.mexico_cartel.desc",
       "bossNpcId": "npc_boss_cartel",
       "bossPersonality": "impatient",
-      "hqDistrictId": "highway_strip",
+      "hqDistrictId": "greenfield_farms",
       "hqBuildingModelId": "BLD_Faction_MexicoCartel",
       "crestIconId": "ICO_Crest_MexicoCartel",
-      "uiThemeId": "desert_stencil_freight",
+      "uiThemeId": "theme_desert_freight",
       "startingRep": -5,
       "specialty": "bulk_verdis_powder_freight",
-      "controlledDepots": ["depot_highway_04", "depot_rail_yard_01"]
+      "controlledDepots": [
+        "depot_highway_04",
+        "depot_rail_yard_01"
+      ],
+      "v5NameVi": "Tổ chức Sierra Roja",
+      "v5NameEn": "Sierra Roja Organization",
+      "legacyUiThemeId": "desert_stencil_freight",
+      "bossDisplayName": "Ramiro Sierra",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "exclusiveVehicleId": "veh_pickup"
     },
     {
       "id": "street_gang",
@@ -91,13 +123,29 @@
       "descKey": "faction.street_gang.desc",
       "bossNpcId": "npc_boss_street",
       "bossPersonality": "greedy",
-      "hqDistrictId": "residential_north",
+      "hqDistrictId": "tin_slums",
       "hqBuildingModelId": "BLD_Faction_StreetGang",
       "crestIconId": "ICO_Crest_StreetGang",
-      "uiThemeId": "graffiti_grunge",
+      "uiThemeId": "theme_graffiti_grunge",
       "startingRep": 5,
       "specialty": "street_distribution_apparel",
-      "controlledDepots": ["depot_res_north_03", "depot_ind_east_02"]
+      "controlledDepots": [
+        "depot_res_north_03",
+        "depot_ind_east_02"
+      ],
+      "v5NameVi": "Băng Chuột Neon",
+      "v5NameEn": "Neon Rats Gang",
+      "legacyUiThemeId": "graffiti_grunge",
+      "bossDisplayName": "Kiko \"Neon\" Tanaka",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "exclusiveVehicleId": "veh_motorcycle"
     },
     {
       "id": "corporate_syndicate",
@@ -108,10 +156,26 @@
       "hqDistrictId": "downtown",
       "hqBuildingModelId": "BLD_Faction_CorporateSyndicate",
       "crestIconId": "ICO_Crest_CorporateSyndicate",
-      "uiThemeId": "clean_corporate_audit",
+      "uiThemeId": "theme_corporate_audit",
       "startingRep": 0,
       "specialty": "laundering_electronics_energy_drinks",
-      "controlledDepots": ["depot_downtown_04", "depot_suburbs_04"]
+      "controlledDepots": [
+        "depot_downtown_04",
+        "depot_suburbs_04"
+      ],
+      "v5NameVi": "Tập đoàn Helix",
+      "v5NameEn": "Helix Corporation",
+      "legacyUiThemeId": "clean_corporate_audit",
+      "bossDisplayName": "Tiến sĩ Elena Voss",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "exclusiveVehicleId": "veh_luxury_sedan"
     },
     {
       "id": "dock_pirates",
@@ -119,13 +183,29 @@
       "descKey": "faction.dock_pirates.desc",
       "bossNpcId": "npc_boss_dock",
       "bossPersonality": "pragmatic",
-      "hqDistrictId": "docks",
+      "hqDistrictId": "meridian_port",
       "hqBuildingModelId": "BLD_Faction_DockPirates",
       "crestIconId": "ICO_Crest_DockPirates",
-      "uiThemeId": "maritime_manifest",
+      "uiThemeId": "theme_maritime_manifest",
       "startingRep": 0,
       "specialty": "smuggling_antiques_fish_crates",
-      "controlledDepots": ["depot_docks_01", "depot_docks_04"]
+      "controlledDepots": [
+        "depot_docks_01",
+        "depot_docks_04"
+      ],
+      "v5NameVi": "Hội Bến Cảng",
+      "v5NameEn": "Harbor Syndicate",
+      "legacyUiThemeId": "maritime_manifest",
+      "bossDisplayName": "Thuyền trưởng Halvorsen",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "exclusiveVehicleId": "veh_speedboat"
     },
     {
       "id": "corrupt_police",
@@ -136,10 +216,26 @@
       "hqDistrictId": "downtown",
       "hqBuildingModelId": "BLD_Faction_CorruptPolice",
       "crestIconId": "ICO_Crest_CorruptPolice",
-      "uiThemeId": "confidential_police_dossier",
+      "uiThemeId": "theme_police_dossier",
       "startingRep": -10,
       "specialty": "heat_reduction_raid_intel_evidence",
-      "controlledDepots": ["depot_downtown_01", "depot_chinatown_04"]
+      "controlledDepots": [
+        "depot_downtown_01",
+        "depot_chinatown_04"
+      ],
+      "v5NameVi": "Đội Blue Line",
+      "v5NameEn": "Blue Line Unit",
+      "legacyUiThemeId": "confidential_police_dossier",
+      "bossDisplayName": "Trung uý Dale Kruger",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "exclusiveVehicleId": "veh_armored_van"
     },
     {
       "id": "alchemist_guild",
@@ -147,71 +243,87 @@
       "descKey": "faction.alchemist_guild.desc",
       "bossNpcId": "npc_boss_syndicate",
       "bossPersonality": "paranoid",
-      "hqDistrictId": "sewers",
+      "hqDistrictId": "underground_network",
       "hqBuildingModelId": "BLD_Faction_AlchemistGuild",
       "crestIconId": "ICO_Crest_AlchemistGuild",
-      "uiThemeId": "dark_underground_terminal",
+      "uiThemeId": "theme_dark_terminal",
       "startingRep": 0,
       "specialty": "fictional_formulas_crystal_tablets",
-      "controlledDepots": ["depot_sewers_03", "depot_sewers_04"]
+      "controlledDepots": [
+        "depot_sewers_03",
+        "depot_sewers_04"
+      ],
+      "v5NameVi": "Hội Ngã Tư",
+      "v5NameEn": "Crossroads Guild",
+      "legacyUiThemeId": "dark_underground_terminal",
+      "bossDisplayName": "Selene Ardent",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "exclusiveVehicleId": "veh_van"
     }
   ],
   "dominoMatrix": {
     "italian_mafia": {
       "mexico_cartel": -0.35,
       "street_gang": -0.25,
-      "corporate_syndicate": 0.20,
+      "corporate_syndicate": 0.2,
       "dock_pirates": 0.15,
       "corrupt_police": 0.25,
-      "alchemist_guild": -0.10
+      "alchemist_guild": -0.1
     },
     "mexico_cartel": {
       "italian_mafia": -0.35,
-      "street_gang": 0.20,
+      "street_gang": 0.2,
       "corporate_syndicate": -0.25,
-      "dock_pirates": 0.10,
-      "corrupt_police": -0.30,
+      "dock_pirates": 0.1,
+      "corrupt_police": -0.3,
       "alchemist_guild": 0.25
     },
     "street_gang": {
       "italian_mafia": -0.25,
-      "mexico_cartel": 0.20,
-      "corporate_syndicate": -0.30,
-      "dock_pirates": 0.10,
-      "corrupt_police": -0.40,
+      "mexico_cartel": 0.2,
+      "corporate_syndicate": -0.3,
+      "dock_pirates": 0.1,
+      "corrupt_police": -0.4,
       "alchemist_guild": 0.15
     },
     "corporate_syndicate": {
-      "italian_mafia": 0.20,
+      "italian_mafia": 0.2,
       "mexico_cartel": -0.25,
-      "street_gang": -0.30,
+      "street_gang": -0.3,
       "dock_pirates": -0.15,
       "corrupt_police": 0.35,
-      "alchemist_guild": 0.10
+      "alchemist_guild": 0.1
     },
     "dock_pirates": {
       "italian_mafia": 0.15,
-      "mexico_cartel": 0.10,
-      "street_gang": 0.10,
+      "mexico_cartel": 0.1,
+      "street_gang": 0.1,
       "corporate_syndicate": -0.15,
       "corrupt_police": -0.25,
-      "alchemist_guild": 0.20
+      "alchemist_guild": 0.2
     },
     "corrupt_police": {
       "italian_mafia": 0.25,
-      "mexico_cartel": -0.30,
-      "street_gang": -0.40,
+      "mexico_cartel": -0.3,
+      "street_gang": -0.4,
       "corporate_syndicate": 0.35,
       "dock_pirates": -0.25,
-      "alchemist_guild": -0.20
+      "alchemist_guild": -0.2
     },
     "alchemist_guild": {
-      "italian_mafia": -0.10,
+      "italian_mafia": -0.1,
       "mexico_cartel": 0.25,
       "street_gang": 0.15,
-      "corporate_syndicate": 0.10,
-      "dock_pirates": 0.20,
-      "corrupt_police": -0.20
+      "corporate_syndicate": 0.1,
+      "dock_pirates": 0.2,
+      "corrupt_police": -0.2
     }
   }
 }

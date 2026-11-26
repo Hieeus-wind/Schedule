@@ -1,0 +1,999 @@
+{
+  "version": "5.0.0",
+  "totalOrigins": 8,
+  "totalOriginQuests": 32,
+  "origins": [
+    {
+      "id": "origin_ex_chef",
+      "nameKey": "origin.origin_ex_chef.name",
+      "nameEn": "Ex-Chef",
+      "nameVi": "Đầu Bếp Cũ",
+      "mentorNpcId": "npc_hero_chef_linh",
+      "homeDistrictId": "old_town",
+      "startingPerk": {
+        "foodBuffBonus": 0.15,
+        "mixingSpeedBonus": 0.15,
+        "perkKey": "origin.ex_chef.perk"
+      },
+      "dialogueId": "dlg_origins",
+      "quests": [
+        {
+          "id": "Q_ORIGIN_EX_CHEF_01",
+          "originId": "origin_ex_chef",
+          "step": 1,
+          "actHook": "act_1",
+          "titleKey": "quest.origin.origin_ex_chef.1.title",
+          "titleEn": "Taste of the Alley",
+          "titleVi": "Hương Vị Đầu Ngõ",
+          "summaryKey": "quest.origin.origin_ex_chef.1.summary",
+          "summaryEn": "Help Chef Linh source wild herbs from Maple Suburbs and perfect an infused garnish.",
+          "summaryVi": "Giúp Bếp trưởng Linh tìm thảo mộc Ngoại ô và hoàn thiện nước sốt đặc trưng.",
+          "mentorNpcId": "npc_hero_chef_linh",
+          "districtId": "old_town",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_ORIGIN_EX_CHEF_02"
+          ],
+          "rewards": {
+            "cleanCash": 1500,
+            "fame": 5,
+            "trust": {
+              "npc_hero_chef_linh": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_EX_CHEF_02",
+          "originId": "origin_ex_chef",
+          "step": 2,
+          "actHook": "act_2",
+          "titleKey": "quest.origin.origin_ex_chef.2.title",
+          "titleEn": "The Critic's Reservation",
+          "titleVi": "Bàn Đặt Của Nhà Phê Bình",
+          "summaryKey": "quest.origin.origin_ex_chef.2.summary",
+          "summaryEn": "Outcook a pretentious Helix-backed food critic in Old Town using the Home Cooking minigame.",
+          "summaryVi": "Đấu bếp trước mặt nhà phê bình ẩm thực do Helix chống lưng tại Phố Cổ.",
+          "mentorNpcId": "npc_hero_chef_linh",
+          "districtId": "old_town",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_EX_CHEF_01"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_EX_CHEF_03"
+          ],
+          "rewards": {
+            "cleanCash": 3000,
+            "fame": 10,
+            "trust": {
+              "npc_hero_chef_linh": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_EX_CHEF_03",
+          "originId": "origin_ex_chef",
+          "step": 3,
+          "actHook": "act_3",
+          "titleKey": "quest.origin.origin_ex_chef.3.title",
+          "titleEn": "Kitchen Front",
+          "titleVi": "Vỏ Bọc Gian Bếp",
+          "summaryKey": "quest.origin.origin_ex_chef.3.summary",
+          "summaryEn": "Convert a shuttered Old Town bistro into a five-star laundering front and balance its books.",
+          "summaryVi": "Biến quán ăn bỏ hoang Phố Cổ thành nhà hàng vỏ bọc 5 sao và cân bằng sổ sách.",
+          "mentorNpcId": "npc_hero_chef_linh",
+          "districtId": "old_town",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_EX_CHEF_02"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_EX_CHEF_04"
+          ],
+          "rewards": {
+            "cleanCash": 4500,
+            "fame": 15,
+            "trust": {
+              "npc_hero_chef_linh": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_EX_CHEF_04",
+          "originId": "origin_ex_chef",
+          "step": 4,
+          "actHook": "act_5",
+          "titleKey": "quest.origin.origin_ex_chef.4.title",
+          "titleEn": "Five-Star Meridian",
+          "titleVi": "Sao Vàng Cảng Meridian",
+          "summaryKey": "quest.origin.origin_ex_chef.4.summary",
+          "summaryEn": "Host the Grand Culinary Gala uniting Chef Linh, Don Aurelio, and Ông Bảo under one roof.",
+          "summaryVi": "Tổ chức đêm tiệc 5 sao hội tụ Bếp trưởng Linh, Don Aurelio và Ông Bảo.",
+          "mentorNpcId": "npc_hero_chef_linh",
+          "districtId": "old_town",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_EX_CHEF_03"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 6000,
+            "fame": 20,
+            "trust": {
+              "npc_hero_chef_linh": 15
+            },
+            "unlockItem": "reward_origin_ex_chef_step4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "origin_mechanic",
+      "nameKey": "origin.origin_mechanic.name",
+      "nameEn": "Mechanic",
+      "nameVi": "Thợ Máy",
+      "mentorNpcId": "npc_fixer_hung",
+      "homeDistrictId": "tin_slums",
+      "startingPerk": {
+        "repairCostDiscount": 0.25,
+        "serialScrubEaseBonus": 0.2,
+        "perkKey": "origin.mechanic.perk"
+      },
+      "dialogueId": "dlg_origins",
+      "quests": [
+        {
+          "id": "Q_ORIGIN_MECHANIC_01",
+          "originId": "origin_mechanic",
+          "step": 1,
+          "actHook": "act_1",
+          "titleKey": "quest.origin.origin_mechanic.1.title",
+          "titleEn": "Parts in the Scrapyard",
+          "titleVi": "Phụ Tùng Bãi Phế Liệu",
+          "summaryKey": "quest.origin.origin_mechanic.1.summary",
+          "summaryEn": "Salvage rare engine blocks in Tin Town with Hùng Máy and tune your first ride.",
+          "summaryVi": "Tìm khối động cơ hiếm ở Xóm Tôn cùng Hùng Máy và độ chiếc xe đầu tiên.",
+          "mentorNpcId": "npc_fixer_hung",
+          "districtId": "tin_slums",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_ORIGIN_MECHANIC_02"
+          ],
+          "rewards": {
+            "cleanCash": 1500,
+            "fame": 5,
+            "trust": {
+              "npc_fixer_hung": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_MECHANIC_02",
+          "originId": "origin_mechanic",
+          "step": 2,
+          "actHook": "act_2",
+          "titleKey": "quest.origin.origin_mechanic.2.title",
+          "titleEn": "Ghost Chassis",
+          "titleVi": "Khung Gầm Bóng Ma",
+          "summaryKey": "quest.origin.origin_mechanic.2.summary",
+          "summaryEn": "Track rumors of Meridian's missing legendary vintage coupe through Neon Rats chop-shops.",
+          "summaryVi": "Truy tìm tung tích chiếc siêu xe huyền thoại mất tích qua các xưởng độ Chuột Neon.",
+          "mentorNpcId": "npc_fixer_hung",
+          "districtId": "tin_slums",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_MECHANIC_01"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_MECHANIC_03"
+          ],
+          "rewards": {
+            "cleanCash": 3000,
+            "fame": 10,
+            "trust": {
+              "npc_fixer_hung": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_MECHANIC_03",
+          "originId": "origin_mechanic",
+          "step": 3,
+          "actHook": "act_3",
+          "titleKey": "quest.origin.origin_mechanic.3.title",
+          "titleEn": "Clean Numbers, Fast Pistons",
+          "titleVi": "Số Máy Sạch, Pít-tông Nhanh",
+          "summaryKey": "quest.origin.origin_mechanic.3.summary",
+          "summaryEn": "Scrub a hot turbocharger and win a midnight street race across the Blue River bridges.",
+          "summaryVi": "Rửa số seri bộ tăng áp nóng và thắng giải đua đêm qua 3 cây cầu Sông Lam.",
+          "mentorNpcId": "npc_fixer_hung",
+          "districtId": "tin_slums",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_MECHANIC_02"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_MECHANIC_04"
+          ],
+          "rewards": {
+            "cleanCash": 4500,
+            "fame": 15,
+            "trust": {
+              "npc_fixer_hung": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_MECHANIC_04",
+          "originId": "origin_mechanic",
+          "step": 4,
+          "actHook": "act_4",
+          "titleKey": "quest.origin.origin_mechanic.4.title",
+          "titleEn": "The Meridian GT",
+          "titleVi": "Huyền Thoại Meridian GT",
+          "summaryKey": "quest.origin.origin_mechanic.4.summary",
+          "summaryEn": "Recover the legendary coupe from an abandoned Pine Forest garage and restore it to mint condition.",
+          "summaryVi": "Thu hồi chiếc siêu xe huyền thoại trong gara bỏ hoang Rừng Thông và phục chế hoàn hảo.",
+          "mentorNpcId": "npc_fixer_hung",
+          "districtId": "tin_slums",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_MECHANIC_03"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 6000,
+            "fame": 20,
+            "trust": {
+              "npc_fixer_hung": 15
+            },
+            "unlockItem": "reward_origin_mechanic_step4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "origin_former_nurse",
+      "nameKey": "origin.origin_former_nurse.name",
+      "nameEn": "Former Nurse",
+      "nameVi": "Y Tá Bỏ Nghề",
+      "mentorNpcId": "npc_hero_dr_priya",
+      "homeDistrictId": "forge_industrial",
+      "startingPerk": {
+        "selfUseSideEffectReduction": 0.3,
+        "recoverySpeedBonus": 0.25,
+        "perkKey": "origin.former_nurse.perk"
+      },
+      "dialogueId": "dlg_origins",
+      "quests": [
+        {
+          "id": "Q_ORIGIN_FORMER_NURSE_01",
+          "originId": "origin_former_nurse",
+          "step": 1,
+          "actHook": "act_1",
+          "titleKey": "quest.origin.origin_former_nurse.1.title",
+          "titleEn": "Night Shift Clinic",
+          "titleVi": "Phòng Khám Ca Đêm",
+          "summaryKey": "quest.origin.origin_former_nurse.1.summary",
+          "summaryEn": "Deliver clean medical supplies to Dr. Priya's underground Forge Industrial clinic.",
+          "summaryVi": "Giao vật tư y tế sạch cho phòng khám ngầm của Bác sĩ Priya tại Lò Rèn.",
+          "mentorNpcId": "npc_hero_dr_priya",
+          "districtId": "forge_industrial",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_ORIGIN_FORMER_NURSE_02"
+          ],
+          "rewards": {
+            "cleanCash": 1500,
+            "fame": 5,
+            "trust": {
+              "npc_hero_dr_priya": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_FORMER_NURSE_02",
+          "originId": "origin_former_nurse",
+          "step": 2,
+          "actHook": "act_2",
+          "titleKey": "quest.origin.origin_former_nurse.2.title",
+          "titleEn": "Counterfeit Batch",
+          "titleVi": "Lô Thuốc Giả",
+          "summaryKey": "quest.origin.origin_former_nurse.2.summary",
+          "summaryEn": "Analyze tainted counterfeit vials flooding University & Hospital streets with Dr. Priya.",
+          "summaryVi": "Cùng Bác sĩ Priya truy vết lô thuốc giả tràn ngập khu Đại Học & Bệnh Viện.",
+          "mentorNpcId": "npc_hero_dr_priya",
+          "districtId": "forge_industrial",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_FORMER_NURSE_01"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_FORMER_NURSE_03"
+          ],
+          "rewards": {
+            "cleanCash": 3000,
+            "fame": 10,
+            "trust": {
+              "npc_hero_dr_priya": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_FORMER_NURSE_03",
+          "originId": "origin_former_nurse",
+          "step": 3,
+          "actHook": "act_3",
+          "titleKey": "quest.origin.origin_former_nurse.3.title",
+          "titleEn": "Helix Supply Chain",
+          "titleVi": "Đường Dây Của Helix",
+          "summaryKey": "quest.origin.origin_former_nurse.3.summary",
+          "summaryEn": "Infiltrate a Helix pharmaceutical depot to prove their shell company ships unsafe knockoffs.",
+          "summaryVi": "Đột nhập kho dược vỏ bọc của Helix thu thập bằng chứng đường dây thuốc giả.",
+          "mentorNpcId": "npc_hero_dr_priya",
+          "districtId": "forge_industrial",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_FORMER_NURSE_02"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_FORMER_NURSE_04"
+          ],
+          "rewards": {
+            "cleanCash": 4500,
+            "fame": 15,
+            "trust": {
+              "npc_hero_dr_priya": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_FORMER_NURSE_04",
+          "originId": "origin_former_nurse",
+          "step": 4,
+          "actHook": "act_4",
+          "titleKey": "quest.origin.origin_former_nurse.4.title",
+          "titleEn": "Clean Hands",
+          "titleVi": "Đôi Tay Sạch",
+          "summaryKey": "quest.origin.origin_former_nurse.4.summary",
+          "summaryEn": "Shut down Helix's counterfeit ring permanently and fund a free neighborhood clinic.",
+          "summaryVi": "Đánh sập hoàn toàn đường dây thuốc giả Helix và tài trợ phòng khám miễn phí.",
+          "mentorNpcId": "npc_hero_dr_priya",
+          "districtId": "forge_industrial",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_FORMER_NURSE_03"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 6000,
+            "fame": 20,
+            "trust": {
+              "npc_hero_dr_priya": 15
+            },
+            "unlockItem": "reward_origin_former_nurse_step4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "origin_dock_worker",
+      "nameKey": "origin.origin_dock_worker.name",
+      "nameEn": "Dock Worker",
+      "nameVi": "Công Nhân Cảng",
+      "mentorNpcId": "npc_boss_dock",
+      "homeDistrictId": "meridian_port",
+      "startingPerk": {
+        "truckBoatExtraSlots": 2,
+        "dockFeeDiscount": 0.2,
+        "perkKey": "origin.dock_worker.perk"
+      },
+      "dialogueId": "dlg_origins",
+      "quests": [
+        {
+          "id": "Q_ORIGIN_DOCK_WORKER_01",
+          "originId": "origin_dock_worker",
+          "step": 1,
+          "actHook": "act_1",
+          "titleKey": "quest.origin.origin_dock_worker.1.title",
+          "titleEn": "Manifest Mismatch",
+          "titleVi": "Vận Đơn Lệch Số",
+          "summaryKey": "quest.origin.origin_dock_worker.1.summary",
+          "summaryEn": "Spot an unregistered ghost container on Pier 7 using your dockyard instincts.",
+          "summaryVi": "Phát hiện một container ma không vận đơn tại Bến 7 bằng kinh nghiệm công nhân cảng.",
+          "mentorNpcId": "npc_boss_dock",
+          "districtId": "meridian_port",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_ORIGIN_DOCK_WORKER_02"
+          ],
+          "rewards": {
+            "cleanCash": 1500,
+            "fame": 5,
+            "trust": {
+              "npc_boss_dock": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_DOCK_WORKER_02",
+          "originId": "origin_dock_worker",
+          "step": 2,
+          "actHook": "act_2",
+          "titleKey": "quest.origin.origin_dock_worker.2.title",
+          "titleEn": "Night Crane Shift",
+          "titleVi": "Ca Cần Cẩu Đêm",
+          "summaryKey": "quest.origin.origin_dock_worker.2.summary",
+          "summaryEn": "Help Captain Halvorsen move a locked container past corrupt customs inspectors.",
+          "summaryVi": "Giúp Thuyền trưởng Halvorsen chuyển container khóa kín qua mặt hải quan bẩn.",
+          "mentorNpcId": "npc_boss_dock",
+          "districtId": "meridian_port",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_DOCK_WORKER_01"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_DOCK_WORKER_03"
+          ],
+          "rewards": {
+            "cleanCash": 3000,
+            "fame": 10,
+            "trust": {
+              "npc_boss_dock": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_DOCK_WORKER_03",
+          "originId": "origin_dock_worker",
+          "step": 3,
+          "actHook": "act_3",
+          "titleKey": "quest.origin.origin_dock_worker.3.title",
+          "titleEn": "The Sunken Provenance",
+          "titleVi": "Cổ Vật Đáy Biển",
+          "summaryKey": "quest.origin.origin_dock_worker.3.summary",
+          "summaryEn": "Trace the ghost container's manifest to priceless maritime relics smuggled by Lucia Valdoro.",
+          "summaryVi": "Lần theo vận đơn container ma phát hiện kho cổ vật biển vô giá của Lucia Valdoro.",
+          "mentorNpcId": "npc_boss_dock",
+          "districtId": "meridian_port",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_DOCK_WORKER_02"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_DOCK_WORKER_04"
+          ],
+          "rewards": {
+            "cleanCash": 4500,
+            "fame": 15,
+            "trust": {
+              "npc_boss_dock": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_DOCK_WORKER_04",
+          "originId": "origin_dock_worker",
+          "step": 4,
+          "actHook": "act_4",
+          "titleKey": "quest.origin.origin_dock_worker.4.title",
+          "titleEn": "Pier Boss",
+          "titleVi": "Chủ Bến Cảng",
+          "summaryKey": "quest.origin.origin_dock_worker.4.summary",
+          "summaryEn": "Win the secret Pier 7 auction and claim the priceless relic showcase for your headquarters.",
+          "summaryVi": "Thắng phiên đấu thầu bí mật Bến 7 và đưa bộ cổ vật vô giá về tủ trưng bày.",
+          "mentorNpcId": "npc_boss_dock",
+          "districtId": "meridian_port",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_DOCK_WORKER_03"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 6000,
+            "fame": 20,
+            "trust": {
+              "npc_boss_dock": 15
+            },
+            "unlockItem": "reward_origin_dock_worker_step4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "origin_adult_student",
+      "nameKey": "origin.origin_adult_student.name",
+      "nameEn": "Adult Student",
+      "nameVi": "Sinh Viên Trưởng Thành",
+      "mentorNpcId": "npc_story_ally",
+      "homeDistrictId": "university_hospital",
+      "startingPerk": {
+        "recipeUnlockSpeedBonus": 0.2,
+        "thermalBalanceEaseBonus": 0.2,
+        "perkKey": "origin.adult_student.perk"
+      },
+      "dialogueId": "dlg_origins",
+      "quests": [
+        {
+          "id": "Q_ORIGIN_ADULT_STUDENT_01",
+          "originId": "origin_adult_student",
+          "step": 1,
+          "actHook": "act_1",
+          "titleKey": "quest.origin.origin_adult_student.1.title",
+          "titleEn": "Restricted Stacks",
+          "titleVi": "Kệ Sách Hạn Chế",
+          "summaryKey": "quest.origin.origin_adult_student.1.summary",
+          "summaryEn": "Retrieve a misfiled botanical notebook from the University library archives.",
+          "summaryVi": "Tìm cuốn sổ tay thực vật học bị cất giấu trong kho lưu trữ thư viện Đại học.",
+          "mentorNpcId": "npc_story_ally",
+          "districtId": "university_hospital",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_ORIGIN_ADULT_STUDENT_02"
+          ],
+          "rewards": {
+            "cleanCash": 1500,
+            "fame": 5,
+            "trust": {
+              "npc_story_ally": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_ADULT_STUDENT_02",
+          "originId": "origin_adult_student",
+          "step": 2,
+          "actHook": "act_2",
+          "titleKey": "quest.origin.origin_adult_student.2.title",
+          "titleEn": "Lab Notes in Cipher",
+          "titleVi": "Ghi Chú Mã Hóa",
+          "summaryKey": "quest.origin.origin_adult_student.2.summary",
+          "summaryEn": "Decode the late professor's fictional Verdis extraction notes using clean laboratory glassware.",
+          "summaryVi": "Giải mã ghi chép chiết xuất Verdis hư cấu của vị giáo sư quá cố.",
+          "mentorNpcId": "npc_story_ally",
+          "districtId": "university_hospital",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_ADULT_STUDENT_01"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_ADULT_STUDENT_03"
+          ],
+          "rewards": {
+            "cleanCash": 3000,
+            "fame": 10,
+            "trust": {
+              "npc_story_ally": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_ADULT_STUDENT_03",
+          "originId": "origin_adult_student",
+          "step": 3,
+          "actHook": "act_3",
+          "titleKey": "quest.origin.origin_adult_student.3.title",
+          "titleEn": "Campus Whistleblower",
+          "titleVi": "Người Tố Cáo Giảng Đường",
+          "summaryKey": "quest.origin.origin_adult_student.3.summary",
+          "summaryEn": "Protect a fellow grad student from Helix corporate fixers trying to buy out the research.",
+          "summaryVi": "Bảo vệ nghiên cứu sinh khỏi nhóm người của Helix muốn cưỡng đoạt công trình.",
+          "mentorNpcId": "npc_story_ally",
+          "districtId": "university_hospital",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_ADULT_STUDENT_02"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_ADULT_STUDENT_04"
+          ],
+          "rewards": {
+            "cleanCash": 4500,
+            "fame": 15,
+            "trust": {
+              "npc_story_ally": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_ADULT_STUDENT_04",
+          "originId": "origin_adult_student",
+          "step": 4,
+          "actHook": "act_4",
+          "titleKey": "quest.origin.origin_adult_student.4.title",
+          "titleEn": "Thesis of Gold",
+          "titleVi": "Luận Án Vàng",
+          "summaryKey": "quest.origin.origin_adult_student.4.summary",
+          "summaryEn": "Synthesize the ultimate fictional Golden Verdis formula and publish Helix's misconduct via Jade.",
+          "summaryVi": "Hoàn thiện công thức Verdis Vàng tối thượng và gửi hồ sơ sai phạm Helix cho Jade.",
+          "mentorNpcId": "npc_story_ally",
+          "districtId": "university_hospital",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_ADULT_STUDENT_03"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 6000,
+            "fame": 20,
+            "trust": {
+              "npc_story_ally": 15
+            },
+            "unlockItem": "reward_origin_adult_student_step4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "origin_shipper",
+      "nameKey": "origin.origin_shipper.name",
+      "nameEn": "Shipper",
+      "nameVi": "Shipper Đường Phố",
+      "mentorNpcId": "npc_boss_street",
+      "homeDistrictId": "green_river_apts",
+      "startingPerk": {
+        "depotStorageTimeBonus": 0.15,
+        "gpsShortcutsUnlocked": true,
+        "perkKey": "origin.shipper.perk"
+      },
+      "dialogueId": "dlg_origins",
+      "quests": [
+        {
+          "id": "Q_ORIGIN_SHIPPER_01",
+          "originId": "origin_shipper",
+          "step": 1,
+          "actHook": "act_1",
+          "titleKey": "quest.origin.origin_shipper.1.title",
+          "titleEn": "Alleyway Shortcuts",
+          "titleVi": "Đường Tắt Hẻm Nhỏ",
+          "summaryKey": "quest.origin.origin_shipper.1.summary",
+          "summaryEn": "Map five unmarked courier shortcuts linking Maple Suburbs, Tin Town, and Green River.",
+          "summaryVi": "Vẽ bản đồ 5 đường tắt giao hàng nối Ngoại ô, Xóm Tôn và Chung cư Sông Xanh.",
+          "mentorNpcId": "npc_boss_street",
+          "districtId": "green_river_apts",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_ORIGIN_SHIPPER_02"
+          ],
+          "rewards": {
+            "cleanCash": 1500,
+            "fame": 5,
+            "trust": {
+              "npc_boss_street": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_SHIPPER_02",
+          "originId": "origin_shipper",
+          "step": 2,
+          "actHook": "act_2",
+          "titleKey": "quest.origin.origin_shipper.2.title",
+          "titleEn": "Hijacked Van",
+          "titleVi": "Xe Giao Hàng Bị Cướp",
+          "summaryKey": "quest.origin.origin_shipper.2.summary",
+          "summaryEn": "Track down highway hijackers stealing courier drops along the Industrial ring road.",
+          "summaryVi": "Truy lùng băng cướp Convoy chuyên chặn xe giao hàng dọc vành đai Công nghiệp.",
+          "mentorNpcId": "npc_boss_street",
+          "districtId": "green_river_apts",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_SHIPPER_01"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_SHIPPER_03"
+          ],
+          "rewards": {
+            "cleanCash": 3000,
+            "fame": 10,
+            "trust": {
+              "npc_boss_street": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_SHIPPER_03",
+          "originId": "origin_shipper",
+          "step": 3,
+          "actHook": "act_3",
+          "titleKey": "quest.origin.origin_shipper.3.title",
+          "titleEn": "Decoy Convoy",
+          "titleVi": "Đoàn Xe Mồi Nhử",
+          "summaryKey": "quest.origin.origin_shipper.3.summary",
+          "summaryEn": "Run a high-speed decoy van across the bridges while your real cargo slips through safely.",
+          "summaryVi": "Lái xe mồi nhử tốc độ cao qua cầu để lô hàng thật đi qua an toàn.",
+          "mentorNpcId": "npc_boss_street",
+          "districtId": "green_river_apts",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_SHIPPER_02"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_SHIPPER_04"
+          ],
+          "rewards": {
+            "cleanCash": 4500,
+            "fame": 15,
+            "trust": {
+              "npc_boss_street": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_SHIPPER_04",
+          "originId": "origin_shipper",
+          "step": 4,
+          "actHook": "act_4",
+          "titleKey": "quest.origin.origin_shipper.4.title",
+          "titleEn": "King of Express",
+          "titleVi": "Vua Giao Vận Tốc Hành",
+          "summaryKey": "quest.origin.origin_shipper.4.summary",
+          "summaryEn": "Smash the convoy hijackers' hideout and unlock zero-fee express Drop Box logistics citywide.",
+          "summaryVi": "Phá sào huyệt băng cướp Convoy và mở khóa vận chuyển Drop Box hỏa tốc miễn phí.",
+          "mentorNpcId": "npc_boss_street",
+          "districtId": "green_river_apts",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_SHIPPER_03"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 6000,
+            "fame": 20,
+            "trust": {
+              "npc_boss_street": 15
+            },
+            "unlockItem": "reward_origin_shipper_step4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "origin_accountant",
+      "nameKey": "origin.origin_accountant.name",
+      "nameEn": "Accountant",
+      "nameVi": "Kế Toán Ngầm",
+      "mentorNpcId": "npc_story_lawyer",
+      "homeDistrictId": "downtown",
+      "startingPerk": {
+        "auditRiskReduction": 0.25,
+        "frontRevenueBonus": 0.1,
+        "perkKey": "origin.accountant.perk"
+      },
+      "dialogueId": "dlg_origins",
+      "quests": [
+        {
+          "id": "Q_ORIGIN_ACCOUNTANT_01",
+          "originId": "origin_accountant",
+          "step": 1,
+          "actHook": "act_1",
+          "titleKey": "quest.origin.origin_accountant.1.title",
+          "titleEn": "Red Ink Garage",
+          "titleVi": "Sổ Đỏ Gara",
+          "summaryKey": "quest.origin.origin_accountant.1.summary",
+          "summaryEn": "Audit Uncle Tam's old garage invoices to uncover $4,000 in hidden tax rebates.",
+          "summaryVi": "Kiểm tra hóa đơn cũ gara Chú Tám tìm lại $4,000 tiền hoàn thuế hợp pháp.",
+          "mentorNpcId": "npc_story_lawyer",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_ORIGIN_ACCOUNTANT_02"
+          ],
+          "rewards": {
+            "cleanCash": 1500,
+            "fame": 5,
+            "trust": {
+              "npc_story_lawyer": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_ACCOUNTANT_02",
+          "originId": "origin_accountant",
+          "step": 2,
+          "actHook": "act_2",
+          "titleKey": "quest.origin.origin_accountant.2.title",
+          "titleEn": "Shell Company Trail",
+          "titleVi": "Dấu Vết Công Ty Ma",
+          "summaryKey": "quest.origin.origin_accountant.2.summary",
+          "summaryEn": "Trace Helix's slush fund transfers across three Downtown bank branches.",
+          "summaryVi": "Lần theo dòng tiền quỹ đen của Helix qua 3 chi nhánh ngân hàng Trung tâm.",
+          "mentorNpcId": "npc_story_lawyer",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_ACCOUNTANT_01"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_ACCOUNTANT_03"
+          ],
+          "rewards": {
+            "cleanCash": 3000,
+            "fame": 10,
+            "trust": {
+              "npc_story_lawyer": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_ACCOUNTANT_03",
+          "originId": "origin_accountant",
+          "step": 3,
+          "actHook": "act_3",
+          "titleKey": "quest.origin.origin_accountant.3.title",
+          "titleEn": "Zero-Risk Ledger",
+          "titleVi": "Sổ Sách Không Tì Vết",
+          "summaryKey": "quest.origin.origin_accountant.3.summary",
+          "summaryEn": "Pass a surprise Downtown tax inspection with 0% audit penalty using Ledger Audit mastery.",
+          "summaryVi": "Vượt qua đợt kiểm toán bất ngờ tại Trung tâm với 0% rủi ro phạt.",
+          "mentorNpcId": "npc_story_lawyer",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_ACCOUNTANT_02"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_ACCOUNTANT_04"
+          ],
+          "rewards": {
+            "cleanCash": 4500,
+            "fame": 15,
+            "trust": {
+              "npc_story_lawyer": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_ACCOUNTANT_04",
+          "originId": "origin_accountant",
+          "step": 4,
+          "actHook": "act_5",
+          "titleKey": "quest.origin.origin_accountant.4.title",
+          "titleEn": "The Black Fund",
+          "titleVi": "Quỹ Đen Tỷ Đô",
+          "summaryKey": "quest.origin.origin_accountant.4.summary",
+          "summaryEn": "Freeze Mayor Calloway's offshore slush account or siphon its clean reserves into your empire.",
+          "summaryVi": "Đóng băng quỹ đen của Thị trưởng Calloway hoặc rút dòng tiền sạch về đế chế bạn.",
+          "mentorNpcId": "npc_story_lawyer",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_ACCOUNTANT_03"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 6000,
+            "fame": 20,
+            "trust": {
+              "npc_story_lawyer": 15
+            },
+            "unlockItem": "reward_origin_accountant_step4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "origin_gambler",
+      "nameKey": "origin.origin_gambler.name",
+      "nameEn": "Gambler",
+      "nameVi": "Dân Cờ Bạc",
+      "mentorNpcId": "npc_boss_syndicate",
+      "homeDistrictId": "neon_strip",
+      "startingPerk": {
+        "negotiationEdgeBonus": 0.2,
+        "pokerLuckBonus": 0.15,
+        "perkKey": "origin.gambler.perk"
+      },
+      "dialogueId": "dlg_origins",
+      "quests": [
+        {
+          "id": "Q_ORIGIN_GAMBLER_01",
+          "originId": "origin_gambler",
+          "step": 1,
+          "actHook": "act_1",
+          "titleKey": "quest.origin.origin_gambler.1.title",
+          "titleEn": "Backroom Buy-In",
+          "titleVi": "Vé Vào Bàn Sau",
+          "summaryKey": "quest.origin.origin_gambler.1.summary",
+          "summaryEn": "Win a high-stakes darts and dice wager at the Old Town Pub to earn a Neon Strip invite.",
+          "summaryVi": "Thắng cược phi tiêu và xúc xắc tại Pub Phố Cổ để lấy vé vào bàn Casino Phố Neon.",
+          "mentorNpcId": "npc_boss_syndicate",
+          "districtId": "neon_strip",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_ORIGIN_GAMBLER_02"
+          ],
+          "rewards": {
+            "cleanCash": 1500,
+            "fame": 5,
+            "trust": {
+              "npc_boss_syndicate": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_GAMBLER_02",
+          "originId": "origin_gambler",
+          "step": 2,
+          "actHook": "act_2",
+          "titleKey": "quest.origin.origin_gambler.2.title",
+          "titleEn": "Marked Deck",
+          "titleVi": "Bộ Bài Đánh Dấu",
+          "summaryKey": "quest.origin.origin_gambler.2.summary",
+          "summaryEn": "Expose a cheater at Selene's Underground Poker table without blowing your cover.",
+          "summaryVi": "Vạch mặt kẻ gian lận tại bàn Xì tố Ngầm của Selene mà không gây hỗn loạn.",
+          "mentorNpcId": "npc_boss_syndicate",
+          "districtId": "neon_strip",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_GAMBLER_01"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_GAMBLER_03"
+          ],
+          "rewards": {
+            "cleanCash": 3000,
+            "fame": 10,
+            "trust": {
+              "npc_boss_syndicate": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_GAMBLER_03",
+          "originId": "origin_gambler",
+          "step": 3,
+          "actHook": "act_3",
+          "titleKey": "quest.origin.origin_gambler.3.title",
+          "titleEn": "High Roller Debt",
+          "titleVi": "Nợ Của Đại Gia",
+          "summaryKey": "quest.origin.origin_gambler.3.summary",
+          "summaryEn": "Outbluff a Golden Hills VIP in Underground Poker to win the deed to a Neon Strip bar.",
+          "summaryVi": "Đấu trí thắng đại gia Đồi Vàng tại bàn Xì tố để giành giấy chủ quyền quán Bar Phố Neon.",
+          "mentorNpcId": "npc_boss_syndicate",
+          "districtId": "neon_strip",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_GAMBLER_02"
+          ],
+          "nextQuestIds": [
+            "Q_ORIGIN_GAMBLER_04"
+          ],
+          "rewards": {
+            "cleanCash": 4500,
+            "fame": 15,
+            "trust": {
+              "npc_boss_syndicate": 15
+            },
+            "unlockItem": null
+          }
+        },
+        {
+          "id": "Q_ORIGIN_GAMBLER_04",
+          "originId": "origin_gambler",
+          "step": 4,
+          "actHook": "act_4",
+          "titleKey": "quest.origin.origin_gambler.4.title",
+          "titleEn": "House Always Wins",
+          "titleVi": "Nhà Cái Luôn Thắng",
+          "summaryKey": "quest.origin.origin_gambler.4.summary",
+          "summaryEn": "Defend your new Neon Strip cocktail lounge from Grey Bears and turn it into a cash magnet.",
+          "summaryVi": "Bảo vệ quán Bar Phố Neon khỏi Gấu Xám và biến nơi đây thành cỗ máy in tiền sạch.",
+          "mentorNpcId": "npc_boss_syndicate",
+          "districtId": "neon_strip",
+          "prerequisiteQuestIds": [
+            "Q_ORIGIN_GAMBLER_03"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 6000,
+            "fame": 20,
+            "trust": {
+              "npc_boss_syndicate": 15
+            },
+            "unlockItem": "reward_origin_gambler_step4"
+          }
+        }
+      ]
+    }
+  ]
+}

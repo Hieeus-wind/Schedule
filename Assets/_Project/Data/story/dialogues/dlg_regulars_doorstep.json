@@ -1,0 +1,115 @@
+{
+  "id": "dlg_regulars_doorstep",
+  "version": "5.0.0",
+  "uiThemeId": "standard_customer",
+  "tone": "schedule_i_breaking_bad",
+  "entryNodeId": "n1_danny_door",
+  "nodeCount": 2,
+  "nodes": [
+    {
+      "id": "n1_danny_door",
+      "speakerNpcId": "npc_hero_danny",
+      "portraitExpression": "hyper",
+      "textKey": "dlg.dlg_regulars_doorstep.n1_danny_door.text",
+      "textEn": "Whoa, you actually knocked right when I finished my lab report! Got any of that Blue Mist? Wait — can you mix something that makes me feel both 'Bright Glow' AND 'Weightless'?",
+      "textVi": "Ồ, gõ cửa đúng lúc mình vừa viết xong báo cáo! Có hàng Sương Lam không? Khoan — cậu pha được loại nào vừa 'Sáng rực' vừa 'Nhẹ tênh' không?",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_regulars_doorstep.n1_danny_door.c1",
+          "labelEn": "Try a free sample first — tell your campus friends our brand name.",
+          "labelVi": "Thử mẫu miễn phí trước đi — nhớ nhắc tên thương hiệu tụi tôi cho bạn đại học nhé.",
+          "nextNodeId": "n2_fiona_gus",
+          "effects": {
+            "trust": {
+              "npc_hero_danny": 15
+            },
+            "fame": 5,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_regulars_doorstep.n1_danny_door.c2",
+          "labelEn": "Custom mix costs 20% extra, Danny. Cash upfront.",
+          "labelVi": "Pha riêng thêm 20% giá đấy Danny. Tiền tươi trao tay.",
+          "nextNodeId": "n2_fiona_gus",
+          "effects": {
+            "trust": {
+              "npc_hero_danny": 5
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_regulars_doorstep.n1_danny_door.c3",
+          "labelEn": "You look exhausted, man. Take a mild herbal pack and get some sleep.",
+          "labelVi": "Nhìn cậu đuối lắm rồi. Lấy gói thảo mộc nhẹ rồi ngủ một giấc đi.",
+          "nextNodeId": "n2_fiona_gus",
+          "effects": {
+            "trust": {
+              "npc_hero_danny": 20
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_fiona_gus",
+      "speakerNpcId": "npc_hero_fiona",
+      "portraitExpression": "warm_quirky",
+      "textKey": "dlg.dlg_regulars_doorstep.n2_fiona_gus.text",
+      "textEn": "Hey! Gus next door said your batch beats anything in Old Town. Just promise me it's your real stuff — some Grey Bears punk sold Danny a weird knockoff yesterday and he ended up at Dr. Priya's!",
+      "textVi": "Này! Ông Gus nhà bên khen hàng cậu ngon nhất Phố Cổ. Hứa là hàng chuẩn nhé — hôm qua tụi Gấu Xám bán đồ nhái cho Danny làm cậu ấy phải vào phòng khám Bác sĩ Priya đấy!",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_regulars_doorstep.n2_fiona_gus.c1",
+          "labelEn": "I'm paying Danny's clinic bill right now and hunting those knockoffs down.",
+          "labelVi": "Tôi trả viện phí cho Danny ngay và sẽ xử lý đám hàng giả đó.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_hero_fiona": 25,
+              "npc_hero_danny": 30
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "flag_saved_danny"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_regulars_doorstep.n2_fiona_gus.c2",
+          "labelEn": "Not my problem what Danny buys on the street. Want your bag or not?",
+          "labelVi": "Danny mua gì ngoài đường không phải việc của tôi. Cô lấy hàng không?",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_hero_fiona": -25
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "flag_ignored_danny"
+            ],
+            "heatDelta": 0
+          }
+        }
+      ]
+    }
+  ]
+}

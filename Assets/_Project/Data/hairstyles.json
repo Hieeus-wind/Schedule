@@ -1,0 +1,347 @@
+{
+  "version": "5.0.0",
+  "barberShops": [
+    "shop_barber_oldtown",
+    "shop_barber_neon"
+  ],
+  "hairstyles": [
+    {
+      "id": "hair_01",
+      "nameKey": "hairstyle.hair_01.name",
+      "price": 45,
+      "disguiseDelta": 11,
+      "modelId": "CHAR_Hair_01"
+    },
+    {
+      "id": "hair_02",
+      "nameKey": "hairstyle.hair_02.name",
+      "price": 60,
+      "disguiseDelta": 14,
+      "modelId": "CHAR_Hair_02"
+    },
+    {
+      "id": "hair_03",
+      "nameKey": "hairstyle.hair_03.name",
+      "price": 75,
+      "disguiseDelta": 17,
+      "modelId": "CHAR_Hair_03"
+    },
+    {
+      "id": "hair_04",
+      "nameKey": "hairstyle.hair_04.name",
+      "price": 90,
+      "disguiseDelta": 8,
+      "modelId": "CHAR_Hair_04"
+    },
+    {
+      "id": "hair_05",
+      "nameKey": "hairstyle.hair_05.name",
+      "price": 105,
+      "disguiseDelta": 11,
+      "modelId": "CHAR_Hair_05"
+    },
+    {
+      "id": "hair_06",
+      "nameKey": "hairstyle.hair_06.name",
+      "price": 30,
+      "disguiseDelta": 14,
+      "modelId": "CHAR_Hair_06"
+    },
+    {
+      "id": "hair_07",
+      "nameKey": "hairstyle.hair_07.name",
+      "price": 45,
+      "disguiseDelta": 17,
+      "modelId": "CHAR_Hair_07"
+    },
+    {
+      "id": "hair_08",
+      "nameKey": "hairstyle.hair_08.name",
+      "price": 60,
+      "disguiseDelta": 8,
+      "modelId": "CHAR_Hair_08"
+    },
+    {
+      "id": "hair_09",
+      "nameKey": "hairstyle.hair_09.name",
+      "price": 75,
+      "disguiseDelta": 11,
+      "modelId": "CHAR_Hair_09"
+    },
+    {
+      "id": "hair_10",
+      "nameKey": "hairstyle.hair_10.name",
+      "price": 90,
+      "disguiseDelta": 14,
+      "modelId": "CHAR_Hair_10"
+    },
+    {
+      "id": "hair_11",
+      "nameKey": "hairstyle.hair_11.name",
+      "price": 105,
+      "disguiseDelta": 17,
+      "modelId": "CHAR_Hair_11"
+    },
+    {
+      "id": "hair_12",
+      "nameKey": "hairstyle.hair_12.name",
+      "price": 30,
+      "disguiseDelta": 8,
+      "modelId": "CHAR_Hair_12"
+    },
+    {
+      "id": "hair_13",
+      "nameKey": "hairstyle.hair_13.name",
+      "price": 45,
+      "disguiseDelta": 11,
+      "modelId": "CHAR_Hair_13"
+    },
+    {
+      "id": "hair_14",
+      "nameKey": "hairstyle.hair_14.name",
+      "price": 60,
+      "disguiseDelta": 14,
+      "modelId": "CHAR_Hair_14"
+    },
+    {
+      "id": "hair_15",
+      "nameKey": "hairstyle.hair_15.name",
+      "price": 75,
+      "disguiseDelta": 17,
+      "modelId": "CHAR_Hair_15"
+    },
+    {
+      "id": "hair_16",
+      "nameKey": "hairstyle.hair_16.name",
+      "price": 90,
+      "disguiseDelta": 8,
+      "modelId": "CHAR_Hair_16"
+    },
+    {
+      "id": "hair_17",
+      "nameKey": "hairstyle.hair_17.name",
+      "price": 105,
+      "disguiseDelta": 11,
+      "modelId": "CHAR_Hair_17"
+    },
+    {
+      "id": "hair_18",
+      "nameKey": "hairstyle.hair_18.name",
+      "price": 30,
+      "disguiseDelta": 14,
+      "modelId": "CHAR_Hair_18"
+    },
+    {
+      "id": "hair_19",
+      "nameKey": "hairstyle.hair_19.name",
+      "price": 45,
+      "disguiseDelta": 17,
+      "modelId": "CHAR_Hair_19"
+    },
+    {
+      "id": "hair_20",
+      "nameKey": "hairstyle.hair_20.name",
+      "price": 60,
+      "disguiseDelta": 8,
+      "modelId": "CHAR_Hair_20"
+    },
+    {
+      "id": "hair_21",
+      "nameKey": "hairstyle.hair_21.name",
+      "price": 75,
+      "disguiseDelta": 11,
+      "modelId": "CHAR_Hair_21"
+    },
+    {
+      "id": "hair_22",
+      "nameKey": "hairstyle.hair_22.name",
+      "price": 90,
+      "disguiseDelta": 14,
+      "modelId": "CHAR_Hair_22"
+    },
+    {
+      "id": "hair_23",
+      "nameKey": "hairstyle.hair_23.name",
+      "price": 105,
+      "disguiseDelta": 17,
+      "modelId": "CHAR_Hair_23"
+    },
+    {
+      "id": "hair_24",
+      "nameKey": "hairstyle.hair_24.name",
+      "price": 30,
+      "disguiseDelta": 8,
+      "modelId": "CHAR_Hair_24"
+    }
+  ],
+  "beards": [
+    {
+      "id": "beard_01",
+      "nameKey": "beard.beard_01.name",
+      "price": 30,
+      "disguiseDelta": 9,
+      "modelId": "CHAR_Beard_01"
+    },
+    {
+      "id": "beard_02",
+      "nameKey": "beard.beard_02.name",
+      "price": 40,
+      "disguiseDelta": 12,
+      "modelId": "CHAR_Beard_02"
+    },
+    {
+      "id": "beard_03",
+      "nameKey": "beard.beard_03.name",
+      "price": 50,
+      "disguiseDelta": 15,
+      "modelId": "CHAR_Beard_03"
+    },
+    {
+      "id": "beard_04",
+      "nameKey": "beard.beard_04.name",
+      "price": 60,
+      "disguiseDelta": 6,
+      "modelId": "CHAR_Beard_04"
+    },
+    {
+      "id": "beard_05",
+      "nameKey": "beard.beard_05.name",
+      "price": 20,
+      "disguiseDelta": 9,
+      "modelId": "CHAR_Beard_05"
+    },
+    {
+      "id": "beard_06",
+      "nameKey": "beard.beard_06.name",
+      "price": 30,
+      "disguiseDelta": 12,
+      "modelId": "CHAR_Beard_06"
+    },
+    {
+      "id": "beard_07",
+      "nameKey": "beard.beard_07.name",
+      "price": 40,
+      "disguiseDelta": 15,
+      "modelId": "CHAR_Beard_07"
+    },
+    {
+      "id": "beard_08",
+      "nameKey": "beard.beard_08.name",
+      "price": 50,
+      "disguiseDelta": 6,
+      "modelId": "CHAR_Beard_08"
+    },
+    {
+      "id": "beard_09",
+      "nameKey": "beard.beard_09.name",
+      "price": 60,
+      "disguiseDelta": 9,
+      "modelId": "CHAR_Beard_09"
+    },
+    {
+      "id": "beard_10",
+      "nameKey": "beard.beard_10.name",
+      "price": 20,
+      "disguiseDelta": 12,
+      "modelId": "CHAR_Beard_10"
+    }
+  ],
+  "colors": [
+    {
+      "id": "color_jet_black",
+      "nameKey": "haircolor.color_jet_black.name",
+      "hex": "#171717",
+      "price": 25
+    },
+    {
+      "id": "color_espresso",
+      "nameKey": "haircolor.color_espresso.name",
+      "hex": "#2E1F18",
+      "price": 25
+    },
+    {
+      "id": "color_chestnut",
+      "nameKey": "haircolor.color_chestnut.name",
+      "hex": "#5C3A28",
+      "price": 25
+    },
+    {
+      "id": "color_auburn",
+      "nameKey": "haircolor.color_auburn.name",
+      "hex": "#7C2D12",
+      "price": 25
+    },
+    {
+      "id": "color_copper",
+      "nameKey": "haircolor.color_copper.name",
+      "hex": "#B45309",
+      "price": 25
+    },
+    {
+      "id": "color_dirty_blonde",
+      "nameKey": "haircolor.color_dirty_blonde.name",
+      "hex": "#A1824A",
+      "price": 25
+    },
+    {
+      "id": "color_golden_blonde",
+      "nameKey": "haircolor.color_golden_blonde.name",
+      "hex": "#D4AF37",
+      "price": 25
+    },
+    {
+      "id": "color_platinum",
+      "nameKey": "haircolor.color_platinum.name",
+      "hex": "#E5E7EB",
+      "price": 25
+    },
+    {
+      "id": "color_silver_fox",
+      "nameKey": "haircolor.color_silver_fox.name",
+      "hex": "#9CA3AF",
+      "price": 25
+    },
+    {
+      "id": "color_salt_pepper",
+      "nameKey": "haircolor.color_salt_pepper.name",
+      "hex": "#6B7280",
+      "price": 25
+    },
+    {
+      "id": "color_crimson_dye",
+      "nameKey": "haircolor.color_crimson_dye.name",
+      "hex": "#DC2626",
+      "price": 25
+    },
+    {
+      "id": "color_neon_violet",
+      "nameKey": "haircolor.color_neon_violet.name",
+      "hex": "#9333EA",
+      "price": 25
+    },
+    {
+      "id": "color_cobalt_blue",
+      "nameKey": "haircolor.color_cobalt_blue.name",
+      "hex": "#2563EB",
+      "price": 25
+    },
+    {
+      "id": "color_emerald_tip",
+      "nameKey": "haircolor.color_emerald_tip.name",
+      "hex": "#10B981",
+      "price": 25
+    },
+    {
+      "id": "color_rose_pink",
+      "nameKey": "haircolor.color_rose_pink.name",
+      "hex": "#EC4899",
+      "price": 25
+    },
+    {
+      "id": "color_ash_slate",
+      "nameKey": "haircolor.color_ash_slate.name",
+      "hex": "#475569",
+      "price": 25
+    }
+  ]
+}

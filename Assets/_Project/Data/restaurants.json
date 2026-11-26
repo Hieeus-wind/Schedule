@@ -1,0 +1,153 @@
+{
+  "version": "5.0.0",
+  "cuisines": [
+    {
+      "id": "cuisine_viet_harbor",
+      "nameKey": "restaurant.cuisine_viet_harbor.name",
+      "descKey": "restaurant.cuisine_viet_harbor.desc",
+      "districtId": "old_town",
+      "interiorId": "INT_Restaurant_VietHarbor",
+      "openHours": [
+        6,
+        23
+      ],
+      "priceTier": "budget",
+      "menuDishIds": [
+        "food_meridian_pho",
+        "food_crispy_banh_mi",
+        "food_lemongrass_rice",
+        "food_iced_milk_coffee",
+        "food_crab_noodle_soup"
+      ]
+    },
+    {
+      "id": "cuisine_valdoro_italian",
+      "nameKey": "restaurant.cuisine_valdoro_italian.name",
+      "descKey": "restaurant.cuisine_valdoro_italian.desc",
+      "districtId": "old_town",
+      "interiorId": "INT_Restaurant_Valdoro",
+      "openHours": [
+        11,
+        24
+      ],
+      "priceTier": "upscale",
+      "menuDishIds": [
+        "food_valdoro_truffle_pasta",
+        "food_brick_oven_pizza",
+        "food_risotto_nero",
+        "food_espresso_doppio",
+        "food_tiramisu_classic"
+      ]
+    },
+    {
+      "id": "cuisine_salt_rock_seafood",
+      "nameKey": "restaurant.cuisine_salt_rock_seafood.name",
+      "descKey": "restaurant.cuisine_salt_rock_seafood.desc",
+      "districtId": "salt_rock_village",
+      "interiorId": "INT_Restaurant_SaltRock",
+      "openHours": [
+        7,
+        22
+      ],
+      "priceTier": "mid",
+      "menuDishIds": [
+        "food_salt_rock_crab_platter",
+        "food_grilled_seabass",
+        "food_garlic_butter_prawns",
+        "food_clam_chowder_bowl",
+        "food_smoked_mackerel_skewers"
+      ]
+    },
+    {
+      "id": "cuisine_neon_izakaya",
+      "nameKey": "restaurant.cuisine_neon_izakaya.name",
+      "descKey": "restaurant.cuisine_neon_izakaya.desc",
+      "districtId": "neon_strip",
+      "interiorId": "INT_Restaurant_NeonIzakaya",
+      "openHours": [
+        17,
+        4
+      ],
+      "priceTier": "mid",
+      "menuDishIds": [
+        "food_midnight_ramen",
+        "food_charcoal_yakitori",
+        "food_harbor_sashimi_set",
+        "food_matcha_highball_mocktail",
+        "food_crispy_gyoza"
+      ]
+    },
+    {
+      "id": "cuisine_maple_diner",
+      "nameKey": "restaurant.cuisine_maple_diner.name",
+      "descKey": "restaurant.cuisine_maple_diner.desc",
+      "districtId": "maple_suburbs",
+      "interiorId": "INT_Restaurant_MapleDiner",
+      "openHours": [
+        6,
+        22
+      ],
+      "priceTier": "budget",
+      "menuDishIds": [
+        "food_maple_pancake_stack",
+        "food_double_smash_burger",
+        "food_loaded_chili_fries",
+        "food_apple_pie_slice"
+      ]
+    },
+    {
+      "id": "cuisine_sierra_cantina",
+      "nameKey": "restaurant.cuisine_sierra_cantina.name",
+      "descKey": "restaurant.cuisine_sierra_cantina.desc",
+      "districtId": "greenfield_farms",
+      "interiorId": "INT_Restaurant_SierraCantina",
+      "openHours": [
+        10,
+        23
+      ],
+      "priceTier": "mid",
+      "menuDishIds": [
+        "food_carne_asada_tacos",
+        "food_smoky_enchiladas",
+        "food_jalapeno_corn_soup",
+        "food_horchata_cooler"
+      ]
+    },
+    {
+      "id": "cuisine_helix_bistro",
+      "nameKey": "restaurant.cuisine_helix_bistro.name",
+      "descKey": "restaurant.cuisine_helix_bistro.desc",
+      "districtId": "downtown",
+      "interiorId": "INT_Restaurant_HelixBistro",
+      "openHours": [
+        8,
+        22
+      ],
+      "priceTier": "upscale",
+      "menuDishIds": [
+        "food_seared_salmon_plate",
+        "food_artisan_steak_frites",
+        "food_quinoa_power_bowl",
+        "food_cold_brew_tonic"
+      ]
+    },
+    {
+      "id": "cuisine_harbor_pub",
+      "nameKey": "restaurant.cuisine_harbor_pub.name",
+      "descKey": "restaurant.cuisine_harbor_pub.desc",
+      "districtId": "meridian_port",
+      "interiorId": "INT_Restaurant_HarborPub",
+      "openHours": [
+        12,
+        3
+      ],
+      "priceTier": "budget",
+      "menuDishIds": [
+        "food_fish_and_chips",
+        "food_shepherds_pie",
+        "food_pretzel_beer_cheese",
+        "food_ginger_ale_pint"
+      ]
+    }
+  ]
+}

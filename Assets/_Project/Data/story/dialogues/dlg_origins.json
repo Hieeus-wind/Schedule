@@ -1,0 +1,92 @@
+{
+  "id": "dlg_origins",
+  "version": "5.0.0",
+  "uiThemeId": "theme_cinematic_story",
+  "tone": "schedule_i_character",
+  "entryNodeId": "n1_origin_select",
+  "nodeCount": 2,
+  "nodes": [
+    {
+      "id": "n1_origin_select",
+      "speakerNpcId": "npc_hero_chef_linh",
+      "portraitExpression": "encouraging",
+      "textKey": "dlg.dlg_origins.n1_origin_select.text",
+      "textEn": "Before Uncle Tam left, he said every one of you brought a different trade to this garage — kitchen knives, wrenches, nursing scrubs, dock hooks, ledgers, or poker chips. Don't forget who you were before the debt.",
+      "textVi": "Trước khi đi, Chú Tám bảo mỗi đứa tụi con đều mang một nghề riêng về gara này — dao bếp, cờ-lê, áo y tá, móc cảng, sổ kế toán hay bài xì tố. Đừng quên mình là ai trước khi gánh nợ.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_origins.n1_origin_select.c1",
+          "labelEn": "My old skills are going to build our empire cleanly.",
+          "labelVi": "Tay nghề cũ sẽ giúp tụi con dựng đế chế thật bài bản.",
+          "nextNodeId": "n2_origin_hook",
+          "effects": {
+            "trust": {
+              "npc_hero_chef_linh": 10
+            },
+            "fame": 5,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_origins.n1_origin_select.c2",
+          "labelEn": "Tell me who in Meridian still remembers my old crew.",
+          "labelVi": "Ai ở Cảng Meridian còn nhớ nghề cũ của con?",
+          "nextNodeId": "n2_origin_hook",
+          "effects": {
+            "trust": {
+              "npc_hero_chef_linh": 10
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_origin_hook",
+      "speakerNpcId": "npc_fixer_hung",
+      "portraitExpression": "grin",
+      "textKey": "dlg.dlg_origins.n2_origin_hook.text",
+      "textEn": "Check your Journal App — your personal Origin Arc is live across Acts 1 to 5. Even better, in Co-op your teammates can tag along and help finish your personal story!",
+      "textVi": "Mở App Nhật ký đi — tuyến cốt truyện Nền tảng cá nhân của mày đã bật xuyên suốt Hồi 1 đến Hồi 5 rồi. Chơi Co-op còn kéo cả nhóm đi làm chung cực vui!",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_origins.n2_origin_hook.c1",
+          "labelEn": "Let's get to work.",
+          "labelVi": "Bắt tay vào việc thôi.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {},
+            "fame": 3,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_origins.n2_origin_hook.c2",
+          "labelEn": "First round's on me once we clear Act 1.",
+          "labelVi": "Qua Hồi 1 tụi em mời anh một chầu.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_fixer_hung": 10
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    }
+  ]
+}

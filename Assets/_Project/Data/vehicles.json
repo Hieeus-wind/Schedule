@@ -1,0 +1,2545 @@
+{
+  "version": "5.0.0",
+  "schemaVersion": "V4.1",
+  "goldenSpeedRule": {
+    "offVehicleMaxSpeedMs": 6.5,
+    "walkSpeedMs": 3.8,
+    "sprintSpeedMs": 6.2,
+    "crouchSpeedMs": 1.9,
+    "requiresMountForSpeed": true,
+    "disablePlayerControllerWhenMounted": true,
+    "passengerCannotDrive": true,
+    "dismountResetsToWalk": true,
+    "hotbarOwnershipGrantsZeroSpeed": true
+  },
+  "storageRules": {
+    "oneItemTypePerSlot": true,
+    "serverTickLockAntiDupe": true,
+    "confiscationDestroysStoredItems": true,
+    "sizeClassMaxStack": {
+      "tiny": 50,
+      "small": 20,
+      "medium": 8,
+      "large": 2,
+      "bulky": 1
+    }
+  },
+  "vehicles": [
+    {
+      "id": "veh_skateboard",
+      "nameKey": "vehicle.skateboard.name",
+      "descKey": "vehicle.skateboard.desc",
+      "category": "personal_board",
+      "movementMode": "MountedStanding",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "MountedStanding"
+        }
+      ],
+      "maxSpeedMs": 11.5,
+      "acceleration": 6.5,
+      "handling": 0.92,
+      "fuelType": "none",
+      "fuelCapacity": 0,
+      "price": 180,
+      "foldableHotbar": true,
+      "hotbarSlotCost": 1,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_Skateboard_A",
+      "iconId": "ICO_Veh_Skateboard",
+      "storage": {
+        "zones": []
+      },
+      "upgrades": [
+        {
+          "id": "upg_bearings_motor",
+          "nameKey": "vehicle.upgrade.motor",
+          "maxLevel": 2,
+          "speedBonusPerLevel": 1.2,
+          "baseCost": 400
+        },
+        {
+          "id": "upg_battery",
+          "nameKey": "vehicle.upgrade.battery",
+          "maxLevel": 2,
+          "fuelBonusPerLevel": 0.35,
+          "baseCost": 350
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 150
+        }
+      ]
+    },
+    {
+      "id": "veh_scooter",
+      "nameKey": "vehicle.scooter.name",
+      "descKey": "vehicle.scooter.desc",
+      "category": "personal_scooter",
+      "movementMode": "MountedStanding",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "MountedStanding"
+        }
+      ],
+      "maxSpeedMs": 13.5,
+      "acceleration": 7.0,
+      "handling": 0.9,
+      "fuelType": "battery",
+      "fuelCapacity": 100,
+      "price": 450,
+      "foldableHotbar": true,
+      "hotbarSlotCost": 1,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_Scooter_A",
+      "iconId": "ICO_Veh_Scooter",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 2,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_bearings_motor",
+          "nameKey": "vehicle.upgrade.motor",
+          "maxLevel": 2,
+          "speedBonusPerLevel": 1.2,
+          "baseCost": 400
+        },
+        {
+          "id": "upg_battery",
+          "nameKey": "vehicle.upgrade.battery",
+          "maxLevel": 2,
+          "fuelBonusPerLevel": 0.35,
+          "baseCost": 350
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 150
+        }
+      ]
+    },
+    {
+      "id": "veh_bicycle",
+      "nameKey": "vehicle.bicycle.name",
+      "descKey": "vehicle.bicycle.desc",
+      "category": "bicycle",
+      "movementMode": "MountedSeated",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "MountedSeated"
+        }
+      ],
+      "maxSpeedMs": 10.5,
+      "acceleration": 5.2,
+      "handling": 0.88,
+      "fuelType": "none",
+      "fuelCapacity": 0,
+      "price": 320,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_Bicycle_A",
+      "iconId": "ICO_Veh_Bicycle",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "trunk",
+            "nameKey": "vehicle.zone.trunk.name",
+            "slots": 4,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_bearings_motor",
+          "nameKey": "vehicle.upgrade.motor",
+          "maxLevel": 2,
+          "speedBonusPerLevel": 1.2,
+          "baseCost": 400
+        },
+        {
+          "id": "upg_battery",
+          "nameKey": "vehicle.upgrade.battery",
+          "maxLevel": 2,
+          "fuelBonusPerLevel": 0.35,
+          "baseCost": 350
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 150
+        }
+      ]
+    },
+    {
+      "id": "veh_ebike",
+      "nameKey": "vehicle.ebike.name",
+      "descKey": "vehicle.ebike.desc",
+      "category": "ebike",
+      "movementMode": "MountedSeated",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "MountedSeated"
+        }
+      ],
+      "maxSpeedMs": 15.0,
+      "acceleration": 7.8,
+      "handling": 0.87,
+      "fuelType": "battery",
+      "fuelCapacity": 120,
+      "price": 1150,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_EBike_A",
+      "iconId": "ICO_Veh_EBike",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "trunk",
+            "nameKey": "vehicle.zone.trunk.name",
+            "slots": 6,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_bearings_motor",
+          "nameKey": "vehicle.upgrade.motor",
+          "maxLevel": 2,
+          "speedBonusPerLevel": 1.2,
+          "baseCost": 400
+        },
+        {
+          "id": "upg_battery",
+          "nameKey": "vehicle.upgrade.battery",
+          "maxLevel": 2,
+          "fuelBonusPerLevel": 0.35,
+          "baseCost": 350
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 150
+        }
+      ]
+    },
+    {
+      "id": "veh_moped",
+      "nameKey": "vehicle.moped.name",
+      "descKey": "vehicle.moped.desc",
+      "category": "moped",
+      "movementMode": "MountedSeated",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "MountedSeated"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 18.0,
+      "acceleration": 8.0,
+      "handling": 0.84,
+      "fuelType": "gasoline",
+      "fuelCapacity": 8,
+      "price": 1800,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_Moped_A",
+      "iconId": "ICO_Veh_Moped",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "trunk",
+            "nameKey": "vehicle.zone.trunk.name",
+            "slots": 6,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 2,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_bearings_motor",
+          "nameKey": "vehicle.upgrade.motor",
+          "maxLevel": 2,
+          "speedBonusPerLevel": 1.2,
+          "baseCost": 400
+        },
+        {
+          "id": "upg_battery",
+          "nameKey": "vehicle.upgrade.battery",
+          "maxLevel": 2,
+          "fuelBonusPerLevel": 0.35,
+          "baseCost": 350
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 150
+        }
+      ]
+    },
+    {
+      "id": "veh_motorcycle",
+      "nameKey": "vehicle.motorcycle.name",
+      "descKey": "vehicle.motorcycle.desc",
+      "category": "motorcycle",
+      "movementMode": "MountedSeated",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "MountedSeated"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 32.0,
+      "acceleration": 13.5,
+      "handling": 0.82,
+      "fuelType": "gasoline",
+      "fuelCapacity": 16,
+      "price": 5400,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_Motorcycle_A",
+      "iconId": "ICO_Veh_Motorcycle",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "trunk",
+            "nameKey": "vehicle.zone.trunk.name",
+            "slots": 6,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 2,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.85,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_hatchback",
+      "nameKey": "vehicle.hatchback.name",
+      "descKey": "vehicle.hatchback.desc",
+      "category": "car_compact",
+      "movementMode": "Driver",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Driver"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 3,
+          "role": "passenger",
+          "socketName": "Socket_Seat_03",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 22.0,
+      "acceleration": 8.5,
+      "handling": 0.8,
+      "fuelType": "gasoline",
+      "fuelCapacity": 45,
+      "price": 7500,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_Hatchback_A",
+      "iconId": "ICO_Veh_Hatchback",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "trunk",
+            "nameKey": "vehicle.zone.trunk.name",
+            "slots": 14,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 4,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "back_seat",
+            "nameKey": "vehicle.zone.back_seat.name",
+            "slots": 6,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 3,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.85,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_sedan",
+      "nameKey": "vehicle.sedan.name",
+      "descKey": "vehicle.sedan.desc",
+      "category": "car_sedan",
+      "movementMode": "Driver",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Driver"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 3,
+          "role": "passenger",
+          "socketName": "Socket_Seat_03",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 25.0,
+      "acceleration": 9.2,
+      "handling": 0.79,
+      "fuelType": "gasoline",
+      "fuelCapacity": 55,
+      "price": 12000,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_Sedan_A",
+      "iconId": "ICO_Veh_Sedan",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "trunk",
+            "nameKey": "vehicle.zone.trunk.name",
+            "slots": 16,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 4,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "back_seat",
+            "nameKey": "vehicle.zone.back_seat.name",
+            "slots": 8,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 4,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.85,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_suv",
+      "nameKey": "vehicle.suv.name",
+      "descKey": "vehicle.suv.desc",
+      "category": "car_suv",
+      "movementMode": "Driver",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Driver"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 3,
+          "role": "passenger",
+          "socketName": "Socket_Seat_03",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 4,
+          "role": "passenger",
+          "socketName": "Socket_Seat_04",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 24.0,
+      "acceleration": 8.8,
+      "handling": 0.74,
+      "fuelType": "gasoline",
+      "fuelCapacity": 70,
+      "price": 19500,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_SUV_A",
+      "iconId": "ICO_Veh_SUV",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "trunk",
+            "nameKey": "vehicle.zone.trunk.name",
+            "slots": 22,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 5,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "back_seat",
+            "nameKey": "vehicle.zone.back_seat.name",
+            "slots": 10,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 5,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.88,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_sports_car",
+      "nameKey": "vehicle.sports_car.name",
+      "descKey": "vehicle.sports_car.desc",
+      "category": "car_sports",
+      "movementMode": "Driver",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Driver"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 35.0,
+      "acceleration": 14.5,
+      "handling": 0.86,
+      "fuelType": "gasoline",
+      "fuelCapacity": 60,
+      "price": 58000,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_SportsCar_A",
+      "iconId": "ICO_Veh_SportsCar",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "trunk",
+            "nameKey": "vehicle.zone.trunk.name",
+            "slots": 8,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 3,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 3,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.9,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_luxury_sedan",
+      "nameKey": "vehicle.luxury_sedan.name",
+      "descKey": "vehicle.luxury_sedan.desc",
+      "category": "car_luxury",
+      "movementMode": "Driver",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Driver"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 3,
+          "role": "passenger",
+          "socketName": "Socket_Seat_03",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 29.0,
+      "acceleration": 11.2,
+      "handling": 0.82,
+      "fuelType": "gasoline",
+      "fuelCapacity": 68,
+      "price": 46000,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_LuxurySedan_A",
+      "iconId": "ICO_Veh_LuxurySedan",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "trunk",
+            "nameKey": "vehicle.zone.trunk.name",
+            "slots": 18,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 5,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "back_seat",
+            "nameKey": "vehicle.zone.back_seat.name",
+            "slots": 8,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 6,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.92,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_van",
+      "nameKey": "vehicle.van.name",
+      "descKey": "vehicle.van.desc",
+      "category": "utility_van",
+      "movementMode": "Driver",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Driver"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 20.0,
+      "acceleration": 7.0,
+      "handling": 0.68,
+      "fuelType": "diesel",
+      "fuelCapacity": 80,
+      "price": 18000,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_Van_A",
+      "iconId": "ICO_Veh_Van",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "cargo_bay",
+            "nameKey": "vehicle.zone.cargo_bay.name",
+            "slots": 32,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large",
+              "bulky"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 5,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 8,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.88,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_pickup",
+      "nameKey": "vehicle.pickup.name",
+      "descKey": "vehicle.pickup.desc",
+      "category": "utility_pickup",
+      "movementMode": "Driver",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Driver"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 22.0,
+      "acceleration": 7.8,
+      "handling": 0.72,
+      "fuelType": "diesel",
+      "fuelCapacity": 75,
+      "price": 21000,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_Pickup_A",
+      "iconId": "ICO_Veh_Pickup",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "truck_bed",
+            "nameKey": "vehicle.zone.truck_bed.name",
+            "slots": 28,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large",
+              "bulky"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 4,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 5,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.85,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_box_truck",
+      "nameKey": "vehicle.box_truck.name",
+      "descKey": "vehicle.box_truck.desc",
+      "category": "heavy_freight",
+      "movementMode": "Driver",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Driver"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 16.0,
+      "acceleration": 5.2,
+      "handling": 0.56,
+      "fuelType": "diesel",
+      "fuelCapacity": 140,
+      "price": 38000,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_BoxTruck_A",
+      "iconId": "ICO_Veh_BoxTruck",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "cargo_bay",
+            "nameKey": "vehicle.zone.cargo_bay.name",
+            "slots": 56,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large",
+              "bulky"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 6,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 12,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large"
+            ],
+            "policeSearchResistance": 0.9,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_small_boat",
+      "nameKey": "vehicle.small_boat.name",
+      "descKey": "vehicle.small_boat.desc",
+      "category": "water_craft",
+      "movementMode": "Boat",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Boat"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 9.5,
+      "acceleration": 4.2,
+      "handling": 0.72,
+      "fuelType": "gasoline",
+      "fuelCapacity": 40,
+      "price": 9500,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_SmallBoat_A",
+      "iconId": "ICO_Veh_SmallBoat",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "cargo_bay",
+            "nameKey": "vehicle.zone.cargo_bay.name",
+            "slots": 16,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 4,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.85,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_speedboat",
+      "nameKey": "vehicle.speedboat.name",
+      "descKey": "vehicle.speedboat.desc",
+      "category": "water_craft",
+      "movementMode": "Boat",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Boat"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 3,
+          "role": "passenger",
+          "socketName": "Socket_Seat_03",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 20.0,
+      "acceleration": 9.5,
+      "handling": 0.78,
+      "fuelType": "gasoline",
+      "fuelCapacity": 90,
+      "price": 34000,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_Speedboat_A",
+      "iconId": "ICO_Veh_Speedboat",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "cargo_bay",
+            "nameKey": "vehicle.zone.cargo_bay.name",
+            "slots": 20,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 4,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 6,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.9,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_fishing_trawler",
+      "nameKey": "vehicle.fishing_trawler.name",
+      "descKey": "vehicle.fishing_trawler.desc",
+      "category": "water_freight",
+      "movementMode": "Boat",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Boat"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 3,
+          "role": "passenger",
+          "socketName": "Socket_Seat_03",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 4,
+          "role": "passenger",
+          "socketName": "Socket_Seat_04",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 5,
+          "role": "passenger",
+          "socketName": "Socket_Seat_05",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 12.0,
+      "acceleration": 4.5,
+      "handling": 0.58,
+      "fuelType": "diesel",
+      "fuelCapacity": 220,
+      "price": 62000,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_FishingTrawler_A",
+      "iconId": "ICO_Veh_FishingTrawler",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "cargo_bay",
+            "nameKey": "vehicle.zone.cargo_bay.name",
+            "slots": 64,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large",
+              "bulky"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 14,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large"
+            ],
+            "policeSearchResistance": 0.92,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_helicopter",
+      "nameKey": "vehicle.helicopter.name",
+      "descKey": "vehicle.helicopter.desc",
+      "category": "aircraft",
+      "movementMode": "Heli",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Heli"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 3,
+          "role": "passenger",
+          "socketName": "Socket_Seat_03",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 38.0,
+      "acceleration": 11.0,
+      "handling": 0.7,
+      "fuelType": "aviation",
+      "fuelCapacity": 300,
+      "price": 240000,
+      "unlockAct": 4,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_Helicopter_A",
+      "iconId": "ICO_Veh_Helicopter",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "cargo_bay",
+            "nameKey": "vehicle.zone.cargo_bay.name",
+            "slots": 24,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large",
+              "bulky"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 4,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_city_bus",
+      "nameKey": "vehicle.city_bus.name",
+      "descKey": "vehicle.city_bus.desc",
+      "category": "public_transit",
+      "movementMode": "Driver",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Driver"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 3,
+          "role": "passenger",
+          "socketName": "Socket_Seat_03",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 4,
+          "role": "passenger",
+          "socketName": "Socket_Seat_04",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 5,
+          "role": "passenger",
+          "socketName": "Socket_Seat_05",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 6,
+          "role": "passenger",
+          "socketName": "Socket_Seat_06",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 7,
+          "role": "passenger",
+          "socketName": "Socket_Seat_07",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 8,
+          "role": "passenger",
+          "socketName": "Socket_Seat_08",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 9,
+          "role": "passenger",
+          "socketName": "Socket_Seat_09",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 10,
+          "role": "passenger",
+          "socketName": "Socket_Seat_10",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 11,
+          "role": "passenger",
+          "socketName": "Socket_Seat_11",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 12,
+          "role": "passenger",
+          "socketName": "Socket_Seat_12",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 13,
+          "role": "passenger",
+          "socketName": "Socket_Seat_13",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 14,
+          "role": "passenger",
+          "socketName": "Socket_Seat_14",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 15,
+          "role": "passenger",
+          "socketName": "Socket_Seat_15",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 15.0,
+      "acceleration": 4.8,
+      "handling": 0.52,
+      "fuelType": "diesel",
+      "fuelCapacity": 180,
+      "price": 0,
+      "isPublicTransit": true,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_CityBus_A",
+      "iconId": "ICO_Veh_CityBus",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "cargo_bay",
+            "nameKey": "vehicle.zone.cargo_bay.name",
+            "slots": 24,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          }
+        ]
+      },
+      "upgrades": []
+    },
+    {
+      "id": "veh_taxi",
+      "nameKey": "vehicle.taxi.name",
+      "descKey": "vehicle.taxi.desc",
+      "category": "public_transit",
+      "movementMode": "Driver",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Driver"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 3,
+          "role": "passenger",
+          "socketName": "Socket_Seat_03",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 24.0,
+      "acceleration": 9.0,
+      "handling": 0.78,
+      "fuelType": "gasoline",
+      "fuelCapacity": 55,
+      "price": 14000,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_Taxi_A",
+      "iconId": "ICO_Veh_Taxi",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "trunk",
+            "nameKey": "vehicle.zone.trunk.name",
+            "slots": 14,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 4,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "back_seat",
+            "nameKey": "vehicle.zone.back_seat.name",
+            "slots": 6,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_armored_van",
+      "nameKey": "vehicle.armored_van.name",
+      "descKey": "vehicle.armored_van.desc",
+      "category": "armored_freight",
+      "movementMode": "Driver",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Driver"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 3,
+          "role": "passenger",
+          "socketName": "Socket_Seat_03",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 19.0,
+      "acceleration": 6.4,
+      "handling": 0.62,
+      "fuelType": "diesel",
+      "fuelCapacity": 120,
+      "price": 85000,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_ArmoredVan_A",
+      "iconId": "ICO_Veh_ArmoredVan",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "cargo_bay",
+            "nameKey": "vehicle.zone.cargo_bay.name",
+            "slots": 36,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large",
+              "bulky"
+            ],
+            "policeSearchResistance": 0.6,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 4,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 10,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.95,
+            "requiresUpgrade": true
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    },
+    {
+      "id": "veh_faction_custom",
+      "nameKey": "vehicle.faction_custom.name",
+      "descKey": "vehicle.faction_custom.desc",
+      "category": "faction_reward",
+      "movementMode": "Driver",
+      "seats": [
+        {
+          "seatIndex": 0,
+          "role": "driver",
+          "socketName": "Socket_Seat_Driver",
+          "canDrive": true,
+          "mode": "Driver"
+        },
+        {
+          "seatIndex": 1,
+          "role": "passenger",
+          "socketName": "Socket_Seat_01",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 2,
+          "role": "passenger",
+          "socketName": "Socket_Seat_02",
+          "canDrive": false,
+          "mode": "Passenger"
+        },
+        {
+          "seatIndex": 3,
+          "role": "passenger",
+          "socketName": "Socket_Seat_03",
+          "canDrive": false,
+          "mode": "Passenger"
+        }
+      ],
+      "maxSpeedMs": 33.0,
+      "acceleration": 13.8,
+      "handling": 0.85,
+      "fuelType": "gasoline",
+      "fuelCapacity": 72,
+      "price": 95000,
+      "factionRewardOnly": true,
+      "foldableHotbar": false,
+      "hotbarSlotCost": 0,
+      "requiresMountForSpeed": true,
+      "modelId": "VEH_FactionCustom_A",
+      "iconId": "ICO_Veh_FactionCustom",
+      "storage": {
+        "zones": [
+          {
+            "zoneId": "trunk",
+            "nameKey": "vehicle.zone.trunk.name",
+            "slots": 20,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium",
+              "large"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "glovebox",
+            "nameKey": "vehicle.zone.glovebox.name",
+            "slots": 5,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "back_seat",
+            "nameKey": "vehicle.zone.back_seat.name",
+            "slots": 8,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.0,
+            "requiresUpgrade": false
+          },
+          {
+            "zoneId": "hidden_stash",
+            "nameKey": "vehicle.zone.hidden_stash.name",
+            "slots": 8,
+            "oneItemTypePerSlot": true,
+            "allowedSizeClasses": [
+              "tiny",
+              "small",
+              "medium"
+            ],
+            "policeSearchResistance": 0.95,
+            "requiresUpgrade": false
+          }
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "upg_engine",
+          "nameKey": "vehicle.upgrade.engine",
+          "maxLevel": 3,
+          "speedBonusPerLevel": 1.8,
+          "baseCost": 1500
+        },
+        {
+          "id": "upg_suspension",
+          "nameKey": "vehicle.upgrade.suspension",
+          "maxLevel": 2,
+          "handlingBonusPerLevel": 0.15,
+          "baseCost": 1100
+        },
+        {
+          "id": "upg_hidden_stash",
+          "nameKey": "vehicle.upgrade.hidden_stash",
+          "maxLevel": 1,
+          "unlocksZone": "hidden_stash",
+          "baseCost": 2800
+        },
+        {
+          "id": "upg_armor",
+          "nameKey": "vehicle.upgrade.armor",
+          "maxLevel": 2,
+          "durabilityBonusPerLevel": 0.3,
+          "baseCost": 2200
+        },
+        {
+          "id": "upg_paint",
+          "nameKey": "vehicle.upgrade.paint",
+          "maxLevel": 1,
+          "clearsVehicleHeat": true,
+          "baseCost": 650
+        }
+      ]
+    }
+  ]
+}

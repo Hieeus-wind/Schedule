@@ -486,6 +486,16 @@ namespace ScheduleI.UI
                 showTrustMeter = true
             };
 
+            // V5 canonical theme_* aliases mapping to the 8 Special NPC themes
+            map["theme_dark_terminal"] = map[ThemeDarkUndergroundTerminal];
+            map["theme_velvet_gold"] = map[ThemeVelvetGoldLedger];
+            map["theme_desert_freight"] = map[ThemeDesertStencilFreight];
+            map["theme_graffiti_grunge"] = map[ThemeGraffitiGrunge];
+            map["theme_corporate_audit"] = map[ThemeCleanCorporateAudit];
+            map["theme_maritime_manifest"] = map[ThemeMaritimeManifest];
+            map["theme_police_dossier"] = map[ThemeConfidentialPoliceDossier];
+            map["theme_cinematic_story"] = map[ThemeCinematicStoryDialogue];
+
             return map;
         }
     }

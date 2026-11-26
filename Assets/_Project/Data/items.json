@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": "5.0.0",
   "items": [
     {
       "id": "verdis_seeds",
@@ -15,7 +15,10 @@
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "potting_soil",
@@ -24,13 +27,16 @@
       "category": "raw_material",
       "chainId": "chain_verdis",
       "basePrice": 12,
-      "stackSize": 20,
+      "stackSize": 2,
       "weight": 2.0,
       "iconId": "ICO_Item_PottingSoil",
       "modelId": "PROP_PottingSoil",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "large",
+      "slotCost": 1,
+      "holdProfile": "TwoHandBox"
     },
     {
       "id": "growth_fertilizer",
@@ -39,13 +45,16 @@
       "category": "raw_material",
       "chainId": "chain_verdis",
       "basePrice": 25,
-      "stackSize": 20,
+      "stackSize": 8,
       "weight": 1.0,
       "iconId": "ICO_Item_GrowthFertilizer",
       "modelId": "PROP_GrowthFertilizer",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "raw_verdis",
@@ -54,13 +63,16 @@
       "category": "intermediate",
       "chainId": "chain_verdis",
       "basePrice": 35,
-      "stackSize": 30,
+      "stackSize": 20,
       "weight": 0.25,
       "iconId": "ICO_Item_RawVerdis",
       "modelId": "PROP_RawVerdis",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "dried_verdis",
@@ -69,13 +81,16 @@
       "category": "intermediate",
       "chainId": "chain_verdis",
       "basePrice": 55,
-      "stackSize": 30,
+      "stackSize": 20,
       "weight": 0.15,
       "iconId": "ICO_Item_DriedVerdis",
       "modelId": "PROP_DriedVerdis",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "cured_verdis",
@@ -84,13 +99,16 @@
       "category": "intermediate",
       "chainId": "chain_verdis",
       "basePrice": 85,
-      "stackSize": 30,
+      "stackSize": 20,
       "weight": 0.15,
       "iconId": "ICO_Item_CuredVerdis",
       "modelId": "PROP_CuredVerdis",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "mixed_verdis",
@@ -99,13 +117,16 @@
       "category": "intermediate",
       "chainId": "chain_verdis",
       "basePrice": 120,
-      "stackSize": 30,
+      "stackSize": 20,
       "weight": 0.18,
       "iconId": "ICO_Item_MixedVerdis",
       "modelId": "PROP_MixedVerdis",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "bagged_verdis",
@@ -120,7 +141,10 @@
       "modelId": "PROP_BaggedVerdis",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "Bag"
     },
     {
       "id": "jarred_verdis",
@@ -129,13 +153,16 @@
       "category": "finished_good",
       "chainId": "chain_verdis",
       "basePrice": 260,
-      "stackSize": 12,
+      "stackSize": 20,
       "weight": 0.5,
       "iconId": "ICO_Item_JarredVerdis",
       "modelId": "PROP_JarredVerdis",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "Bag"
     },
     {
       "id": "raw_mineral_powder",
@@ -144,14 +171,17 @@
       "category": "raw_material",
       "chainId": "chain_powder",
       "basePrice": 40,
-      "stackSize": 30,
+      "stackSize": 20,
       "weight": 0.5,
       "iconId": "ICO_Item_RawMineralPowder",
       "modelId": "PROP_RawMineralPowder",
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "filter_solvent",
@@ -160,13 +190,16 @@
       "category": "raw_material",
       "chainId": "chain_powder",
       "basePrice": 30,
-      "stackSize": 20,
+      "stackSize": 8,
       "weight": 0.8,
       "iconId": "ICO_Item_FilterSolvent",
       "modelId": "PROP_FilterSolvent",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "refined_powder",
@@ -175,13 +208,16 @@
       "category": "intermediate",
       "chainId": "chain_powder",
       "basePrice": 130,
-      "stackSize": 30,
+      "stackSize": 20,
       "weight": 0.25,
       "iconId": "ICO_Item_RefinedPowder",
       "modelId": "PROP_RefinedPowder",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "packed_powder",
@@ -196,7 +232,10 @@
       "modelId": "PROP_PackedPowder",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "Bag"
     },
     {
       "id": "crystal_precursor",
@@ -205,14 +244,17 @@
       "category": "raw_material",
       "chainId": "chain_crystal",
       "basePrice": 75,
-      "stackSize": 20,
+      "stackSize": 8,
       "weight": 0.6,
       "iconId": "ICO_Item_CrystalPrecursor",
       "modelId": "PROP_CrystalPrecursor",
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "thermal_catalyst",
@@ -227,7 +269,10 @@
       "modelId": "PROP_ThermalCatalyst",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "raw_crystal",
@@ -242,7 +287,10 @@
       "modelId": "PROP_RawCrystal",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "pure_crystal",
@@ -257,7 +305,10 @@
       "modelId": "PROP_PureCrystal",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "packed_crystal",
@@ -266,13 +317,16 @@
       "category": "finished_good",
       "chainId": "chain_crystal",
       "basePrice": 390,
-      "stackSize": 15,
+      "stackSize": 20,
       "weight": 0.35,
       "iconId": "ICO_Item_PackedCrystal",
       "modelId": "PROP_PackedCrystal",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "Bag"
     },
     {
       "id": "tablet_binder",
@@ -281,13 +335,16 @@
       "category": "raw_material",
       "chainId": "chain_tablets",
       "basePrice": 35,
-      "stackSize": 30,
+      "stackSize": 20,
       "weight": 0.4,
       "iconId": "ICO_Item_TabletBinder",
       "modelId": "PROP_TabletBinder",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "color_dye_pellet",
@@ -296,13 +353,16 @@
       "category": "raw_material",
       "chainId": "chain_tablets",
       "basePrice": 20,
-      "stackSize": 40,
+      "stackSize": 50,
       "weight": 0.1,
       "iconId": "ICO_Item_ColorDyePellet",
       "modelId": "PROP_ColorDyePellet",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "pressed_tablet",
@@ -317,7 +377,10 @@
       "modelId": "PROP_PressedTablet",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "blister_pack",
@@ -332,7 +395,10 @@
       "modelId": "PROP_BlisterPack",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "Bag"
     },
     {
       "id": "empty_can",
@@ -341,13 +407,16 @@
       "category": "packaging",
       "chainId": "chain_energy_drink",
       "basePrice": 3,
-      "stackSize": 100,
+      "stackSize": 50,
       "weight": 0.05,
       "iconId": "ICO_Item_EmptyCan",
       "modelId": "PROP_EmptyCan",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "flavor_syrup",
@@ -356,13 +425,16 @@
       "category": "raw_material",
       "chainId": "chain_energy_drink",
       "basePrice": 22,
-      "stackSize": 20,
+      "stackSize": 8,
       "weight": 1.2,
       "iconId": "ICO_Item_FlavorSyrup",
       "modelId": "PROP_FlavorSyrup",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "caffeine_blend",
@@ -371,13 +443,16 @@
       "category": "raw_material",
       "chainId": "chain_energy_drink",
       "basePrice": 28,
-      "stackSize": 25,
+      "stackSize": 20,
       "weight": 0.4,
       "iconId": "ICO_Item_CaffeineBlend",
       "modelId": "PROP_CaffeineBlend",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "energy_drink_can",
@@ -386,13 +461,16 @@
       "category": "finished_good",
       "chainId": "chain_energy_drink",
       "basePrice": 14,
-      "stackSize": 24,
+      "stackSize": 20,
       "weight": 0.35,
       "iconId": "ICO_Item_EnergyDrinkCan",
       "modelId": "PROP_EnergyDrinkCan",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "Drink"
     },
     {
       "id": "energy_drink_case",
@@ -401,13 +479,16 @@
       "category": "finished_good",
       "chainId": "chain_energy_drink",
       "basePrice": 160,
-      "stackSize": 6,
+      "stackSize": 2,
       "weight": 4.2,
       "iconId": "ICO_Item_EnergyDrinkCase",
       "modelId": "PROP_EnergyDrinkCase",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "large",
+      "slotCost": 1,
+      "holdProfile": "TwoHandBox"
     },
     {
       "id": "grain_mash",
@@ -416,13 +497,16 @@
       "category": "raw_material",
       "chainId": "chain_spirits",
       "basePrice": 32,
-      "stackSize": 20,
+      "stackSize": 2,
       "weight": 2.5,
       "iconId": "ICO_Item_GrainMash",
       "modelId": "PROP_GrainMash",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "large",
+      "slotCost": 1,
+      "holdProfile": "TwoHandBox"
     },
     {
       "id": "yeast_culture",
@@ -431,13 +515,16 @@
       "category": "raw_material",
       "chainId": "chain_spirits",
       "basePrice": 16,
-      "stackSize": 30,
+      "stackSize": 20,
       "weight": 0.2,
       "iconId": "ICO_Item_YeastCulture",
       "modelId": "PROP_YeastCulture",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "empty_bottle",
@@ -446,13 +533,16 @@
       "category": "packaging",
       "chainId": "chain_spirits",
       "basePrice": 8,
-      "stackSize": 24,
+      "stackSize": 50,
       "weight": 0.4,
       "iconId": "ICO_Item_EmptyBottle",
       "modelId": "PROP_EmptyBottle",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "distilled_spirit",
@@ -461,13 +551,16 @@
       "category": "intermediate",
       "chainId": "chain_spirits",
       "basePrice": 95,
-      "stackSize": 12,
+      "stackSize": 20,
       "weight": 1.0,
       "iconId": "ICO_Item_DistilledSpirit",
       "modelId": "PROP_DistilledSpirit",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "Drink"
     },
     {
       "id": "barrel_aged_spirit",
@@ -476,13 +569,16 @@
       "category": "intermediate",
       "chainId": "chain_spirits",
       "basePrice": 190,
-      "stackSize": 12,
+      "stackSize": 20,
       "weight": 1.0,
       "iconId": "ICO_Item_BarrelAgedSpirit",
       "modelId": "PROP_BarrelAgedSpirit",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "Drink"
     },
     {
       "id": "bottled_spirit",
@@ -491,13 +587,16 @@
       "category": "finished_good",
       "chainId": "chain_spirits",
       "basePrice": 275,
-      "stackSize": 12,
+      "stackSize": 20,
       "weight": 1.2,
       "iconId": "ICO_Item_BottledSpirit",
       "modelId": "PROP_BottledSpirit",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "Drink"
     },
     {
       "id": "cured_leaf",
@@ -506,14 +605,17 @@
       "category": "raw_material",
       "chainId": "chain_cigars",
       "basePrice": 28,
-      "stackSize": 30,
+      "stackSize": 20,
       "weight": 0.3,
       "iconId": "ICO_Item_CuredLeaf",
       "modelId": "PROP_CuredLeaf",
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "cigar_wrapper",
@@ -522,13 +624,16 @@
       "category": "raw_material",
       "chainId": "chain_cigars",
       "basePrice": 15,
-      "stackSize": 40,
+      "stackSize": 50,
       "weight": 0.1,
       "iconId": "ICO_Item_CigarWrapper",
       "modelId": "PROP_CigarWrapper",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "hand_rolled_cigar",
@@ -537,13 +642,16 @@
       "category": "intermediate",
       "chainId": "chain_cigars",
       "basePrice": 65,
-      "stackSize": 25,
+      "stackSize": 50,
       "weight": 0.08,
       "iconId": "ICO_Item_HandRolledCigar",
       "modelId": "PROP_HandRolledCigar",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "cigar_box",
@@ -552,13 +660,16 @@
       "category": "finished_good",
       "chainId": "chain_cigars",
       "basePrice": 340,
-      "stackSize": 10,
+      "stackSize": 2,
       "weight": 0.8,
       "iconId": "ICO_Item_CigarBox",
       "modelId": "PROP_CigarBox",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "large",
+      "slotCost": 1,
+      "holdProfile": "TwoHandBox"
     },
     {
       "id": "fabric_roll",
@@ -567,13 +678,16 @@
       "category": "raw_material",
       "chainId": "chain_apparel",
       "basePrice": 38,
-      "stackSize": 15,
+      "stackSize": 8,
       "weight": 1.8,
       "iconId": "ICO_Item_FabricRoll",
       "modelId": "PROP_FabricRoll",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "fabric_dye",
@@ -582,13 +696,16 @@
       "category": "raw_material",
       "chainId": "chain_apparel",
       "basePrice": 18,
-      "stackSize": 25,
+      "stackSize": 20,
       "weight": 0.5,
       "iconId": "ICO_Item_FabricDye",
       "modelId": "PROP_FabricDye",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "fake_tag",
@@ -604,7 +721,10 @@
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "stitched_garment",
@@ -613,13 +733,16 @@
       "category": "intermediate",
       "chainId": "chain_apparel",
       "basePrice": 115,
-      "stackSize": 15,
+      "stackSize": 8,
       "weight": 0.6,
       "iconId": "ICO_Item_StitchedGarment",
       "modelId": "PROP_StitchedGarment",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "boxed_apparel",
@@ -628,13 +751,16 @@
       "category": "finished_good",
       "chainId": "chain_apparel",
       "basePrice": 220,
-      "stackSize": 10,
+      "stackSize": 2,
       "weight": 0.9,
       "iconId": "ICO_Item_BoxedApparel",
       "modelId": "PROP_BoxedApparel",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "large",
+      "slotCost": 1,
+      "holdProfile": "TwoHandBox"
     },
     {
       "id": "broken_phone",
@@ -643,14 +769,17 @@
       "category": "raw_material",
       "chainId": "chain_electronics",
       "basePrice": 60,
-      "stackSize": 10,
+      "stackSize": 50,
       "weight": 0.25,
       "iconId": "ICO_Item_BrokenPhone",
       "modelId": "PROP_BrokenPhone",
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "Phone"
     },
     {
       "id": "broken_console",
@@ -659,14 +788,17 @@
       "category": "raw_material",
       "chainId": "chain_electronics",
       "basePrice": 110,
-      "stackSize": 5,
+      "stackSize": 2,
       "weight": 2.2,
       "iconId": "ICO_Item_BrokenConsole",
       "modelId": "PROP_BrokenConsole",
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "large",
+      "slotCost": 1,
+      "holdProfile": "TwoHandBox"
     },
     {
       "id": "solder_kit",
@@ -675,13 +807,16 @@
       "category": "tool",
       "chainId": "chain_electronics",
       "basePrice": 35,
-      "stackSize": 10,
+      "stackSize": 20,
       "weight": 0.5,
       "iconId": "ICO_Item_SolderKit",
       "modelId": "PROP_SolderKit",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandTool"
     },
     {
       "id": "micro_chip",
@@ -690,14 +825,17 @@
       "category": "raw_material",
       "chainId": "chain_electronics",
       "basePrice": 45,
-      "stackSize": 30,
+      "stackSize": 50,
       "weight": 0.05,
       "iconId": "ICO_Item_MicroChip",
       "modelId": "PROP_MicroChip",
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "refurbished_phone",
@@ -706,13 +844,16 @@
       "category": "finished_good",
       "chainId": "chain_electronics",
       "basePrice": 240,
-      "stackSize": 10,
+      "stackSize": 50,
       "weight": 0.25,
       "iconId": "ICO_Item_RefurbishedPhone",
       "modelId": "PROP_RefurbishedPhone",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "Phone"
     },
     {
       "id": "refurbished_console",
@@ -721,13 +862,16 @@
       "category": "finished_good",
       "chainId": "chain_electronics",
       "basePrice": 410,
-      "stackSize": 5,
+      "stackSize": 2,
       "weight": 2.2,
       "iconId": "ICO_Item_RefurbishedConsole",
       "modelId": "PROP_RefurbishedConsole",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "large",
+      "slotCost": 1,
+      "holdProfile": "TwoHandBox"
     },
     {
       "id": "damaged_antique",
@@ -736,14 +880,17 @@
       "category": "raw_material",
       "chainId": "chain_antiques",
       "basePrice": 95,
-      "stackSize": 5,
+      "stackSize": 8,
       "weight": 1.5,
       "iconId": "ICO_Item_DamagedAntique",
       "modelId": "PROP_DamagedAntique",
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "wood_varnish",
@@ -752,13 +899,16 @@
       "category": "raw_material",
       "chainId": "chain_antiques",
       "basePrice": 26,
-      "stackSize": 20,
+      "stackSize": 8,
       "weight": 0.7,
       "iconId": "ICO_Item_WoodVarnish",
       "modelId": "PROP_WoodVarnish",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "gold_leaf",
@@ -767,14 +917,17 @@
       "category": "raw_material",
       "chainId": "chain_antiques",
       "basePrice": 80,
-      "stackSize": 20,
+      "stackSize": 50,
       "weight": 0.05,
       "iconId": "ICO_Item_GoldLeaf",
       "modelId": "PROP_GoldLeaf",
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "restored_antique",
@@ -783,13 +936,16 @@
       "category": "finished_good",
       "chainId": "chain_antiques",
       "basePrice": 360,
-      "stackSize": 5,
+      "stackSize": 8,
       "weight": 1.5,
       "iconId": "ICO_Item_RestoredAntique",
       "modelId": "PROP_RestoredAntique",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "replica_antique",
@@ -798,13 +954,16 @@
       "category": "finished_good",
       "chainId": "chain_antiques",
       "basePrice": 280,
-      "stackSize": 5,
+      "stackSize": 8,
       "weight": 1.4,
       "iconId": "ICO_Item_ReplicaAntique",
       "modelId": "PROP_ReplicaAntique",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "fishing_bait",
@@ -819,7 +978,10 @@
       "modelId": "PROP_FishingBait",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "fishing_rod",
@@ -828,13 +990,16 @@
       "category": "tool",
       "chainId": "chain_fishing",
       "basePrice": 90,
-      "stackSize": 1,
+      "stackSize": 2,
       "weight": 1.2,
       "iconId": "ICO_Item_FishingRod",
       "modelId": "PROP_FishingRod",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "large",
+      "slotCost": 1,
+      "holdProfile": "Rod"
     },
     {
       "id": "common_fish",
@@ -843,14 +1008,17 @@
       "category": "fishing",
       "chainId": "chain_fishing",
       "basePrice": 24,
-      "stackSize": 20,
+      "stackSize": 8,
       "weight": 0.8,
       "iconId": "ICO_Item_CommonFish",
       "modelId": "PROP_CommonFish",
       "sources": [
         "loot",
         "production"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "rare_fish",
@@ -859,14 +1027,17 @@
       "category": "fishing",
       "chainId": "chain_fishing",
       "basePrice": 85,
-      "stackSize": 10,
+      "stackSize": 8,
       "weight": 1.4,
       "iconId": "ICO_Item_RareFish",
       "modelId": "PROP_RareFish",
       "sources": [
         "loot",
         "production"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "exotic_fish",
@@ -875,14 +1046,17 @@
       "category": "fishing",
       "chainId": "chain_fishing",
       "basePrice": 220,
-      "stackSize": 5,
+      "stackSize": 8,
       "weight": 2.0,
       "iconId": "ICO_Item_ExoticFish",
       "modelId": "PROP_ExoticFish",
       "sources": [
         "loot",
         "production"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "pearl_shell",
@@ -891,13 +1065,16 @@
       "category": "fishing",
       "chainId": "chain_fishing",
       "basePrice": 310,
-      "stackSize": 10,
+      "stackSize": 20,
       "weight": 0.3,
       "iconId": "ICO_Item_PearlShell",
       "modelId": "PROP_PearlShell",
       "sources": [
         "loot"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "fillet_pack",
@@ -906,13 +1083,16 @@
       "category": "finished_good",
       "chainId": "chain_fishing",
       "basePrice": 125,
-      "stackSize": 15,
+      "stackSize": 8,
       "weight": 0.9,
       "iconId": "ICO_Item_FilletPack",
       "modelId": "PROP_FilletPack",
       "sources": [
         "production"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "watering_can",
@@ -921,13 +1101,16 @@
       "category": "tool",
       "chainId": "chain_none",
       "basePrice": 30,
-      "stackSize": 1,
+      "stackSize": 8,
       "weight": 1.0,
       "iconId": "ICO_Item_WateringCan",
       "modelId": "PROP_WateringCan",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "medium",
+      "slotCost": 1,
+      "holdProfile": "OneHandTool"
     },
     {
       "id": "pruning_shears",
@@ -936,13 +1119,16 @@
       "category": "tool",
       "chainId": "chain_none",
       "basePrice": 40,
-      "stackSize": 1,
+      "stackSize": 20,
       "weight": 0.4,
       "iconId": "ICO_Item_PruningShears",
       "modelId": "PROP_PruningShears",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandTool"
     },
     {
       "id": "digital_scale",
@@ -951,13 +1137,16 @@
       "category": "tool",
       "chainId": "chain_none",
       "basePrice": 65,
-      "stackSize": 1,
+      "stackSize": 20,
       "weight": 0.5,
       "iconId": "ICO_Item_DigitalScale",
       "modelId": "PROP_DigitalScale",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandTool"
     },
     {
       "id": "baggie_pack",
@@ -972,7 +1161,10 @@
       "modelId": "PROP_BaggiePack",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "glass_jar",
@@ -981,13 +1173,16 @@
       "category": "packaging",
       "chainId": "chain_none",
       "basePrice": 15,
-      "stackSize": 24,
+      "stackSize": 50,
       "weight": 0.4,
       "iconId": "ICO_Item_GlassJar",
       "modelId": "PROP_GlassJar",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "shipping_box",
@@ -996,13 +1191,16 @@
       "category": "packaging",
       "chainId": "chain_none",
       "basePrice": 12,
-      "stackSize": 20,
+      "stackSize": 50,
       "weight": 0.35,
       "iconId": "ICO_Item_ShippingBox",
       "modelId": "PROP_ShippingBox",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "blister_sheet",
@@ -1011,13 +1209,16 @@
       "category": "packaging",
       "chainId": "chain_none",
       "basePrice": 14,
-      "stackSize": 40,
+      "stackSize": 20,
       "weight": 0.08,
       "iconId": "ICO_Item_BlisterSheet",
       "modelId": "PROP_BlisterSheet",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "Bag"
     },
     {
       "id": "cigar_box_empty",
@@ -1026,13 +1227,16 @@
       "category": "packaging",
       "chainId": "chain_none",
       "basePrice": 22,
-      "stackSize": 15,
+      "stackSize": 50,
       "weight": 0.45,
       "iconId": "ICO_Item_CigarBoxEmpty",
       "modelId": "PROP_CigarBoxEmpty",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "cash_envelope",
@@ -1047,7 +1251,10 @@
       "modelId": "PROP_CashEnvelope",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "burner_phone",
@@ -1056,14 +1263,17 @@
       "category": "device",
       "chainId": "chain_none",
       "basePrice": 75,
-      "stackSize": 5,
+      "stackSize": 50,
       "weight": 0.18,
       "iconId": "ICO_Item_BurnerPhone",
       "modelId": "PROP_BurnerPhone",
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "Phone"
     },
     {
       "id": "phone_t1",
@@ -1072,13 +1282,16 @@
       "category": "device",
       "chainId": "chain_none",
       "basePrice": 200,
-      "stackSize": 1,
+      "stackSize": 50,
       "weight": 0.2,
       "iconId": "ICO_Item_PhoneT1",
       "modelId": "PROP_PhoneT1",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "Phone"
     },
     {
       "id": "phone_t2",
@@ -1087,13 +1300,16 @@
       "category": "device",
       "chainId": "chain_none",
       "basePrice": 650,
-      "stackSize": 1,
+      "stackSize": 50,
       "weight": 0.2,
       "iconId": "ICO_Item_PhoneT2",
       "modelId": "PROP_PhoneT2",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "Phone"
     },
     {
       "id": "phone_t3",
@@ -1102,13 +1318,16 @@
       "category": "device",
       "chainId": "chain_none",
       "basePrice": 1500,
-      "stackSize": 1,
+      "stackSize": 50,
       "weight": 0.22,
       "iconId": "ICO_Item_PhoneT3",
       "modelId": "PROP_PhoneT3",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "Phone"
     },
     {
       "id": "cleaning_rag",
@@ -1117,13 +1336,16 @@
       "category": "supply",
       "chainId": "chain_none",
       "basePrice": 8,
-      "stackSize": 30,
+      "stackSize": 50,
       "weight": 0.1,
       "iconId": "ICO_Item_CleaningRag",
       "modelId": "PROP_CleaningRag",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "fuel_canister",
@@ -1132,13 +1354,16 @@
       "category": "supply",
       "chainId": "chain_none",
       "basePrice": 35,
-      "stackSize": 10,
+      "stackSize": 2,
       "weight": 3.0,
       "iconId": "ICO_Item_FuelCanister",
       "modelId": "PROP_FuelCanister",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "large",
+      "slotCost": 1,
+      "holdProfile": "TwoHandBox"
     },
     {
       "id": "duct_tape",
@@ -1154,7 +1379,10 @@
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "small",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "mint_essence",
@@ -1163,13 +1391,16 @@
       "category": "additive",
       "chainId": "chain_additives",
       "basePrice": 30,
-      "stackSize": 30,
+      "stackSize": 50,
       "weight": 0.2,
       "iconId": "ICO_Item_MintEssence",
       "modelId": "PROP_MintEssence",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "chili_extract",
@@ -1178,13 +1409,16 @@
       "category": "additive",
       "chainId": "chain_additives",
       "basePrice": 34,
-      "stackSize": 30,
+      "stackSize": 50,
       "weight": 0.2,
       "iconId": "ICO_Item_ChiliExtract",
       "modelId": "PROP_ChiliExtract",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "neon_dust",
@@ -1193,14 +1427,17 @@
       "category": "additive",
       "chainId": "chain_additives",
       "basePrice": 58,
-      "stackSize": 30,
+      "stackSize": 50,
       "weight": 0.15,
       "iconId": "ICO_Item_NeonDust",
       "modelId": "PROP_NeonDust",
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "velvet_oil",
@@ -1209,13 +1446,16 @@
       "category": "additive",
       "chainId": "chain_additives",
       "basePrice": 46,
-      "stackSize": 30,
+      "stackSize": 50,
       "weight": 0.25,
       "iconId": "ICO_Item_VelvetOil",
       "modelId": "PROP_VelvetOil",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "citrus_zest",
@@ -1224,13 +1464,16 @@
       "category": "additive",
       "chainId": "chain_additives",
       "basePrice": 28,
-      "stackSize": 30,
+      "stackSize": 50,
       "weight": 0.2,
       "iconId": "ICO_Item_CitrusZest",
       "modelId": "PROP_CitrusZest",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "honey_glaze",
@@ -1239,13 +1482,16 @@
       "category": "additive",
       "chainId": "chain_additives",
       "basePrice": 36,
-      "stackSize": 30,
+      "stackSize": 50,
       "weight": 0.3,
       "iconId": "ICO_Item_HoneyGlaze",
       "modelId": "PROP_HoneyGlaze",
       "sources": [
         "shop"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "frost_powder",
@@ -1254,14 +1500,17 @@
       "category": "additive",
       "chainId": "chain_additives",
       "basePrice": 52,
-      "stackSize": 30,
+      "stackSize": 50,
       "weight": 0.18,
       "iconId": "ICO_Item_FrostPowder",
       "modelId": "PROP_FrostPowder",
       "sources": [
         "shop",
         "loot"
-      ]
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
     },
     {
       "id": "ember_spice",
@@ -1270,13 +1519,557 @@
       "category": "additive",
       "chainId": "chain_additives",
       "basePrice": 48,
-      "stackSize": 30,
+      "stackSize": 50,
       "weight": 0.2,
       "iconId": "ICO_Item_EmberSpice",
       "modelId": "PROP_EmberSpice",
       "sources": [
         "shop"
+      ],
+      "sizeClass": "tiny",
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall"
+    },
+    {
+      "id": "bug_detector",
+      "nameKey": "item.bug_detector.name",
+      "descKey": "item.bug_detector.desc",
+      "category": "tool",
+      "chainId": "chain_none",
+      "basePrice": 420,
+      "sizeClass": "small",
+      "stackSize": 20,
+      "slotCost": 1,
+      "holdProfile": "OneHandTool",
+      "weight": 0.4,
+      "iconId": "ICO_Item_BugDetector",
+      "modelId": "PROP_Tool_BugDetector",
+      "sources": [
+        "black_market",
+        "shop"
+      ]
+    },
+    {
+      "id": "lockpick_kit",
+      "nameKey": "item.lockpick_kit.name",
+      "descKey": "item.lockpick_kit.desc",
+      "category": "tool",
+      "chainId": "chain_none",
+      "basePrice": 160,
+      "sizeClass": "tiny",
+      "stackSize": 50,
+      "slotCost": 1,
+      "holdProfile": "OneHandTool",
+      "weight": 0.15,
+      "iconId": "ICO_Item_LockpickKit",
+      "modelId": "PROP_Tool_LockpickKit",
+      "sources": [
+        "black_market",
+        "loot"
+      ]
+    },
+    {
+      "id": "serial_grinder",
+      "nameKey": "item.serial_grinder.name",
+      "descKey": "item.serial_grinder.desc",
+      "category": "tool",
+      "chainId": "chain_none",
+      "basePrice": 580,
+      "sizeClass": "medium",
+      "stackSize": 8,
+      "slotCost": 1,
+      "holdProfile": "OneHandTool",
+      "weight": 1.6,
+      "iconId": "ICO_Item_SerialGrinder",
+      "modelId": "PROP_Tool_SerialGrinder",
+      "sources": [
+        "black_market",
+        "shop"
+      ]
+    },
+    {
+      "id": "hotwire_kit",
+      "nameKey": "item.hotwire_kit.name",
+      "descKey": "item.hotwire_kit.desc",
+      "category": "tool",
+      "chainId": "chain_none",
+      "basePrice": 240,
+      "sizeClass": "small",
+      "stackSize": 20,
+      "slotCost": 1,
+      "holdProfile": "OneHandTool",
+      "weight": 0.35,
+      "iconId": "ICO_Item_HotwireKit",
+      "modelId": "PROP_Tool_HotwireKit",
+      "sources": [
+        "black_market",
+        "loot"
+      ]
+    },
+    {
+      "id": "poker_deck",
+      "nameKey": "item.poker_deck.name",
+      "descKey": "item.poker_deck.desc",
+      "category": "tool",
+      "chainId": "chain_none",
+      "basePrice": 35,
+      "sizeClass": "tiny",
+      "stackSize": 50,
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall",
+      "weight": 0.1,
+      "iconId": "ICO_Item_PokerDeck",
+      "modelId": "PROP_Tool_PokerDeck",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "dice_set",
+      "nameKey": "item.dice_set.name",
+      "descKey": "item.dice_set.desc",
+      "category": "tool",
+      "chainId": "chain_none",
+      "basePrice": 25,
+      "sizeClass": "tiny",
+      "stackSize": 50,
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall",
+      "weight": 0.08,
+      "iconId": "ICO_Item_DiceSet",
+      "modelId": "PROP_Tool_DiceSet",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "darts_set",
+      "nameKey": "item.darts_set.name",
+      "descKey": "item.darts_set.desc",
+      "category": "tool",
+      "chainId": "chain_none",
+      "basePrice": 45,
+      "sizeClass": "tiny",
+      "stackSize": 50,
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall",
+      "weight": 0.12,
+      "iconId": "ICO_Item_DartsSet",
+      "modelId": "PROP_Tool_DartsSet",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "watering_can_t1",
+      "nameKey": "item.watering_can_t1.name",
+      "descKey": "item.watering_can_t1.desc",
+      "category": "tool",
+      "chainId": "chain_verdis",
+      "basePrice": 40,
+      "sizeClass": "medium",
+      "stackSize": 8,
+      "slotCost": 1,
+      "holdProfile": "OneHandTool",
+      "weight": 1.0,
+      "waterCapacityLiters": 5.0,
+      "tier": 1,
+      "iconId": "ICO_Item_WateringCan_T1",
+      "modelId": "Tool_WateringCan_T1",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "watering_can_t2",
+      "nameKey": "item.watering_can_t2.name",
+      "descKey": "item.watering_can_t2.desc",
+      "category": "tool",
+      "chainId": "chain_verdis",
+      "basePrice": 135,
+      "sizeClass": "medium",
+      "stackSize": 8,
+      "slotCost": 1,
+      "holdProfile": "OneHandTool",
+      "weight": 1.5,
+      "waterCapacityLiters": 10.0,
+      "tier": 2,
+      "iconId": "ICO_Item_WateringCan_T2",
+      "modelId": "Tool_WateringCan_T2",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "watering_can_t3",
+      "nameKey": "item.watering_can_t3.name",
+      "descKey": "item.watering_can_t3.desc",
+      "category": "tool",
+      "chainId": "chain_verdis",
+      "basePrice": 320,
+      "sizeClass": "large",
+      "stackSize": 2,
+      "slotCost": 1,
+      "holdProfile": "OneHandTool",
+      "weight": 2.4,
+      "waterCapacityLiters": 20.0,
+      "tier": 3,
+      "iconId": "ICO_Item_WateringCan_T3",
+      "modelId": "Tool_WateringCan_T3",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "rod_bamboo_t1",
+      "nameKey": "item.rod_bamboo_t1.name",
+      "descKey": "item.rod_bamboo_t1.desc",
+      "category": "tool",
+      "chainId": "chain_fishing",
+      "basePrice": 85,
+      "sizeClass": "large",
+      "stackSize": 2,
+      "slotCost": 1,
+      "holdProfile": "Rod",
+      "weight": 0.9,
+      "rodTier": 1,
+      "barHeightBonus": 0.0,
+      "iconId": "ICO_Item_Rod_T1",
+      "modelId": "PROP_FishingRod_T1",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "rod_fiberglass_t2",
+      "nameKey": "item.rod_fiberglass_t2.name",
+      "descKey": "item.rod_fiberglass_t2.desc",
+      "category": "tool",
+      "chainId": "chain_fishing",
+      "basePrice": 280,
+      "sizeClass": "large",
+      "stackSize": 2,
+      "slotCost": 1,
+      "holdProfile": "Rod",
+      "weight": 0.85,
+      "rodTier": 2,
+      "barHeightBonus": 0.12,
+      "iconId": "ICO_Item_Rod_T2",
+      "modelId": "PROP_FishingRod_T2",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "rod_carbon_t3",
+      "nameKey": "item.rod_carbon_t3.name",
+      "descKey": "item.rod_carbon_t3.desc",
+      "category": "tool",
+      "chainId": "chain_fishing",
+      "basePrice": 720,
+      "sizeClass": "large",
+      "stackSize": 2,
+      "slotCost": 1,
+      "holdProfile": "Rod",
+      "weight": 0.7,
+      "rodTier": 3,
+      "barHeightBonus": 0.24,
+      "iconId": "ICO_Item_Rod_T3",
+      "modelId": "PROP_FishingRod_T3",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "rod_pro_t4",
+      "nameKey": "item.rod_pro_t4.name",
+      "descKey": "item.rod_pro_t4.desc",
+      "category": "tool",
+      "chainId": "chain_fishing",
+      "basePrice": 1650,
+      "sizeClass": "large",
+      "stackSize": 2,
+      "slotCost": 1,
+      "holdProfile": "Rod",
+      "weight": 0.65,
+      "rodTier": 4,
+      "barHeightBonus": 0.36,
+      "iconId": "ICO_Item_Rod_T4",
+      "modelId": "PROP_FishingRod_T4",
+      "sources": [
+        "shop",
+        "quest"
+      ]
+    },
+    {
+      "id": "bait_worm_basic",
+      "nameKey": "item.bait_worm_basic.name",
+      "descKey": "item.bait_worm_basic.desc",
+      "category": "fishing",
+      "chainId": "chain_fishing",
+      "basePrice": 6,
+      "sizeClass": "tiny",
+      "stackSize": 50,
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall",
+      "weight": 0.02,
+      "iconId": "ICO_Item_BaitWorm",
+      "modelId": "PROP_Bait_Worm",
+      "sources": [
+        "shop",
+        "loot"
+      ]
+    },
+    {
+      "id": "bait_shrimp_salt",
+      "nameKey": "item.bait_shrimp_salt.name",
+      "descKey": "item.bait_shrimp_salt.desc",
+      "category": "fishing",
+      "chainId": "chain_fishing",
+      "basePrice": 18,
+      "sizeClass": "tiny",
+      "stackSize": 50,
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall",
+      "weight": 0.04,
+      "iconId": "ICO_Item_BaitShrimp",
+      "modelId": "PROP_Bait_Shrimp",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "bait_glow_lure",
+      "nameKey": "item.bait_glow_lure.name",
+      "descKey": "item.bait_glow_lure.desc",
+      "category": "fishing",
+      "chainId": "chain_fishing",
+      "basePrice": 65,
+      "sizeClass": "tiny",
+      "stackSize": 50,
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall",
+      "weight": 0.05,
+      "iconId": "ICO_Item_BaitGlowLure",
+      "modelId": "PROP_Bait_GlowLure",
+      "sources": [
+        "shop",
+        "black_market"
+      ]
+    },
+    {
+      "id": "bait_legendary_chum",
+      "nameKey": "item.bait_legendary_chum.name",
+      "descKey": "item.bait_legendary_chum.desc",
+      "category": "fishing",
+      "chainId": "chain_fishing",
+      "basePrice": 210,
+      "sizeClass": "small",
+      "stackSize": 20,
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall",
+      "weight": 0.4,
+      "iconId": "ICO_Item_BaitLegendary",
+      "modelId": "PROP_Bait_LegendaryChum",
+      "sources": [
+        "shop",
+        "quest"
+      ]
+    },
+    {
+      "id": "crab_trap",
+      "nameKey": "item.crab_trap.name",
+      "descKey": "item.crab_trap.desc",
+      "category": "fishing",
+      "chainId": "chain_fishing",
+      "basePrice": 140,
+      "sizeClass": "large",
+      "stackSize": 2,
+      "slotCost": 1,
+      "holdProfile": "TwoHandBox",
+      "weight": 3.2,
+      "iconId": "ICO_Item_CrabTrap",
+      "modelId": "PROP_CrabTrap",
+      "sources": [
+        "shop"
+      ]
+    },
+    {
+      "id": "meridian_pho_bowl",
+      "nameKey": "item.meridian_pho_bowl.name",
+      "descKey": "item.meridian_pho_bowl.desc",
+      "category": "food",
+      "chainId": "chain_none",
+      "basePrice": 24,
+      "sizeClass": "small",
+      "stackSize": 20,
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall",
+      "weight": 0.45,
+      "iconId": "ICO_Food_MeridianPho",
+      "modelId": "PROP_Food_Bowl",
+      "sources": [
+        "restaurant",
+        "cooking"
+      ]
+    },
+    {
+      "id": "valdoro_truffle_pasta",
+      "nameKey": "item.valdoro_truffle_pasta.name",
+      "descKey": "item.valdoro_truffle_pasta.desc",
+      "category": "food",
+      "chainId": "chain_none",
+      "basePrice": 68,
+      "sizeClass": "small",
+      "stackSize": 20,
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall",
+      "weight": 0.4,
+      "iconId": "ICO_Food_TrufflePasta",
+      "modelId": "PROP_Food_Plate",
+      "sources": [
+        "restaurant",
+        "cooking"
+      ]
+    },
+    {
+      "id": "salt_rock_crab_platter",
+      "nameKey": "item.salt_rock_crab_platter.name",
+      "descKey": "item.salt_rock_crab_platter.desc",
+      "category": "food",
+      "chainId": "chain_fishing",
+      "basePrice": 82,
+      "sizeClass": "medium",
+      "stackSize": 8,
+      "slotCost": 1,
+      "holdProfile": "TwoHandBox",
+      "weight": 0.9,
+      "iconId": "ICO_Food_CrabPlatter",
+      "modelId": "PROP_Food_Platter",
+      "sources": [
+        "restaurant",
+        "cooking"
+      ]
+    },
+    {
+      "id": "antique_brass_compass",
+      "nameKey": "item.antique_brass_compass.name",
+      "descKey": "item.antique_brass_compass.desc",
+      "category": "antique",
+      "chainId": "chain_antiques",
+      "basePrice": 640,
+      "sizeClass": "tiny",
+      "stackSize": 50,
+      "slotCost": 1,
+      "holdProfile": "OneHandSmall",
+      "weight": 0.25,
+      "iconId": "ICO_Item_AntiqueCompass",
+      "modelId": "PROP_Antique_Compass",
+      "sources": [
+        "loot",
+        "fishing",
+        "black_market"
+      ]
+    },
+    {
+      "id": "antique_meridian_vase",
+      "nameKey": "item.antique_meridian_vase.name",
+      "descKey": "item.antique_meridian_vase.desc",
+      "category": "antique",
+      "chainId": "chain_antiques",
+      "basePrice": 1850,
+      "sizeClass": "large",
+      "stackSize": 2,
+      "slotCost": 1,
+      "holdProfile": "TwoHandBox",
+      "weight": 3.5,
+      "iconId": "ICO_Item_AntiqueVase",
+      "modelId": "PROP_Antique_Vase",
+      "sources": [
+        "loot",
+        "black_market",
+        "quest"
+      ]
+    },
+    {
+      "id": "legendary_fish_trophy",
+      "nameKey": "item.legendary_fish_trophy.name",
+      "descKey": "item.legendary_fish_trophy.desc",
+      "category": "fishing",
+      "chainId": "chain_fishing",
+      "basePrice": 2400,
+      "sizeClass": "bulky",
+      "stackSize": 1,
+      "slotCost": 2,
+      "holdProfile": "TwoHandBox",
+      "weight": 12.0,
+      "iconId": "ICO_Item_LegendaryFishTrophy",
+      "modelId": "PROP_Fish_LegendaryTrophy",
+      "sources": [
+        "fishing"
+      ]
+    },
+    {
+      "id": "bulky_machine_crate",
+      "nameKey": "item.bulky_machine_crate.name",
+      "descKey": "item.bulky_machine_crate.desc",
+      "category": "supply",
+      "chainId": "chain_none",
+      "basePrice": 1200,
+      "sizeClass": "bulky",
+      "stackSize": 1,
+      "slotCost": 4,
+      "holdProfile": "TwoHandBox",
+      "weight": 45.0,
+      "iconId": "ICO_Item_BulkyCrate",
+      "modelId": "PROP_BulkyMachineCrate",
+      "sources": [
+        "black_market",
+        "shop"
       ]
     }
+  ],
+  "sizeClassRules": {
+    "tiny": {
+      "maxStack": 50,
+      "defaultSlotCost": 1,
+      "allowedInHotbar": true
+    },
+    "small": {
+      "maxStack": 20,
+      "defaultSlotCost": 1,
+      "allowedInHotbar": true
+    },
+    "medium": {
+      "maxStack": 8,
+      "defaultSlotCost": 1,
+      "allowedInHotbar": true
+    },
+    "large": {
+      "maxStack": 2,
+      "defaultSlotCost": 1,
+      "allowedInHotbar": true
+    },
+    "bulky": {
+      "maxStack": 1,
+      "defaultSlotCost": 3,
+      "slotCostRange": [
+        2,
+        4
+      ],
+      "allowedInHotbar": false,
+      "requiresVehicleCargoBay": true
+    }
+  },
+  "holdProfiles": [
+    "OneHandSmall",
+    "OneHandTool",
+    "TwoHandBox",
+    "Bag",
+    "Drink",
+    "Phone",
+    "Rod"
   ]
 }

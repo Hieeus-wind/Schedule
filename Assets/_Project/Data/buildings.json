@@ -1,0 +1,3418 @@
+{
+  "schemaVersion": "5.0.0",
+  "houseKitVersion": "v2",
+  "totalCombinationsMin": 1000,
+  "bodiesPerDistrictCount": 12,
+  "antiAdjacentDuplicateRule": {
+    "enabled": true,
+    "forbidIdenticalTuple": [
+      "bodyId",
+      "wallColorId",
+      "roofStyleId"
+    ],
+    "minDistinctFeaturesPerStreetBlock": 3,
+    "adjacentCheckRadiusMeters": 28.0,
+    "deterministicSeedGeneration": true
+  },
+  "polycountBudget": {
+    "moduleMinTris": 3000,
+    "moduleMaxTris": 12000,
+    "lods": [
+      "LOD0",
+      "LOD1",
+      "LOD2",
+      "SilhouetteLOD"
+    ],
+    "gpuInstancing": true,
+    "vertexColorAO": true,
+    "trimSheet": "trim_urban_v2.png"
+  },
+  "doorKnockScenarios": [
+    {
+      "id": "npc_home_ready",
+      "animPlayer": "FPS_Interact_Knock",
+      "animNpc": "NPC_Door_Open_Greet",
+      "opensDoor": true,
+      "menuOptions": [
+        "pitch_haggle",
+        "give_sample",
+        "deliver_order",
+        "ask_job_rumor",
+        "leave"
+      ]
+    },
+    {
+      "id": "npc_away_schedule",
+      "animPlayer": "FPS_Interact_Knock",
+      "animNpc": null,
+      "opensDoor": false,
+      "subtitleKey": "door.knock.nobody_home"
+    },
+    {
+      "id": "late_night_or_spam",
+      "animPlayer": "FPS_Interact_Knock",
+      "animNpc": "NPC_Door_Slam_Angry",
+      "opensDoor": false,
+      "trustPenalty": -5,
+      "spamThreshold": 3,
+      "policeReportChance": 0.65
+    },
+    {
+      "id": "peephole_restricted",
+      "animPlayer": "FPS_Interact_Knock",
+      "animNpc": "NPC_Door_Peek_Suspicious",
+      "usesPeephole": true,
+      "usesPassword": false,
+      "accessRuleRef": "access_rules.json"
+    }
+  ],
+  "roofStyles": [
+    {
+      "id": "roof_tiled_gable",
+      "nameKey": "housekit.roof.tiled_gable.name",
+      "modelId": "HK2_Roof_TiledGable",
+      "allowedDistricts": [
+        "old_town",
+        "maple_suburbs",
+        "salt_rock_village",
+        "university_hospital"
+      ]
+    },
+    {
+      "id": "roof_flat_parapet",
+      "nameKey": "housekit.roof.flat_parapet.name",
+      "modelId": "HK2_Roof_FlatParapet",
+      "allowedDistricts": [
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "forge_industrial",
+        "meridian_port"
+      ]
+    },
+    {
+      "id": "roof_mansard_slate",
+      "nameKey": "housekit.roof.mansard_slate.name",
+      "modelId": "HK2_Roof_MansardSlate",
+      "allowedDistricts": [
+        "old_town",
+        "university_hospital",
+        "golden_hills"
+      ]
+    },
+    {
+      "id": "roof_corrugated_shed",
+      "nameKey": "housekit.roof.corrugated_shed.name",
+      "modelId": "HK2_Roof_CorrugatedShed",
+      "allowedDistricts": [
+        "tin_slums",
+        "forge_industrial",
+        "meridian_port",
+        "salt_rock_village",
+        "meadow_airfield"
+      ]
+    },
+    {
+      "id": "roof_glass_modern",
+      "nameKey": "housekit.roof.glass_modern.name",
+      "modelId": "HK2_Roof_GlassModern",
+      "allowedDistricts": [
+        "downtown",
+        "golden_hills",
+        "neon_strip",
+        "meadow_airfield"
+      ]
+    },
+    {
+      "id": "roof_barn_gambrel",
+      "nameKey": "housekit.roof.barn_gambrel.name",
+      "modelId": "HK2_Roof_BarnGambrel",
+      "allowedDistricts": [
+        "greenfield_farms",
+        "pine_forest_mine",
+        "lighthouse_island",
+        "maple_suburbs"
+      ]
+    }
+  ],
+  "wallColors": [
+    {
+      "id": "wall_terracotta",
+      "nameKey": "housekit.wall.terracotta.name",
+      "hex": "#A84A3B",
+      "paletteIndex": 12
+    },
+    {
+      "id": "wall_warm_cream",
+      "nameKey": "housekit.wall.warm_cream.name",
+      "hex": "#EFE4CE",
+      "paletteIndex": 13
+    },
+    {
+      "id": "wall_steel_blue",
+      "nameKey": "housekit.wall.steel_blue.name",
+      "hex": "#4B6B82",
+      "paletteIndex": 14
+    },
+    {
+      "id": "wall_sage_green",
+      "nameKey": "housekit.wall.sage_green.name",
+      "hex": "#7D9B76",
+      "paletteIndex": 15
+    },
+    {
+      "id": "wall_concrete_gray",
+      "nameKey": "housekit.wall.concrete_gray.name",
+      "hex": "#7A7E82",
+      "paletteIndex": 16
+    },
+    {
+      "id": "wall_rust_ochre",
+      "nameKey": "housekit.wall.rust_ochre.name",
+      "hex": "#9E5A36",
+      "paletteIndex": 17
+    },
+    {
+      "id": "wall_alabaster_white",
+      "nameKey": "housekit.wall.alabaster_white.name",
+      "hex": "#F5F5F2",
+      "paletteIndex": 18
+    },
+    {
+      "id": "wall_midnight_slate",
+      "nameKey": "housekit.wall.midnight_slate.name",
+      "hex": "#282D38",
+      "paletteIndex": 19
+    }
+  ],
+  "trimColors": [
+    {
+      "id": "trim_ivory",
+      "nameKey": "housekit.trim.ivory.name",
+      "hex": "#F7F3E9",
+      "paletteIndex": 24
+    },
+    {
+      "id": "trim_charcoal",
+      "nameKey": "housekit.trim.charcoal.name",
+      "hex": "#2B2F36",
+      "paletteIndex": 25
+    },
+    {
+      "id": "trim_dark_walnut",
+      "nameKey": "housekit.trim.dark_walnut.name",
+      "hex": "#4E342E",
+      "paletteIndex": 26
+    },
+    {
+      "id": "trim_brass_gold",
+      "nameKey": "housekit.trim.brass_gold.name",
+      "hex": "#C9A23F",
+      "paletteIndex": 27
+    },
+    {
+      "id": "trim_warning_orange",
+      "nameKey": "housekit.trim.warning_orange.name",
+      "hex": "#E65C19",
+      "paletteIndex": 28
+    },
+    {
+      "id": "trim_neon_cyan",
+      "nameKey": "housekit.trim.neon_cyan.name",
+      "hex": "#00D4FF",
+      "paletteIndex": 29
+    }
+  ],
+  "doorUnits": [
+    {
+      "id": "DoorUnit_Wood_A",
+      "nameKey": "housekit.door.wood_a.name",
+      "prefabId": "DoorUnit_Wood_A",
+      "modelId": "DoorUnit_Wood_A",
+      "style": "residential_wood",
+      "hasPeephole": false,
+      "detachedFromWall": true,
+      "doorSocketName": "DoorSocket",
+      "frameNode": "Door_Frame",
+      "doorPivotNode": "Door_Pivot",
+      "openAngleDeg": 85.0,
+      "peepholeSlideNode": "Peephole_Slide",
+      "foyerDepthMeters": 1.5,
+      "foyerNode": "Foyer_Box",
+      "windowGlowMeshNode": "Window_Glow_Mesh",
+      "doorstepAnchorNode": "Doorstep_Anchor",
+      "doorNumberPlateNode": "Door_Number_Plate",
+      "hasDoorbell": true,
+      "hasWelcomeMat": true,
+      "hasPorchLight": true
+    },
+    {
+      "id": "DoorUnit_Wood_B",
+      "nameKey": "housekit.door.wood_b.name",
+      "prefabId": "DoorUnit_Wood_B",
+      "modelId": "DoorUnit_Wood_B",
+      "style": "colonial_paneled",
+      "hasPeephole": false,
+      "detachedFromWall": true,
+      "doorSocketName": "DoorSocket",
+      "frameNode": "Door_Frame",
+      "doorPivotNode": "Door_Pivot",
+      "openAngleDeg": 85.0,
+      "peepholeSlideNode": "Peephole_Slide",
+      "foyerDepthMeters": 1.5,
+      "foyerNode": "Foyer_Box",
+      "windowGlowMeshNode": "Window_Glow_Mesh",
+      "doorstepAnchorNode": "Doorstep_Anchor",
+      "doorNumberPlateNode": "Door_Number_Plate",
+      "hasDoorbell": true,
+      "hasWelcomeMat": true,
+      "hasPorchLight": true
+    },
+    {
+      "id": "DoorUnit_Apartment_Metal",
+      "nameKey": "housekit.door.apartment_metal.name",
+      "prefabId": "DoorUnit_Apartment_Metal",
+      "modelId": "DoorUnit_Apartment_Metal",
+      "style": "apartment_corridor",
+      "hasPeephole": true,
+      "detachedFromWall": true,
+      "doorSocketName": "DoorSocket",
+      "frameNode": "Door_Frame",
+      "doorPivotNode": "Door_Pivot",
+      "openAngleDeg": 85.0,
+      "peepholeSlideNode": "Peephole_Slide",
+      "foyerDepthMeters": 1.5,
+      "foyerNode": "Foyer_Box",
+      "windowGlowMeshNode": "Window_Glow_Mesh",
+      "doorstepAnchorNode": "Doorstep_Anchor",
+      "doorNumberPlateNode": "Door_Number_Plate",
+      "hasDoorbell": true,
+      "hasWelcomeMat": true,
+      "hasPorchLight": true
+    },
+    {
+      "id": "DoorUnit_Shop_Glass",
+      "nameKey": "housekit.door.shop_glass.name",
+      "prefabId": "DoorUnit_Shop_Glass",
+      "modelId": "DoorUnit_Shop_Glass",
+      "style": "commercial_glass",
+      "hasPeephole": false,
+      "detachedFromWall": true,
+      "doorSocketName": "DoorSocket",
+      "frameNode": "Door_Frame",
+      "doorPivotNode": "Door_Pivot",
+      "openAngleDeg": 85.0,
+      "peepholeSlideNode": "Peephole_Slide",
+      "foyerDepthMeters": 1.5,
+      "foyerNode": "Foyer_Box",
+      "windowGlowMeshNode": "Window_Glow_Mesh",
+      "doorstepAnchorNode": "Doorstep_Anchor",
+      "doorNumberPlateNode": "Door_Number_Plate",
+      "hasDoorbell": true,
+      "hasWelcomeMat": true,
+      "hasPorchLight": true
+    },
+    {
+      "id": "DoorUnit_Reinforced_Steel",
+      "nameKey": "housekit.door.reinforced_steel.name",
+      "prefabId": "DoorUnit_Reinforced_Steel",
+      "modelId": "DoorUnit_Reinforced_Steel",
+      "style": "security_steel",
+      "hasPeephole": true,
+      "detachedFromWall": true,
+      "doorSocketName": "DoorSocket",
+      "frameNode": "Door_Frame",
+      "doorPivotNode": "Door_Pivot",
+      "openAngleDeg": 85.0,
+      "peepholeSlideNode": "Peephole_Slide",
+      "foyerDepthMeters": 1.5,
+      "foyerNode": "Foyer_Box",
+      "windowGlowMeshNode": "Window_Glow_Mesh",
+      "doorstepAnchorNode": "Doorstep_Anchor",
+      "doorNumberPlateNode": "Door_Number_Plate",
+      "hasDoorbell": true,
+      "hasWelcomeMat": true,
+      "hasPorchLight": true
+    },
+    {
+      "id": "DoorUnit_Peephole_Underground",
+      "nameKey": "housekit.door.peephole_underground.name",
+      "prefabId": "DoorUnit_Peephole_Underground",
+      "modelId": "DoorUnit_Peephole_Underground",
+      "style": "blackmarket_hatch",
+      "hasPeephole": true,
+      "detachedFromWall": true,
+      "doorSocketName": "DoorSocket",
+      "frameNode": "Door_Frame",
+      "doorPivotNode": "Door_Pivot",
+      "openAngleDeg": 85.0,
+      "peepholeSlideNode": "Peephole_Slide",
+      "foyerDepthMeters": 1.5,
+      "foyerNode": "Foyer_Box",
+      "windowGlowMeshNode": "Window_Glow_Mesh",
+      "doorstepAnchorNode": "Doorstep_Anchor",
+      "doorNumberPlateNode": "Door_Number_Plate",
+      "hasDoorbell": true,
+      "hasWelcomeMat": true,
+      "hasPorchLight": true
+    },
+    {
+      "id": "DoorUnit_Rusty_Tin",
+      "nameKey": "housekit.door.rusty_tin.name",
+      "prefabId": "DoorUnit_Rusty_Tin",
+      "modelId": "DoorUnit_Rusty_Tin",
+      "style": "slum_corrugated",
+      "hasPeephole": false,
+      "detachedFromWall": true,
+      "doorSocketName": "DoorSocket",
+      "frameNode": "Door_Frame",
+      "doorPivotNode": "Door_Pivot",
+      "openAngleDeg": 85.0,
+      "peepholeSlideNode": "Peephole_Slide",
+      "foyerDepthMeters": 1.5,
+      "foyerNode": "Foyer_Box",
+      "windowGlowMeshNode": "Window_Glow_Mesh",
+      "doorstepAnchorNode": "Doorstep_Anchor",
+      "doorNumberPlateNode": "Door_Number_Plate",
+      "hasDoorbell": true,
+      "hasWelcomeMat": true,
+      "hasPorchLight": true
+    },
+    {
+      "id": "DoorUnit_Villa_Double",
+      "nameKey": "housekit.door.villa_double.name",
+      "prefabId": "DoorUnit_Villa_Double",
+      "modelId": "DoorUnit_Villa_Double",
+      "style": "luxury_double",
+      "hasPeephole": false,
+      "detachedFromWall": true,
+      "doorSocketName": "DoorSocket",
+      "frameNode": "Door_Frame",
+      "doorPivotNode": "Door_Pivot",
+      "openAngleDeg": 85.0,
+      "peepholeSlideNode": "Peephole_Slide",
+      "foyerDepthMeters": 1.5,
+      "foyerNode": "Foyer_Box",
+      "windowGlowMeshNode": "Window_Glow_Mesh",
+      "doorstepAnchorNode": "Doorstep_Anchor",
+      "doorNumberPlateNode": "Door_Number_Plate",
+      "hasDoorbell": true,
+      "hasWelcomeMat": true,
+      "hasPorchLight": true
+    },
+    {
+      "id": "DoorUnit_Industrial_Hatch",
+      "nameKey": "housekit.door.industrial_hatch.name",
+      "prefabId": "DoorUnit_Industrial_Hatch",
+      "modelId": "DoorUnit_Industrial_Hatch",
+      "style": "warehouse_steel",
+      "hasPeephole": true,
+      "detachedFromWall": true,
+      "doorSocketName": "DoorSocket",
+      "frameNode": "Door_Frame",
+      "doorPivotNode": "Door_Pivot",
+      "openAngleDeg": 85.0,
+      "peepholeSlideNode": "Peephole_Slide",
+      "foyerDepthMeters": 1.5,
+      "foyerNode": "Foyer_Box",
+      "windowGlowMeshNode": "Window_Glow_Mesh",
+      "doorstepAnchorNode": "Doorstep_Anchor",
+      "doorNumberPlateNode": "Door_Number_Plate",
+      "hasDoorbell": true,
+      "hasWelcomeMat": true,
+      "hasPorchLight": true
+    },
+    {
+      "id": "DoorUnit_Faction_Vault",
+      "nameKey": "housekit.door.faction_vault.name",
+      "prefabId": "DoorUnit_Faction_Vault",
+      "modelId": "DoorUnit_Faction_Vault",
+      "style": "faction_hq_armored",
+      "hasPeephole": true,
+      "detachedFromWall": true,
+      "doorSocketName": "DoorSocket",
+      "frameNode": "Door_Frame",
+      "doorPivotNode": "Door_Pivot",
+      "openAngleDeg": 85.0,
+      "peepholeSlideNode": "Peephole_Slide",
+      "foyerDepthMeters": 1.5,
+      "foyerNode": "Foyer_Box",
+      "windowGlowMeshNode": "Window_Glow_Mesh",
+      "doorstepAnchorNode": "Doorstep_Anchor",
+      "doorNumberPlateNode": "Door_Number_Plate",
+      "hasDoorbell": true,
+      "hasWelcomeMat": true,
+      "hasPorchLight": true
+    }
+  ],
+  "windowStyles": [
+    {
+      "id": "win_colonial_shutter",
+      "nameKey": "housekit.window.colonial_shutter.name",
+      "modelId": "HK2_Win_ColonialShutter",
+      "hasGlowMesh": true
+    },
+    {
+      "id": "win_modern_curtainwall",
+      "nameKey": "housekit.window.modern_curtainwall.name",
+      "modelId": "HK2_Win_ModernCurtain",
+      "hasGlowMesh": true
+    },
+    {
+      "id": "win_apartment_sliding",
+      "nameKey": "housekit.window.apartment_sliding.name",
+      "modelId": "HK2_Win_AptSliding",
+      "hasGlowMesh": true
+    },
+    {
+      "id": "win_suburban_bay",
+      "nameKey": "housekit.window.suburban_bay.name",
+      "modelId": "HK2_Win_SuburbanBay",
+      "hasGlowMesh": true
+    },
+    {
+      "id": "win_industrial_grid",
+      "nameKey": "housekit.window.industrial_grid.name",
+      "modelId": "HK2_Win_IndustrialGrid",
+      "hasGlowMesh": true
+    },
+    {
+      "id": "win_barred_alley",
+      "nameKey": "housekit.window.barred_alley.name",
+      "modelId": "HK2_Win_BarredAlley",
+      "hasGlowMesh": true
+    },
+    {
+      "id": "win_arched_vintage",
+      "nameKey": "housekit.window.arched_vintage.name",
+      "modelId": "HK2_Win_ArchedVintage",
+      "hasGlowMesh": true
+    },
+    {
+      "id": "win_shopfront_display",
+      "nameKey": "housekit.window.shopfront_display.name",
+      "modelId": "HK2_Win_ShopDisplay",
+      "hasGlowMesh": true
+    }
+  ],
+  "porchBalconyStyles": [
+    {
+      "id": "porch_wrought_iron",
+      "nameKey": "housekit.porch.wrought_iron.name",
+      "modelId": "HK2_Porch_WroughtIron"
+    },
+    {
+      "id": "porch_wooden_veranda",
+      "nameKey": "housekit.porch.wooden_veranda.name",
+      "modelId": "HK2_Porch_WoodVeranda"
+    },
+    {
+      "id": "porch_concrete_corridor",
+      "nameKey": "housekit.porch.concrete_corridor.name",
+      "modelId": "HK2_Porch_ConcreteCorridor"
+    },
+    {
+      "id": "porch_tin_awning",
+      "nameKey": "housekit.porch.tin_awning.name",
+      "modelId": "HK2_Porch_TinAwning"
+    },
+    {
+      "id": "porch_glass_terrace",
+      "nameKey": "housekit.porch.glass_terrace.name",
+      "modelId": "HK2_Porch_GlassTerrace"
+    },
+    {
+      "id": "porch_steel_stoop",
+      "nameKey": "housekit.porch.steel_stoop.name",
+      "modelId": "HK2_Porch_SteelStoop"
+    }
+  ],
+  "facadeProps": [
+    {
+      "id": "fprop_ac_unit_wall",
+      "modelId": "HK2_Prop_ACUnit",
+      "mountZone": "wall"
+    },
+    {
+      "id": "fprop_fabric_awning",
+      "modelId": "HK2_Prop_FabricAwning",
+      "mountZone": "ground_front"
+    },
+    {
+      "id": "fprop_drainpipe_metal",
+      "modelId": "HK2_Prop_Drainpipe",
+      "mountZone": "corner"
+    },
+    {
+      "id": "fprop_neon_sign_vert",
+      "modelId": "HK2_Prop_NeonSignVert",
+      "mountZone": "wall"
+    },
+    {
+      "id": "fprop_neon_sign_horiz",
+      "modelId": "HK2_Prop_NeonSignHoriz",
+      "mountZone": "ground_front"
+    },
+    {
+      "id": "fprop_flower_box",
+      "modelId": "HK2_Prop_FlowerBox",
+      "mountZone": "window_sill"
+    },
+    {
+      "id": "fprop_fire_escape",
+      "modelId": "HK2_Prop_FireEscape",
+      "mountZone": "wall"
+    },
+    {
+      "id": "fprop_satellite_dish",
+      "modelId": "HK2_Prop_SatelliteDish",
+      "mountZone": "roof"
+    },
+    {
+      "id": "fprop_clothesline",
+      "modelId": "HK2_Prop_Clothesline",
+      "mountZone": "balcony"
+    },
+    {
+      "id": "fprop_water_tank_roof",
+      "modelId": "HK2_Prop_WaterTank",
+      "mountZone": "roof"
+    },
+    {
+      "id": "fprop_security_camera",
+      "modelId": "HK2_Prop_WallCam",
+      "mountZone": "corner"
+    },
+    {
+      "id": "fprop_lantern_string",
+      "modelId": "HK2_Prop_LanternString",
+      "mountZone": "ground_front"
+    },
+    {
+      "id": "fprop_flag_banner",
+      "modelId": "HK2_Prop_FlagBanner",
+      "mountZone": "wall"
+    },
+    {
+      "id": "fprop_meter_box",
+      "modelId": "HK2_Prop_MeterBox",
+      "mountZone": "ground_side"
+    },
+    {
+      "id": "fprop_vent_duct",
+      "modelId": "HK2_Prop_VentDuct",
+      "mountZone": "wall"
+    },
+    {
+      "id": "fprop_chimney_brick",
+      "modelId": "HK2_Prop_ChimneyBrick",
+      "mountZone": "roof"
+    },
+    {
+      "id": "fprop_solar_panel",
+      "modelId": "HK2_Prop_SolarPanel",
+      "mountZone": "roof"
+    },
+    {
+      "id": "fprop_wooden_shutter",
+      "modelId": "HK2_Prop_WoodShutter",
+      "mountZone": "window_side"
+    },
+    {
+      "id": "fprop_graffiti_decal",
+      "modelId": "HK2_Prop_GraffitiDecal",
+      "mountZone": "ground_side"
+    },
+    {
+      "id": "fprop_mailbox_wall",
+      "modelId": "HK2_Prop_MailboxWall",
+      "mountZone": "ground_front"
+    },
+    {
+      "id": "fprop_ivy_vines",
+      "modelId": "HK2_Prop_IvyVines",
+      "mountZone": "wall"
+    },
+    {
+      "id": "fprop_industrial_silo_pipe",
+      "modelId": "HK2_Prop_SiloPipe",
+      "mountZone": "wall"
+    },
+    {
+      "id": "fprop_fishing_net_rack",
+      "modelId": "HK2_Prop_FishingNetRack",
+      "mountZone": "ground_front"
+    },
+    {
+      "id": "fprop_spotlight_billboard",
+      "modelId": "HK2_Prop_BillboardLight",
+      "mountZone": "roof"
+    }
+  ],
+  "wearGrimeLevels": [
+    {
+      "level": 0,
+      "id": "wear_pristine",
+      "nameKey": "housekit.wear.pristine.name",
+      "grimeFactor": 0.0,
+      "aoBoost": 1.0
+    },
+    {
+      "level": 1,
+      "id": "wear_clean",
+      "nameKey": "housekit.wear.clean.name",
+      "grimeFactor": 0.15,
+      "aoBoost": 1.05
+    },
+    {
+      "level": 2,
+      "id": "wear_lived_in",
+      "nameKey": "housekit.wear.lived_in.name",
+      "grimeFactor": 0.35,
+      "aoBoost": 1.12
+    },
+    {
+      "level": 3,
+      "id": "wear_weathered",
+      "nameKey": "housekit.wear.weathered.name",
+      "grimeFactor": 0.55,
+      "aoBoost": 1.2
+    },
+    {
+      "level": 4,
+      "id": "wear_aged_grime",
+      "nameKey": "housekit.wear.aged_grime.name",
+      "grimeFactor": 0.78,
+      "aoBoost": 1.3
+    },
+    {
+      "level": 5,
+      "id": "wear_dilapidated",
+      "nameKey": "housekit.wear.dilapidated.name",
+      "grimeFactor": 1.0,
+      "aoBoost": 1.4
+    }
+  ],
+  "bodiesByDistrict": {
+    "old_town": [
+      {
+        "id": "body_old_town_01",
+        "modelId": "HK2_old_town_Body_01",
+        "districtId": "old_town",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_old_town_02",
+        "modelId": "HK2_old_town_Body_02",
+        "districtId": "old_town",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_old_town_03",
+        "modelId": "HK2_old_town_Body_03",
+        "districtId": "old_town",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_old_town_04",
+        "modelId": "HK2_old_town_Body_04",
+        "districtId": "old_town",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_old_town_05",
+        "modelId": "HK2_old_town_Body_05",
+        "districtId": "old_town",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_old_town_06",
+        "modelId": "HK2_old_town_Body_06",
+        "districtId": "old_town",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_old_town_07",
+        "modelId": "HK2_old_town_Body_07",
+        "districtId": "old_town",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_old_town_08",
+        "modelId": "HK2_old_town_Body_08",
+        "districtId": "old_town",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_old_town_09",
+        "modelId": "HK2_old_town_Body_09",
+        "districtId": "old_town",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_old_town_10",
+        "modelId": "HK2_old_town_Body_10",
+        "districtId": "old_town",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_old_town_11",
+        "modelId": "HK2_old_town_Body_11",
+        "districtId": "old_town",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_old_town_12",
+        "modelId": "HK2_old_town_Body_12",
+        "districtId": "old_town",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "downtown": [
+      {
+        "id": "body_downtown_01",
+        "modelId": "HK2_downtown_Body_01",
+        "districtId": "downtown",
+        "floors": 7,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 21,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_downtown_02",
+        "modelId": "HK2_downtown_Body_02",
+        "districtId": "downtown",
+        "floors": 8,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 24,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_downtown_03",
+        "modelId": "HK2_downtown_Body_03",
+        "districtId": "downtown",
+        "floors": 9,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 27,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_downtown_04",
+        "modelId": "HK2_downtown_Body_04",
+        "districtId": "downtown",
+        "floors": 10,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 30,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_downtown_05",
+        "modelId": "HK2_downtown_Body_05",
+        "districtId": "downtown",
+        "floors": 11,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 33,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_downtown_06",
+        "modelId": "HK2_downtown_Body_06",
+        "districtId": "downtown",
+        "floors": 12,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 36,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_downtown_07",
+        "modelId": "HK2_downtown_Body_07",
+        "districtId": "downtown",
+        "floors": 13,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 39,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_downtown_08",
+        "modelId": "HK2_downtown_Body_08",
+        "districtId": "downtown",
+        "floors": 14,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 42,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_downtown_09",
+        "modelId": "HK2_downtown_Body_09",
+        "districtId": "downtown",
+        "floors": 15,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 45,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_downtown_10",
+        "modelId": "HK2_downtown_Body_10",
+        "districtId": "downtown",
+        "floors": 6,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 18,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_downtown_11",
+        "modelId": "HK2_downtown_Body_11",
+        "districtId": "downtown",
+        "floors": 7,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 21,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_downtown_12",
+        "modelId": "HK2_downtown_Body_12",
+        "districtId": "downtown",
+        "floors": 8,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 24,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "green_river_apts": [
+      {
+        "id": "body_green_river_apts_01",
+        "modelId": "HK2_green_river_apts_Body_01",
+        "districtId": "green_river_apts",
+        "floors": 6,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 18,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_green_river_apts_02",
+        "modelId": "HK2_green_river_apts_Body_02",
+        "districtId": "green_river_apts",
+        "floors": 7,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 21,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_green_river_apts_03",
+        "modelId": "HK2_green_river_apts_Body_03",
+        "districtId": "green_river_apts",
+        "floors": 8,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 24,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_green_river_apts_04",
+        "modelId": "HK2_green_river_apts_Body_04",
+        "districtId": "green_river_apts",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_green_river_apts_05",
+        "modelId": "HK2_green_river_apts_Body_05",
+        "districtId": "green_river_apts",
+        "floors": 6,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 18,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_green_river_apts_06",
+        "modelId": "HK2_green_river_apts_Body_06",
+        "districtId": "green_river_apts",
+        "floors": 7,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 21,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_green_river_apts_07",
+        "modelId": "HK2_green_river_apts_Body_07",
+        "districtId": "green_river_apts",
+        "floors": 8,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 24,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_green_river_apts_08",
+        "modelId": "HK2_green_river_apts_Body_08",
+        "districtId": "green_river_apts",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_green_river_apts_09",
+        "modelId": "HK2_green_river_apts_Body_09",
+        "districtId": "green_river_apts",
+        "floors": 6,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 18,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_green_river_apts_10",
+        "modelId": "HK2_green_river_apts_Body_10",
+        "districtId": "green_river_apts",
+        "floors": 7,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 21,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_green_river_apts_11",
+        "modelId": "HK2_green_river_apts_Body_11",
+        "districtId": "green_river_apts",
+        "floors": 8,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 24,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_green_river_apts_12",
+        "modelId": "HK2_green_river_apts_Body_12",
+        "districtId": "green_river_apts",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "maple_suburbs": [
+      {
+        "id": "body_maple_suburbs_01",
+        "modelId": "HK2_maple_suburbs_Body_01",
+        "districtId": "maple_suburbs",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_maple_suburbs_02",
+        "modelId": "HK2_maple_suburbs_Body_02",
+        "districtId": "maple_suburbs",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_maple_suburbs_03",
+        "modelId": "HK2_maple_suburbs_Body_03",
+        "districtId": "maple_suburbs",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_maple_suburbs_04",
+        "modelId": "HK2_maple_suburbs_Body_04",
+        "districtId": "maple_suburbs",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_maple_suburbs_05",
+        "modelId": "HK2_maple_suburbs_Body_05",
+        "districtId": "maple_suburbs",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_maple_suburbs_06",
+        "modelId": "HK2_maple_suburbs_Body_06",
+        "districtId": "maple_suburbs",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_maple_suburbs_07",
+        "modelId": "HK2_maple_suburbs_Body_07",
+        "districtId": "maple_suburbs",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_maple_suburbs_08",
+        "modelId": "HK2_maple_suburbs_Body_08",
+        "districtId": "maple_suburbs",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_maple_suburbs_09",
+        "modelId": "HK2_maple_suburbs_Body_09",
+        "districtId": "maple_suburbs",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_maple_suburbs_10",
+        "modelId": "HK2_maple_suburbs_Body_10",
+        "districtId": "maple_suburbs",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_maple_suburbs_11",
+        "modelId": "HK2_maple_suburbs_Body_11",
+        "districtId": "maple_suburbs",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_maple_suburbs_12",
+        "modelId": "HK2_maple_suburbs_Body_12",
+        "districtId": "maple_suburbs",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "tin_slums": [
+      {
+        "id": "body_tin_slums_01",
+        "modelId": "HK2_tin_slums_Body_01",
+        "districtId": "tin_slums",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_tin_slums_02",
+        "modelId": "HK2_tin_slums_Body_02",
+        "districtId": "tin_slums",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_tin_slums_03",
+        "modelId": "HK2_tin_slums_Body_03",
+        "districtId": "tin_slums",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_tin_slums_04",
+        "modelId": "HK2_tin_slums_Body_04",
+        "districtId": "tin_slums",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_tin_slums_05",
+        "modelId": "HK2_tin_slums_Body_05",
+        "districtId": "tin_slums",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_tin_slums_06",
+        "modelId": "HK2_tin_slums_Body_06",
+        "districtId": "tin_slums",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_tin_slums_07",
+        "modelId": "HK2_tin_slums_Body_07",
+        "districtId": "tin_slums",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_tin_slums_08",
+        "modelId": "HK2_tin_slums_Body_08",
+        "districtId": "tin_slums",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_tin_slums_09",
+        "modelId": "HK2_tin_slums_Body_09",
+        "districtId": "tin_slums",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_tin_slums_10",
+        "modelId": "HK2_tin_slums_Body_10",
+        "districtId": "tin_slums",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_tin_slums_11",
+        "modelId": "HK2_tin_slums_Body_11",
+        "districtId": "tin_slums",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_tin_slums_12",
+        "modelId": "HK2_tin_slums_Body_12",
+        "districtId": "tin_slums",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "forge_industrial": [
+      {
+        "id": "body_forge_industrial_01",
+        "modelId": "HK2_forge_industrial_Body_01",
+        "districtId": "forge_industrial",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_forge_industrial_02",
+        "modelId": "HK2_forge_industrial_Body_02",
+        "districtId": "forge_industrial",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_forge_industrial_03",
+        "modelId": "HK2_forge_industrial_Body_03",
+        "districtId": "forge_industrial",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_forge_industrial_04",
+        "modelId": "HK2_forge_industrial_Body_04",
+        "districtId": "forge_industrial",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_forge_industrial_05",
+        "modelId": "HK2_forge_industrial_Body_05",
+        "districtId": "forge_industrial",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_forge_industrial_06",
+        "modelId": "HK2_forge_industrial_Body_06",
+        "districtId": "forge_industrial",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_forge_industrial_07",
+        "modelId": "HK2_forge_industrial_Body_07",
+        "districtId": "forge_industrial",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_forge_industrial_08",
+        "modelId": "HK2_forge_industrial_Body_08",
+        "districtId": "forge_industrial",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_forge_industrial_09",
+        "modelId": "HK2_forge_industrial_Body_09",
+        "districtId": "forge_industrial",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_forge_industrial_10",
+        "modelId": "HK2_forge_industrial_Body_10",
+        "districtId": "forge_industrial",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_forge_industrial_11",
+        "modelId": "HK2_forge_industrial_Body_11",
+        "districtId": "forge_industrial",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_forge_industrial_12",
+        "modelId": "HK2_forge_industrial_Body_12",
+        "districtId": "forge_industrial",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "meridian_port": [
+      {
+        "id": "body_meridian_port_01",
+        "modelId": "HK2_meridian_port_Body_01",
+        "districtId": "meridian_port",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meridian_port_02",
+        "modelId": "HK2_meridian_port_Body_02",
+        "districtId": "meridian_port",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meridian_port_03",
+        "modelId": "HK2_meridian_port_Body_03",
+        "districtId": "meridian_port",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meridian_port_04",
+        "modelId": "HK2_meridian_port_Body_04",
+        "districtId": "meridian_port",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meridian_port_05",
+        "modelId": "HK2_meridian_port_Body_05",
+        "districtId": "meridian_port",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meridian_port_06",
+        "modelId": "HK2_meridian_port_Body_06",
+        "districtId": "meridian_port",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meridian_port_07",
+        "modelId": "HK2_meridian_port_Body_07",
+        "districtId": "meridian_port",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meridian_port_08",
+        "modelId": "HK2_meridian_port_Body_08",
+        "districtId": "meridian_port",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meridian_port_09",
+        "modelId": "HK2_meridian_port_Body_09",
+        "districtId": "meridian_port",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meridian_port_10",
+        "modelId": "HK2_meridian_port_Body_10",
+        "districtId": "meridian_port",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meridian_port_11",
+        "modelId": "HK2_meridian_port_Body_11",
+        "districtId": "meridian_port",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meridian_port_12",
+        "modelId": "HK2_meridian_port_Body_12",
+        "districtId": "meridian_port",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "salt_rock_village": [
+      {
+        "id": "body_salt_rock_village_01",
+        "modelId": "HK2_salt_rock_village_Body_01",
+        "districtId": "salt_rock_village",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_salt_rock_village_02",
+        "modelId": "HK2_salt_rock_village_Body_02",
+        "districtId": "salt_rock_village",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_salt_rock_village_03",
+        "modelId": "HK2_salt_rock_village_Body_03",
+        "districtId": "salt_rock_village",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_salt_rock_village_04",
+        "modelId": "HK2_salt_rock_village_Body_04",
+        "districtId": "salt_rock_village",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_salt_rock_village_05",
+        "modelId": "HK2_salt_rock_village_Body_05",
+        "districtId": "salt_rock_village",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_salt_rock_village_06",
+        "modelId": "HK2_salt_rock_village_Body_06",
+        "districtId": "salt_rock_village",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_salt_rock_village_07",
+        "modelId": "HK2_salt_rock_village_Body_07",
+        "districtId": "salt_rock_village",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_salt_rock_village_08",
+        "modelId": "HK2_salt_rock_village_Body_08",
+        "districtId": "salt_rock_village",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_salt_rock_village_09",
+        "modelId": "HK2_salt_rock_village_Body_09",
+        "districtId": "salt_rock_village",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_salt_rock_village_10",
+        "modelId": "HK2_salt_rock_village_Body_10",
+        "districtId": "salt_rock_village",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_salt_rock_village_11",
+        "modelId": "HK2_salt_rock_village_Body_11",
+        "districtId": "salt_rock_village",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_salt_rock_village_12",
+        "modelId": "HK2_salt_rock_village_Body_12",
+        "districtId": "salt_rock_village",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "greenfield_farms": [
+      {
+        "id": "body_greenfield_farms_01",
+        "modelId": "HK2_greenfield_farms_Body_01",
+        "districtId": "greenfield_farms",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_greenfield_farms_02",
+        "modelId": "HK2_greenfield_farms_Body_02",
+        "districtId": "greenfield_farms",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_greenfield_farms_03",
+        "modelId": "HK2_greenfield_farms_Body_03",
+        "districtId": "greenfield_farms",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_greenfield_farms_04",
+        "modelId": "HK2_greenfield_farms_Body_04",
+        "districtId": "greenfield_farms",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_greenfield_farms_05",
+        "modelId": "HK2_greenfield_farms_Body_05",
+        "districtId": "greenfield_farms",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_greenfield_farms_06",
+        "modelId": "HK2_greenfield_farms_Body_06",
+        "districtId": "greenfield_farms",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_greenfield_farms_07",
+        "modelId": "HK2_greenfield_farms_Body_07",
+        "districtId": "greenfield_farms",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_greenfield_farms_08",
+        "modelId": "HK2_greenfield_farms_Body_08",
+        "districtId": "greenfield_farms",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_greenfield_farms_09",
+        "modelId": "HK2_greenfield_farms_Body_09",
+        "districtId": "greenfield_farms",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_greenfield_farms_10",
+        "modelId": "HK2_greenfield_farms_Body_10",
+        "districtId": "greenfield_farms",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_greenfield_farms_11",
+        "modelId": "HK2_greenfield_farms_Body_11",
+        "districtId": "greenfield_farms",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_greenfield_farms_12",
+        "modelId": "HK2_greenfield_farms_Body_12",
+        "districtId": "greenfield_farms",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "golden_hills": [
+      {
+        "id": "body_golden_hills_01",
+        "modelId": "HK2_golden_hills_Body_01",
+        "districtId": "golden_hills",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_golden_hills_02",
+        "modelId": "HK2_golden_hills_Body_02",
+        "districtId": "golden_hills",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_golden_hills_03",
+        "modelId": "HK2_golden_hills_Body_03",
+        "districtId": "golden_hills",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_golden_hills_04",
+        "modelId": "HK2_golden_hills_Body_04",
+        "districtId": "golden_hills",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_golden_hills_05",
+        "modelId": "HK2_golden_hills_Body_05",
+        "districtId": "golden_hills",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_golden_hills_06",
+        "modelId": "HK2_golden_hills_Body_06",
+        "districtId": "golden_hills",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_golden_hills_07",
+        "modelId": "HK2_golden_hills_Body_07",
+        "districtId": "golden_hills",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_golden_hills_08",
+        "modelId": "HK2_golden_hills_Body_08",
+        "districtId": "golden_hills",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_golden_hills_09",
+        "modelId": "HK2_golden_hills_Body_09",
+        "districtId": "golden_hills",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_golden_hills_10",
+        "modelId": "HK2_golden_hills_Body_10",
+        "districtId": "golden_hills",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_golden_hills_11",
+        "modelId": "HK2_golden_hills_Body_11",
+        "districtId": "golden_hills",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_golden_hills_12",
+        "modelId": "HK2_golden_hills_Body_12",
+        "districtId": "golden_hills",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "university_hospital": [
+      {
+        "id": "body_university_hospital_01",
+        "modelId": "HK2_university_hospital_Body_01",
+        "districtId": "university_hospital",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_university_hospital_02",
+        "modelId": "HK2_university_hospital_Body_02",
+        "districtId": "university_hospital",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_university_hospital_03",
+        "modelId": "HK2_university_hospital_Body_03",
+        "districtId": "university_hospital",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_university_hospital_04",
+        "modelId": "HK2_university_hospital_Body_04",
+        "districtId": "university_hospital",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_university_hospital_05",
+        "modelId": "HK2_university_hospital_Body_05",
+        "districtId": "university_hospital",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_university_hospital_06",
+        "modelId": "HK2_university_hospital_Body_06",
+        "districtId": "university_hospital",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_university_hospital_07",
+        "modelId": "HK2_university_hospital_Body_07",
+        "districtId": "university_hospital",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_university_hospital_08",
+        "modelId": "HK2_university_hospital_Body_08",
+        "districtId": "university_hospital",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_university_hospital_09",
+        "modelId": "HK2_university_hospital_Body_09",
+        "districtId": "university_hospital",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_university_hospital_10",
+        "modelId": "HK2_university_hospital_Body_10",
+        "districtId": "university_hospital",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_university_hospital_11",
+        "modelId": "HK2_university_hospital_Body_11",
+        "districtId": "university_hospital",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_university_hospital_12",
+        "modelId": "HK2_university_hospital_Body_12",
+        "districtId": "university_hospital",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "neon_strip": [
+      {
+        "id": "body_neon_strip_01",
+        "modelId": "HK2_neon_strip_Body_01",
+        "districtId": "neon_strip",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_neon_strip_02",
+        "modelId": "HK2_neon_strip_Body_02",
+        "districtId": "neon_strip",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_neon_strip_03",
+        "modelId": "HK2_neon_strip_Body_03",
+        "districtId": "neon_strip",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_neon_strip_04",
+        "modelId": "HK2_neon_strip_Body_04",
+        "districtId": "neon_strip",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_neon_strip_05",
+        "modelId": "HK2_neon_strip_Body_05",
+        "districtId": "neon_strip",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_neon_strip_06",
+        "modelId": "HK2_neon_strip_Body_06",
+        "districtId": "neon_strip",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_neon_strip_07",
+        "modelId": "HK2_neon_strip_Body_07",
+        "districtId": "neon_strip",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_neon_strip_08",
+        "modelId": "HK2_neon_strip_Body_08",
+        "districtId": "neon_strip",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_neon_strip_09",
+        "modelId": "HK2_neon_strip_Body_09",
+        "districtId": "neon_strip",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_neon_strip_10",
+        "modelId": "HK2_neon_strip_Body_10",
+        "districtId": "neon_strip",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_neon_strip_11",
+        "modelId": "HK2_neon_strip_Body_11",
+        "districtId": "neon_strip",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_neon_strip_12",
+        "modelId": "HK2_neon_strip_Body_12",
+        "districtId": "neon_strip",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "lighthouse_island": [
+      {
+        "id": "body_lighthouse_island_01",
+        "modelId": "HK2_lighthouse_island_Body_01",
+        "districtId": "lighthouse_island",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_lighthouse_island_02",
+        "modelId": "HK2_lighthouse_island_Body_02",
+        "districtId": "lighthouse_island",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_lighthouse_island_03",
+        "modelId": "HK2_lighthouse_island_Body_03",
+        "districtId": "lighthouse_island",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_lighthouse_island_04",
+        "modelId": "HK2_lighthouse_island_Body_04",
+        "districtId": "lighthouse_island",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_lighthouse_island_05",
+        "modelId": "HK2_lighthouse_island_Body_05",
+        "districtId": "lighthouse_island",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_lighthouse_island_06",
+        "modelId": "HK2_lighthouse_island_Body_06",
+        "districtId": "lighthouse_island",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_lighthouse_island_07",
+        "modelId": "HK2_lighthouse_island_Body_07",
+        "districtId": "lighthouse_island",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_lighthouse_island_08",
+        "modelId": "HK2_lighthouse_island_Body_08",
+        "districtId": "lighthouse_island",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_lighthouse_island_09",
+        "modelId": "HK2_lighthouse_island_Body_09",
+        "districtId": "lighthouse_island",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_lighthouse_island_10",
+        "modelId": "HK2_lighthouse_island_Body_10",
+        "districtId": "lighthouse_island",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_lighthouse_island_11",
+        "modelId": "HK2_lighthouse_island_Body_11",
+        "districtId": "lighthouse_island",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_lighthouse_island_12",
+        "modelId": "HK2_lighthouse_island_Body_12",
+        "districtId": "lighthouse_island",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "pine_forest_mine": [
+      {
+        "id": "body_pine_forest_mine_01",
+        "modelId": "HK2_pine_forest_mine_Body_01",
+        "districtId": "pine_forest_mine",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_pine_forest_mine_02",
+        "modelId": "HK2_pine_forest_mine_Body_02",
+        "districtId": "pine_forest_mine",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_pine_forest_mine_03",
+        "modelId": "HK2_pine_forest_mine_Body_03",
+        "districtId": "pine_forest_mine",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_pine_forest_mine_04",
+        "modelId": "HK2_pine_forest_mine_Body_04",
+        "districtId": "pine_forest_mine",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_pine_forest_mine_05",
+        "modelId": "HK2_pine_forest_mine_Body_05",
+        "districtId": "pine_forest_mine",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_pine_forest_mine_06",
+        "modelId": "HK2_pine_forest_mine_Body_06",
+        "districtId": "pine_forest_mine",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_pine_forest_mine_07",
+        "modelId": "HK2_pine_forest_mine_Body_07",
+        "districtId": "pine_forest_mine",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_pine_forest_mine_08",
+        "modelId": "HK2_pine_forest_mine_Body_08",
+        "districtId": "pine_forest_mine",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_pine_forest_mine_09",
+        "modelId": "HK2_pine_forest_mine_Body_09",
+        "districtId": "pine_forest_mine",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_pine_forest_mine_10",
+        "modelId": "HK2_pine_forest_mine_Body_10",
+        "districtId": "pine_forest_mine",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_pine_forest_mine_11",
+        "modelId": "HK2_pine_forest_mine_Body_11",
+        "districtId": "pine_forest_mine",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_pine_forest_mine_12",
+        "modelId": "HK2_pine_forest_mine_Body_12",
+        "districtId": "pine_forest_mine",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "underground_network": [
+      {
+        "id": "body_underground_network_01",
+        "modelId": "HK2_underground_network_Body_01",
+        "districtId": "underground_network",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_underground_network_02",
+        "modelId": "HK2_underground_network_Body_02",
+        "districtId": "underground_network",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_underground_network_03",
+        "modelId": "HK2_underground_network_Body_03",
+        "districtId": "underground_network",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_underground_network_04",
+        "modelId": "HK2_underground_network_Body_04",
+        "districtId": "underground_network",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_underground_network_05",
+        "modelId": "HK2_underground_network_Body_05",
+        "districtId": "underground_network",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_underground_network_06",
+        "modelId": "HK2_underground_network_Body_06",
+        "districtId": "underground_network",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_underground_network_07",
+        "modelId": "HK2_underground_network_Body_07",
+        "districtId": "underground_network",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_underground_network_08",
+        "modelId": "HK2_underground_network_Body_08",
+        "districtId": "underground_network",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_underground_network_09",
+        "modelId": "HK2_underground_network_Body_09",
+        "districtId": "underground_network",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_underground_network_10",
+        "modelId": "HK2_underground_network_Body_10",
+        "districtId": "underground_network",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_underground_network_11",
+        "modelId": "HK2_underground_network_Body_11",
+        "districtId": "underground_network",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_underground_network_12",
+        "modelId": "HK2_underground_network_Body_12",
+        "districtId": "underground_network",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      }
+    ],
+    "meadow_airfield": [
+      {
+        "id": "body_meadow_airfield_01",
+        "modelId": "HK2_meadow_airfield_Body_01",
+        "districtId": "meadow_airfield",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meadow_airfield_02",
+        "modelId": "HK2_meadow_airfield_Body_02",
+        "districtId": "meadow_airfield",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meadow_airfield_03",
+        "modelId": "HK2_meadow_airfield_Body_03",
+        "districtId": "meadow_airfield",
+        "floors": 1,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 3,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meadow_airfield_04",
+        "modelId": "HK2_meadow_airfield_Body_04",
+        "districtId": "meadow_airfield",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meadow_airfield_05",
+        "modelId": "HK2_meadow_airfield_Body_05",
+        "districtId": "meadow_airfield",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meadow_airfield_06",
+        "modelId": "HK2_meadow_airfield_Body_06",
+        "districtId": "meadow_airfield",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meadow_airfield_07",
+        "modelId": "HK2_meadow_airfield_Body_07",
+        "districtId": "meadow_airfield",
+        "floors": 2,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 6,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meadow_airfield_08",
+        "modelId": "HK2_meadow_airfield_Body_08",
+        "districtId": "meadow_airfield",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meadow_airfield_09",
+        "modelId": "HK2_meadow_airfield_Body_09",
+        "districtId": "meadow_airfield",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 10,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 1,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meadow_airfield_10",
+        "modelId": "HK2_meadow_airfield_Body_10",
+        "districtId": "meadow_airfield",
+        "floors": 3,
+        "footprintMeters": {
+          "width": 12,
+          "depth": 12
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 9,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meadow_airfield_11",
+        "modelId": "HK2_meadow_airfield_Body_11",
+        "districtId": "meadow_airfield",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 14,
+          "depth": 14
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      },
+      {
+        "id": "body_meadow_airfield_12",
+        "modelId": "HK2_meadow_airfield_Body_12",
+        "districtId": "meadow_airfield",
+        "floors": 5,
+        "footprintMeters": {
+          "width": 8,
+          "depth": 10
+        },
+        "doorSocketCutout": true,
+        "doorSocketCount": 2,
+        "windowSocketCount": 15,
+        "supportsGpuInstancing": true
+      }
+    ]
+  }
+}

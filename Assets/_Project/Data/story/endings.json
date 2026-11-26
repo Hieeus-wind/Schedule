@@ -1,0 +1,242 @@
+{
+  "version": "5.0.0",
+  "totalEndings": 8,
+  "mainEndingCount": 6,
+  "secretEndingCount": 2,
+  "postGameFreeplayEnabled": true,
+  "endings": [
+    {
+      "id": "ending_clean_ledger",
+      "category": "main",
+      "order": 1,
+      "titleKey": "ending.clean_ledger.title",
+      "titleEn": "The Clean Ledger (Justice)",
+      "titleVi": "Công Lý (The Clean Ledger)",
+      "epilogueKey": "ending.clean_ledger.epilogue",
+      "epilogueEn": "You hand the complete Meridian Ledger to Jade Whitfield and Mira Okonkwo on live television. Helix collapses, Calloway and Kruger are indicted, and Meridian breathes clean air again. Your crew accepts a light plea and forfeits dirty cash, walking out respected and free.",
+      "epilogueVi": "Bạn giao trọn Sổ Cái Meridian cho Jade Whitfield và Mira lên sóng trực tiếp. Helix sụp đổ, Calloway và Kruger vào tù, thành phố hồi sinh sạch sẽ; nhóm chấp nhận án nhẹ nhưng được tự do và kính trọng.",
+      "requiredFlags": [],
+      "anyOfFlags": [
+        "flag_mira_pact",
+        "flag_calloway_exposed"
+      ],
+      "forbiddenFlags": [],
+      "requiredTrust": {
+        "npc_story_ally": 40
+      },
+      "requiredLedgerPages": 3,
+      "requiredFame": 30,
+      "postGameUnlocks": [
+        "title_reformer",
+        "tax_audit_immunity_30d",
+        "civic_press_perk",
+        "dynamic_turf_war",
+        "weekly_syndicate_ops"
+      ]
+    },
+    {
+      "id": "ending_kingpin",
+      "category": "main",
+      "order": 2,
+      "titleKey": "ending.kingpin.title",
+      "titleEn": "The Kingpin (Peaky Blinders Finale)",
+      "titleVi": "Trùm Thành Phố (The Kingpin)",
+      "epilogueKey": "ending.kingpin.epilogue",
+      "epilogueEn": "You burn the original Ledger in front of every syndicate boss — while secretly keeping encrypted copies that hold their necks in a vise. Traitors are purged and you take the highest throne in Meridian Port, unlocking the Golden Hills Mansion.",
+      "epilogueVi": "Đốt Sổ Cái trước mặt các ông trùm sau khi giữ bản sao khống chế, thanh trừng kẻ phản bội, chính thức ngồi lên chiếc ghế quyền lực cao nhất Cảng Meridian và mở khóa Biệt thự Đồi Vàng.",
+      "requiredFlags": [],
+      "anyOfFlags": [
+        "flag_crew_united",
+        "flag_independent_syndicate",
+        "flag_allied_valdoro",
+        "flag_allied_sierra"
+      ],
+      "forbiddenFlags": [],
+      "requiredTrust": {},
+      "requiredLedgerPages": 3,
+      "requiredFame": 60,
+      "postGameUnlocks": [
+        "mansion_golden_hills",
+        "kingpin_tribute_weekly",
+        "custom_velvet_sedan",
+        "dynamic_turf_war",
+        "weekly_syndicate_ops"
+      ]
+    },
+    {
+      "id": "ending_tycoon",
+      "category": "main",
+      "order": 3,
+      "titleKey": "ending.tycoon.title",
+      "titleEn": "The Tycoon (Breaking Bad Empire)",
+      "titleVi": "Doanh Nhân Tỷ Đô (The Tycoon)",
+      "epilogueKey": "ending.tycoon.epilogue",
+      "epilogueEn": "You sell the Meridian Ledger to Dr. Elena Voss and Helix Corporation. Your entire 11-chain industrial empire and real estate portfolio become 100% legitimate — unimaginable wealth, paid for by Uncle Tam, Ông Bảo, and Chef Linh walking away forever.",
+      "epilogueVi": "Bán Sổ Cái cho Helix / Elena Voss, hợp pháp hóa 100% chuỗi công nghiệp thành tập đoàn tỷ đô, giàu sang tột đỉnh nhưng mất hết bạn bè cũ.",
+      "requiredFlags": [
+        "flag_helix_deal_open"
+      ],
+      "anyOfFlags": [],
+      "forbiddenFlags": [],
+      "requiredTrust": {},
+      "requiredLedgerPages": 3,
+      "requiredFame": 40,
+      "postGameUnlocks": [
+        "helix_corporate_tower_suite",
+        "laundering_zero_audit_perk",
+        "helix_executive_heli",
+        "dynamic_turf_war",
+        "weekly_syndicate_ops"
+      ]
+    },
+    {
+      "id": "ending_turncoat",
+      "category": "main",
+      "order": 4,
+      "titleKey": "ending.turncoat.title",
+      "titleEn": "The Turncoat (Witness Deal)",
+      "titleVi": "Cộng Sự (The Turncoat)",
+      "epilogueKey": "ending.turncoat.epilogue",
+      "epilogueEn": "You sign a federal witness cooperation deal with Detective Raymond Vance, dismantling rival syndicates in one midnight sweep while retaining your clean front assets under a protected new identity.",
+      "epilogueVi": "Ký thỏa thuận nhân chứng với Thám tử Vance, đánh sập các băng đối địch, giữ lại tài sản sạch hợp pháp dưới thân phận mới an toàn.",
+      "requiredFlags": [
+        "flag_vance_ally"
+      ],
+      "anyOfFlags": [],
+      "forbiddenFlags": [],
+      "requiredTrust": {
+        "npc_story_detective": 60
+      },
+      "requiredLedgerPages": 3,
+      "requiredFame": 25,
+      "postGameUnlocks": [
+        "witness_protection_safehouse",
+        "heat_decay_double_perk",
+        "unmarked_interceptor_car",
+        "dynamic_turf_war",
+        "weekly_syndicate_ops"
+      ]
+    },
+    {
+      "id": "ending_quiet_life",
+      "category": "main",
+      "order": 5,
+      "titleKey": "ending.quiet_life.title",
+      "titleEn": "The Quiet Life (Saltrock Harbor)",
+      "titleVi": "Bình Yên (The Quiet Life)",
+      "epilogueKey": "ending.quiet_life.epilogue",
+      "epilogueEn": "You walk away from the underworld, return the port to its people, and invest your clean earnings into a waterfront seafood restaurant and charter fishing yacht alongside Ông Bảo and Chef Linh in Saltrock Village.",
+      "epilogueVi": "Từ bỏ giới ngầm, trả lại thành phố cho người dân, mở quán hải sản và du thuyền câu cá cùng Ông Bảo và Bếp trưởng Linh tại Làng Chài Đá Muối.",
+      "requiredFlags": [
+        "flag_saved_saltrock"
+      ],
+      "anyOfFlags": [],
+      "forbiddenFlags": [],
+      "requiredTrust": {
+        "npc_hero_ong_bao": 60,
+        "npc_hero_chef_linh": 40
+      },
+      "requiredLedgerPages": 2,
+      "requiredFame": 20,
+      "postGameUnlocks": [
+        "saltrock_seafood_bistro",
+        "charter_fishing_yacht",
+        "legendary_rod_master",
+        "dynamic_turf_war",
+        "weekly_syndicate_ops"
+      ]
+    },
+    {
+      "id": "ending_fractured_blood",
+      "category": "main",
+      "order": 6,
+      "titleKey": "ending.fractured_blood.title",
+      "titleEn": "Fractured Blood (Split Crew)",
+      "titleVi": "Chia Rẽ (Fractured Blood)",
+      "epilogueKey": "ending.fractured_blood.epilogue",
+      "epilogueEn": "Bitter disputes over crew equity and opposing votes on Judgment Night split the family into two rival camps across the Blue River — unlocking friendly rival turf skirmishes and separate epilogues.",
+      "epilogueVi": "Bất đồng sâu sắc về quỹ chung và phiếu bầu trái ngược trong Đêm Phán Quyết khiến nhóm tách làm hai phe đối đầu nhẹ hai bên Sông Lam.",
+      "requiredFlags": [
+        "flag_crew_fractured"
+      ],
+      "anyOfFlags": [],
+      "forbiddenFlags": [],
+      "requiredTrust": {},
+      "requiredLedgerPages": 1,
+      "requiredFame": 20,
+      "postGameUnlocks": [
+        "coop_rival_turf_mode",
+        "split_safehouse_keys",
+        "dynamic_turf_war",
+        "weekly_syndicate_ops"
+      ]
+    },
+    {
+      "id": "ending_secret_chu_tam",
+      "category": "secret",
+      "order": 7,
+      "titleKey": "ending.secret_chu_tam.title",
+      "titleEn": "Uncle Tam Returns (True Golden Ending)",
+      "titleVi": "Kết Thúc Ẩn 1: Chú Tám Trở Về",
+      "epilogueKey": "ending.secret_chu_tam.epilogue",
+      "epilogueEn": "With all 12/12 Meridian Ledger pages assembled and unwavering loyalty from Uncle Tam, Hùng Máy, Vance, and Ông Bảo, you outmaneuver Helix and Lucia without a single ally lost — rebuilding Meridian Port as an independent, thriving home.",
+      "epilogueVi": "Tìm đủ 12/12 trang Sổ Cái và giữ Trust >= 80 với 4 đồng minh cốt lõi — lật đổ Helix không ai hy sinh, cùng Chú Tám xây lại Cảng Meridian tự chủ hoàn toàn.",
+      "requiredFlags": [
+        "flag_hung_bailed",
+        "flag_saved_saltrock",
+        "flag_vance_ally",
+        "flag_crew_united"
+      ],
+      "anyOfFlags": [],
+      "forbiddenFlags": [
+        "flag_hung_abandoned",
+        "flag_crew_fractured"
+      ],
+      "requiredTrust": {
+        "npc_story_mentor": 80,
+        "npc_fixer_hung": 80,
+        "npc_story_detective": 80,
+        "npc_hero_ong_bao": 80
+      },
+      "requiredLedgerPages": 12,
+      "requiredFame": 75,
+      "postGameUnlocks": [
+        "golden_meridian_badge",
+        "lighthouse_fortress_hq",
+        "mansion_golden_hills",
+        "uncle_tam_vintage_coupe",
+        "dynamic_turf_war",
+        "weekly_syndicate_ops"
+      ]
+    },
+    {
+      "id": "ending_secret_sewer_king",
+      "category": "secret",
+      "order": 8,
+      "titleKey": "ending.secret_sewer_king.title",
+      "titleEn": "King of the Sewers (Comedy Secret Ending)",
+      "titleVi": "Kết Thúc Ẩn 2: Vua Cống Ngầm",
+      "epilogueKey": "ending.secret_sewer_king.epilogue",
+      "epilogueEn": "After solving every Underground Network Easter egg and catching all 5 Legendary Fish, your crew says 'forget the surface' and transforms the abandoned subway station into Meridian's wildest underground neon party republic!",
+      "epilogueVi": "Hoàn thành chuỗi Easter Egg tại Mạng Ngầm và câu đủ 5 Cá huyền thoại — kết thúc hài hước kiểu Schedule I khi nhóm xây hẳn thành phố tiệc tùng bí mật dưới ga tàu điện cổ!",
+      "requiredFlags": [
+        "flag_sewer_easter_egg_complete",
+        "flag_legendary_fish_all_5"
+      ],
+      "anyOfFlags": [],
+      "forbiddenFlags": [],
+      "requiredTrust": {
+        "npc_boss_syndicate": 50
+      },
+      "requiredLedgerPages": 1,
+      "requiredFame": 35,
+      "postGameUnlocks": [
+        "sewer_neon_throne_room",
+        "golden_crown_hat",
+        "legendary_aquarium_wall",
+        "dynamic_turf_war",
+        "weekly_syndicate_ops"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "schemaVersion": "5.0.0",
+  "pocketConfig": {
+    "baseY": -500.0,
+    "gridSpacingMeters": 200.0,
+    "additiveSceneName": "InteriorPockets",
+    "disableExteriorRender": true,
+    "bakedLightingRequired": true,
+    "coopNetworkSync": true,
+    "fadeTransitionSeconds": 0.35,
+    "maxIndoorDrawCalls": 700,
+    "maxLoadTimeSeconds": 2.0
+  },
+  "templateCount": 12,
+  "templates": [
+    {
+      "id": "int_small_shop",
+      "nameKey": "interior.small_shop.name",
+      "scenePrefabId": "INT_SmallShop_Template",
+      "pocketGridCoord": [
+        0,
+        0
+      ],
+      "pocketWorldPos": {
+        "x": 0.0,
+        "y": -500.0,
+        "z": 0.0
+      },
+      "spawnOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -4.5
+      },
+      "exitDoorOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -5.5
+      },
+      "maxOccupancy": 8,
+      "bakedLightProfile": "Baked_WarmShop",
+      "variants": [
+        "hardware",
+        "pawn",
+        "fish_tackle",
+        "fabric"
+      ],
+      "features": [
+        "counter_npc",
+        "display_shelves",
+        "register_terminal"
+      ],
+      "minigameHooks": [
+        "street_haggle"
+      ],
+      "accessRuleId": null
+    },
+    {
+      "id": "int_medium_shop",
+      "nameKey": "interior.medium_shop.name",
+      "scenePrefabId": "INT_MediumShop_Template",
+      "pocketGridCoord": [
+        1,
+        0
+      ],
+      "pocketWorldPos": {
+        "x": 200.0,
+        "y": -500.0,
+        "z": 0.0
+      },
+      "spawnOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -7.5
+      },
+      "exitDoorOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -8.5
+      },
+      "maxOccupancy": 8,
+      "bakedLightProfile": "Baked_NeutralRetail",
+      "variants": [
+        "garden_supply",
+        "electronics",
+        "liquor_wine",
+        "auto_parts"
+      ],
+      "features": [
+        "aisle_shelves",
+        "bulk_pallet_zone",
+        "counter_npc",
+        "security_camera"
+      ],
+      "minigameHooks": [
+        "street_haggle"
+      ],
+      "accessRuleId": null
+    },
+    {
+      "id": "int_supermarket",
+      "nameKey": "interior.supermarket.name",
+      "scenePrefabId": "INT_Supermarket_Template",
+      "pocketGridCoord": [
+        2,
+        0
+      ],
+      "pocketWorldPos": {
+        "x": 400.0,
+        "y": -500.0,
+        "z": 0.0
+      },
+      "spawnOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -14.0
+      },
+      "exitDoorOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -15.5
+      },
+      "maxOccupancy": 16,
+      "bakedLightProfile": "Baked_BrightSupermarket",
+      "variants": [
+        "meridian_hypermarket"
+      ],
+      "features": [
+        "pickup_shelf_items",
+        "two_hand_shopping_basket",
+        "checkout_conveyor",
+        "anti_theft_cameras",
+        "security_guard_patrol"
+      ],
+      "minigameHooks": [],
+      "accessRuleId": null
+    },
+    {
+      "id": "int_restaurant",
+      "nameKey": "interior.restaurant.name",
+      "scenePrefabId": "INT_Restaurant_Template",
+      "pocketGridCoord": [
+        3,
+        0
+      ],
+      "pocketWorldPos": {
+        "x": 600.0,
+        "y": -500.0,
+        "z": 0.0
+      },
+      "spawnOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -8.0
+      },
+      "exitDoorOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -9.0
+      },
+      "maxOccupancy": 12,
+      "bakedLightProfile": "Baked_CandleRestaurant",
+      "variants": [
+        "italian_valdoro",
+        "vietnamese_linh",
+        "seafood_saltrock",
+        "mexican_cantina",
+        "japanese_ramen",
+        "american_diner",
+        "french_bistro",
+        "street_bbq"
+      ],
+      "features": [
+        "seated_dining_tables",
+        "menu_36_dishes_8_cuisines",
+        "kitchen_window",
+        "vip_back_booth"
+      ],
+      "minigameHooks": [
+        "syndicate_poker_face"
+      ],
+      "accessRuleId": null
+    },
+    {
+      "id": "int_cafe",
+      "nameKey": "interior.cafe.name",
+      "scenePrefabId": "INT_Cafe_Template",
+      "pocketGridCoord": [
+        0,
+        1
+      ],
+      "pocketWorldPos": {
+        "x": 0.0,
+        "y": -500.0,
+        "z": 200.0
+      },
+      "spawnOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -5.5
+      },
+      "exitDoorOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -6.5
+      },
+      "maxOccupancy": 10,
+      "bakedLightProfile": "Baked_WarmCafe",
+      "variants": [
+        "oldtown_espresso",
+        "campus_canteen"
+      ],
+      "features": [
+        "espresso_counter",
+        "booth_seating",
+        "wifi_hotspot",
+        "rumor_board"
+      ],
+      "minigameHooks": [],
+      "accessRuleId": null
+    },
+    {
+      "id": "int_bar_club_pub",
+      "nameKey": "interior.bar_club_pub.name",
+      "scenePrefabId": "INT_BarClubPub_Template",
+      "pocketGridCoord": [
+        1,
+        1
+      ],
+      "pocketWorldPos": {
+        "x": 200.0,
+        "y": -500.0,
+        "z": 200.0
+      },
+      "spawnOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -9.0
+      },
+      "exitDoorOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -10.0
+      },
+      "maxOccupancy": 16,
+      "bakedLightProfile": "Baked_MoodyNeonPub",
+      "variants": [
+        "peaky_dock_pub",
+        "neon_casino_lounge",
+        "tin_slums_dive_bar",
+        "golden_hills_club"
+      ],
+      "features": [
+        "bar_counter",
+        "dartboard",
+        "pool_table",
+        "underground_poker_room",
+        "jukebox"
+      ],
+      "minigameHooks": [
+        "pub_darts_billiards",
+        "underground_poker_dice"
+      ],
+      "accessRuleId": null
+    },
+    {
+      "id": "int_clothing_store",
+      "nameKey": "interior.clothing_store.name",
+      "scenePrefabId": "INT_ClothingStore_Template",
+      "pocketGridCoord": [
+        2,
+        1
+      ],
+      "pocketWorldPos": {
+        "x": 400.0,
+        "y": -500.0,
+        "z": 200.0
+      },
+      "spawnOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -7.0
+      },
+      "exitDoorOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -8.0
+      },
+      "maxOccupancy": 8,
+      "bakedLightProfile": "Baked_BoutiqueBright",
+      "variants": [
+        "downtown_fashion",
+        "neon_streetwear",
+        "campus_casual",
+        "goldenhills_tailor"
+      ],
+      "features": [
+        "clothing_racks",
+        "full_length_mirror_recolor",
+        "instant_equip",
+        "outfit_preset_slots_3"
+      ],
+      "minigameHooks": [],
+      "accessRuleId": null
+    },
+    {
+      "id": "int_barbershop",
+      "nameKey": "interior.barbershop.name",
+      "scenePrefabId": "INT_Barbershop_Template",
+      "pocketGridCoord": [
+        3,
+        1
+      ],
+      "pocketWorldPos": {
+        "x": 600.0,
+        "y": -500.0,
+        "z": 200.0
+      },
+      "spawnOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -5.0
+      },
+      "exitDoorOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -6.0
+      },
+      "maxOccupancy": 8,
+      "bakedLightProfile": "Baked_ClassicBarber",
+      "variants": [
+        "oldtown_marcus_fade",
+        "neon_stylist"
+      ],
+      "features": [
+        "barber_chair",
+        "hairstyles_24",
+        "beards_10",
+        "hair_colors_16",
+        "gossip_rumor_feed"
+      ],
+      "minigameHooks": [],
+      "accessRuleId": null
+    },
+    {
+      "id": "int_bank",
+      "nameKey": "interior.bank.name",
+      "scenePrefabId": "INT_Bank_Template",
+      "pocketGridCoord": [
+        0,
+        2
+      ],
+      "pocketWorldPos": {
+        "x": 0.0,
+        "y": -500.0,
+        "z": 400.0
+      },
+      "spawnOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -10.0
+      },
+      "exitDoorOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -11.0
+      },
+      "maxOccupancy": 12,
+      "bakedLightProfile": "Baked_CorporateBank",
+      "variants": [
+        "meridian_central_bank"
+      ],
+      "features": [
+        "teller_windows",
+        "atm_lobby",
+        "deposit_withdraw_clean",
+        "audit_desk",
+        "vault_door"
+      ],
+      "minigameHooks": [
+        "ledger_audit"
+      ],
+      "accessRuleId": null
+    },
+    {
+      "id": "int_player_safehouse",
+      "nameKey": "interior.player_safehouse.name",
+      "scenePrefabId": "INT_PlayerSafehouse_Template",
+      "pocketGridCoord": [
+        1,
+        2
+      ],
+      "pocketWorldPos": {
+        "x": 200.0,
+        "y": -500.0,
+        "z": 400.0
+      },
+      "spawnOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -6.5
+      },
+      "exitDoorOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -7.5
+      },
+      "maxOccupancy": 8,
+      "bakedLightProfile": "Baked_SafehouseWarm",
+      "variants": [
+        "maple_starter_garage",
+        "greenriver_apartment",
+        "forge_industrial_warehouse",
+        "goldenhills_mansion",
+        "lighthouse_hideout"
+      ],
+      "features": [
+        "customizable_furniture_grid",
+        "sleep_bed_day_summary",
+        "wardrobe_mirror",
+        "dropbox_terminal",
+        "kitchen_stove",
+        "trophy_display_case"
+      ],
+      "minigameHooks": [
+        "home_cooking",
+        "bug_sweep",
+        "mixing_station"
+      ],
+      "accessRuleId": null
+    },
+    {
+      "id": "int_night_market_archbridge",
+      "nameKey": "interior.night_market_archbridge.name",
+      "scenePrefabId": "INT_NightMarket_ArchBridge",
+      "pocketGridCoord": [
+        2,
+        2
+      ],
+      "pocketWorldPos": {
+        "x": 400.0,
+        "y": -500.0,
+        "z": 400.0
+      },
+      "spawnOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -18.0
+      },
+      "exitDoorOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -20.0
+      },
+      "maxOccupancy": 24,
+      "bakedLightProfile": "Baked_LanternNightMarket",
+      "variants": [
+        "arch_bridge_public_40_stalls"
+      ],
+      "openHour": 18,
+      "closeHour": 4,
+      "stallCount": 40,
+      "isPublic": true,
+      "features": [
+        "40_public_stalls",
+        "street_food_alley",
+        "ring_toss_booth",
+        "balloon_dart_booth",
+        "hidden_cellar_door_to_underground"
+      ],
+      "minigameHooks": [
+        "night_market_ring_toss",
+        "night_market_balloon_dart",
+        "street_haggle"
+      ],
+      "accessRuleId": null
+    },
+    {
+      "id": "int_night_market_underground",
+      "nameKey": "interior.night_market_underground.name",
+      "scenePrefabId": "INT_NightMarket_Underground",
+      "pocketGridCoord": [
+        3,
+        2
+      ],
+      "pocketWorldPos": {
+        "x": 600.0,
+        "y": -500.0,
+        "z": 400.0
+      },
+      "spawnOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -14.0
+      },
+      "exitDoorOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -15.5
+      },
+      "maxOccupancy": 16,
+      "bakedLightProfile": "Baked_SubterraneanAmber",
+      "variants": [
+        "underground_black_market_hq"
+      ],
+      "openHour": 20,
+      "closeHour": 5,
+      "stallCount": 14,
+      "isPublic": false,
+      "signalStrength": 0.0,
+      "features": [
+        "peephole_guard_entry",
+        "blackmarket_auction_stage",
+        "fixer_selene_booth",
+        "serial_scrub_bench",
+        "document_forger",
+        "hot_machines_bay",
+        "underground_poker_table"
+      ],
+      "minigameHooks": [
+        "hotwire_serial_scrub",
+        "syndicate_poker_face",
+        "underground_poker_dice"
+      ],
+      "accessRuleId": "access_underground_night_market"
+    }
+  ]
+}

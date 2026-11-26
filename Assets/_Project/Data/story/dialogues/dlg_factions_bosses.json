@@ -1,0 +1,159 @@
+{
+  "id": "dlg_factions_bosses",
+  "version": "5.0.0",
+  "uiThemeId": "theme_desert_freight",
+  "tone": "breaking_bad_peaky_blinders",
+  "entryNodeId": "n1_sierra_table",
+  "nodeCount": 3,
+  "nodes": [
+    {
+      "id": "n1_sierra_table",
+      "speakerNpcId": "npc_boss_cartel",
+      "portraitExpression": "stoic",
+      "textKey": "dlg.dlg_factions_bosses.n1_sierra_table.text",
+      "textEn": "Violence is noisy and bad for freight schedules. Valdoro burned my barn; I prefer precision. Supply Sierra Roja's farm-to-port line, or stand aside while we price Old Town out of existence.",
+      "textVi": "Bạo lực ồn ào và làm trễ lịch vận tải. Valdoro đốt kho của tôi; tôi thích sự chính xác. Cung ứng cho tuyến Sierra Roja, hoặc đứng sang một bên.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_factions_bosses.n1_sierra_table.c1",
+          "labelEn": "We respect clean logistics, Ramiro. Let's sign a wholesale manifest.",
+          "labelVi": "Tụi tôi trọng vận hành sạch sẽ, Ramiro. Ký vận đơn sỉ đi.",
+          "nextNodeId": "n2_halvorsen_dock",
+          "effects": {
+            "trust": {
+              "npc_boss_cartel": 15
+            },
+            "fame": 0,
+            "reputation": {
+              "mexico_cartel": 20
+            },
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_factions_bosses.n1_sierra_table.c2",
+          "labelEn": "We're independent. You buy at our rate, just like Valdoro.",
+          "labelVi": "Tụi tôi độc lập. Ông mua theo giá của tụi tôi, ngang hàng với Valdoro.",
+          "nextNodeId": "n2_halvorsen_dock",
+          "effects": {
+            "trust": {},
+            "fame": 15,
+            "reputation": {},
+            "setsFlags": [
+              "flag_independent_syndicate"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_factions_bosses.n1_sierra_table.c3",
+          "labelEn": "Valdoro paid our table first. We stand with Old Town.",
+          "labelVi": "Valdoro ngồi cùng bàn trước. Tụi tôi đứng về phía Phố Cổ.",
+          "nextNodeId": "n2_halvorsen_dock",
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {
+              "italian_mafia": 20,
+              "mexico_cartel": -20
+            },
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_halvorsen_dock",
+      "speakerNpcId": "npc_boss_dock",
+      "portraitExpression": "gruff",
+      "textKey": "dlg.dlg_factions_bosses.n2_halvorsen_dock.text",
+      "textEn": "Salt air doesn't care about fancy suits, lad. Help my dockworkers clear the customs bottleneck on Pier 7 and I'll open Container Auctions to your crew.",
+      "textVi": "Gió biển không quan tâm vest đẹp đâu nhóc. Giúp công nhân bến tàu thông lô hàng kẹt ở Bến 7, ta mở Đấu thầu Container cho nhóm cậu.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_factions_bosses.n2_halvorsen_dock.c1",
+          "labelEn": "Deal, Captain. We treat dockworkers fairly.",
+          "labelVi": "Chốt kèo, Thuyền trưởng. Tụi tôi luôn chơi đẹp với anh em bến cảng.",
+          "nextNodeId": "n3_kruger_alley",
+          "effects": {
+            "trust": {
+              "npc_boss_dock": 15
+            },
+            "fame": 0,
+            "reputation": {
+              "dock_pirates": 15
+            },
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_factions_bosses.n2_halvorsen_dock.c2",
+          "labelEn": "What's inside Container #409?",
+          "labelVi": "Bên trong Container số 409 có gì?",
+          "nextNodeId": "n3_kruger_alley",
+          "effects": {
+            "trust": {
+              "npc_boss_dock": 5
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n3_kruger_alley",
+      "speakerNpcId": "npc_boss_cop",
+      "portraitExpression": "sleazy",
+      "textKey": "dlg.dlg_factions_bosses.n3_kruger_alley.text",
+      "textEn": "Evidence locker's overflowing, kid. Five grand cash makes your file vanish and puts a seized crate in your trunk. Just don't let Detective Vance catch us talking.",
+      "textVi": "Kho tang vật chật quá rồi nhóc. Năm ngàn tiền mặt là hồ sơ bốc hơi, kèm luôn lô hàng tịch thu vào cốp xe. Đừng để Thám tử Vance thấy ta nói chuyện là được.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_factions_bosses.n3_kruger_alley.c1",
+          "labelEn": "Take the envelope and hand over the seized lot.",
+          "labelVi": "Cầm phong bì đi và giao lô hàng tịch thu đây.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {
+              "corrupt_police": 15
+            },
+            "setsFlags": [],
+            "heatDelta": -15
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_factions_bosses.n3_kruger_alley.c2",
+          "labelEn": "Keep your dirty badge away from my crew, Kruger.",
+          "labelVi": "Giữ cái phù hiệu bẩn của anh tránh xa nhóm tôi, Kruger.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_detective": 10
+            },
+            "fame": 0,
+            "reputation": {
+              "corrupt_police": -15
+            },
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    }
+  ]
+}

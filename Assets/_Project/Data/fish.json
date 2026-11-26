@@ -1,0 +1,1314 @@
+{
+  "version": "5.0.0",
+  "behaviors": [
+    "Mixed",
+    "Dart",
+    "Smooth",
+    "Sinker",
+    "Floater"
+  ],
+  "legendaryCount": 5,
+  "crabTrapEligibleIds": [
+    "fish_blue_crab",
+    "fish_rock_lobster",
+    "fish_tiger_prawn",
+    "fish_pipe_crawfish"
+  ],
+  "fish": [
+    {
+      "id": "fish_harbor_sardine",
+      "nameKey": "fish.fish_harbor_sardine.name",
+      "descKey": "fish.fish_harbor_sardine.desc",
+      "rarity": "common",
+      "isLegendary": false,
+      "behavior": "Smooth",
+      "difficulty": 1,
+      "districts": [
+        "meridian_port",
+        "salt_rock_village"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 1,
+      "basePrice": 18,
+      "weightRangeKg": [
+        0.1,
+        0.3
+      ],
+      "iconId": "ICO_Fish_HarborSardine",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_lam_carp",
+      "nameKey": "fish.fish_lam_carp.name",
+      "descKey": "fish.fish_lam_carp.desc",
+      "rarity": "common",
+      "isLegendary": false,
+      "behavior": "Smooth",
+      "difficulty": 2,
+      "districts": [
+        "green_river_apts",
+        "old_town",
+        "maple_suburbs"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "weather": [
+        "clear",
+        "rain"
+      ],
+      "minRodTier": 1,
+      "basePrice": 24,
+      "weightRangeKg": [
+        0.8,
+        2.5
+      ],
+      "iconId": "ICO_Fish_LamCarp",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_silver_mullet",
+      "nameKey": "fish.fish_silver_mullet.name",
+      "descKey": "fish.fish_silver_mullet.desc",
+      "rarity": "common",
+      "isLegendary": false,
+      "behavior": "Mixed",
+      "difficulty": 2,
+      "districts": [
+        "meridian_port",
+        "salt_rock_village"
+      ],
+      "timeWindows": [
+        "morning",
+        "evening"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 1,
+      "basePrice": 28,
+      "weightRangeKg": [
+        0.4,
+        1.2
+      ],
+      "iconId": "ICO_Fish_SilverMullet",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_river_perch",
+      "nameKey": "fish.fish_river_perch.name",
+      "descKey": "fish.fish_river_perch.desc",
+      "rarity": "common",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 2,
+      "districts": [
+        "green_river_apts",
+        "pine_forest_mine"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 1,
+      "basePrice": 26,
+      "weightRangeKg": [
+        0.3,
+        1.0
+      ],
+      "iconId": "ICO_Fish_RiverPerch",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_mud_catfish",
+      "nameKey": "fish.fish_mud_catfish.name",
+      "descKey": "fish.fish_mud_catfish.desc",
+      "rarity": "common",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 3,
+      "districts": [
+        "tin_slums",
+        "green_river_apts",
+        "greenfield_farms"
+      ],
+      "timeWindows": [
+        "evening",
+        "night"
+      ],
+      "weather": [
+        "rain",
+        "cloudy"
+      ],
+      "minRodTier": 1,
+      "basePrice": 35,
+      "weightRangeKg": [
+        1.5,
+        4.5
+      ],
+      "iconId": "ICO_Fish_MudCatfish",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_dock_mackerel",
+      "nameKey": "fish.fish_dock_mackerel.name",
+      "descKey": "fish.fish_dock_mackerel.desc",
+      "rarity": "common",
+      "isLegendary": false,
+      "behavior": "Dart",
+      "difficulty": 3,
+      "districts": [
+        "meridian_port",
+        "salt_rock_village"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 1,
+      "basePrice": 32,
+      "weightRangeKg": [
+        0.5,
+        1.4
+      ],
+      "iconId": "ICO_Fish_DockMackerel",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_farm_tilapia",
+      "nameKey": "fish.fish_farm_tilapia.name",
+      "descKey": "fish.fish_farm_tilapia.desc",
+      "rarity": "common",
+      "isLegendary": false,
+      "behavior": "Smooth",
+      "difficulty": 1,
+      "districts": [
+        "greenfield_farms",
+        "maple_suburbs"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 1,
+      "basePrice": 22,
+      "weightRangeKg": [
+        0.5,
+        1.5
+      ],
+      "iconId": "ICO_Fish_FarmTilapia",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_salt_goby",
+      "nameKey": "fish.fish_salt_goby.name",
+      "descKey": "fish.fish_salt_goby.desc",
+      "rarity": "common",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 2,
+      "districts": [
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "timeWindows": [
+        "afternoon",
+        "evening"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 1,
+      "basePrice": 25,
+      "weightRangeKg": [
+        0.2,
+        0.6
+      ],
+      "iconId": "ICO_Fish_SaltGoby",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_green_anchovy",
+      "nameKey": "fish.fish_green_anchovy.name",
+      "descKey": "fish.fish_green_anchovy.desc",
+      "rarity": "common",
+      "isLegendary": false,
+      "behavior": "Floater",
+      "difficulty": 1,
+      "districts": [
+        "meridian_port",
+        "salt_rock_village"
+      ],
+      "timeWindows": [
+        "morning"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "minRodTier": 1,
+      "basePrice": 16,
+      "weightRangeKg": [
+        0.05,
+        0.15
+      ],
+      "iconId": "ICO_Fish_GreenAnchovy",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_bridge_bream",
+      "nameKey": "fish.fish_bridge_bream.name",
+      "descKey": "fish.fish_bridge_bream.desc",
+      "rarity": "common",
+      "isLegendary": false,
+      "behavior": "Mixed",
+      "difficulty": 3,
+      "districts": [
+        "old_town",
+        "downtown",
+        "green_river_apts"
+      ],
+      "timeWindows": [
+        "morning",
+        "evening"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 1,
+      "basePrice": 34,
+      "weightRangeKg": [
+        0.6,
+        1.8
+      ],
+      "iconId": "ICO_Fish_BridgeBream",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_pine_trout",
+      "nameKey": "fish.fish_pine_trout.name",
+      "descKey": "fish.fish_pine_trout.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Dart",
+      "difficulty": 4,
+      "districts": [
+        "pine_forest_mine"
+      ],
+      "timeWindows": [
+        "morning",
+        "evening"
+      ],
+      "weather": [
+        "clear",
+        "fog"
+      ],
+      "minRodTier": 2,
+      "basePrice": 58,
+      "weightRangeKg": [
+        0.8,
+        2.8
+      ],
+      "iconId": "ICO_Fish_PineTrout",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_meridian_seabass",
+      "nameKey": "fish.fish_meridian_seabass.name",
+      "descKey": "fish.fish_meridian_seabass.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Mixed",
+      "difficulty": 4,
+      "districts": [
+        "meridian_port",
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "timeWindows": [
+        "morning",
+        "evening"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 2,
+      "basePrice": 65,
+      "weightRangeKg": [
+        1.5,
+        5.0
+      ],
+      "iconId": "ICO_Fish_MeridianSeabass",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_red_snapper",
+      "nameKey": "fish.fish_red_snapper.name",
+      "descKey": "fish.fish_red_snapper.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 5,
+      "districts": [
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "timeWindows": [
+        "afternoon",
+        "evening"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 2,
+      "basePrice": 74,
+      "weightRangeKg": [
+        1.2,
+        4.2
+      ],
+      "iconId": "ICO_Fish_RedSnapper",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_harbor_flounder",
+      "nameKey": "fish.fish_harbor_flounder.name",
+      "descKey": "fish.fish_harbor_flounder.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 3,
+      "districts": [
+        "meridian_port",
+        "salt_rock_village"
+      ],
+      "timeWindows": [
+        "morning",
+        "night"
+      ],
+      "weather": [
+        "cloudy",
+        "rain"
+      ],
+      "minRodTier": 2,
+      "basePrice": 54,
+      "weightRangeKg": [
+        0.9,
+        2.6
+      ],
+      "iconId": "ICO_Fish_HarborFlounder",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_neon_eel",
+      "nameKey": "fish.fish_neon_eel.name",
+      "descKey": "fish.fish_neon_eel.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Dart",
+      "difficulty": 5,
+      "districts": [
+        "neon_strip",
+        "underground_network"
+      ],
+      "timeWindows": [
+        "night"
+      ],
+      "weather": [
+        "clear",
+        "rain",
+        "fog"
+      ],
+      "minRodTier": 2,
+      "basePrice": 82,
+      "weightRangeKg": [
+        1.0,
+        3.2
+      ],
+      "iconId": "ICO_Fish_NeonEel",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_rust_barbel",
+      "nameKey": "fish.fish_rust_barbel.name",
+      "descKey": "fish.fish_rust_barbel.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 4,
+      "districts": [
+        "forge_industrial",
+        "tin_slums"
+      ],
+      "timeWindows": [
+        "evening",
+        "night"
+      ],
+      "weather": [
+        "cloudy",
+        "rain"
+      ],
+      "minRodTier": 2,
+      "basePrice": 60,
+      "weightRangeKg": [
+        1.4,
+        3.8
+      ],
+      "iconId": "ICO_Fish_RustBarbel",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_golden_koi",
+      "nameKey": "fish.fish_golden_koi.name",
+      "descKey": "fish.fish_golden_koi.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Floater",
+      "difficulty": 5,
+      "districts": [
+        "golden_hills",
+        "old_town"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "minRodTier": 2,
+      "basePrice": 95,
+      "weightRangeKg": [
+        1.2,
+        3.5
+      ],
+      "iconId": "ICO_Fish_GoldenKoi",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_silver_pike",
+      "nameKey": "fish.fish_silver_pike.name",
+      "descKey": "fish.fish_silver_pike.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Dart",
+      "difficulty": 5,
+      "districts": [
+        "pine_forest_mine",
+        "greenfield_farms"
+      ],
+      "timeWindows": [
+        "morning",
+        "evening"
+      ],
+      "weather": [
+        "cloudy",
+        "fog"
+      ],
+      "minRodTier": 2,
+      "basePrice": 78,
+      "weightRangeKg": [
+        2.0,
+        6.0
+      ],
+      "iconId": "ICO_Fish_SilverPike",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_blue_crab",
+      "nameKey": "fish.fish_blue_crab.name",
+      "descKey": "fish.fish_blue_crab.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 2,
+      "districts": [
+        "salt_rock_village",
+        "meridian_port"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon",
+        "evening",
+        "night"
+      ],
+      "weather": [
+        "clear",
+        "cloudy",
+        "rain"
+      ],
+      "minRodTier": 1,
+      "basePrice": 48,
+      "weightRangeKg": [
+        0.3,
+        0.9
+      ],
+      "iconId": "ICO_Fish_BlueCrab",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_rock_lobster",
+      "nameKey": "fish.fish_rock_lobster.name",
+      "descKey": "fish.fish_rock_lobster.desc",
+      "rarity": "rare",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 6,
+      "districts": [
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "timeWindows": [
+        "evening",
+        "night"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 2,
+      "basePrice": 145,
+      "weightRangeKg": [
+        0.8,
+        2.4
+      ],
+      "iconId": "ICO_Fish_RockLobster",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_amber_grouper",
+      "nameKey": "fish.fish_amber_grouper.name",
+      "descKey": "fish.fish_amber_grouper.desc",
+      "rarity": "rare",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 6,
+      "districts": [
+        "lighthouse_island",
+        "meridian_port"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 3,
+      "basePrice": 165,
+      "weightRangeKg": [
+        3.0,
+        9.0
+      ],
+      "iconId": "ICO_Fish_AmberGrouper",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_storm_barracuda",
+      "nameKey": "fish.fish_storm_barracuda.name",
+      "descKey": "fish.fish_storm_barracuda.desc",
+      "rarity": "rare",
+      "isLegendary": false,
+      "behavior": "Dart",
+      "difficulty": 7,
+      "districts": [
+        "lighthouse_island",
+        "meridian_port"
+      ],
+      "timeWindows": [
+        "evening",
+        "night"
+      ],
+      "weather": [
+        "rain",
+        "storm"
+      ],
+      "minRodTier": 3,
+      "basePrice": 190,
+      "weightRangeKg": [
+        2.5,
+        8.0
+      ],
+      "iconId": "ICO_Fish_StormBarracuda",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_ghost_squid",
+      "nameKey": "fish.fish_ghost_squid.name",
+      "descKey": "fish.fish_ghost_squid.desc",
+      "rarity": "rare",
+      "isLegendary": false,
+      "behavior": "Floater",
+      "difficulty": 6,
+      "districts": [
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "timeWindows": [
+        "night"
+      ],
+      "weather": [
+        "fog",
+        "rain"
+      ],
+      "minRodTier": 3,
+      "basePrice": 175,
+      "weightRangeKg": [
+        0.6,
+        2.2
+      ],
+      "iconId": "ICO_Fish_GhostSquid",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_sewer_blindfish",
+      "nameKey": "fish.fish_sewer_blindfish.name",
+      "descKey": "fish.fish_sewer_blindfish.desc",
+      "rarity": "rare",
+      "isLegendary": false,
+      "behavior": "Floater",
+      "difficulty": 6,
+      "districts": [
+        "underground_network"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon",
+        "evening",
+        "night"
+      ],
+      "weather": [
+        "clear",
+        "cloudy",
+        "rain",
+        "fog"
+      ],
+      "minRodTier": 2,
+      "basePrice": 160,
+      "weightRangeKg": [
+        0.4,
+        1.3
+      ],
+      "iconId": "ICO_Fish_SewerBlindfish",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_lantern_angler",
+      "nameKey": "fish.fish_lantern_angler.name",
+      "descKey": "fish.fish_lantern_angler.desc",
+      "rarity": "rare",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 7,
+      "districts": [
+        "lighthouse_island",
+        "underground_network"
+      ],
+      "timeWindows": [
+        "night"
+      ],
+      "weather": [
+        "fog",
+        "storm"
+      ],
+      "minRodTier": 3,
+      "basePrice": 210,
+      "weightRangeKg": [
+        1.5,
+        4.0
+      ],
+      "iconId": "ICO_Fish_LanternAngler",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_copper_salmon",
+      "nameKey": "fish.fish_copper_salmon.name",
+      "descKey": "fish.fish_copper_salmon.desc",
+      "rarity": "rare",
+      "isLegendary": false,
+      "behavior": "Mixed",
+      "difficulty": 6,
+      "districts": [
+        "pine_forest_mine",
+        "green_river_apts"
+      ],
+      "timeWindows": [
+        "morning",
+        "evening"
+      ],
+      "weather": [
+        "rain",
+        "cloudy"
+      ],
+      "minRodTier": 2,
+      "basePrice": 155,
+      "weightRangeKg": [
+        2.2,
+        6.5
+      ],
+      "iconId": "ICO_Fish_CopperSalmon",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_tiger_prawn",
+      "nameKey": "fish.fish_tiger_prawn.name",
+      "descKey": "fish.fish_tiger_prawn.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Smooth",
+      "difficulty": 3,
+      "districts": [
+        "salt_rock_village",
+        "meridian_port"
+      ],
+      "timeWindows": [
+        "evening",
+        "night"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 1,
+      "basePrice": 56,
+      "weightRangeKg": [
+        0.1,
+        0.3
+      ],
+      "iconId": "ICO_Fish_TigerPrawn",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_emerald_wrasse",
+      "nameKey": "fish.fish_emerald_wrasse.name",
+      "descKey": "fish.fish_emerald_wrasse.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Floater",
+      "difficulty": 4,
+      "districts": [
+        "lighthouse_island",
+        "salt_rock_village"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "minRodTier": 2,
+      "basePrice": 72,
+      "weightRangeKg": [
+        0.6,
+        1.8
+      ],
+      "iconId": "ICO_Fish_EmeraldWrasse",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_black_cod",
+      "nameKey": "fish.fish_black_cod.name",
+      "descKey": "fish.fish_black_cod.desc",
+      "rarity": "rare",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 6,
+      "districts": [
+        "meridian_port",
+        "lighthouse_island"
+      ],
+      "timeWindows": [
+        "night"
+      ],
+      "weather": [
+        "cloudy",
+        "storm"
+      ],
+      "minRodTier": 3,
+      "basePrice": 170,
+      "weightRangeKg": [
+        2.8,
+        7.5
+      ],
+      "iconId": "ICO_Fish_BlackCod",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_crimson_tuna",
+      "nameKey": "fish.fish_crimson_tuna.name",
+      "descKey": "fish.fish_crimson_tuna.desc",
+      "rarity": "rare",
+      "isLegendary": false,
+      "behavior": "Dart",
+      "difficulty": 8,
+      "districts": [
+        "lighthouse_island"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 3,
+      "basePrice": 240,
+      "weightRangeKg": [
+        8.0,
+        22.0
+      ],
+      "iconId": "ICO_Fish_CrimsonTuna",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_moon_jelly",
+      "nameKey": "fish.fish_moon_jelly.name",
+      "descKey": "fish.fish_moon_jelly.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Floater",
+      "difficulty": 4,
+      "districts": [
+        "salt_rock_village",
+        "neon_strip"
+      ],
+      "timeWindows": [
+        "night"
+      ],
+      "weather": [
+        "clear",
+        "fog"
+      ],
+      "minRodTier": 2,
+      "basePrice": 88,
+      "weightRangeKg": [
+        0.3,
+        1.1
+      ],
+      "iconId": "ICO_Fish_MoonJelly",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_foundry_loach",
+      "nameKey": "fish.fish_foundry_loach.name",
+      "descKey": "fish.fish_foundry_loach.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 4,
+      "districts": [
+        "forge_industrial",
+        "underground_network"
+      ],
+      "timeWindows": [
+        "evening",
+        "night"
+      ],
+      "weather": [
+        "cloudy",
+        "rain"
+      ],
+      "minRodTier": 2,
+      "basePrice": 64,
+      "weightRangeKg": [
+        0.4,
+        1.2
+      ],
+      "iconId": "ICO_Fish_FoundryLoach",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_ivory_sturgeon",
+      "nameKey": "fish.fish_ivory_sturgeon.name",
+      "descKey": "fish.fish_ivory_sturgeon.desc",
+      "rarity": "epic",
+      "isLegendary": false,
+      "behavior": "Mixed",
+      "difficulty": 8,
+      "districts": [
+        "green_river_apts",
+        "pine_forest_mine"
+      ],
+      "timeWindows": [
+        "morning",
+        "night"
+      ],
+      "weather": [
+        "rain",
+        "fog"
+      ],
+      "minRodTier": 3,
+      "basePrice": 320,
+      "weightRangeKg": [
+        9.0,
+        25.0
+      ],
+      "iconId": "ICO_Fish_IvorySturgeon",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_sword_marlin",
+      "nameKey": "fish.fish_sword_marlin.name",
+      "descKey": "fish.fish_sword_marlin.desc",
+      "rarity": "epic",
+      "isLegendary": false,
+      "behavior": "Dart",
+      "difficulty": 9,
+      "districts": [
+        "lighthouse_island"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon"
+      ],
+      "weather": [
+        "clear",
+        "storm"
+      ],
+      "minRodTier": 4,
+      "basePrice": 420,
+      "weightRangeKg": [
+        15.0,
+        45.0
+      ],
+      "iconId": "ICO_Fish_SwordMarlin",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_harbor_octopus",
+      "nameKey": "fish.fish_harbor_octopus.name",
+      "descKey": "fish.fish_harbor_octopus.desc",
+      "rarity": "rare",
+      "isLegendary": false,
+      "behavior": "Mixed",
+      "difficulty": 7,
+      "districts": [
+        "meridian_port",
+        "salt_rock_village"
+      ],
+      "timeWindows": [
+        "night"
+      ],
+      "weather": [
+        "cloudy",
+        "rain"
+      ],
+      "minRodTier": 3,
+      "basePrice": 205,
+      "weightRangeKg": [
+        2.0,
+        6.0
+      ],
+      "iconId": "ICO_Fish_HarborOctopus",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_jade_ray",
+      "nameKey": "fish.fish_jade_ray.name",
+      "descKey": "fish.fish_jade_ray.desc",
+      "rarity": "epic",
+      "isLegendary": false,
+      "behavior": "Smooth",
+      "difficulty": 7,
+      "districts": [
+        "lighthouse_island",
+        "salt_rock_village"
+      ],
+      "timeWindows": [
+        "evening",
+        "night"
+      ],
+      "weather": [
+        "clear",
+        "fog"
+      ],
+      "minRodTier": 3,
+      "basePrice": 310,
+      "weightRangeKg": [
+        5.0,
+        14.0
+      ],
+      "iconId": "ICO_Fish_JadeRay",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_velvet_snapper",
+      "nameKey": "fish.fish_velvet_snapper.name",
+      "descKey": "fish.fish_velvet_snapper.desc",
+      "rarity": "uncommon",
+      "isLegendary": false,
+      "behavior": "Mixed",
+      "difficulty": 4,
+      "districts": [
+        "old_town",
+        "meridian_port"
+      ],
+      "timeWindows": [
+        "evening"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ],
+      "minRodTier": 2,
+      "basePrice": 76,
+      "weightRangeKg": [
+        1.0,
+        3.0
+      ],
+      "iconId": "ICO_Fish_VelvetSnapper",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_pipe_crawfish",
+      "nameKey": "fish.fish_pipe_crawfish.name",
+      "descKey": "fish.fish_pipe_crawfish.desc",
+      "rarity": "common",
+      "isLegendary": false,
+      "behavior": "Sinker",
+      "difficulty": 2,
+      "districts": [
+        "underground_network",
+        "tin_slums"
+      ],
+      "timeWindows": [
+        "evening",
+        "night"
+      ],
+      "weather": [
+        "clear",
+        "rain"
+      ],
+      "minRodTier": 1,
+      "basePrice": 30,
+      "weightRangeKg": [
+        0.15,
+        0.45
+      ],
+      "iconId": "ICO_Fish_PipeCrawfish",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_salt_manta",
+      "nameKey": "fish.fish_salt_manta.name",
+      "descKey": "fish.fish_salt_manta.desc",
+      "rarity": "epic",
+      "isLegendary": false,
+      "behavior": "Floater",
+      "difficulty": 8,
+      "districts": [
+        "lighthouse_island"
+      ],
+      "timeWindows": [
+        "afternoon",
+        "evening"
+      ],
+      "weather": [
+        "storm",
+        "cloudy"
+      ],
+      "minRodTier": 4,
+      "basePrice": 380,
+      "weightRangeKg": [
+        12.0,
+        30.0
+      ],
+      "iconId": "ICO_Fish_SaltManta",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_sun_dorado",
+      "nameKey": "fish.fish_sun_dorado.name",
+      "descKey": "fish.fish_sun_dorado.desc",
+      "rarity": "rare",
+      "isLegendary": false,
+      "behavior": "Dart",
+      "difficulty": 7,
+      "districts": [
+        "lighthouse_island",
+        "salt_rock_village"
+      ],
+      "timeWindows": [
+        "morning",
+        "afternoon"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "minRodTier": 3,
+      "basePrice": 225,
+      "weightRangeKg": [
+        3.5,
+        9.5
+      ],
+      "iconId": "ICO_Fish_SunDorado",
+      "modelId": "PROP_Fish_Standard"
+    },
+    {
+      "id": "fish_leg_meridian_leviathan",
+      "nameKey": "fish.fish_leg_meridian_leviathan.name",
+      "descKey": "fish.fish_leg_meridian_leviathan.desc",
+      "rarity": "legendary",
+      "isLegendary": true,
+      "behavior": "Dart",
+      "difficulty": 10,
+      "districts": [
+        "lighthouse_island"
+      ],
+      "timeWindows": [
+        "night"
+      ],
+      "weather": [
+        "storm"
+      ],
+      "minRodTier": 4,
+      "basePrice": 1800,
+      "weightRangeKg": [
+        35.0,
+        65.0
+      ],
+      "iconId": "ICO_Fish_LegMeridianLeviathan",
+      "modelId": "PROP_Fish_Legendary"
+    },
+    {
+      "id": "fish_leg_sewer_crown_eel",
+      "nameKey": "fish.fish_leg_sewer_crown_eel.name",
+      "descKey": "fish.fish_leg_sewer_crown_eel.desc",
+      "rarity": "legendary",
+      "isLegendary": true,
+      "behavior": "Mixed",
+      "difficulty": 9,
+      "districts": [
+        "underground_network"
+      ],
+      "timeWindows": [
+        "night"
+      ],
+      "weather": [
+        "clear",
+        "cloudy",
+        "rain",
+        "fog"
+      ],
+      "minRodTier": 4,
+      "basePrice": 1650,
+      "weightRangeKg": [
+        14.0,
+        28.0
+      ],
+      "iconId": "ICO_Fish_LegSewerCrownEel",
+      "modelId": "PROP_Fish_Legendary"
+    },
+    {
+      "id": "fish_leg_salt_rock_emperor",
+      "nameKey": "fish.fish_leg_salt_rock_emperor.name",
+      "descKey": "fish.fish_leg_salt_rock_emperor.desc",
+      "rarity": "legendary",
+      "isLegendary": true,
+      "behavior": "Sinker",
+      "difficulty": 10,
+      "districts": [
+        "salt_rock_village"
+      ],
+      "timeWindows": [
+        "morning",
+        "evening"
+      ],
+      "weather": [
+        "fog",
+        "rain"
+      ],
+      "minRodTier": 4,
+      "basePrice": 1750,
+      "weightRangeKg": [
+        22.0,
+        44.0
+      ],
+      "iconId": "ICO_Fish_LegSaltRockEmperor",
+      "modelId": "PROP_Fish_Legendary"
+    },
+    {
+      "id": "fish_leg_lam_river_dragon",
+      "nameKey": "fish.fish_leg_lam_river_dragon.name",
+      "descKey": "fish.fish_leg_lam_river_dragon.desc",
+      "rarity": "legendary",
+      "isLegendary": true,
+      "behavior": "Floater",
+      "difficulty": 9,
+      "districts": [
+        "green_river_apts",
+        "pine_forest_mine"
+      ],
+      "timeWindows": [
+        "evening",
+        "night"
+      ],
+      "weather": [
+        "rain",
+        "storm"
+      ],
+      "minRodTier": 4,
+      "basePrice": 1600,
+      "weightRangeKg": [
+        18.0,
+        36.0
+      ],
+      "iconId": "ICO_Fish_LegLamRiverDragon",
+      "modelId": "PROP_Fish_Legendary"
+    },
+    {
+      "id": "fish_leg_golden_harbor_king",
+      "nameKey": "fish.fish_leg_golden_harbor_king.name",
+      "descKey": "fish.fish_leg_golden_harbor_king.desc",
+      "rarity": "legendary",
+      "isLegendary": true,
+      "behavior": "Dart",
+      "difficulty": 10,
+      "districts": [
+        "meridian_port",
+        "golden_hills"
+      ],
+      "timeWindows": [
+        "morning"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "minRodTier": 4,
+      "basePrice": 1950,
+      "weightRangeKg": [
+        25.0,
+        50.0
+      ],
+      "iconId": "ICO_Fish_LegGoldenHarborKing",
+      "modelId": "PROP_Fish_Legendary"
+    }
+  ]
+}

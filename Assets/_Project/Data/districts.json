@@ -1,0 +1,1329 @@
+{
+  "schemaVersion": "5.0.0",
+  "cityMeta": {
+    "id": "cang_meridian",
+    "nameKey": "city.cang_meridian.name",
+    "walkableSizeMeters": 1800,
+    "chunkSizeMeters": 96,
+    "streamRadiusChunks": 3,
+    "useSilhouetteLodBeyondStream": true,
+    "river": {
+      "id": "song_lam",
+      "nameKey": "landmark.song_lam_river.name",
+      "bridges": [
+        {
+          "id": "bridge_stone_arch",
+          "nameKey": "landmark.bridge_stone_arch.name",
+          "style": "stone_arch",
+          "x": -96.0,
+          "z": 64.0
+        },
+        {
+          "id": "bridge_steel_span",
+          "nameKey": "landmark.bridge_steel_span.name",
+          "style": "steel_truss",
+          "x": 148.0,
+          "z": -64.0
+        },
+        {
+          "id": "bridge_pedestrian",
+          "nameKey": "landmark.bridge_pedestrian.name",
+          "style": "pedestrian_walkway",
+          "x": -224.0,
+          "z": 240.0
+        }
+      ]
+    },
+    "islands": [
+      {
+        "id": "island_lighthouse",
+        "districtId": "lighthouse_island",
+        "nameKey": "district.lighthouse_island.name"
+      },
+      {
+        "id": "island_salt_rock",
+        "districtId": "salt_rock_village",
+        "nameKey": "district.salt_rock_village.name"
+      }
+    ],
+    "terrainSplatLayers": [
+      "grass",
+      "dirt",
+      "sand",
+      "rock"
+    ],
+    "stylizedWater": {
+      "depthGradientVertexColor": true,
+      "scrollingFoamTexture": true,
+      "planarReflections": false
+    }
+  },
+  "districts": [
+    {
+      "id": "old_town",
+      "index": 1,
+      "legacyAliases": [
+        "old_town"
+      ],
+      "nameKey": "district.old_town.name",
+      "descKey": "district.old_town.desc",
+      "architectureStyle": "colonial_brick_2_3_story",
+      "signatureLandmarks": [
+        "red_brick_townhouses",
+        "wrought_iron_balconies",
+        "tiled_roofs",
+        "festival_banners",
+        "cobblestone_plaza"
+      ],
+      "paletteHex": [
+        "#9B3B2E",
+        "#F2E6D0",
+        "#4A6651",
+        "#2B1216"
+      ],
+      "controllingFactionId": "italian_mafia",
+      "secondaryFactionId": "alchemist_guild",
+      "enterableBuildings": [
+        "shop_oldtown_cafe",
+        "shop_oldtown_pawn",
+        "shop_oldtown_barber",
+        "shop_oldtown_bakery",
+        "rest_valdoro_italian"
+      ],
+      "chunkCoords": [
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "worldBounds": {
+        "minX": -384.0,
+        "maxX": -96.0,
+        "minZ": 96.0,
+        "maxZ": 288.0
+      },
+      "signalStrength": 0.95,
+      "basePolicePatrol": 0.45,
+      "baseHeatDecay": 0.14,
+      "npcHomeCount": 40,
+      "unlockAct": 1,
+      "fastTravelStops": [
+        {
+          "id": "ft_bus_old_town_plaza",
+          "nameKey": "fast_travel.old_town_plaza.name",
+          "stopType": "bus",
+          "x": -240.0,
+          "y": 0.0,
+          "z": 192.0,
+          "fareClean": 15
+        }
+      ]
+    },
+    {
+      "id": "downtown",
+      "index": 2,
+      "legacyAliases": [
+        "downtown"
+      ],
+      "nameKey": "district.downtown.name",
+      "descKey": "district.downtown.desc",
+      "architectureStyle": "glass_highrise_6_15_story",
+      "signatureLandmarks": [
+        "helix_glass_tower",
+        "neon_billboards",
+        "underground_parking",
+        "four_lane_boulevard"
+      ],
+      "paletteHex": [
+        "#3A5F7D",
+        "#F8FAFC",
+        "#00E5FF",
+        "#0F172A"
+      ],
+      "controllingFactionId": "corporate_syndicate",
+      "secondaryFactionId": "corrupt_police",
+      "enterableBuildings": [
+        "shop_downtown_supermarket",
+        "shop_downtown_electronics",
+        "shop_downtown_clothing_1",
+        "bank_meridian_central"
+      ],
+      "chunkCoords": [
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "worldBounds": {
+        "minX": -96.0,
+        "maxX": 192.0,
+        "minZ": 96.0,
+        "maxZ": 288.0
+      },
+      "signalStrength": 1.0,
+      "basePolicePatrol": 0.85,
+      "baseHeatDecay": 0.08,
+      "npcHomeCount": 32,
+      "unlockAct": 1,
+      "fastTravelStops": [
+        {
+          "id": "ft_bus_downtown_central",
+          "nameKey": "fast_travel.downtown_central.name",
+          "stopType": "bus",
+          "x": 48.0,
+          "y": 0.0,
+          "z": 180.0,
+          "fareClean": 15
+        },
+        {
+          "id": "ft_metro_downtown",
+          "nameKey": "fast_travel.downtown_metro.name",
+          "stopType": "train",
+          "x": 112.0,
+          "y": 0.0,
+          "z": 210.0,
+          "fareClean": 20
+        }
+      ]
+    },
+    {
+      "id": "green_river_apts",
+      "index": 3,
+      "legacyAliases": [
+        "residential_north"
+      ],
+      "nameKey": "district.green_river_apts.name",
+      "descKey": "district.green_river_apts.desc",
+      "architectureStyle": "midrise_apartment_blocks_5_8_story",
+      "signatureLandmarks": [
+        "six_apartment_blocks",
+        "open_air_corridors",
+        "laundry_balconies",
+        "rooftop_antennas",
+        "doors_101_to_806"
+      ],
+      "paletteHex": [
+        "#D9CBB3",
+        "#8FB8CA",
+        "#6F7C7A",
+        "#C4B49A"
+      ],
+      "controllingFactionId": "street_gang",
+      "secondaryFactionId": "italian_mafia",
+      "enterableBuildings": [
+        "shop_greenriver_convenience",
+        "front_greenriver_laundromat",
+        "safehouse_greenriver_apt"
+      ],
+      "chunkCoords": [
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ]
+      ],
+      "worldBounds": {
+        "minX": -384.0,
+        "maxX": -96.0,
+        "minZ": 288.0,
+        "maxZ": 480.0
+      },
+      "signalStrength": 0.9,
+      "basePolicePatrol": 0.4,
+      "baseHeatDecay": 0.16,
+      "npcHomeCount": 108,
+      "unlockAct": 1,
+      "fastTravelStops": [
+        {
+          "id": "ft_bus_green_river",
+          "nameKey": "fast_travel.green_river.name",
+          "stopType": "bus",
+          "x": -220.0,
+          "y": 0.0,
+          "z": 360.0,
+          "fareClean": 15
+        }
+      ]
+    },
+    {
+      "id": "maple_suburbs",
+      "index": 4,
+      "legacyAliases": [
+        "suburbs"
+      ],
+      "nameKey": "district.maple_suburbs.name",
+      "descKey": "district.maple_suburbs.desc",
+      "architectureStyle": "suburban_garden_1_2_story",
+      "signatureLandmarks": [
+        "uncle_tam_starter_garage",
+        "white_picket_fences",
+        "front_lawns",
+        "curbside_mailboxes"
+      ],
+      "paletteHex": [
+        "#F4D8CD",
+        "#7FB069",
+        "#EAE2B7",
+        "#A8DADC"
+      ],
+      "controllingFactionId": "none",
+      "secondaryFactionId": "italian_mafia",
+      "enterableBuildings": [
+        "shop_maple_garden",
+        "rest_maple_family_diner",
+        "safehouse_starter_garage"
+      ],
+      "chunkCoords": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "worldBounds": {
+        "minX": -672.0,
+        "maxX": -384.0,
+        "minZ": 96.0,
+        "maxZ": 288.0
+      },
+      "signalStrength": 0.92,
+      "basePolicePatrol": 0.35,
+      "baseHeatDecay": 0.2,
+      "npcHomeCount": 42,
+      "unlockAct": 1,
+      "fastTravelStops": [
+        {
+          "id": "ft_bus_maple_suburbs",
+          "nameKey": "fast_travel.maple_suburbs.name",
+          "stopType": "bus",
+          "x": -520.0,
+          "y": 0.0,
+          "z": 184.0,
+          "fareClean": 15
+        }
+      ]
+    },
+    {
+      "id": "tin_slums",
+      "index": 5,
+      "legacyAliases": [
+        "highway_strip"
+      ],
+      "nameKey": "district.tin_slums.name",
+      "descKey": "district.tin_slums.desc",
+      "architectureStyle": "corrugated_tin_exposed_brick",
+      "signatureLandmarks": [
+        "tangled_power_lines",
+        "rooftop_water_tanks",
+        "neon_graffiti_alleys",
+        "hung_may_chop_shop"
+      ],
+      "paletteHex": [
+        "#8B4A2F",
+        "#5C6066",
+        "#A855F7",
+        "#2B2D33"
+      ],
+      "controllingFactionId": "street_gang",
+      "secondaryFactionId": "alchemist_guild",
+      "enterableBuildings": [
+        "shop_tinslums_hung_garage",
+        "rest_tinslums_street_pub",
+        "shop_tinslums_flea_market"
+      ],
+      "chunkCoords": [
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          9
+        ]
+      ],
+      "worldBounds": {
+        "minX": 192.0,
+        "maxX": 480.0,
+        "minZ": 96.0,
+        "maxZ": 288.0
+      },
+      "signalStrength": 0.78,
+      "basePolicePatrol": 0.25,
+      "baseHeatDecay": 0.22,
+      "npcHomeCount": 36,
+      "unlockAct": 1,
+      "fastTravelStops": [
+        {
+          "id": "ft_bus_tin_slums",
+          "nameKey": "fast_travel.tin_slums.name",
+          "stopType": "bus",
+          "x": 310.0,
+          "y": 0.0,
+          "z": 176.0,
+          "fareClean": 15
+        }
+      ]
+    },
+    {
+      "id": "forge_industrial",
+      "index": 6,
+      "legacyAliases": [
+        "industrial_east"
+      ],
+      "nameKey": "district.forge_industrial.name",
+      "descKey": "district.forge_industrial.desc",
+      "architectureStyle": "steel_factory_smokestacks",
+      "signatureLandmarks": [
+        "steel_foundries",
+        "smokestacks",
+        "storage_silos",
+        "brick_warehouses",
+        "priya_underground_clinic"
+      ],
+      "paletteHex": [
+        "#5A626A",
+        "#EA580C",
+        "#3B3F46",
+        "#8C7A6B"
+      ],
+      "controllingFactionId": "corporate_syndicate",
+      "secondaryFactionId": "dock_pirates",
+      "enterableBuildings": [
+        "shop_forge_hardware",
+        "shop_forge_gas_station",
+        "clinic_dr_priya",
+        "safehouse_forge_warehouse"
+      ],
+      "chunkCoords": [
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "worldBounds": {
+        "minX": 192.0,
+        "maxX": 480.0,
+        "minZ": -192.0,
+        "maxZ": 96.0
+      },
+      "signalStrength": 0.85,
+      "basePolicePatrol": 0.3,
+      "baseHeatDecay": 0.18,
+      "npcHomeCount": 14,
+      "unlockAct": 1,
+      "fastTravelStops": [
+        {
+          "id": "ft_bus_forge_gate",
+          "nameKey": "fast_travel.forge_gate.name",
+          "stopType": "bus",
+          "x": 288.0,
+          "y": 0.0,
+          "z": 12.0,
+          "fareClean": 15
+        },
+        {
+          "id": "ft_train_forge_freight",
+          "nameKey": "fast_travel.forge_freight.name",
+          "stopType": "train",
+          "x": 412.0,
+          "y": 0.0,
+          "z": -96.0,
+          "fareClean": 20
+        }
+      ]
+    },
+    {
+      "id": "meridian_port",
+      "index": 7,
+      "legacyAliases": [
+        "docks"
+      ],
+      "nameKey": "district.meridian_port.name",
+      "descKey": "district.meridian_port.desc",
+      "architectureStyle": "maritime_container_terminal",
+      "signatureLandmarks": [
+        "gantry_cranes",
+        "stacked_containers",
+        "cargo_ships",
+        "ferry_pier",
+        "customs_office"
+      ],
+      "paletteHex": [
+        "#0C1F2C",
+        "#D62828",
+        "#F4B400",
+        "#38BDF8"
+      ],
+      "controllingFactionId": "dock_pirates",
+      "secondaryFactionId": "corrupt_police",
+      "enterableBuildings": [
+        "shop_port_fish_market",
+        "office_port_authority",
+        "bar_port_sailor_pub"
+      ],
+      "chunkCoords": [
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "worldBounds": {
+        "minX": -96.0,
+        "maxX": 192.0,
+        "minZ": -384.0,
+        "maxZ": -96.0
+      },
+      "signalStrength": 0.88,
+      "basePolicePatrol": 0.55,
+      "baseHeatDecay": 0.12,
+      "npcHomeCount": 16,
+      "unlockAct": 1,
+      "fastTravelStops": [
+        {
+          "id": "ft_bus_meridian_port",
+          "nameKey": "fast_travel.meridian_port.name",
+          "stopType": "bus",
+          "x": 42.0,
+          "y": 0.0,
+          "z": -168.0,
+          "fareClean": 15
+        },
+        {
+          "id": "ft_ferry_meridian_pier",
+          "nameKey": "fast_travel.meridian_pier_ferry.name",
+          "stopType": "ferry",
+          "x": 64.0,
+          "y": 0.0,
+          "z": -356.0,
+          "fareClean": 35
+        }
+      ]
+    },
+    {
+      "id": "salt_rock_village",
+      "index": 8,
+      "legacyAliases": [],
+      "nameKey": "district.salt_rock_village.name",
+      "descKey": "district.salt_rock_village.desc",
+      "architectureStyle": "coastal_stilt_wooden_houses",
+      "signatureLandmarks": [
+        "waterfront_stilt_homes",
+        "drying_fishing_nets",
+        "moored_wooden_boats",
+        "mini_beacon",
+        "ong_bao_tackle"
+      ],
+      "paletteHex": [
+        "#B8B5AD",
+        "#2A9D8F",
+        "#E9C46A",
+        "#457B9D"
+      ],
+      "controllingFactionId": "dock_pirates",
+      "secondaryFactionId": "none",
+      "enterableBuildings": [
+        "rest_saltrock_seafood",
+        "shop_saltrock_tackle"
+      ],
+      "chunkCoords": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "worldBounds": {
+        "minX": -480.0,
+        "maxX": -192.0,
+        "minZ": -480.0,
+        "maxZ": -288.0
+      },
+      "signalStrength": 0.72,
+      "basePolicePatrol": 0.15,
+      "baseHeatDecay": 0.28,
+      "npcHomeCount": 24,
+      "unlockAct": 1,
+      "fastTravelStops": [
+        {
+          "id": "ft_ferry_salt_rock",
+          "nameKey": "fast_travel.salt_rock_ferry.name",
+          "stopType": "ferry",
+          "x": -310.0,
+          "y": 0.0,
+          "z": -390.0,
+          "fareClean": 25
+        }
+      ]
+    },
+    {
+      "id": "greenfield_farms",
+      "index": 9,
+      "legacyAliases": [
+        "rail_yard"
+      ],
+      "nameKey": "district.greenfield_farms.name",
+      "descKey": "district.greenfield_farms.desc",
+      "architectureStyle": "rural_red_barn_silo_farmland",
+      "signatureLandmarks": [
+        "wheat_fields",
+        "red_timber_barns",
+        "grain_silos",
+        "windmills",
+        "tractor_yards",
+        "farm_pond"
+      ],
+      "paletteHex": [
+        "#E3B23C",
+        "#A4243B",
+        "#588157",
+        "#6B4F35"
+      ],
+      "controllingFactionId": "mexico_cartel",
+      "secondaryFactionId": "none",
+      "enterableBuildings": [
+        "shop_greenfield_farmers_market",
+        "shop_greenfield_agro_supply"
+      ],
+      "chunkCoords": [
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          13
+        ]
+      ],
+      "worldBounds": {
+        "minX": -672.0,
+        "maxX": -384.0,
+        "minZ": 384.0,
+        "maxZ": 672.0
+      },
+      "signalStrength": 0.7,
+      "basePolicePatrol": 0.2,
+      "baseHeatDecay": 0.25,
+      "npcHomeCount": 18,
+      "unlockAct": 1,
+      "fastTravelStops": [
+        {
+          "id": "ft_bus_greenfield",
+          "nameKey": "fast_travel.greenfield.name",
+          "stopType": "bus",
+          "x": -488.0,
+          "y": 0.0,
+          "z": 462.0,
+          "fareClean": 20
+        }
+      ]
+    },
+    {
+      "id": "golden_hills",
+      "index": 10,
+      "legacyAliases": [],
+      "nameKey": "district.golden_hills.name",
+      "descKey": "district.golden_hills.desc",
+      "architectureStyle": "modern_luxury_glass_villas",
+      "signatureLandmarks": [
+        "hilltop_glass_mansions",
+        "infinity_pools",
+        "gated_security_booths",
+        "private_golf_course"
+      ],
+      "paletteHex": [
+        "#FFFFFF",
+        "#D4AF37",
+        "#4D9078",
+        "#E5E7EB"
+      ],
+      "controllingFactionId": "corporate_syndicate",
+      "secondaryFactionId": "italian_mafia",
+      "enterableBuildings": [
+        "club_goldenhills_private",
+        "shop_goldenhills_luxury_clothing",
+        "safehouse_goldenhills_mansion"
+      ],
+      "chunkCoords": [
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "worldBounds": {
+        "minX": -96.0,
+        "maxX": 192.0,
+        "minZ": 384.0,
+        "maxZ": 576.0
+      },
+      "signalStrength": 1.0,
+      "basePolicePatrol": 0.9,
+      "baseHeatDecay": 0.06,
+      "npcHomeCount": 24,
+      "unlockAct": 2,
+      "fastTravelStops": [
+        {
+          "id": "ft_bus_golden_hills_gate",
+          "nameKey": "fast_travel.golden_hills.name",
+          "stopType": "bus",
+          "x": 36.0,
+          "y": 18.0,
+          "z": 412.0,
+          "fareClean": 30
+        }
+      ]
+    },
+    {
+      "id": "university_hospital",
+      "index": 11,
+      "legacyAliases": [],
+      "nameKey": "district.university_hospital.name",
+      "descKey": "district.university_hospital.desc",
+      "architectureStyle": "brown_brick_campus_medical",
+      "signatureLandmarks": [
+        "meridian_university_quad",
+        "adult_student_dorms",
+        "meridian_general_hospital",
+        "athletic_field"
+      ],
+      "paletteHex": [
+        "#7F4F24",
+        "#52B788",
+        "#F8F9FA",
+        "#335C67"
+      ],
+      "controllingFactionId": "none",
+      "secondaryFactionId": "corporate_syndicate",
+      "enterableBuildings": [
+        "rest_campus_canteen",
+        "hospital_meridian_general",
+        "shop_campus_clothing"
+      ],
+      "chunkCoords": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "worldBounds": {
+        "minX": -384.0,
+        "maxX": -96.0,
+        "minZ": -192.0,
+        "maxZ": 0.0
+      },
+      "signalStrength": 0.98,
+      "basePolicePatrol": 0.65,
+      "baseHeatDecay": 0.12,
+      "npcHomeCount": 36,
+      "unlockAct": 1,
+      "fastTravelStops": [
+        {
+          "id": "ft_bus_university_hospital",
+          "nameKey": "fast_travel.university_hospital.name",
+          "stopType": "bus",
+          "x": -212.0,
+          "y": 0.0,
+          "z": -84.0,
+          "fareClean": 15
+        }
+      ]
+    },
+    {
+      "id": "neon_strip",
+      "index": 12,
+      "legacyAliases": [
+        "chinatown_market"
+      ],
+      "nameKey": "district.neon_strip.name",
+      "descKey": "district.neon_strip.desc",
+      "architectureStyle": "entertainment_neon_lantern_strip",
+      "signatureLandmarks": [
+        "meridian_grand_casino",
+        "neon_theater",
+        "karaoke_lounges",
+        "arch_bridge_night_market",
+        "luxury_valet_lots"
+      ],
+      "paletteHex": [
+        "#121218",
+        "#EC4899",
+        "#06B6D4",
+        "#F59E0B"
+      ],
+      "controllingFactionId": "alchemist_guild",
+      "secondaryFactionId": "street_gang",
+      "enterableBuildings": [
+        "bar_neon_casino",
+        "bar_neon_lounge",
+        "market_arch_bridge_night",
+        "shop_neon_clothing",
+        "shop_neon_barber"
+      ],
+      "chunkCoords": [
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          7
+        ]
+      ],
+      "worldBounds": {
+        "minX": -96.0,
+        "maxX": 192.0,
+        "minZ": -96.0,
+        "maxZ": 96.0
+      },
+      "signalStrength": 0.95,
+      "basePolicePatrol": 0.5,
+      "baseHeatDecay": 0.15,
+      "npcHomeCount": 22,
+      "unlockAct": 1,
+      "fastTravelStops": [
+        {
+          "id": "ft_bus_neon_strip",
+          "nameKey": "fast_travel.neon_strip.name",
+          "stopType": "bus",
+          "x": 68.0,
+          "y": 0.0,
+          "z": 12.0,
+          "fareClean": 15
+        }
+      ]
+    },
+    {
+      "id": "lighthouse_island",
+      "index": 13,
+      "legacyAliases": [],
+      "nameKey": "district.lighthouse_island.name",
+      "descKey": "district.lighthouse_island.desc",
+      "architectureStyle": "rocky_island_historic_lighthouse",
+      "signatureLandmarks": [
+        "ancient_red_white_lighthouse",
+        "abandoned_coastal_inn",
+        "sea_cliffs",
+        "smuggler_sea_cave"
+      ],
+      "paletteHex": [
+        "#6C757D",
+        "#4F6D4A",
+        "#C1121F",
+        "#F1FAEE"
+      ],
+      "controllingFactionId": "none",
+      "secondaryFactionId": "dock_pirates",
+      "enterableBuildings": [
+        "safehouse_uncle_tam_lighthouse",
+        "cave_lighthouse_secret"
+      ],
+      "chunkCoords": [
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "worldBounds": {
+        "minX": -96.0,
+        "maxX": 96.0,
+        "minZ": -768.0,
+        "maxZ": -576.0
+      },
+      "signalStrength": 0.35,
+      "basePolicePatrol": 0.05,
+      "baseHeatDecay": 0.35,
+      "npcHomeCount": 2,
+      "unlockAct": 3,
+      "fastTravelStops": [
+        {
+          "id": "ft_ferry_lighthouse_island",
+          "nameKey": "fast_travel.lighthouse_ferry.name",
+          "stopType": "ferry",
+          "x": 14.0,
+          "y": 0.0,
+          "z": -612.0,
+          "fareClean": 50
+        }
+      ]
+    },
+    {
+      "id": "pine_forest_mine",
+      "index": 14,
+      "legacyAliases": [],
+      "nameKey": "district.pine_forest_mine.name",
+      "descKey": "district.pine_forest_mine.desc",
+      "architectureStyle": "dense_pine_timber_abandoned_mine",
+      "signatureLandmarks": [
+        "dense_pine_canopy",
+        "log_cabins",
+        "abandoned_mine_shaft",
+        "forest_lake",
+        "weak_signal_valley"
+      ],
+      "paletteHex": [
+        "#2D4739",
+        "#6F4E37",
+        "#4A5D4E",
+        "#8D99AE"
+      ],
+      "controllingFactionId": "none",
+      "secondaryFactionId": "mexico_cartel",
+      "enterableBuildings": [
+        "cabin_pine_forest",
+        "mine_shaft_entrance"
+      ],
+      "chunkCoords": [
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "worldBounds": {
+        "minX": 192.0,
+        "maxX": 480.0,
+        "minZ": 384.0,
+        "maxZ": 576.0
+      },
+      "signalStrength": 0.2,
+      "basePolicePatrol": 0.08,
+      "baseHeatDecay": 0.32,
+      "npcHomeCount": 6,
+      "unlockAct": 2,
+      "fastTravelStops": [
+        {
+          "id": "ft_bus_pine_trailhead",
+          "nameKey": "fast_travel.pine_trailhead.name",
+          "stopType": "bus",
+          "x": 224.0,
+          "y": 12.0,
+          "z": 416.0,
+          "fareClean": 25
+        }
+      ]
+    },
+    {
+      "id": "underground_network",
+      "index": 15,
+      "legacyAliases": [
+        "sewers"
+      ],
+      "nameKey": "district.underground_network.name",
+      "descKey": "district.underground_network.desc",
+      "architectureStyle": "subterranean_sewer_abandoned_subway",
+      "signatureLandmarks": [
+        "brick_sewer_canals",
+        "abandoned_subway_station",
+        "amber_service_lamps",
+        "underground_night_market"
+      ],
+      "paletteHex": [
+        "#2B3A32",
+        "#14181A",
+        "#D97706",
+        "#3D4F45"
+      ],
+      "controllingFactionId": "alchemist_guild",
+      "secondaryFactionId": "street_gang",
+      "enterableBuildings": [
+        "market_underground_night",
+        "station_old_subway_car"
+      ],
+      "chunkCoords": [
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "worldBounds": {
+        "minX": -96.0,
+        "maxX": 192.0,
+        "minZ": -96.0,
+        "maxZ": 96.0,
+        "minY": -28.0,
+        "maxY": -6.0
+      },
+      "signalStrength": 0.0,
+      "basePolicePatrol": 0.1,
+      "baseHeatDecay": 0.3,
+      "npcHomeCount": 4,
+      "unlockAct": 2,
+      "fastTravelStops": [
+        {
+          "id": "ft_subway_underground_hatch",
+          "nameKey": "fast_travel.underground_hatch.name",
+          "stopType": "train",
+          "x": 32.0,
+          "y": -14.0,
+          "z": -24.0,
+          "fareClean": 0
+        }
+      ]
+    },
+    {
+      "id": "meadow_airfield",
+      "index": 16,
+      "legacyAliases": [],
+      "nameKey": "district.meadow_airfield.name",
+      "descKey": "district.meadow_airfield.desc",
+      "architectureStyle": "regional_airstrip_hangar_tower",
+      "signatureLandmarks": [
+        "asphalt_runway",
+        "steel_aircraft_hangars",
+        "atc_control_tower",
+        "helipad_alpha"
+      ],
+      "paletteHex": [
+        "#6B7280",
+        "#F3F4F6",
+        "#F97316",
+        "#374151"
+      ],
+      "controllingFactionId": "corporate_syndicate",
+      "secondaryFactionId": "mexico_cartel",
+      "enterableBuildings": [
+        "hangar_meadow_cargo",
+        "tower_meadow_atc"
+      ],
+      "chunkCoords": [
+        [
+          13,
+          8
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          9
+        ]
+      ],
+      "worldBounds": {
+        "minX": 480.0,
+        "maxX": 768.0,
+        "minZ": 96.0,
+        "maxZ": 288.0
+      },
+      "signalStrength": 0.9,
+      "basePolicePatrol": 0.6,
+      "baseHeatDecay": 0.1,
+      "npcHomeCount": 4,
+      "unlockAct": 4,
+      "fastTravelStops": [
+        {
+          "id": "ft_heli_meadow_airfield",
+          "nameKey": "fast_travel.meadow_airfield.name",
+          "stopType": "heli",
+          "x": 612.0,
+          "y": 0.0,
+          "z": 188.0,
+          "fareClean": 150
+        }
+      ]
+    }
+  ]
+}

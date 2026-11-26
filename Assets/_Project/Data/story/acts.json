@@ -1,0 +1,501 @@
+{
+  "version": "5.0.0",
+  "campaignTitleKey": "story.campaign.title",
+  "campaignTitleEn": "The Meridian Ledger",
+  "campaignTitleVi": "Sổ Cái Meridian",
+  "totalPlayDays": 7,
+  "estimatedMainHours": {
+    "min": 40,
+    "max": 55
+  },
+  "estimatedTotalWithEndgameHours": {
+    "min": 120,
+    "max": 200
+  },
+  "narrativeDna": {
+    "scheduleI": 0.35,
+    "breakingBad": 0.35,
+    "peakyBlinders": 0.3
+  },
+  "acts": [
+    {
+      "id": "prologue",
+      "order": 0,
+      "titleKey": "story.act.prologue.title",
+      "titleEn": "Prologue: Inherited Debt",
+      "titleVi": "Mở Đầu: Thừa Kế Đống Nợ",
+      "subtitleKey": "story.act.prologue.subtitle",
+      "days": [
+        1
+      ],
+      "questIds": [
+        "M01",
+        "M02"
+      ],
+      "summaryKey": "story.act.prologue.summary",
+      "unlocksDistricts": [
+        "maple_suburbs"
+      ],
+      "unlocksFeatures": [
+        "hotbar_8",
+        "phone_3d",
+        "verdis_growing",
+        "watering_can"
+      ]
+    },
+    {
+      "id": "act_1",
+      "order": 1,
+      "titleKey": "story.act.act_1.title",
+      "titleEn": "Act 1: Empty Garage & Blue Signature",
+      "titleVi": "Hồi 1: Gara Trống & Lưỡi Dao Sau Nụ Cười",
+      "subtitleKey": "story.act.act_1.subtitle",
+      "days": [
+        1,
+        2
+      ],
+      "questIds": [
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "summaryKey": "story.act.act_1.summary",
+      "unlocksDistricts": [
+        "tin_slums",
+        "green_river_apts",
+        "old_town"
+      ],
+      "unlocksFeatures": [
+        "door_knocking",
+        "sms_two_depots",
+        "mixing_station",
+        "vehicles_t1",
+        "powder_chain",
+        "boss_negotiation"
+      ]
+    },
+    {
+      "id": "act_2",
+      "order": 2,
+      "titleKey": "story.act.act_2.title",
+      "titleEn": "Act 2: Open Port & Lights Under the Sewers",
+      "titleVi": "Hồi 2: Mở Cảng & Ánh Đèn Dưới Cống",
+      "subtitleKey": "story.act.act_2.subtitle",
+      "days": [
+        3,
+        4
+      ],
+      "questIds": [
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21",
+        "M22",
+        "M23",
+        "M24",
+        "M25",
+        "M26",
+        "M27",
+        "M28"
+      ],
+      "summaryKey": "story.act.act_2.summary",
+      "unlocksDistricts": [
+        "meridian_port",
+        "neon_strip",
+        "underground_network",
+        "university_hospital"
+      ],
+      "unlocksFeatures": [
+        "npc_workers",
+        "front_businesses",
+        "ledger_audit",
+        "container_auctions",
+        "serial_scrub",
+        "courtroom",
+        "underground_night_market",
+        "bug_sweep"
+      ]
+    },
+    {
+      "id": "act_3",
+      "order": 3,
+      "titleKey": "story.act.act_3.title",
+      "titleEn": "Act 3: Whose City Is This?",
+      "titleVi": "Hồi 3: Thành Phố Của Ai?",
+      "subtitleKey": "story.act.act_3.subtitle",
+      "days": [
+        5
+      ],
+      "questIds": [
+        "M29",
+        "M30",
+        "M31",
+        "M32",
+        "M33",
+        "M34",
+        "M35"
+      ],
+      "summaryKey": "story.act.act_3.summary",
+      "unlocksDistricts": [
+        "forge_industrial",
+        "greenfield_farms",
+        "downtown",
+        "pine_forest_mine",
+        "lighthouse_island"
+      ],
+      "unlocksFeatures": [
+        "industrial_automation",
+        "plc_conveyors",
+        "lockpick_safe",
+        "raid_defense",
+        "boats"
+      ]
+    },
+    {
+      "id": "act_4",
+      "order": 4,
+      "titleKey": "story.act.act_4.title",
+      "titleEn": "Act 4: The Meridian Storm",
+      "titleVi": "Hồi 4: Cơn Bão Meridian",
+      "subtitleKey": "story.act.act_4.subtitle",
+      "days": [
+        6
+      ],
+      "questIds": [
+        "M36",
+        "M37",
+        "M38",
+        "M39",
+        "M40",
+        "M41",
+        "M42"
+      ],
+      "summaryKey": "story.act.act_4.summary",
+      "unlocksDistricts": [
+        "salt_rock_village",
+        "meadow_airfield",
+        "golden_hills"
+      ],
+      "unlocksFeatures": [
+        "helicopters",
+        "international_freight",
+        "election_manipulation",
+        "cat12_storm_event"
+      ]
+    },
+    {
+      "id": "act_5",
+      "order": 5,
+      "titleKey": "story.act.act_5.title",
+      "titleEn": "Act 5: Night of the Ledger",
+      "titleVi": "Hồi 5: Đêm Sổ Cái & 8 Kết Thúc",
+      "subtitleKey": "story.act.act_5.subtitle",
+      "days": [
+        7
+      ],
+      "questIds": [
+        "M43",
+        "M44",
+        "M45",
+        "M46",
+        "M47",
+        "M48"
+      ],
+      "summaryKey": "story.act.act_5.summary",
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "finale_operations",
+        "post_game_freeplay",
+        "dynamic_turf_war",
+        "weekly_syndicate_ops"
+      ]
+    }
+  ],
+  "realPlayDays": [
+    {
+      "day": 1,
+      "id": "day_1",
+      "actIds": [
+        "prologue",
+        "act_1"
+      ],
+      "titleKey": "story.day.1.title",
+      "titleEn": "Day 1: Empty Garage & Blue Signature",
+      "titleVi": "Ngày 1: Gara Trống & Chữ Ký Xanh",
+      "estimatedHours": {
+        "min": 5,
+        "max": 7
+      },
+      "dominantTone": "schedule_i_breaking_bad",
+      "questIds": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07"
+      ],
+      "pacingLocks": [
+        {
+          "type": "harvest_verdis_batches",
+          "target": 2,
+          "descKey": "story.lock.day1.harvest"
+        },
+        {
+          "type": "doorstep_customers_served",
+          "target": 4,
+          "descKey": "story.lock.day1.customers"
+        },
+        {
+          "type": "mix_quality_threshold",
+          "target": 0.85,
+          "descKey": "story.lock.day1.mix"
+        }
+      ],
+      "setPieceQuestId": "M07",
+      "setPieceKey": "story.day.1.setpiece",
+      "cliffhangerKey": "story.day.1.cliffhanger"
+    },
+    {
+      "day": 2,
+      "id": "day_2",
+      "actIds": [
+        "act_1"
+      ],
+      "titleKey": "story.day.2.title",
+      "titleEn": "Day 2: Blade Behind the Smile",
+      "titleVi": "Ngày 2: Lưỡi Dao Sau Nụ Cười",
+      "estimatedHours": {
+        "min": 6,
+        "max": 7
+      },
+      "dominantTone": "schedule_i_peaky_blinders",
+      "questIds": [
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "pacingLocks": [
+        {
+          "type": "cash_accumulated",
+          "target": 15000,
+          "descKey": "story.lock.day2.debt"
+        },
+        {
+          "type": "own_vehicle_tier",
+          "target": 1,
+          "descKey": "story.lock.day2.car"
+        }
+      ],
+      "setPieceQuestId": "M13",
+      "setPieceKey": "story.day.2.setpiece",
+      "cliffhangerKey": "story.day.2.cliffhanger"
+    },
+    {
+      "day": 3,
+      "id": "day_3",
+      "actIds": [
+        "act_2"
+      ],
+      "titleKey": "story.day.3.title",
+      "titleEn": "Day 3: Open Port & Clean Fronts",
+      "titleVi": "Ngày 3: Mở Cảng & Vỏ Bọc Sạch",
+      "estimatedHours": {
+        "min": 6,
+        "max": 8
+      },
+      "dominantTone": "peaky_blinders_breaking_bad",
+      "questIds": [
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21"
+      ],
+      "pacingLocks": [
+        {
+          "type": "workers_hired",
+          "target": 2,
+          "descKey": "story.lock.day3.workers"
+        },
+        {
+          "type": "front_businesses_owned",
+          "target": 1,
+          "descKey": "story.lock.day3.front"
+        }
+      ],
+      "setPieceQuestId": "M21",
+      "setPieceKey": "story.day.3.setpiece",
+      "cliffhangerKey": "story.day.3.cliffhanger"
+    },
+    {
+      "day": 4,
+      "id": "day_4",
+      "actIds": [
+        "act_2"
+      ],
+      "titleKey": "story.day.4.title",
+      "titleEn": "Day 4: Lights Under the Sewers",
+      "titleVi": "Ngày 4: Ánh Đèn Dưới Cống",
+      "estimatedHours": {
+        "min": 6,
+        "max": 8
+      },
+      "dominantTone": "breaking_bad_peaky_blinders",
+      "questIds": [
+        "M22",
+        "M23",
+        "M24",
+        "M25",
+        "M26",
+        "M27",
+        "M28"
+      ],
+      "pacingLocks": [
+        {
+          "type": "underground_market_unlocked",
+          "target": 1,
+          "descKey": "story.lock.day4.market"
+        },
+        {
+          "type": "ledger_pages_found",
+          "target": 3,
+          "descKey": "story.lock.day4.ledger"
+        }
+      ],
+      "setPieceQuestId": "M25",
+      "setPieceKey": "story.day.4.setpiece",
+      "cliffhangerKey": "story.day.4.cliffhanger"
+    },
+    {
+      "day": 5,
+      "id": "day_5",
+      "actIds": [
+        "act_3"
+      ],
+      "titleKey": "story.day.5.title",
+      "titleEn": "Day 5: Whose City Is This?",
+      "titleVi": "Ngày 5: Thành Phố Của Ai?",
+      "estimatedHours": {
+        "min": 7,
+        "max": 8
+      },
+      "dominantTone": "peaky_blinders_breaking_bad",
+      "questIds": [
+        "M29",
+        "M30",
+        "M31",
+        "M32",
+        "M33",
+        "M34",
+        "M35"
+      ],
+      "pacingLocks": [
+        {
+          "type": "industrial_warehouse_active",
+          "target": 1,
+          "descKey": "story.lock.day5.warehouse"
+        },
+        {
+          "type": "own_boat",
+          "target": 1,
+          "descKey": "story.lock.day5.boat"
+        }
+      ],
+      "setPieceQuestId": "M34",
+      "setPieceKey": "story.day.5.setpiece",
+      "cliffhangerKey": "story.day.5.cliffhanger"
+    },
+    {
+      "day": 6,
+      "id": "day_6",
+      "actIds": [
+        "act_4"
+      ],
+      "titleKey": "story.day.6.title",
+      "titleEn": "Day 6: The Meridian Storm",
+      "titleVi": "Ngày 6: Cơn Bão Meridian",
+      "estimatedHours": {
+        "min": 7,
+        "max": 8
+      },
+      "dominantTone": "breaking_bad_peaky_blinders",
+      "questIds": [
+        "M36",
+        "M37",
+        "M38",
+        "M39",
+        "M40",
+        "M41",
+        "M42"
+      ],
+      "pacingLocks": [
+        {
+          "type": "airfield_unlocked",
+          "target": 1,
+          "descKey": "story.lock.day6.airfield"
+        },
+        {
+          "type": "storm_phase_survived",
+          "target": 4,
+          "descKey": "story.lock.day6.storm"
+        }
+      ],
+      "setPieceQuestId": "M39",
+      "setPieceKey": "story.day.6.setpiece",
+      "cliffhangerKey": "story.day.6.cliffhanger"
+    },
+    {
+      "day": 7,
+      "id": "day_7",
+      "actIds": [
+        "act_5"
+      ],
+      "titleKey": "story.day.7.title",
+      "titleEn": "Day 7: Night of the Ledger",
+      "titleVi": "Ngày 7: Đêm Sổ Cái & 8 Kết Thúc",
+      "estimatedHours": {
+        "min": 6,
+        "max": 8
+      },
+      "dominantTone": "peaky_blinders_breaking_bad_finale",
+      "questIds": [
+        "M43",
+        "M44",
+        "M45",
+        "M46",
+        "M47",
+        "M48"
+      ],
+      "pacingLocks": [
+        {
+          "type": "allies_mobilized",
+          "target": 1,
+          "descKey": "story.lock.day7.allies"
+        }
+      ],
+      "setPieceQuestId": "M47",
+      "setPieceKey": "story.day.7.setpiece",
+      "cliffhangerKey": "story.day.7.cliffhanger"
+    }
+  ]
+}

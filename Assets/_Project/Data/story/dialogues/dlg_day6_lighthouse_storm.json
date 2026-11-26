@@ -1,0 +1,165 @@
+{
+  "id": "dlg_day6_lighthouse_storm",
+  "version": "5.0.0",
+  "uiThemeId": "theme_cinematic_story",
+  "tone": "breaking_bad_peaky_blinders",
+  "entryNodeId": "n1_chu_tam_reunion",
+  "nodeCount": 3,
+  "nodes": [
+    {
+      "id": "n1_chu_tam_reunion",
+      "speakerNpcId": "npc_story_mentor",
+      "portraitExpression": "weathered_warm",
+      "textKey": "dlg.dlg_day6_lighthouse_storm.n1_chu_tam_reunion.text",
+      "textEn": "Three flashes of the brass lamp... I knew you'd remember. I vanished so the rats would crawl into the light. Page Eight tells the truth I hid to keep you alive: Elena Voss and Lucia Valdoro rigged the dock crane that killed your parents.",
+      "textVi": "Ba nhịp đèn đồng... Chú biết tụi bay vẫn nhớ. Chú biến mất để lũ chuột lộ mặt. Trang số 8 ghi sự thật chú giấu để giữ mạng cho tụi bay: Elena Voss và Lucia Valdoro đã bắt tay dàn dựng vụ tai nạn cảng năm xưa hại chết cha mẹ tụi bay.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day6_lighthouse_storm.n1_chu_tam_reunion.c1",
+          "labelEn": "We're finishing this together, Uncle Tam. Nobody else dies.",
+          "labelVi": "Tụi con sẽ kết thúc chuyện này cùng chú. Không ai phải chết nữa.",
+          "nextNodeId": "n2_storm_choice",
+          "effects": {
+            "trust": {
+              "npc_story_mentor": 35
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day6_lighthouse_storm.n1_chu_tam_reunion.c2",
+          "labelEn": "Voss and Lucia will pay for every drop of blood.",
+          "labelVi": "Voss và Lucia sẽ phải trả giá bằng cả đế chế của chúng.",
+          "nextNodeId": "n2_storm_choice",
+          "effects": {
+            "trust": {
+              "npc_story_mentor": 20
+            },
+            "fame": 15,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_storm_choice",
+      "speakerNpcId": "npc_hero_ong_bao",
+      "portraitExpression": "desperate",
+      "textKey": "dlg.dlg_day6_lighthouse_storm.n2_storm_choice.text",
+      "textEn": "Category 12 surge is snapping the stilt pilings at Saltrock Village! Power's out across the whole port — we need your boats and generators, OR you could hit Helix's unguarded port vault while cameras are dead...",
+      "textVi": "Sóng bão cấp 12 đang đánh gãy nhà sàn Làng Chài Đá Muối! Toàn Cảng mất điện rồi — cần thuyền và máy phát của cháu cứu dân, hoặc cháu có thể lợi dụng mất camera cướp kho tiền Helix...",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day6_lighthouse_storm.n2_storm_choice.c1",
+          "labelEn": "Launch every boat! We evacuate Saltrock Village first.",
+          "labelVi": "Hạ thủy hết thuyền! Cứu người dân Làng Chài Đá Muối trước.",
+          "nextNodeId": "n3_vance_ambush",
+          "effects": {
+            "trust": {
+              "npc_hero_ong_bao": 50,
+              "npc_hero_chef_linh": 35
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "flag_saved_saltrock"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day6_lighthouse_storm.n2_storm_choice.c2",
+          "labelEn": "Camera blackout only happens once. Hit Helix's Port Vault now.",
+          "labelVi": "Mất điện camera chỉ có một lần. Đánh thẳng kho tiền Helix ngay.",
+          "nextNodeId": "n3_vance_ambush",
+          "effects": {
+            "trust": {
+              "npc_hero_ong_bao": -60
+            },
+            "fame": 15,
+            "reputation": {},
+            "setsFlags": [
+              "flag_raided_helix_vault"
+            ],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n3_vance_ambush",
+      "speakerNpcId": "npc_story_detective",
+      "portraitExpression": "wounded_fierce",
+      "textKey": "dlg.dlg_day6_lighthouse_storm.n3_vance_ambush.text",
+      "textEn": "Kruger's dirty squad pinned me behind Pier 4... You pulled me out of the crossfire? Why?!",
+      "textVi": "Đám bẩn của Kruger chặn bắn tôi ở Bến 4... Cậu kéo tôi ra khỏi làn đạn? Tại sao?!",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day6_lighthouse_storm.n3_vance_ambush.c1",
+          "labelEn": "Because Helix and Grey Bears made the poison that killed your brother. Take the proof.",
+          "labelVi": "Vì Helix và Gấu Xám làm ra thứ hàng độc hại chết em anh. Cầm lấy bằng chứng đi.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_detective": 65
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "flag_vance_ally"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day6_lighthouse_storm.n3_vance_ambush.c2",
+          "labelEn": "Walk away and forget our garage ever existed.",
+          "labelVi": "Quay đi và quên luôn gara của tụi tôi đi.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_detective": 15
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "flag_vance_ally"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_day6_lighthouse_storm.n3_vance_ambush.c3",
+          "labelEn": "Actually, Kruger pays better. Good luck in the storm, Detective.",
+          "labelVi": "Thật ra Kruger trả giá cao hơn. Chúc may mắn trong bão nhé Thám tử.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_detective": -80
+            },
+            "fame": 0,
+            "reputation": {
+              "corrupt_police": 30
+            },
+            "setsFlags": [
+              "flag_vance_enemy"
+            ],
+            "heatDelta": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "version": "5.0.0",
+  "minigameId": "mg_mixing_station",
+  "allowCustomBrandName": true,
+  "maxAdditivesPerBatch": 3,
+  "perfectPourBonusQuality": 0.18,
+  "perfectSwirlBonusQuality": 0.12,
+  "brandFamePriceBonusMax": 0.35,
+  "qualityTiers": [
+    {
+      "id": "standard",
+      "nameKey": "mix.tier.standard",
+      "minQuality": 0.0,
+      "maxQuality": 0.59,
+      "priceMult": 1.0,
+      "stars": 1
+    },
+    {
+      "id": "silver",
+      "nameKey": "mix.tier.silver",
+      "minQuality": 0.6,
+      "maxQuality": 0.79,
+      "priceMult": 1.35,
+      "stars": 2
+    },
+    {
+      "id": "gold",
+      "nameKey": "mix.tier.gold",
+      "minQuality": 0.8,
+      "maxQuality": 0.94,
+      "priceMult": 1.75,
+      "stars": 3
+    },
+    {
+      "id": "signature",
+      "nameKey": "mix.tier.signature",
+      "minQuality": 0.95,
+      "maxQuality": 1.0,
+      "priceMult": 2.25,
+      "stars": 4
+    }
+  ],
+  "baseProducts": [
+    {
+      "itemId": "cured_verdis",
+      "outputItemId": "mixed_verdis",
+      "chainId": "chain_verdis",
+      "basePotency": 1.0,
+      "baseSmell": 14
+    },
+    {
+      "itemId": "refined_powder",
+      "outputItemId": "packed_powder",
+      "chainId": "chain_powder",
+      "basePotency": 1.2,
+      "baseSmell": 18
+    },
+    {
+      "itemId": "pure_crystal",
+      "outputItemId": "packed_crystal",
+      "chainId": "chain_crystal",
+      "basePotency": 1.45,
+      "baseSmell": 28
+    },
+    {
+      "itemId": "pressed_tablet",
+      "outputItemId": "blister_pack",
+      "chainId": "chain_tablets",
+      "basePotency": 1.3,
+      "baseSmell": 12
+    },
+    {
+      "itemId": "energy_drink_can",
+      "outputItemId": "energy_drink_case",
+      "chainId": "chain_energy_drink",
+      "basePotency": 0.85,
+      "baseSmell": 4
+    },
+    {
+      "itemId": "barrel_aged_spirit",
+      "outputItemId": "bottled_spirit",
+      "chainId": "chain_spirits",
+      "basePotency": 1.15,
+      "baseSmell": 10
+    }
+  ],
+  "additiveEffects": [
+    {
+      "id": "mix_mint_clarity",
+      "additiveItemId": "mint_essence",
+      "primaryEffectId": "eff_sharp_focus",
+      "secondaryEffectId": "eff_cool_breeze",
+      "qualityDelta": 0.08,
+      "priceMultiplier": 1.2,
+      "colorTintHex": "#34D399",
+      "smellDelta": -4,
+      "stabilityRisk": 0.05
+    },
+    {
+      "id": "mix_chili_heat",
+      "additiveItemId": "chili_extract",
+      "primaryEffectId": "eff_fiery_flush",
+      "secondaryEffectId": "eff_quick_step",
+      "qualityDelta": 0.06,
+      "priceMultiplier": 1.22,
+      "colorTintHex": "#EF4444",
+      "smellDelta": 6,
+      "stabilityRisk": 0.12
+    },
+    {
+      "id": "mix_neon_glow",
+      "additiveItemId": "neon_dust",
+      "primaryEffectId": "eff_neon_glow",
+      "secondaryEffectId": "eff_euphoria_rush",
+      "qualityDelta": 0.12,
+      "priceMultiplier": 1.45,
+      "colorTintHex": "#A855F7",
+      "smellDelta": 10,
+      "stabilityRisk": 0.18
+    },
+    {
+      "id": "mix_velvet_calm",
+      "additiveItemId": "velvet_oil",
+      "primaryEffectId": "eff_feather_light",
+      "secondaryEffectId": "eff_velvet_drowsy",
+      "qualityDelta": 0.1,
+      "priceMultiplier": 1.3,
+      "colorTintHex": "#8B5CF6",
+      "smellDelta": -2,
+      "stabilityRisk": 0.07
+    },
+    {
+      "id": "mix_citrus_spark",
+      "additiveItemId": "citrus_zest",
+      "primaryEffectId": "eff_quick_step",
+      "secondaryEffectId": "eff_vivid_chroma",
+      "qualityDelta": 0.07,
+      "priceMultiplier": 1.18,
+      "colorTintHex": "#FACC15",
+      "smellDelta": -3,
+      "stabilityRisk": 0.04
+    },
+    {
+      "id": "mix_honey_gold",
+      "additiveItemId": "honey_glaze",
+      "primaryEffectId": "eff_silver_tongue",
+      "secondaryEffectId": "eff_iron_nerves",
+      "qualityDelta": 0.09,
+      "priceMultiplier": 1.28,
+      "colorTintHex": "#F59E0B",
+      "smellDelta": 2,
+      "stabilityRisk": 0.06
+    },
+    {
+      "id": "mix_frost_mist",
+      "additiveItemId": "frost_powder",
+      "primaryEffectId": "eff_azure_mist",
+      "secondaryEffectId": "eff_tunnel_vision",
+      "qualityDelta": 0.14,
+      "priceMultiplier": 1.5,
+      "colorTintHex": "#38BDF8",
+      "smellDelta": 8,
+      "stabilityRisk": 0.16
+    },
+    {
+      "id": "mix_ember_pulse",
+      "additiveItemId": "ember_spice",
+      "primaryEffectId": "eff_iron_stamina",
+      "secondaryEffectId": "eff_static_buzz",
+      "qualityDelta": 0.11,
+      "priceMultiplier": 1.38,
+      "colorTintHex": "#F97316",
+      "smellDelta": 9,
+      "stabilityRisk": 0.14
+    }
+  ],
+  "synergyCombos": [
+    {
+      "id": "combo_suong_lam",
+      "nameKey": "mix.combo.suong_lam.name",
+      "descKey": "mix.combo.suong_lam.desc",
+      "baseItemId": "cured_verdis",
+      "requiredAdditives": [
+        "mint_essence",
+        "frost_powder"
+      ],
+      "bonusEffectId": "eff_azure_mist",
+      "qualityBonus": 0.15,
+      "priceMultiplier": 1.65,
+      "colorTintHex": "#0EA5E9",
+      "storyMilestoneId": "M05"
+    },
+    {
+      "id": "combo_neon_velvet",
+      "nameKey": "mix.combo.neon_velvet.name",
+      "descKey": "mix.combo.neon_velvet.desc",
+      "baseItemId": "cured_verdis",
+      "requiredAdditives": [
+        "neon_dust",
+        "velvet_oil"
+      ],
+      "bonusEffectId": "eff_neon_glow",
+      "qualityBonus": 0.14,
+      "priceMultiplier": 1.6,
+      "colorTintHex": "#C084FC"
+    },
+    {
+      "id": "combo_meridian_gold",
+      "nameKey": "mix.combo.meridian_gold.name",
+      "descKey": "mix.combo.meridian_gold.desc",
+      "baseItemId": "barrel_aged_spirit",
+      "requiredAdditives": [
+        "honey_glaze",
+        "citrus_zest"
+      ],
+      "bonusEffectId": "eff_silver_tongue",
+      "qualityBonus": 0.12,
+      "priceMultiplier": 1.55,
+      "colorTintHex": "#D97706"
+    },
+    {
+      "id": "combo_crimson_ember",
+      "nameKey": "mix.combo.crimson_ember.name",
+      "descKey": "mix.combo.crimson_ember.desc",
+      "baseItemId": "pure_crystal",
+      "requiredAdditives": [
+        "chili_extract",
+        "ember_spice"
+      ],
+      "bonusEffectId": "eff_euphoria_rush",
+      "qualityBonus": 0.16,
+      "priceMultiplier": 1.8,
+      "colorTintHex": "#DC2626"
+    }
+  ]
+}

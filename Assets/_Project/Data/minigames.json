@@ -1,0 +1,766 @@
+{
+  "version": "5.0.0",
+  "groups": [
+    {
+      "id": "A_production_craft",
+      "nameKey": "minigame.group.a.name",
+      "count": 10
+    },
+    {
+      "id": "B_underworld_legal",
+      "nameKey": "minigame.group.b.name",
+      "count": 7
+    },
+    {
+      "id": "C_stardew_fishing",
+      "nameKey": "minigame.group.c.name",
+      "count": 1
+    },
+    {
+      "id": "D_street_pub_coop",
+      "nameKey": "minigame.group.d.name",
+      "count": 4
+    }
+  ],
+  "minigames": [
+    {
+      "id": "mg_soil_and_seed",
+      "number": 1,
+      "group": "A_production_craft",
+      "nameKey": "minigame.soil_and_seed.name",
+      "descKey": "minigame.soil_and_seed.desc",
+      "mechanicType": "pour_and_place",
+      "fpsAnimId": "ANIM_Prod_PourSoil_Seed",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        1,
+        3
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [],
+      "params": {
+        "targetSoilFillRange": [
+          0.75,
+          0.88
+        ],
+        "seedSlots": [
+          1,
+          3
+        ],
+        "coverSoilRequired": true,
+        "perfectYieldBonus": 0.2,
+        "perfectGrowthSpeedBonus": 0.15
+      }
+    },
+    {
+      "id": "mg_watering_can",
+      "number": 2,
+      "group": "A_production_craft",
+      "nameKey": "minigame.watering_can.name",
+      "descKey": "minigame.watering_can.desc",
+      "mechanicType": "tilt_pour_meter",
+      "fpsAnimId": "ANIM_Prod_WateringTilt",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        1,
+        3
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [
+        "watering_can_t1",
+        "watering_can_t2",
+        "watering_can_t3",
+        "watering_can"
+      ],
+      "params": {
+        "greenZonePercent": [
+          40,
+          80
+        ],
+        "overwaterWiltThresholdPercent": 90,
+        "requiresRefillWhenEmpty": true,
+        "emptyPromptKey": "minigame.watering_can.empty_prompt",
+        "pourRateLitersPerSec": 1.2
+      }
+    },
+    {
+      "id": "mg_harvest_trim",
+      "number": 3,
+      "group": "A_production_craft",
+      "nameKey": "minigame.harvest_trim.name",
+      "descKey": "minigame.harvest_trim.desc",
+      "mechanicType": "rhythm_node_snip",
+      "fpsAnimId": "ANIM_Prod_HarvestShears",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        1,
+        5
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [
+        "pruning_shears"
+      ],
+      "params": {
+        "cutNodesPerPlant": 6,
+        "hitWindowSeconds": 0.45,
+        "missYieldPenalty": 0.15,
+        "perfectQualityBonus": 0.22
+      }
+    },
+    {
+      "id": "mg_dry_and_flip",
+      "number": 4,
+      "group": "A_production_craft",
+      "nameKey": "minigame.dry_and_flip.name",
+      "descKey": "minigame.dry_and_flip.desc",
+      "mechanicType": "hang_and_timed_flip",
+      "fpsAnimId": "ANIM_Prod_HangDry",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        1,
+        4
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [],
+      "params": {
+        "bundlesPerRack": 4,
+        "flipWindowMinutesGame": 45,
+        "airflowSweetSpot": [
+          0.45,
+          0.7
+        ],
+        "evenDryStarRetention": 1.0
+      }
+    },
+    {
+      "id": "mg_cure_burp",
+      "number": 5,
+      "group": "A_production_craft",
+      "nameKey": "minigame.cure_burp.name",
+      "descKey": "minigame.cure_burp.desc",
+      "mechanicType": "periodic_vent_window",
+      "fpsAnimId": "ANIM_Prod_JarBurp",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        2,
+        5
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [],
+      "params": {
+        "burpCyclesRequired": 3,
+        "greenHumidityWindow": [
+          58,
+          65
+        ],
+        "starUpgradeOnPerfect": 1,
+        "moldRiskOnMissedBurp": 0.25
+      }
+    },
+    {
+      "id": "mg_mixing_station",
+      "number": 6,
+      "group": "A_production_craft",
+      "nameKey": "minigame.mixing_station.name",
+      "descKey": "minigame.mixing_station.desc",
+      "mechanicType": "ratio_pour_and_swirl",
+      "fpsAnimId": "ANIM_Prod_MixingSwirl",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        2,
+        7
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [],
+      "params": {
+        "pourRatioTolerance": 0.08,
+        "swirlRotationsRequired": 6,
+        "allowCustomBrandNaming": true,
+        "synergyUnlockOnPerfect": true,
+        "mixRulesRef": "mix_rules.json"
+      }
+    },
+    {
+      "id": "mg_heat_pressure_balance",
+      "number": 7,
+      "group": "A_production_craft",
+      "nameKey": "minigame.heat_pressure_balance.name",
+      "descKey": "minigame.heat_pressure_balance.desc",
+      "mechanicType": "dual_valve_balance",
+      "fpsAnimId": "ANIM_Prod_ValveAdjust",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        4,
+        9
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [],
+      "params": {
+        "cycleDurationSeconds": 24,
+        "tempGreenZone": [
+          0.4,
+          0.65
+        ],
+        "pressureGreenZone": [
+          0.35,
+          0.68
+        ],
+        "redZoneOverheatSeconds": 4.0,
+        "overheatSmellSpike": 30,
+        "overheatHeatSpike": 12
+      }
+    },
+    {
+      "id": "mg_tablet_press_rhythm",
+      "number": 8,
+      "group": "A_production_craft",
+      "nameKey": "minigame.tablet_press_rhythm.name",
+      "descKey": "minigame.tablet_press_rhythm.desc",
+      "mechanicType": "piston_timing_combo",
+      "fpsAnimId": "ANIM_Prod_PressLever",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        3,
+        7
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [],
+      "params": {
+        "pressCycles": 8,
+        "sweetSpotWindowSeconds": 0.28,
+        "jamOnConsecutiveMisses": 2,
+        "perfectComboPriceBonus": 0.25
+      }
+    },
+    {
+      "id": "mg_distill_cut",
+      "number": 9,
+      "group": "A_production_craft",
+      "nameKey": "minigame.distill_cut.name",
+      "descKey": "minigame.distill_cut.desc",
+      "mechanicType": "thermal_flow_cut_select",
+      "fpsAnimId": "ANIM_Prod_DistillValve",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        3,
+        8
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [],
+      "params": {
+        "headsPhaseRatio": 0.2,
+        "heartsPhaseRatio": 0.55,
+        "tailsPhaseRatio": 0.25,
+        "heartsCutPurityBonus": 0.3,
+        "barrelAgeMultiplierBonus": 1.45
+      }
+    },
+    {
+      "id": "mg_pack_seal_craft",
+      "number": 10,
+      "group": "A_production_craft",
+      "nameKey": "minigame.pack_seal_craft.name",
+      "descKey": "minigame.pack_seal_craft.desc",
+      "mechanicType": "trace_and_heat_seal",
+      "fpsAnimId": "ANIM_Prod_PackSeal",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        1,
+        6
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [],
+      "params": {
+        "modes": [
+          "bag_seal",
+          "apparel_stitch",
+          "electronics_solder",
+          "antique_restore",
+          "cigar_roll"
+        ],
+        "traceAccuracyPerfectThreshold": 0.9,
+        "traceAccuracyFailThreshold": 0.5,
+        "labelStampRequired": true
+      }
+    },
+    {
+      "id": "mg_street_haggle",
+      "number": 11,
+      "group": "B_underworld_legal",
+      "nameKey": "minigame.street_haggle.name",
+      "descKey": "minigame.street_haggle.desc",
+      "mechanicType": "turn_based_barter",
+      "fpsAnimId": "ANIM_Interact_OfferSample",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        1,
+        6
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [],
+      "params": {
+        "maxTurns": 3,
+        "actions": [
+          "offer_free_sample",
+          "pitch_brand_quality",
+          "push_high_price",
+          "close_fair_deal"
+        ],
+        "patienceZeroOutcome": "door_slam_angry",
+        "doorSlamTrustPenalty": -8,
+        "maxPriceMarkupPercent": 35
+      }
+    },
+    {
+      "id": "mg_syndicate_poker_face",
+      "number": 12,
+      "group": "B_underworld_legal",
+      "nameKey": "minigame.syndicate_poker_face.name",
+      "descKey": "minigame.syndicate_poker_face.desc",
+      "mechanicType": "boss_tactic_cards",
+      "fpsAnimId": "ANIM_Talk_Negotiate",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        4,
+        10
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [],
+      "params": {
+        "bossTraits": [
+          "pride",
+          "greed",
+          "caution"
+        ],
+        "tacticCards": [
+          "clever_concession",
+          "drop_intel",
+          "cold_price_squeeze",
+          "appeal_to_honor",
+          "wager_turf"
+        ],
+        "maxRounds": 4,
+        "winDiscountRangePercent": [
+          20,
+          35
+        ],
+        "supportsFactionWarReversal": true
+      }
+    },
+    {
+      "id": "mg_ledger_audit",
+      "number": 13,
+      "group": "B_underworld_legal",
+      "nameKey": "minigame.ledger_audit.name",
+      "descKey": "minigame.ledger_audit.desc",
+      "mechanicType": "allocation_risk_balance",
+      "fpsAnimId": "ANIM_Interact_Use",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        3,
+        9
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [],
+      "params": {
+        "frontCategories": [
+          "dining_receipts",
+          "laundry_tickets",
+          "garage_invoices",
+          "event_catering",
+          "consulting_fees"
+        ],
+        "auditRiskRedline": 0.75,
+        "overCapacityAuditSpike": 0.28,
+        "failFinePercent": 0.25,
+        "failEvidenceGain": 15
+      }
+    },
+    {
+      "id": "mg_lockpick_and_safe",
+      "number": 14,
+      "group": "B_underworld_legal",
+      "nameKey": "minigame.lockpick_and_safe.name",
+      "descKey": "minigame.lockpick_and_safe.desc",
+      "mechanicType": "tension_sweetspot_and_dial",
+      "fpsAnimId": "ANIM_Tool_Lockpick",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        2,
+        9
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [
+        "lockpick_kit"
+      ],
+      "params": {
+        "lockMode": {
+          "tensionKeys": [
+            "A",
+            "D"
+          ],
+          "sweetSpotDegrees": [
+            8,
+            22
+          ],
+          "pickBreakStressLimit": 1.0
+        },
+        "safeMode": {
+          "dialNumbersCount": 3,
+          "acousticClickTolerance": 2,
+          "dialMaxNumber": 60
+        }
+      }
+    },
+    {
+      "id": "mg_hotwire_serial_scrub",
+      "number": 15,
+      "group": "B_underworld_legal",
+      "nameKey": "minigame.hotwire_serial_scrub.name",
+      "descKey": "minigame.hotwire_serial_scrub.desc",
+      "mechanicType": "wire_match_and_thermal_grind",
+      "fpsAnimId": "ANIM_Tool_SerialGrind",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        3,
+        8
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [
+        "hotwire_kit",
+        "serial_grinder"
+      ],
+      "params": {
+        "hotwireMode": {
+          "wirePairsCount": 3,
+          "alarmCountdownSeconds": 18.0
+        },
+        "serialScrubMode": {
+          "metalHeatRedline": 0.85,
+          "scrubPassesRequired": 4,
+          "clearsHotFlagOnSuccess": true,
+          "overheatDurabilityPenalty": 0.2
+        }
+      }
+    },
+    {
+      "id": "mg_bug_sweep",
+      "number": 16,
+      "group": "B_underworld_legal",
+      "nameKey": "minigame.bug_sweep.name",
+      "descKey": "minigame.bug_sweep.desc",
+      "mechanicType": "rf_proximity_scan",
+      "fpsAnimId": "ANIM_Tool_BugSweep",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        3,
+        8
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [
+        "bug_detector"
+      ],
+      "params": {
+        "maxScanRadiusMeters": 12.0,
+        "beepFrequencyRangeHz": [
+          1.0,
+          14.0
+        ],
+        "removalHoldSeconds": 2.5,
+        "allowPlantFalseIntel": true,
+        "falseIntelPoliceMisdirectHours": 24
+      }
+    },
+    {
+      "id": "mg_courtroom_showdown",
+      "number": 17,
+      "group": "B_underworld_legal",
+      "nameKey": "minigame.courtroom_showdown.name",
+      "descKey": "minigame.courtroom_showdown.desc",
+      "mechanicType": "evidence_rebuttal_rounds",
+      "fpsAnimId": "ANIM_Talk_Argue",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        4,
+        10
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [],
+      "params": {
+        "rounds": 3,
+        "defenseOptions": [
+          "rebuttal_evidence",
+          "procedural_loophole",
+          "alibi_witness",
+          "plea_bail_bargain"
+        ],
+        "lawyerAssistNpcId": "npc_story_lawyer",
+        "fullAcquittalHeatReduction": 40,
+        "assetSeizurePreventedOnWin": true
+      }
+    },
+    {
+      "id": "mg_stardew_fishing",
+      "number": 18,
+      "group": "C_stardew_fishing",
+      "nameKey": "minigame.stardew_fishing.name",
+      "descKey": "minigame.stardew_fishing.desc",
+      "mechanicType": "vertical_bar_tracking",
+      "fpsAnimId": "ANIM_Fish_Reel",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        1,
+        10
+      ],
+      "maxPlayers": 1,
+      "requiredTools": [
+        "rod_bamboo_t1",
+        "rod_fiberglass_t2",
+        "rod_carbon_t3",
+        "rod_pro_t4",
+        "fishing_rod"
+      ],
+      "params": {
+        "castChargeSeconds": 1.4,
+        "biteWaitRangeSeconds": [
+          2.0,
+          12.0
+        ],
+        "biteReactionWindowSeconds": 0.6,
+        "baseBarHeightRatio": 0.24,
+        "fishBehaviors": [
+          {
+            "id": "Mixed",
+            "speedMult": 1.0,
+            "burstChance": 0.25,
+            "biasY": 0.0
+          },
+          {
+            "id": "Dart",
+            "speedMult": 1.45,
+            "burstChance": 0.55,
+            "biasY": 0.0
+          },
+          {
+            "id": "Smooth",
+            "speedMult": 0.78,
+            "burstChance": 0.08,
+            "biasY": 0.0
+          },
+          {
+            "id": "Sinker",
+            "speedMult": 1.05,
+            "burstChance": 0.2,
+            "biasY": -0.35
+          },
+          {
+            "id": "Floater",
+            "speedMult": 1.05,
+            "burstChance": 0.2,
+            "biasY": 0.35
+          }
+        ],
+        "treasureChestChance": 0.18,
+        "perfectCatchStarUpgrade": true,
+        "supportsCrabTraps": true,
+        "fishCatalogRef": "fish.json"
+      }
+    },
+    {
+      "id": "mg_night_market_ring_toss",
+      "number": 19,
+      "group": "D_street_pub_coop",
+      "nameKey": "minigame.night_market_ring_toss.name",
+      "descKey": "minigame.night_market_ring_toss.desc",
+      "mechanicType": "physics_arc_aim",
+      "fpsAnimId": "ANIM_Interact_Throw",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        1,
+        5
+      ],
+      "maxPlayers": 4,
+      "requiredTools": [],
+      "params": {
+        "venue": "bridge_night_market",
+        "activeHours": [
+          18,
+          4
+        ],
+        "throwsPerRound": 5,
+        "rewards": [
+          "apartment_decor_tickets",
+          "npc_gift_plushie",
+          "trust_boost_trinket"
+        ]
+      }
+    },
+    {
+      "id": "mg_pub_darts_pool",
+      "number": 20,
+      "group": "D_street_pub_coop",
+      "nameKey": "minigame.pub_darts_pool.name",
+      "descKey": "minigame.pub_darts_pool.desc",
+      "mechanicType": "sway_reticle_and_cue_power",
+      "fpsAnimId": "ANIM_Interact_Throw",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        2,
+        7
+      ],
+      "maxPlayers": 4,
+      "requiredTools": [
+        "darts_set"
+      ],
+      "params": {
+        "modes": [
+          "darts_301",
+          "eight_ball_pool"
+        ],
+        "coopWagerSupported": true,
+        "winRewards": [
+          "black_market_rumor",
+          "local_heat_reduction_5",
+          "clean_cash_pot"
+        ]
+      }
+    },
+    {
+      "id": "mg_underground_poker_dice",
+      "number": 21,
+      "group": "D_street_pub_coop",
+      "nameKey": "minigame.underground_poker_dice.name",
+      "descKey": "minigame.underground_poker_dice.desc",
+      "mechanicType": "table_betting_coop",
+      "fpsAnimId": "ANIM_Sit_TablePlay",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        3,
+        9
+      ],
+      "maxPlayers": 8,
+      "requiredTools": [
+        "poker_deck",
+        "dice_set"
+      ],
+      "params": {
+        "modes": [
+          "texas_holdem_underground",
+          "liars_dice"
+        ],
+        "wagerTypes": [
+          "cash",
+          "intel_dossier",
+          "secret_depot_location"
+        ],
+        "minPlayers": 2,
+        "maxPlayersCoop": 8
+      }
+    },
+    {
+      "id": "mg_cooking_and_street_race",
+      "number": 22,
+      "group": "D_street_pub_coop",
+      "nameKey": "minigame.cooking_and_street_race.name",
+      "descKey": "minigame.cooking_and_street_race.desc",
+      "mechanicType": "pan_heat_timing_and_checkpoint_race",
+      "fpsAnimId": "ANIM_Life_CookPan",
+      "qualityOutputRange": [
+        0.0,
+        1.0
+      ],
+      "difficultyRange": [
+        1,
+        8
+      ],
+      "maxPlayers": 8,
+      "requiredTools": [],
+      "params": {
+        "cookingMode": {
+          "heatGreenZone": [
+            0.45,
+            0.72
+          ],
+          "tossPrompts": 3,
+          "buffBonusOnPerfect": 0.2,
+          "foodsCatalogRef": "foods.json"
+        },
+        "streetRaceMode": {
+          "allowedVehicleCategories": [
+            "skateboard",
+            "scooter",
+            "motorcycle"
+          ],
+          "checkpointCount": 12,
+          "rewards": [
+            "clean_cash",
+            "fame_bonus"
+          ]
+        }
+      }
+    }
+  ]
+}

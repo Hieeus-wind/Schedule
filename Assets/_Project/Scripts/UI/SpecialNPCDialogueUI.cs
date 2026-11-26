@@ -263,7 +263,6 @@ namespace ScheduleI.UI
                 string assetPath = $"Assets/_Project/Art/Icons/{portraitIconId}.png";
                 tex = AssetDatabase.LoadAssetAtPath<Texture2D>(assetPath);
             }
-#endif
 
             if (tex == null)
             {
@@ -290,6 +289,7 @@ namespace ScheduleI.UI
                     }
                 }
             }
+#endif
 
             if (tex != null)
                 _portraitCache[portraitIconId] = tex;

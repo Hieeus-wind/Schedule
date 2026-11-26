@@ -936,6 +936,78 @@ def render_item_icon(asset_id: str, item_meta: Optional[dict]) -> Canvas:
     elif "tag" in k:
         c.fill_polygon([(74, 128), (112, 84), (188, 84), (188, 172), (112, 172)], acc)
         c.fill_circle(104, 128, 9, dark)
+    elif "compass" in k:
+        c.fill_circle(128, 128, 58, (218, 178, 72, 255))
+        c.fill_circle(128, 128, 46, (246, 238, 214, 255))
+        c.fill_polygon([(128, 86), (138, 128), (118, 128)], (214, 52, 56, 255))
+        c.fill_polygon([(128, 170), (138, 128), (118, 128)], (44, 62, 92, 255))
+        c.fill_circle(128, 128, 7, dark)
+    elif "trophy" in k:
+        c.fill_rounded_rect(86, 62, 170, 128, 26, (248, 206, 64, 255))
+        c.stroke_circle(82, 94, 18, 8.0, (238, 186, 48, 255))
+        c.stroke_circle(174, 94, 18, 8.0, (238, 186, 48, 255))
+        c.fill_rounded_rect(116, 126, 140, 166, 4, (226, 172, 42, 255))
+        c.fill_rounded_rect(88, 164, 168, 190, 8, (112, 68, 36, 255))
+        c.fill_ellipse(128, 96, 22, 12, (255, 246, 186, 255))
+    elif "bugdetector" in k:
+        c.fill_rounded_rect(88, 94, 168, 194, 16, dark)
+        c.fill_rounded_rect(98, 106, 158, 146, 8, (28, 68, 52, 255))
+        c.fill_capsule(116, 56, 116, 98, 4.5, (196, 206, 218, 255))
+        c.fill_arc(116, 62, 20, 4.0, -50, 50, (76, 248, 168, 230))
+        c.fill_arc(116, 62, 34, 4.0, -45, 45, (76, 248, 168, 160))
+        c.fill_circle(128, 126, 10, (242, 68, 76, 255))
+        for bx in (106, 128, 150):
+            c.fill_circle(bx, 168, 7, (196, 208, 220, 255))
+    elif "lockpick" in k:
+        c.fill_rounded_rect(76, 124, 180, 192, 14, (196, 162, 74, 255))
+        c.fill_arc(128, 124, 34, 12.0, 180, 360, (196, 208, 220, 255))
+        c.fill_circle(128, 152, 10, dark)
+        c.fill_rounded_rect(123, 156, 133, 174, 3, dark)
+        c.fill_capsule(58, 92, 118, 146, 4.5, (230, 238, 248, 255))
+    elif "hotwire" in k:
+        c.fill_capsule(74, 178, 134, 104, 7.0, (228, 58, 58, 255))
+        c.fill_capsule(182, 178, 122, 104, 7.0, (54, 148, 238, 255))
+        c.fill_polygon(star_pts(128, 98, 28, 12, 6), (255, 228, 76, 255))
+        c.fill_circle(128, 98, 9, w)
+    elif "grinder" in k:
+        c.fill_rounded_rect(64, 108, 152, 154, 18, (218, 78, 44, 255))
+        c.fill_rounded_rect(144, 118, 176, 144, 8, (182, 192, 206, 255))
+        c.fill_circle(178, 132, 34, (124, 134, 148, 255))
+        c.fill_circle(178, 132, 12, dark)
+        for sx, sy in ((194, 92), (206, 112), (198, 168), (156, 86)):
+            c.fill_circle(sx, sy, 5.0, (255, 214, 76, 245))
+    elif "poker" in k:
+        c.fill_rounded_rect(70, 74, 146, 186, 12, (242, 244, 248, 255))
+        c.fill_rounded_rect(110, 62, 186, 174, 12, (255, 255, 255, 255))
+        c.stroke_rounded_rect(110, 62, 186, 174, 12, 3.0, (186, 196, 212, 255))
+        c.fill_polygon([(148, 94), (168, 118), (148, 142), (128, 118)], (218, 46, 56, 255))
+        c.fill_circle(92, 112, 10, dark)
+    elif "dice" in k:
+        c.fill_rounded_rect(64, 92, 134, 162, 14, (248, 248, 252, 255))
+        c.fill_rounded_rect(122, 110, 192, 180, 14, (236, 58, 66, 255))
+        for px, py in ((84, 112), (114, 142), (99, 127)):
+            c.fill_circle(px, py, 6.5, dark)
+        for px, py in ((142, 130), (172, 130), (142, 160), (172, 160)):
+            c.fill_circle(px, py, 6.0, w)
+    elif "darts" in k:
+        c.fill_circle(128, 128, 62, (232, 224, 206, 255))
+        c.stroke_circle(128, 128, 52, 10.0, (214, 48, 56, 255))
+        c.stroke_circle(128, 128, 30, 10.0, (42, 152, 82, 255))
+        c.fill_circle(128, 128, 12, (214, 48, 56, 255))
+        c.fill_capsule(134, 122, 194, 62, 4.5, (242, 202, 68, 255))
+        c.fill_polygon([(184, 52), (206, 50), (204, 72)], (52, 148, 238, 255))
+    elif "crabtrap" in k:
+        c.fill_rounded_rect(64, 92, 192, 178, 16, (168, 132, 86, 255))
+        for gx in (88, 116, 144, 172):
+            c.fill_capsule(gx, 94, gx, 176, 3.0, dark)
+        for gy in (114, 136, 158):
+            c.fill_capsule(66, gy, 190, gy, 3.0, dark)
+        c.fill_circle(128, 136, 16, (226, 78, 52, 255))
+    elif "bulkycrate" in k:
+        c.fill_rounded_rect(58, 72, 198, 192, 12, (176, 124, 68, 255))
+        c.stroke_rounded_rect(64, 78, 192, 186, 8, 8.0, (124, 82, 42, 255))
+        c.fill_capsule(68, 82, 188, 182, 7.0, (136, 92, 48, 255))
+        c.fill_capsule(188, 82, 68, 182, 7.0, (136, 92, 48, 255))
     elif "antique" in k:
         vase = [(112, 62), (144, 62), (138, 88), (168, 124), (158, 188), (98, 188), (88, 124), (118, 88)]
         c.fill_polygon(vase, acc)
@@ -987,6 +1059,15 @@ def render_item_icon(asset_id: str, item_meta: Optional[dict]) -> Canvas:
         c.fill_rounded_rect(72, 76, 184, 184, 18, acc)
         c.fill_rounded_rect(88, 92, 168, 168, 10, (255, 255, 255, 110))
         c.fill_polygon(hex_pts(128, 130, 28, -90), dark)
+
+    # Optional tier badge for tiered tools/rods/watering cans
+    for t in (4, 3, 2, 1):
+        if f"_T{t}" in asset_id:
+            tb_bg, tb_fg = TIER_BADGE_COLORS.get(t, TIER_BADGE_COLORS[1])
+            c.fill_rounded_rect(164, 24, 234, 72, 14, (16, 20, 28, 235))
+            c.fill_rounded_rect(168, 28, 230, 68, 11, rgba(tb_bg))
+            draw_text(c, f"T{t}", 199, 48, 3.8, rgba(tb_fg))
+            break
     return c
 
 
@@ -1153,13 +1234,21 @@ def render_machine_icon(asset_id: str, mch_meta: Optional[dict]) -> Canvas:
 
 UI_THEME_BG: Dict[str, Tuple[RGB, RGB, RGB]] = {
     "dark_underground_terminal": ((18, 36, 32), (10, 16, 20), (62, 238, 146)),
+    "theme_dark_terminal": ((18, 36, 32), (10, 16, 20), (62, 238, 146)),
     "velvet_gold_ledger": ((118, 24, 44), (56, 12, 24), (242, 198, 78)),
+    "theme_velvet_gold": ((118, 24, 44), (56, 12, 24), (242, 198, 78)),
     "desert_stencil_freight": ((196, 114, 42), (108, 48, 22), (248, 202, 86)),
+    "theme_desert_freight": ((196, 114, 42), (108, 48, 22), (248, 202, 86)),
     "graffiti_grunge": ((48, 26, 74), (22, 18, 34), (244, 66, 168)),
+    "theme_graffiti_grunge": ((48, 26, 74), (22, 18, 34), (244, 66, 168)),
     "clean_corporate_audit": ((44, 78, 118), (22, 42, 68), (186, 220, 248)),
+    "theme_corporate_audit": ((44, 78, 118), (22, 42, 68), (186, 220, 248)),
     "maritime_manifest": ((24, 78, 112), (14, 42, 68), (112, 218, 214)),
+    "theme_maritime_manifest": ((24, 78, 112), (14, 42, 68), (112, 218, 214)),
     "confidential_police_dossier": ((34, 46, 86), (18, 24, 48), (224, 184, 72)),
+    "theme_police_dossier": ((34, 46, 86), (18, 24, 48), (224, 184, 72)),
     "cinematic_story_dialogue": ((72, 54, 108), (32, 26, 56), (246, 194, 112)),
+    "theme_cinematic_story": ((72, 54, 108), (32, 26, 56), (246, 194, 112)),
     "standard_shop": ((46, 128, 96), (26, 76, 58), (238, 214, 134)),
     "standard_customer": ((68, 112, 158), (38, 66, 102), (232, 240, 248)),
 }
@@ -1287,7 +1376,7 @@ def render_portrait(
     c.fill_ellipse(128, 146, 32, 16, rgba(darken(skin, 0.93), 120))
 
     # Hair
-    is_long_hair = any(k in asset_id.lower() for k in ("linh", "chloe", "mei", "nadia", "ally"))
+    is_long_hair = any(k in asset_id.lower() for k in ("linh", "chloe", "mei", "nadia", "ally", "lucia", "priya", "fiona"))
     if is_long_hair:
         c.fill_ellipse(128, 96, 52, 42, rgba(hair))
         c.fill_rounded_rect(76, 98, 96, 164, 12, rgba(hair))
@@ -1298,6 +1387,11 @@ def render_portrait(
         c.fill_ellipse(128, 82, 46, 26, rgba(hair))
         c.fill_rounded_rect(82, 76, 94, 112, 6, rgba(hair))
         c.fill_rounded_rect(162, 76, 174, 112, 6, rgba(hair))
+
+    # Optional Hero beard/stubble (OngBao, Gus, GreyBears)
+    if any(k in asset_id.lower() for k in ("ongbao", "gus", "greybears")):
+        beard_col = (182, 188, 196) if "ongbao" in asset_id.lower() or "greybears" in asset_id.lower() else darken(hair, 0.85)
+        c.fill_ellipse(128, 150, 34, 20, rgba(beard_col, 220))
 
     # Eyes, Eyebrows, Nose, Mouth
     eye_col = (26, 28, 34, 255)
@@ -1360,6 +1454,23 @@ def render_portrait(
         # Wide-brim desert hat
         c.fill_rounded_rect(92, 52, 164, 82, 14, (166, 112, 56, 255))
         c.fill_rounded_rect(54, 78, 202, 90, 7, (134, 86, 38, 255))
+    elif "chef" in p or "cheflinh" in asset_id.lower():
+        # Chef toque hat
+        c.fill_circle(106, 58, 20, (250, 252, 255, 255))
+        c.fill_circle(128, 52, 24, (250, 252, 255, 255))
+        c.fill_circle(150, 58, 20, (250, 252, 255, 255))
+        c.fill_rounded_rect(88, 62, 168, 86, 6, (238, 242, 248, 255))
+    elif "fisher" in p or "ongbao" in asset_id.lower():
+        # Fisherman bucket/conical hat
+        c.fill_polygon([(60, 84), (128, 48), (196, 84)], (218, 186, 112, 255))
+        c.fill_capsule(62, 84, 194, 84, 4.5, (168, 134, 68, 255))
+    elif "parka" in p or "greybears" in asset_id.lower():
+        # Fur-trimmed parka hood collar
+        c.fill_arc(128, 166, 62, 16.0, 190, 350, (196, 196, 206, 235))
+    elif "medic" in p or "drpriya" in asset_id.lower():
+        # Stethoscope around collar
+        c.fill_arc(128, 170, 34, 6.0, 20, 160, (48, 56, 68, 255))
+        c.fill_circle(128, 204, 10, (196, 208, 224, 255))
 
     # Crisp Theme Border
     c.stroke_rounded_rect(18, 18, 238, 238, 44, 7.0, rgba(rim_rgb))
@@ -1367,11 +1478,459 @@ def render_portrait(
 
 
 # ---------------------------------------------------------------------------
+# 6. FISH ICONS (45)
+# ---------------------------------------------------------------------------
+
+FISH_RARITY_PALETTE: Dict[str, Tuple[RGB, RGB, RGB]] = {
+    "common": ((42, 104, 152), (22, 58, 96), (156, 218, 246)),
+    "uncommon": ((34, 136, 128), (18, 76, 78), (132, 242, 214)),
+    "rare": ((44, 92, 196), (22, 46, 122), (146, 206, 255)),
+    "epic": ((118, 54, 182), (58, 24, 108), (228, 158, 255)),
+    "legendary": ((214, 146, 32), (128, 72, 14), (255, 242, 142)),
+}
+
+
+def render_fish_icon(asset_id: str, fish_meta: Optional[dict]) -> Canvas:
+    c = Canvas()
+    rarity = (fish_meta or {}).get("rarity", "common")
+    is_leg = bool((fish_meta or {}).get("isLegendary", False)) or rarity == "legendary"
+    top_rgb, bot_rgb, rim_rgb = FISH_RARITY_PALETTE.get(rarity, FISH_RARITY_PALETTE["common"])
+    h_val = int(hashlib.md5(asset_id.encode()).hexdigest()[:8], 16)
+
+    # Aquatic card plate
+    c.fill_rounded_rect(22, 26, 234, 238, 38, (0, 0, 0, 74))
+    c.fill_rounded_rect(20, 20, 236, 236, 38, rgba(top_rgb), rgba(bot_rgb))
+    # Subtle water wave bands
+    c.fill_arc(128, 224, 86, 6.0, 205, 335, rgba(lighten(top_rgb, 0.35), 90))
+    c.fill_arc(128, 200, 78, 5.0, 210, 330, rgba(lighten(top_rgb, 0.35), 65))
+    c.stroke_rounded_rect(24, 24, 232, 232, 36, 6.0, rgba(rim_rgb, 215))
+
+    # Deterministic species body color
+    body_palettes = [
+        (192, 214, 232), (236, 148, 78), (94, 186, 226), (224, 96, 86),
+        (146, 212, 134), (238, 206, 84), (178, 142, 228), (118, 156, 178),
+    ]
+    body_rgb = (252, 214, 78) if is_leg else body_palettes[h_val % len(body_palettes)]
+    fin_rgb = (255, 244, 172) if is_leg else darken(body_rgb, 0.72)
+    belly_rgb = lighten(body_rgb, 0.45)
+    k = asset_id.lower()
+    dark = (22, 26, 34, 255)
+
+    if any(w in k for w in ("crab", "lobster", "shrimp", "prawn")):
+        # Crustacean silhouette
+        shell = (224, 76, 54) if "crab" in k or "lobster" in k else (244, 134, 98)
+        c.fill_ellipse(128, 138, 48, 34, rgba(shell))
+        c.fill_ellipse(128, 132, 34, 22, rgba(lighten(shell, 0.18)))
+        for sx in (-1, 1):
+            c.fill_capsule(128 + sx * 36, 114, 128 + sx * 56, 82, 10.0, rgba(shell))
+            c.fill_circle(128 + sx * 58, 78, 14, rgba(shell))
+            for ly in (132, 148, 162):
+                c.fill_capsule(128 + sx * 40, ly, 128 + sx * 68, ly + 12, 4.5, rgba(darken(shell, 0.8)))
+        c.fill_circle(114, 114, 6, dark)
+        c.fill_circle(142, 114, 6, dark)
+    elif any(w in k for w in ("squid", "octopus", "kraken")):
+        # Cephalopod silhouette
+        c.fill_ellipse(128, 96, 38, 46, rgba(body_rgb))
+        for tx in (86, 106, 128, 150, 170):
+            c.fill_capsule(tx, 132, tx + (tx - 128) * 0.25, 192, 6.5, rgba(fin_rgb))
+        c.fill_circle(114, 108, 7, (255, 255, 255, 255))
+        c.fill_circle(142, 108, 7, (255, 255, 255, 255))
+        c.fill_circle(114, 108, 3.5, dark)
+        c.fill_circle(142, 108, 3.5, dark)
+    elif any(w in k for w in ("eel", "oarfish", "snake", "barracuda")):
+        # Elongated ribbon/eel fish
+        pts = [(64, 144), (96, 112), (132, 144), (168, 112), (196, 136)]
+        c.stroke_polygon(pts, 28.0, rgba(body_rgb), closed=False)
+        c.stroke_polygon(pts, 12.0, rgba(fin_rgb), closed=False)
+        c.fill_circle(68, 138, 5.5, dark)
+    elif any(w in k for w in ("ray", "manta", "flounder", "halibut")):
+        # Flat diamond ray
+        c.fill_polygon([(128, 64), (196, 124), (128, 172), (60, 124)], rgba(body_rgb))
+        c.fill_capsule(128, 168, 128, 206, 4.5, rgba(fin_rgb))
+        c.fill_circle(114, 108, 5.5, dark)
+        c.fill_circle(142, 108, 5.5, dark)
+    else:
+        # Classic stylized fish (with dorsal, tail, pectoral fins + stripes)
+        body_rx = 58 if any(w in k for w in ("tuna", "marlin", "shark", "sword", "king", "leviathan", "whale")) else 50
+        body_ry = 34 if "puff" in k or "sunfish" in k or "koi" in k else 28
+        # Tail fin
+        c.fill_polygon([(164, 128), (206, 92), (194, 128), (206, 164)], rgba(fin_rgb))
+        # Dorsal fin
+        c.fill_polygon([(98, 104), (134, 72), (162, 106)], rgba(fin_rgb))
+        # Ventral fin
+        c.fill_polygon([(118, 152), (144, 176), (156, 152)], rgba(fin_rgb))
+        # Sword bill if marlin/swordfish
+        if "sword" in k or "marlin" in k:
+            c.fill_capsule(44, 124, 82, 126, 4.0, rgba(fin_rgb))
+        # Main body & belly highlight
+        c.fill_ellipse(120, 128, body_rx, body_ry, rgba(body_rgb))
+        c.fill_ellipse(118, 138, body_rx * 0.72, body_ry * 0.45, rgba(belly_rgb, 180))
+        # Stripes or spots
+        stripe_col = rgba(darken(body_rgb, 0.58), 165)
+        for sx in (110, 128, 146):
+            c.fill_capsule(sx, 108, sx - 6, 144, 3.2, stripe_col)
+        # Eye & gill
+        c.fill_circle(88, 120, 8.5, (255, 255, 255, 255))
+        c.fill_circle(87, 120, 4.5, dark)
+        c.fill_arc(104, 128, 14, 3.5, -55, 55, rgba(darken(body_rgb, 0.55), 200))
+
+    # Legendary golden star crest
+    if is_leg:
+        c.fill_polygon(star_pts(198, 56, 22, 10, 5), (255, 232, 86, 255))
+        c.fill_circle(198, 56, 6, (255, 255, 240, 255))
+    return c
+
+
+# ---------------------------------------------------------------------------
+# 7. FOOD & DRINK ICONS (36+)
+# ---------------------------------------------------------------------------
+
+CUISINE_PALETTE: Dict[str, Tuple[RGB, RGB, RGB]] = {
+    "cuisine_viet_harbor": ((196, 76, 52), (118, 36, 26), (252, 214, 102)),
+    "cuisine_neon_izakaya": ((54, 48, 118), (26, 22, 68), (248, 106, 152)),
+    "cuisine_valdoro_italian": ((148, 38, 44), (82, 18, 24), (242, 202, 92)),
+    "cuisine_sierra_cantina": ((214, 118, 38), (132, 58, 18), (112, 218, 116)),
+    "cuisine_helix_bistro": ((52, 96, 128), (28, 54, 78), (236, 214, 148)),
+    "cuisine_harbor_pub": ((132, 82, 42), (76, 44, 22), (246, 198, 76)),
+    "cuisine_maple_diner": ((196, 62, 68), (124, 32, 38), (248, 226, 168)),
+    "cuisine_salt_rock_seafood": ((36, 118, 146), (18, 66, 88), (252, 188, 92)),
+}
+
+
+def render_food_icon(asset_id: str, food_meta: Optional[dict]) -> Canvas:
+    c = Canvas()
+    cuisine = (food_meta or {}).get("cuisineId", "cuisine_viet_harbor")
+    top_rgb, bot_rgb, acc_rgb = CUISINE_PALETTE.get(cuisine, ((186, 92, 48), (112, 46, 24), (252, 218, 126)))
+    h_val = int(hashlib.md5(asset_id.encode()).hexdigest()[:8], 16)
+
+    c.fill_rounded_rect(22, 26, 234, 238, 38, (0, 0, 0, 74))
+    c.fill_rounded_rect(20, 20, 236, 236, 38, rgba(top_rgb), rgba(bot_rgb))
+    c.stroke_rounded_rect(24, 24, 232, 232, 36, 5.0, rgba(acc_rgb, 190))
+
+    k = asset_id.lower()
+    w = (248, 246, 240, 255)
+    plate_rim = (218, 214, 204, 255)
+
+    if any(x in k for x in ("coffee", "espresso", "tea", "horchata", "pint", "ale", "mocktail", "cooler", "soda", "smoothie", "drink", "beer", "wine", "cider", "lemonade", "matcha")):
+        # Beverage cup / tall glass / mug
+        drink_col = (84, 52, 34) if any(x in k for x in ("coffee", "espresso")) else (
+            (118, 192, 86) if "matcha" in k else (
+            (236, 178, 58) if any(x in k for x in ("pint", "ale", "beer", "ginger")) else (
+            (242, 228, 196) if "horchata" in k else (238, 126, 92))))
+        if "espresso" in k or "coffee" in k:
+            c.fill_rounded_rect(82, 92, 166, 178, 22, w)
+            c.stroke_circle(166, 134, 20, 10.0, w)
+            c.fill_ellipse(124, 96, 36, 12, rgba(drink_col))
+            c.fill_ellipse(124, 182, 54, 12, plate_rim)
+        else:
+            c.fill_polygon([(86, 76), (170, 76), (158, 192), (98, 192)], (232, 246, 252, 210))
+            c.fill_polygon([(92, 94), (164, 94), (154, 186), (102, 186)], rgba(drink_col))
+            c.fill_rounded_rect(88, 72, 168, 92, 10, (255, 252, 242, 235))
+            c.fill_capsule(142, 52, 132, 118, 4.5, (238, 72, 86, 255))
+    elif any(x in k for x in ("pho", "ramen", "soup", "stew", "chowder", "noodle", "broth", "bowl", "rice")):
+        # Steaming hot bowl + chopsticks
+        c.fill_ellipse(128, 148, 66, 44, (242, 240, 234, 255))
+        c.fill_rounded_rect(64, 106, 192, 154, 12, (242, 240, 234, 255))
+        broth = (196, 118, 48) if "pho" in k or "ramen" in k else ((232, 184, 62) if "corn" in k else (228, 222, 204))
+        c.fill_ellipse(128, 118, 58, 24, rgba(broth))
+        c.fill_circle(106, 118, 12, (238, 236, 224, 255))
+        c.fill_circle(106, 118, 6, (242, 164, 42, 255))
+        c.fill_circle(144, 114, 10, (68, 168, 76, 255))
+        c.fill_capsule(96, 78, 192, 98, 4.0, (132, 78, 42, 255))
+        c.fill_capsule(98, 64, 194, 88, 4.0, (132, 78, 42, 255))
+    elif any(x in k for x in ("burger", "sandwich", "banhmi", "sub", "slider")):
+        # Layered burger / sandwich
+        c.fill_ellipse(128, 98, 56, 28, (226, 152, 64, 255))
+        c.fill_rounded_rect(72, 114, 184, 130, 8, (74, 186, 76, 255))
+        c.fill_rounded_rect(74, 128, 182, 146, 8, (112, 54, 34, 255))
+        c.fill_rounded_rect(76, 142, 180, 154, 6, (246, 198, 52, 255))
+        c.fill_rounded_rect(74, 154, 182, 178, 14, (218, 146, 62, 255))
+        for sx in (104, 128, 152):
+            c.fill_circle(sx, 86, 3.5, (255, 244, 206, 255))
+    elif any(x in k for x in ("pizza", "pie", "tart", "cake", "pancake")):
+        if "pancake" in k:
+            for py in (154, 132, 110):
+                c.fill_ellipse(128, py, 56, 20, (216, 144, 58, 255))
+            c.fill_rounded_rect(112, 92, 144, 110, 4, (252, 224, 92, 255))
+        else:
+            c.fill_polygon([(128, 62), (192, 182), (64, 182)], (232, 168, 72, 255))
+            c.fill_polygon([(128, 74), (180, 170), (76, 170)], (246, 208, 86, 255))
+            for px, py in ((128, 112), (108, 146), (146, 148)):
+                c.fill_circle(px, py, 11, (206, 52, 48, 255))
+    elif any(x in k for x in ("taco", "burrito", "gyoza", "dumpling", "empanada")):
+        c.fill_ellipse(128, 146, 62, 42, (238, 192, 86, 255))
+        c.fill_rounded_rect(64, 144, 192, 194, 8, rgba(bot_rgb))
+        c.fill_circle(98, 128, 12, (74, 182, 76, 255))
+        c.fill_circle(128, 122, 13, (218, 62, 54, 255))
+        c.fill_circle(158, 128, 12, (246, 208, 66, 255))
+        c.fill_arc(128, 154, 58, 14.0, 190, 350, (232, 178, 74, 255))
+    elif any(x in k for x in ("sushi", "sashimi", "roll", "nigiri")):
+        c.fill_rounded_rect(54, 96, 202, 174, 14, (62, 44, 34, 255))
+        for rx in (92, 164):
+            c.fill_rounded_rect(rx - 24, 114, rx + 24, 156, 14, w)
+            c.fill_rounded_rect(rx - 22, 108, rx + 22, 132, 10, (242, 112, 74, 255))
+    else:
+        # Gourmet plated entree (steak, seabass, prawns, pasta, fries, wings, etc.)
+        c.fill_circle(128, 132, 68, w)
+        c.stroke_circle(128, 132, 54, 4.0, plate_rim)
+        entree_col = (232, 112, 68) if any(x in k for x in ("prawn", "shrimp", "lobster", "crab", "salmon")) else (
+            (142, 76, 44) if any(x in k for x in ("steak", "beef", "ribs", "pork", "lamb", "wings")) else (
+            (236, 192, 72) if any(x in k for x in ("fries", "pasta", "mac", "risotto", "carbonara")) else (
+            (196, 152, 86) if h_val % 2 == 0 else (218, 134, 72))))
+        c.fill_ellipse(124, 134, 42, 26, rgba(entree_col))
+        c.fill_circle(154, 114, 14, (74, 178, 82, 255))
+        c.fill_circle(102, 112, 10, (242, 206, 68, 255))
+    return c
+
+
+# ---------------------------------------------------------------------------
+# 8. VEHICLE ICONS (22)
+# ---------------------------------------------------------------------------
+
+VEH_CAT_COLORS: Dict[str, Tuple[RGB, RGB, RGB]] = {
+    "personal_board": ((228, 118, 42), (146, 62, 22), (255, 224, 112)),
+    "personal_micro": ((42, 168, 138), (22, 98, 86), (156, 248, 226)),
+    "two_wheeler": ((214, 58, 72), (128, 28, 42), (255, 198, 112)),
+    "passenger": ((56, 118, 196), (28, 62, 118), (178, 218, 255)),
+    "commercial": ((196, 152, 42), (118, 84, 18), (255, 238, 146)),
+    "maritime": ((28, 124, 176), (14, 66, 106), (146, 236, 252)),
+    "aviation": ((86, 96, 128), (44, 50, 74), (242, 196, 78)),
+}
+
+
+def render_vehicle_icon(asset_id: str, veh_meta: Optional[dict]) -> Canvas:
+    c = Canvas()
+    cat = (veh_meta or {}).get("category", "passenger")
+    top_rgb, bot_rgb, acc_rgb = VEH_CAT_COLORS.get(cat, VEH_CAT_COLORS["passenger"])
+    h_val = int(hashlib.md5(asset_id.encode()).hexdigest()[:8], 16)
+
+    c.fill_rounded_rect(22, 26, 234, 238, 34, (0, 0, 0, 78))
+    c.fill_rounded_rect(20, 20, 236, 236, 34, rgba(top_rgb), rgba(bot_rgb))
+    c.fill_rounded_rect(30, 30, 226, 226, 26, (16, 22, 32, 115))
+    c.stroke_rounded_rect(24, 24, 232, 232, 32, 5.0, rgba(acc_rgb, 195))
+
+    k = asset_id.lower()
+    w = (242, 246, 252, 255)
+    dark = (22, 26, 34, 255)
+    glass = (128, 212, 246, 235)
+    tire = (30, 34, 42, 255)
+    rim = (198, 208, 222, 255)
+
+    body_cols = [(228, 68, 64), (58, 142, 228), (242, 192, 52), (236, 240, 246), (52, 176, 112), (168, 86, 218)]
+    body = (246, 198, 42) if "taxi" in k else (
+        (68, 76, 88) if "armored" in k else (
+        (228, 52, 62) if "sports" in k else (
+        (46, 52, 64) if "luxury" in k else (
+        (168, 34, 58) if "faction" in k else body_cols[h_val % len(body_cols)]))))
+
+    if "skateboard" in k:
+        c.fill_capsule(62, 148, 194, 116, 12.0, rgba(body))
+        c.fill_circle(92, 156, 12, (248, 204, 62, 255))
+        c.fill_circle(166, 138, 12, (248, 204, 62, 255))
+    elif "scooter" in k:
+        c.fill_capsule(74, 166, 172, 166, 7.0, rgba(body))
+        c.fill_capsule(166, 166, 152, 76, 6.0, rim)
+        c.fill_capsule(136, 76, 168, 76, 5.5, dark)
+        c.fill_circle(80, 174, 14, tire)
+        c.fill_circle(172, 174, 14, tire)
+    elif "bicycle" in k or "ebike" in k:
+        c.stroke_circle(82, 160, 26, 7.0, tire)
+        c.stroke_circle(174, 160, 26, 7.0, tire)
+        c.stroke_polygon([(82, 160), (118, 114), (160, 114), (174, 160), (124, 160)], 6.5, rgba(body), closed=True)
+        c.fill_capsule(110, 102, 128, 102, 5.0, dark)
+        c.fill_capsule(156, 98, 174, 98, 5.0, dark)
+        if "ebike" in k:
+            c.fill_rounded_rect(116, 126, 152, 146, 5, (76, 242, 156, 255))
+    elif "moped" in k or "motorcycle" in k:
+        c.fill_circle(82, 162, 24, tire)
+        c.fill_circle(82, 162, 11, rim)
+        c.fill_circle(174, 162, 24, tire)
+        c.fill_circle(174, 162, 11, rim)
+        c.fill_polygon([(74, 142), (118, 108), (164, 112), (176, 146), (118, 158)], rgba(body))
+        c.fill_capsule(148, 108, 164, 88, 5.5, rim)
+        c.fill_circle(182, 118, 8, (255, 242, 156, 255))
+    elif "helicopter" in k:
+        c.fill_capsule(52, 74, 204, 74, 5.0, w)
+        c.fill_capsule(128, 74, 128, 98, 6.0, rim)
+        c.fill_ellipse(134, 126, 48, 28, rgba(body))
+        c.fill_ellipse(152, 122, 24, 18, glass)
+        c.fill_capsule(54, 116, 94, 126, 8.0, rgba(body))
+        c.fill_circle(54, 116, 14, rim)
+        c.fill_capsule(94, 168, 178, 168, 5.0, rim)
+        c.fill_capsule(114, 152, 114, 168, 4.0, rim)
+        c.fill_capsule(158, 152, 158, 168, 4.0, rim)
+    elif any(x in k for x in ("boat", "trawler")):
+        # Maritime vessel + wave
+        hull = [(52, 134), (204, 134), (186, 170), (70, 170)]
+        c.fill_polygon(hull, rgba(body))
+        if "trawler" in k:
+            c.fill_rounded_rect(78, 88, 134, 136, 8, w)
+            c.fill_rounded_rect(92, 98, 122, 118, 4, glass)
+            c.fill_capsule(148, 66, 148, 134, 4.5, rim)
+        elif "speedboat" in k:
+            c.fill_polygon([(104, 112), (162, 112), (184, 136), (92, 136)], glass)
+        else:
+            c.fill_rounded_rect(98, 108, 158, 134, 6, w)
+        c.fill_arc(128, 198, 64, 7.0, 210, 330, (146, 236, 255, 225))
+    elif any(x in k for x in ("bus", "boxtruck", "van", "armored")):
+        if "boxtruck" in k:
+            c.fill_rounded_rect(54, 82, 148, 158, 8, w)
+            c.fill_rounded_rect(152, 104, 202, 158, 10, rgba(body))
+            c.fill_rounded_rect(166, 112, 194, 134, 4, glass)
+        else:
+            c.fill_rounded_rect(54, 88, 202, 162, 14, rgba(body))
+            win_y1 = 130 if "bus" in k else 128
+            for wx in (66, 100, 134, 168):
+                if "van" in k and wx < 130:
+                    continue
+                c.fill_rounded_rect(wx, 100, wx + 26, win_y1, 4, glass)
+        c.fill_circle(88, 166, 20, tire)
+        c.fill_circle(88, 166, 9, rim)
+        c.fill_circle(172, 166, 20, tire)
+        c.fill_circle(172, 166, 9, rim)
+    elif "pickup" in k:
+        c.fill_rounded_rect(56, 122, 200, 160, 10, rgba(body))
+        c.fill_polygon([(112, 92), (168, 92), (184, 126), (112, 126)], rgba(body))
+        c.fill_rounded_rect(122, 100, 164, 122, 4, glass)
+        c.fill_circle(88, 164, 20, tire)
+        c.fill_circle(88, 164, 9, rim)
+        c.fill_circle(172, 164, 20, tire)
+        c.fill_circle(172, 164, 9, rim)
+    else:
+        # Car silhouettes (sedan, hatchback, suv, sports, luxury, taxi, faction custom)
+        roof_y = 86 if "suv" in k else (100 if "sports" in k else 92)
+        c.fill_rounded_rect(52, 124, 204, 162, 14, rgba(body))
+        c.fill_polygon([(76, 126), (98, roof_y), (166, roof_y), (186, 126)], rgba(body))
+        c.fill_polygon([(88, 124), (104, roof_y + 8), (160, roof_y + 8), (174, 124)], glass)
+        if "taxi" in k:
+            c.fill_rounded_rect(114, 78, 142, 92, 4, (255, 255, 255, 255))
+            for cx in range(72, 184, 24):
+                c.fill_rounded_rect(cx, 138, cx + 12, 148, 2, dark)
+        if "sports" in k or "faction" in k:
+            c.fill_polygon([(50, 114), (66, 114), (72, 126), (56, 126)], dark)
+        c.fill_circle(88, 164, 20, tire)
+        c.fill_circle(88, 164, 9, rim)
+        c.fill_circle(170, 164, 20, tire)
+        c.fill_circle(170, 164, 9, rim)
+        c.fill_circle(198, 138, 6, (255, 244, 168, 255))
+    return c
+
+
+# ---------------------------------------------------------------------------
+# 9. CLOTHING & ACCESSORY ICONS (98)
+# ---------------------------------------------------------------------------
+
+CLOTH_SLOT_BG: Dict[str, Tuple[RGB, RGB]] = {
+    "top": ((72, 84, 132), (38, 44, 76)),
+    "bottom": ((56, 86, 116), (28, 46, 68)),
+    "shoes": ((112, 74, 54), (62, 38, 28)),
+    "hat": ((118, 68, 112), (64, 34, 62)),
+    "glasses": ((48, 112, 124), (24, 62, 72)),
+    "bag": ((124, 92, 48), (68, 48, 24)),
+    "accessory": ((132, 98, 42), (72, 52, 20)),
+}
+
+FABRIC_SWATCHES: List[RGB] = [
+    (218, 72, 76), (62, 138, 218), (68, 178, 112), (236, 184, 58),
+    (168, 88, 214), (232, 124, 56), (78, 92, 112), (228, 232, 240),
+    (46, 52, 64), (176, 112, 76), (54, 186, 196), (218, 92, 152),
+]
+
+
+def render_clothing_icon(asset_id: str, cloth_meta: Optional[dict]) -> Canvas:
+    c = Canvas()
+    k = asset_id.lower()
+    slot = (cloth_meta or {}).get("slot", "")
+    if not slot:
+        for s in ("top", "bottom", "shoes", "hat", "glasses", "bag", "accessory"):
+            if s in k:
+                slot = s
+                break
+        slot = slot or "top"
+
+    h_val = int(hashlib.md5(asset_id.encode()).hexdigest()[:8], 16)
+    top_rgb, bot_rgb = CLOTH_SLOT_BG.get(slot, CLOTH_SLOT_BG["top"])
+    main_rgb = FABRIC_SWATCHES[h_val % len(FABRIC_SWATCHES)]
+    trim_rgb = FABRIC_SWATCHES[(h_val >> 5) % len(FABRIC_SWATCHES)]
+    if trim_rgb == main_rgb:
+        trim_rgb = lighten(main_rgb, 0.45)
+
+    c.fill_rounded_rect(22, 26, 234, 238, 36, (0, 0, 0, 74))
+    c.fill_rounded_rect(20, 20, 236, 236, 36, rgba(top_rgb), rgba(bot_rgb))
+    c.stroke_rounded_rect(24, 24, 232, 232, 34, 5.0, rgba(lighten(main_rgb, 0.3), 180))
+
+    dark = (24, 28, 36, 255)
+    if slot == "top":
+        shirt = [(88, 66), (168, 66), (202, 108), (178, 134), (164, 120), (164, 194), (92, 194), (92, 120), (78, 134), (54, 108)]
+        c.fill_polygon(shirt, rgba(main_rgb))
+        c.fill_circle(128, 68, 18, rgba(bot_rgb))
+        if h_val % 3 == 0:
+            c.fill_rounded_rect(92, 128, 164, 144, 4, rgba(trim_rgb))
+        elif h_val % 3 == 1:
+            c.fill_capsule(128, 84, 128, 192, 3.5, rgba(trim_rgb))
+        else:
+            c.fill_rounded_rect(134, 104, 154, 124, 4, rgba(trim_rgb))
+    elif slot == "bottom":
+        pants = [(82, 66), (174, 66), (182, 194), (144, 194), (128, 128), (112, 194), (74, 194)]
+        c.fill_polygon(pants, rgba(main_rgb))
+        c.fill_rounded_rect(82, 66, 174, 82, 4, rgba(darken(main_rgb, 0.72)))
+        c.fill_rounded_rect(120, 66, 136, 82, 3, rgba(trim_rgb))
+    elif slot == "shoes":
+        c.fill_rounded_rect(64, 122, 196, 166, 18, rgba(main_rgb))
+        c.fill_rounded_rect(64, 92, 128, 142, 14, rgba(main_rgb))
+        c.fill_rounded_rect(60, 156, 200, 174, 8, (242, 244, 248, 255))
+        c.fill_capsule(124, 114, 152, 132, 4.5, rgba(trim_rgb))
+    elif slot == "hat":
+        if h_val % 2 == 0:
+            c.fill_ellipse(128, 124, 52, 38, rgba(main_rgb))
+            c.fill_rounded_rect(76, 134, 202, 154, 8, rgba(darken(main_rgb, 0.78)))
+            c.fill_circle(128, 112, 10, rgba(trim_rgb))
+        else:
+            c.fill_rounded_rect(84, 82, 172, 138, 16, rgba(main_rgb))
+            c.fill_rounded_rect(54, 132, 202, 152, 8, rgba(darken(main_rgb, 0.8)))
+            c.fill_rounded_rect(84, 122, 172, 134, 3, rgba(trim_rgb))
+    elif slot == "glasses":
+        lens = (32, 38, 48, 235) if h_val % 2 == 0 else (118, 214, 246, 185)
+        c.fill_rounded_rect(56, 102, 118, 152, 14, lens)
+        c.fill_rounded_rect(138, 102, 200, 152, 14, lens)
+        c.stroke_rounded_rect(56, 102, 118, 152, 14, 7.0, rgba(main_rgb))
+        c.stroke_rounded_rect(138, 102, 200, 152, 14, 7.0, rgba(main_rgb))
+        c.fill_capsule(118, 120, 138, 120, 4.5, rgba(main_rgb))
+    elif slot == "bag":
+        c.stroke_circle(128, 86, 24, 10.0, rgba(trim_rgb))
+        c.fill_rounded_rect(66, 94, 190, 192, 20, rgba(main_rgb))
+        c.fill_rounded_rect(82, 132, 174, 174, 10, rgba(darken(main_rgb, 0.76)))
+        c.fill_rounded_rect(118, 124, 138, 142, 4, rgba(trim_rgb))
+    else:
+        # Watch / chain / pendant accessory
+        if h_val % 2 == 0:
+            c.fill_rounded_rect(108, 56, 148, 200, 10, rgba(darken(main_rgb, 0.72)))
+            c.fill_circle(128, 128, 36, (238, 202, 78, 255))
+            c.fill_circle(128, 128, 28, (246, 248, 252, 255))
+            c.fill_capsule(128, 128, 128, 108, 3.0, dark)
+            c.fill_capsule(128, 128, 144, 128, 3.0, dark)
+        else:
+            c.stroke_circle(128, 116, 42, 8.0, (242, 204, 78, 255))
+            c.fill_polygon([(128, 144), (150, 168), (128, 192), (106, 168)], rgba(main_rgb))
+    return c
+
+
+# ---------------------------------------------------------------------------
 # Worker Entry Point & Parallel Batch Runner
 # ---------------------------------------------------------------------------
 
-def _generate_one(task: Tuple[str, str, str, Optional[dict], Optional[dict], Optional[dict], Optional[dict]]) -> Tuple[str, int]:
-    asset_id, category, out_rel, item_meta, mch_meta, npc_meta, worker_meta = task
+def _generate_one(
+    task: Tuple[
+        str, str, str,
+        Optional[dict], Optional[dict], Optional[dict], Optional[dict],
+        Optional[dict], Optional[dict], Optional[dict], Optional[dict],
+    ]
+) -> Tuple[str, int]:
+    (
+        asset_id, category, out_rel,
+        item_meta, mch_meta, npc_meta, worker_meta,
+        fish_meta, food_meta, veh_meta, cloth_meta,
+    ) = task
     out_path = ROOT / out_rel
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -1379,12 +1938,20 @@ def _generate_one(task: Tuple[str, str, str, Optional[dict], Optional[dict], Opt
         canvas = render_app_icon(asset_id)
     elif asset_id.startswith("ICO_Crest_") or category == "crest":
         canvas = render_faction_crest(asset_id)
-    elif asset_id.startswith("ICO_Item_"):
-        canvas = render_item_icon(asset_id, item_meta)
+    elif asset_id.startswith("ICO_Portrait_") or category in ("portrait", "icon_portrait"):
+        canvas = render_portrait(asset_id, npc_meta, worker_meta)
+    elif asset_id.startswith("ICO_Fish_"):
+        canvas = render_fish_icon(asset_id, fish_meta)
+    elif asset_id.startswith("ICO_Food_") or category == "icon_food":
+        canvas = render_food_icon(asset_id, food_meta)
+    elif asset_id.startswith("ICO_Veh_") or category == "icon_vehicle":
+        canvas = render_vehicle_icon(asset_id, veh_meta)
+    elif asset_id.startswith("ICO_Cloth_") or category == "icon_clothing":
+        canvas = render_clothing_icon(asset_id, cloth_meta)
     elif asset_id.startswith("ICO_Mch_"):
         canvas = render_machine_icon(asset_id, mch_meta)
-    elif asset_id.startswith("ICO_Portrait_") or category == "portrait":
-        canvas = render_portrait(asset_id, npc_meta, worker_meta)
+    elif asset_id.startswith("ICO_Item_"):
+        canvas = render_item_icon(asset_id, item_meta)
     else:
         canvas = render_item_icon(asset_id, item_meta)
 
@@ -1393,7 +1960,10 @@ def _generate_one(task: Tuple[str, str, str, Optional[dict], Optional[dict], Opt
     return (out_rel, len(png_bytes))
 
 
-def load_metadata() -> Tuple[Dict[str, dict], Dict[str, dict], Dict[str, dict], Dict[str, dict]]:
+def load_metadata() -> Tuple[
+    Dict[str, dict], Dict[str, dict], Dict[str, dict], Dict[str, dict],
+    Dict[str, dict], Dict[str, dict], Dict[str, dict], Dict[str, dict],
+]:
     items = json.loads((DATA_DIR / "items.json").read_text(encoding="utf-8")).get("items", [])
     items_by_icon = {i["iconId"]: i for i in items if "iconId" in i}
 
@@ -1406,7 +1976,40 @@ def load_metadata() -> Tuple[Dict[str, dict], Dict[str, dict], Dict[str, dict], 
     workers = json.loads((DATA_DIR / "workers.json").read_text(encoding="utf-8")).get("visualVariants", [])
     workers_by_icon = {w["portraitIconId"]: w for w in workers if "portraitIconId" in w}
 
-    return items_by_icon, mchs_by_icon, npcs_by_icon, workers_by_icon
+    fish_by_icon: Dict[str, dict] = {}
+    fish_path = DATA_DIR / "fish.json"
+    if fish_path.is_file():
+        for fi in json.loads(fish_path.read_text(encoding="utf-8")).get("fish", []):
+            if "iconId" in fi:
+                fish_by_icon[fi["iconId"]] = fi
+
+    foods_by_icon: Dict[str, dict] = {}
+    foods_path = DATA_DIR / "foods.json"
+    if foods_path.is_file():
+        for fd in json.loads(foods_path.read_text(encoding="utf-8")).get("dishes", []):
+            if "iconId" in fd:
+                foods_by_icon[fd["iconId"]] = fd
+
+    vehs_by_icon: Dict[str, dict] = {}
+    vehs_path = DATA_DIR / "vehicles.json"
+    if vehs_path.is_file():
+        for vh in json.loads(vehs_path.read_text(encoding="utf-8")).get("vehicles", []):
+            if "iconId" in vh:
+                vehs_by_icon[vh["iconId"]] = vh
+
+    cloth_by_icon: Dict[str, dict] = {}
+    cloth_path = DATA_DIR / "clothing.json"
+    if cloth_path.is_file():
+        cloth_data = json.loads(cloth_path.read_text(encoding="utf-8"))
+        for slot_list in ("tops", "bottoms", "shoes", "hats", "glasses", "bags", "accessories"):
+            for cl in cloth_data.get(slot_list, []):
+                if isinstance(cl, dict) and "iconId" in cl:
+                    cloth_by_icon[cl["iconId"]] = cl
+
+    return (
+        items_by_icon, mchs_by_icon, npcs_by_icon, workers_by_icon,
+        fish_by_icon, foods_by_icon, vehs_by_icon, cloth_by_icon,
+    )
 
 
 def verify_png(path: Path) -> Tuple[bool, str]:
@@ -1429,31 +2032,48 @@ def verify_png(path: Path) -> Tuple[bool, str]:
 
 def main() -> int:
     t0 = time.perf_counter()
-    items_by_icon, mchs_by_icon, npcs_by_icon, workers_by_icon = load_metadata()
+    force = "--force" in sys.argv
+    (
+        items_by_icon, mchs_by_icon, npcs_by_icon, workers_by_icon,
+        fish_by_icon, foods_by_icon, vehs_by_icon, cloth_by_icon,
+    ) = load_metadata()
 
-    with CSV_PATH.open("r", encoding="utf-8", newline="") as f:
-        rows = [r for r in csv.DictReader(f) if "Art/Icons/" in r["outputPath"]]
+    with CSV_PATH.open("r", encoding="utf-8-sig", newline="") as f:
+        rows = [r for r in csv.DictReader(f) if "Art/Icons/" in r.get("outputPath", "")]
 
-    tasks = [
-        (
-            r["assetId"],
-            r["category"],
-            r["outputPath"],
-            items_by_icon.get(r["assetId"]),
-            mchs_by_icon.get(r["assetId"]),
-            npcs_by_icon.get(r["assetId"]),
-            workers_by_icon.get(r["assetId"]),
+    tasks = []
+    preserved = 0
+    for r in rows:
+        out_path = ROOT / r["outputPath"]
+        if not force and r.get("status") == "ready" and verify_png(out_path)[0]:
+            preserved += 1
+            continue
+        aid = r["assetId"]
+        tasks.append(
+            (
+                aid,
+                r["category"],
+                r["outputPath"],
+                items_by_icon.get(aid),
+                mchs_by_icon.get(aid),
+                npcs_by_icon.get(aid),
+                workers_by_icon.get(aid),
+                fish_by_icon.get(aid),
+                foods_by_icon.get(aid),
+                vehs_by_icon.get(aid),
+                cloth_by_icon.get(aid),
+            )
         )
-        for r in rows
-    ]
 
     workers = max(1, min(os.cpu_count() or 4, 16))
-    print(f"[generate_icons] Generating {len(tasks)} 256x256 RGBA PNG icons using {workers} workers...")
+    print(f"[generate_icons] Generating {len(tasks)} pending/missing 256x256 RGBA PNG icons "
+          f"(preserving {preserved} valid ready icons) using {workers} workers...")
 
     total_bytes = 0
-    with ProcessPoolExecutor(max_workers=workers) as ex:
-        for out_rel, nbytes in ex.map(_generate_one, tasks, chunksize=4):
-            total_bytes += nbytes
+    if tasks:
+        with ProcessPoolExecutor(max_workers=workers) as ex:
+            for out_rel, nbytes in ex.map(_generate_one, tasks, chunksize=4):
+                total_bytes += nbytes
 
     # Verify 100% of Icons/ rows
     failures = []
@@ -1464,8 +2084,8 @@ def main() -> int:
             failures.append((r["assetId"], r["outputPath"], info))
 
     dt = time.perf_counter() - t0
-    print(f"[generate_icons] Completed {len(rows) - len(failures)}/{len(rows)} valid 256x256 RGBA PNGs "
-          f"({total_bytes / 1024:.1f} KB total) in {dt:.2f}s.")
+    print(f"[generate_icons] Verified {len(rows) - len(failures)}/{len(rows)} valid 256x256 RGBA PNGs "
+          f"(generated {len(tasks)}, {total_bytes / 1024:.1f} KB new) in {dt:.2f}s.")
     if failures:
         for fid, fpath, finfo in failures[:20]:
             print(f"  FAIL: {fid} ({fpath}): {finfo}", file=sys.stderr)

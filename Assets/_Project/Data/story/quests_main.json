@@ -1,0 +1,2680 @@
+{
+  "version": "5.0.0",
+  "totalMainQuests": 48,
+  "entryQuestId": "M01",
+  "finaleQuestId": "M48",
+  "majorChoiceCount": 12,
+  "quests": [
+    {
+      "id": "M01",
+      "day": 1,
+      "act": "prologue",
+      "titleKey": "quest.main.m01.title",
+      "titleEn": "Inherited Debt",
+      "titleVi": "Thừa Kế Đống Nợ",
+      "summaryKey": "quest.main.m01.summary",
+      "summaryEn": "Claim the keys to Uncle Tam's leaky Maple Suburbs garage in the rain, master the 8-slot hotbar & 3D phone, and uncover the Meridian Ledger cover plus a $15,000 Valdoro debt note.",
+      "summaryVi": "Nhận chìa khóa gara Ngoại ô Cây Phong trong đêm mưa, làm quen hotbar 8 ô và điện thoại 3D, tìm thấy Bìa Sổ Cái Meridian cùng giấy vay nóng $15,000 của gia tộc Valdoro.",
+      "prerequisiteQuestIds": [],
+      "nextQuestIds": [
+        "M02"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day1_garage",
+      "objectives": [
+        {
+          "id": "m01_obj1",
+          "type": "reach_location",
+          "location": "maple_suburbs",
+          "target": "loc_starter_garage",
+          "descKey": "quest.main.m01.obj1"
+        },
+        {
+          "id": "m01_obj2",
+          "type": "interact",
+          "location": "maple_suburbs",
+          "target": "prop_garage_floorboard",
+          "descKey": "quest.main.m01.obj2"
+        },
+        {
+          "id": "m01_obj3",
+          "type": "use_phone",
+          "location": "maple_suburbs",
+          "target": "app_messages",
+          "descKey": "quest.main.m01.obj3"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 500,
+        "dirtyCash": 0,
+        "fame": 2,
+        "items": [
+          "item_meridian_ledger_cover"
+        ]
+      },
+      "unlocksDistricts": [
+        "maple_suburbs"
+      ],
+      "unlocksFeatures": [
+        "hotbar_8",
+        "phone_3d"
+      ]
+    },
+    {
+      "id": "M02",
+      "day": 1,
+      "act": "prologue",
+      "titleKey": "quest.main.m02.title",
+      "titleEn": "From Scratch",
+      "titleVi": "Tay Trắng Làm Nên",
+      "summaryKey": "quest.main.m02.summary",
+      "summaryEn": "Visit the Maple Garden Shop to buy Verdis seeds, soil, pots, and a watering can; complete the full soil-pour, seed, water, grow-lamp, harvest-trim, and packaging loop.",
+      "summaryVi": "Ghé Cửa hàng làm vườn mua hạt giống Verdis, đất, chậu, bình tưới; thực hành đủ mini-game đổ đất, gieo hạt, nạp nước tưới, lắp đèn, tỉa thu hoạch và đóng gói.",
+      "prerequisiteQuestIds": [
+        "M01"
+      ],
+      "nextQuestIds": [
+        "M03"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m02_obj1",
+          "type": "buy_items",
+          "location": "maple_suburbs",
+          "target": "shop_maple_garden",
+          "descKey": "quest.main.m02.obj1"
+        },
+        {
+          "id": "m02_obj2",
+          "type": "minigame",
+          "minigameId": "mg_soil_seed",
+          "location": "maple_suburbs",
+          "descKey": "quest.main.m02.obj2"
+        },
+        {
+          "id": "m02_obj3",
+          "type": "minigame",
+          "minigameId": "mg_watering",
+          "location": "maple_suburbs",
+          "descKey": "quest.main.m02.obj3"
+        },
+        {
+          "id": "m02_obj4",
+          "type": "minigame",
+          "minigameId": "mg_harvest_trim",
+          "location": "maple_suburbs",
+          "descKey": "quest.main.m02.obj4"
+        },
+        {
+          "id": "m02_obj5",
+          "type": "minigame",
+          "minigameId": "mg_packaging_seal",
+          "location": "maple_suburbs",
+          "descKey": "quest.main.m02.obj5"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 300,
+        "dirtyCash": 0,
+        "fame": 3,
+        "items": [
+          "item_verdis_seed_basic"
+        ]
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "verdis_growing",
+        "watering_can"
+      ]
+    },
+    {
+      "id": "M03",
+      "day": 1,
+      "act": "act_1",
+      "titleKey": "quest.main.m03.title",
+      "titleEn": "Knocking on Suburbia",
+      "titleVi": "Gõ Cửa Phố Ngoại Ô",
+      "summaryKey": "quest.main.m03.summary",
+      "summaryEn": "Learn 24h NPC schedules, knock on 4 Maple Suburbs doors to meet Danny, Fiona, and Gus, and win Street Haggle & sample pitches for your first cash.",
+      "summaryVi": "Học lịch sinh hoạt NPC, đi bộ gõ cửa 4 nhà đầu tiên gặp Danny, Fiona, Gus và chơi mini-game Chào hàng & Đưa mẫu thử kiếm những đồng tiền mặt đầu tiên.",
+      "prerequisiteQuestIds": [
+        "M02"
+      ],
+      "nextQuestIds": [
+        "M04"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_regulars_doorstep",
+      "objectives": [
+        {
+          "id": "m03_obj1",
+          "type": "knock_door",
+          "location": "maple_suburbs",
+          "npcId": "npc_hero_danny",
+          "descKey": "quest.main.m03.obj1"
+        },
+        {
+          "id": "m03_obj2",
+          "type": "minigame",
+          "minigameId": "mg_street_haggle",
+          "npcId": "npc_hero_fiona",
+          "descKey": "quest.main.m03.obj2"
+        },
+        {
+          "id": "m03_obj3",
+          "type": "serve_customers",
+          "location": "maple_suburbs",
+          "count": 4,
+          "npcId": "npc_hero_gus",
+          "descKey": "quest.main.m03.obj3"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 1200,
+        "fame": 5,
+        "trust": {
+          "npc_hero_danny": 15,
+          "npc_hero_fiona": 15,
+          "npc_hero_gus": 15
+        }
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "door_knocking",
+        "contacts_schedule"
+      ]
+    },
+    {
+      "id": "M04",
+      "day": 1,
+      "act": "act_1",
+      "titleKey": "quest.main.m04.title",
+      "titleEn": "The Mechanic in the Alley",
+      "titleVi": "Gã Thợ Máy Trong Hẻm",
+      "summaryKey": "quest.main.m04.summary",
+      "summaryEn": "Meet Hùng Máy in Tin Town, repair the old scooter (learning mount-only vehicle speed & basket storage), and run your first SMS -> Pay Depot -> Pickup Depot order.",
+      "summaryVi": "Gặp Hùng Máy tại Xóm Tôn, sửa chiếc scooter cũ (lên xe mới có tốc độ + giỏ xe) và thực hành luồng đặt hàng SMS -> Depo Trả -> Depo Giao.",
+      "prerequisiteQuestIds": [
+        "M03"
+      ],
+      "nextQuestIds": [
+        "M05"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day1_garage",
+      "objectives": [
+        {
+          "id": "m04_obj1",
+          "type": "talk_npc",
+          "location": "tin_slums",
+          "npcId": "npc_fixer_hung",
+          "descKey": "quest.main.m04.obj1"
+        },
+        {
+          "id": "m04_obj2",
+          "type": "mount_vehicle",
+          "location": "tin_slums",
+          "target": "veh_scooter_old",
+          "descKey": "quest.main.m04.obj2"
+        },
+        {
+          "id": "m04_obj3",
+          "type": "complete_depot_order",
+          "location": "tin_slums",
+          "target": "depot_pay_pickup_tutorial",
+          "descKey": "quest.main.m04.obj3"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 500,
+        "dirtyCash": 0,
+        "fame": 6,
+        "trust": {
+          "npc_fixer_hung": 25
+        },
+        "items": [
+          "veh_scooter_old"
+        ]
+      },
+      "unlocksDistricts": [
+        "tin_slums"
+      ],
+      "unlocksFeatures": [
+        "sms_two_depots",
+        "vehicles_t1"
+      ]
+    },
+    {
+      "id": "M05",
+      "day": 1,
+      "act": "act_1",
+      "titleKey": "quest.main.m05.title",
+      "titleEn": "The Blue Mist Formula",
+      "titleVi": "Công Thức Sương Lam",
+      "summaryKey": "quest.main.m05.summary",
+      "summaryEn": "Install a Mixing Station and craft your first signature branded batch above 85% purity — creating a Breaking Bad moment that makes Maple Suburbs obsessed.",
+      "summaryVi": "Mua Bàn pha công thức (Mixing Station), tự tay pha mẻ sản phẩm thương hiệu đầu tiên đạt >85% chất lượng khiến khách hàng phát cuồng.",
+      "prerequisiteQuestIds": [
+        "M04"
+      ],
+      "nextQuestIds": [
+        "M06"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m05_obj1",
+          "type": "place_machine",
+          "location": "maple_suburbs",
+          "target": "mch_mixing_station_t1",
+          "descKey": "quest.main.m05.obj1"
+        },
+        {
+          "id": "m05_obj2",
+          "type": "minigame",
+          "minigameId": "mg_mixing_station",
+          "qualityMin": 0.85,
+          "descKey": "quest.main.m05.obj2"
+        },
+        {
+          "id": "m05_obj3",
+          "type": "name_brand",
+          "location": "maple_suburbs",
+          "descKey": "quest.main.m05.obj3"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 2200,
+        "fame": 10
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "mixing_station",
+        "brand_naming"
+      ]
+    },
+    {
+      "id": "M06",
+      "day": 1,
+      "act": "act_1",
+      "titleKey": "quest.main.m06.title",
+      "titleEn": "First Night Drop",
+      "titleVi": "Mẻ Giao Đêm Đầu Tiên",
+      "summaryKey": "quest.main.m06.summary",
+      "summaryEn": "Fulfill three rush evening orders of your signature Blue Mist via Drop Box and clear your garage shelves before Valdoro's collectors arrive.",
+      "summaryVi": "Hoàn thành 3 đơn giao tối của dòng Sương Lam qua Drop Box và dọn gọn gara trước khi người của nhà Valdoro tới gõ cửa.",
+      "prerequisiteQuestIds": [
+        "M05"
+      ],
+      "nextQuestIds": [
+        "M07"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m06_obj1",
+          "type": "deliver_batch",
+          "location": "maple_suburbs",
+          "count": 3,
+          "descKey": "quest.main.m06.obj1"
+        },
+        {
+          "id": "m06_obj2",
+          "type": "stash_cash",
+          "location": "maple_suburbs",
+          "target": "prop_garage_safe",
+          "descKey": "quest.main.m06.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 2500,
+        "fame": 6
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M07",
+      "day": 1,
+      "act": "act_1",
+      "titleKey": "quest.main.m07.title",
+      "titleEn": "Knock at Midnight",
+      "titleVi": "Tiếng Gõ Lúc Nửa Đêm",
+      "summaryKey": "quest.main.m07.summary",
+      "summaryEn": "Lucia Valdoro's enforcers pound on the garage door demanding the first $3,000 installment. Afterward, uncover Meridian Ledger Page #01 hidden in the spare tire naming Lt. Dale Kruger.",
+      "summaryVi": "Đàn em Lucia Valdoro tới đập cửa gara đòi trả góp đợt 1. Ngay sau đó nhóm tìm thấy Trang Sổ Cái #01 giấu trong lốp dự phòng ghi tên Trung uý Dale Kruger và lời nhắn Chú Tám.",
+      "prerequisiteQuestIds": [
+        "M06"
+      ],
+      "nextQuestIds": [
+        "M08"
+      ],
+      "isSetPiece": true,
+      "isCliffhanger": true,
+      "dialogueId": "dlg_day1_garage",
+      "objectives": [
+        {
+          "id": "m07_obj1",
+          "type": "survive_encounter",
+          "location": "maple_suburbs",
+          "npcId": "npc_hero_lucia_valdoro",
+          "descKey": "quest.main.m07.obj1"
+        },
+        {
+          "id": "m07_obj2",
+          "type": "collect_ledger_page",
+          "location": "maple_suburbs",
+          "target": "page_01",
+          "descKey": "quest.main.m07.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 0,
+        "fame": 12,
+        "items": [
+          "ledger_page_01"
+        ]
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M08",
+      "day": 2,
+      "act": "act_1",
+      "titleKey": "quest.main.m08.title",
+      "titleEn": "Green River Apartments",
+      "titleVi": "Chung Cư Sông Xanh",
+      "summaryKey": "quest.main.m08.summary",
+      "summaryEn": "Expand your doorstep network across 6 apartment blocks (100+ doors), log customer schedules in Contacts, and rent your first apartment/workshop with a Drop Box.",
+      "summaryVi": "Mở rộng mạng lưới bán hàng sang 6 block Chung cư Sông Xanh, dùng Danh bạ lưu lịch khách và thuê căn hộ/xưởng đầu tiên có Drop Box.",
+      "prerequisiteQuestIds": [
+        "M07"
+      ],
+      "nextQuestIds": [
+        "M09"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m08_obj1",
+          "type": "serve_customers",
+          "location": "green_river_apts",
+          "count": 6,
+          "descKey": "quest.main.m08.obj1"
+        },
+        {
+          "id": "m08_obj2",
+          "type": "rent_property",
+          "location": "green_river_apts",
+          "target": "prop_apt_s104",
+          "descKey": "quest.main.m08.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 3000,
+        "fame": 8
+      },
+      "unlocksDistricts": [
+        "green_river_apts"
+      ],
+      "unlocksFeatures": [
+        "drop_box_t1",
+        "real_estate_rental"
+      ]
+    },
+    {
+      "id": "M09",
+      "day": 2,
+      "act": "act_1",
+      "titleKey": "quest.main.m09.title",
+      "titleEn": "Neon Rats Territory",
+      "titleVi": "Lãnh Địa Chuột Neon",
+      "summaryKey": "quest.main.m09.summary",
+      "summaryEn": "Kiko 'Neon' Tanaka's street crew steals a stash from your Depot. Track their trail through barber Marcus 'Fade' Dubois in Old Town back to Tin Town.",
+      "summaryVi": "Đàn em Kiko 'Neon' Tanaka trộm hàng trong Depo của bạn. Lần theo tin đồn từ thợ cắt tóc Marcus 'Fade' tại Phố Cổ quay về Xóm Tôn.",
+      "prerequisiteQuestIds": [
+        "M08"
+      ],
+      "nextQuestIds": [
+        "M10"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m09_obj1",
+          "type": "inspect_depot",
+          "location": "green_river_apts",
+          "descKey": "quest.main.m09.obj1"
+        },
+        {
+          "id": "m09_obj2",
+          "type": "talk_npc",
+          "location": "old_town",
+          "npcId": "npc_hero_marcus_fade",
+          "descKey": "quest.main.m09.obj2"
+        },
+        {
+          "id": "m09_obj3",
+          "type": "reach_location",
+          "location": "tin_slums",
+          "target": "loc_tin_warehouse",
+          "descKey": "quest.main.m09.obj3"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 1500,
+        "fame": 6,
+        "trust": {
+          "npc_hero_marcus_fade": 20
+        }
+      },
+      "unlocksDistricts": [
+        "old_town"
+      ],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M10",
+      "day": 2,
+      "act": "act_1",
+      "titleKey": "quest.main.m10.title",
+      "titleEn": "Tin Warehouse Showdown",
+      "titleVi": "Đụng Độ Nhà Kho Tôn",
+      "summaryKey": "quest.main.m10.summary",
+      "summaryEn": "Corner Kiko Tanaka mid-deal with counterfeit stock. Decide whether to spare him and split street distribution, or retaliate and seize his entire warehouse.",
+      "summaryVi": "Bắt sống Kiko khi đang giao dịch hàng giả. Quyết định tha và chia phần trăm phân phối hay trả đũa cướp toàn bộ kho hàng.",
+      "prerequisiteQuestIds": [
+        "M09"
+      ],
+      "nextQuestIds": [
+        "M11"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_factions_bosses",
+      "objectives": [
+        {
+          "id": "m10_obj1",
+          "type": "confront_npc",
+          "location": "tin_slums",
+          "npcId": "npc_boss_street",
+          "descKey": "quest.main.m10.obj1"
+        },
+        {
+          "id": "m10_obj2",
+          "type": "major_choice",
+          "choiceId": "choice_01_kiko_fate",
+          "descKey": "quest.main.m10.obj2"
+        }
+      ],
+      "majorChoiceId": "choice_01_kiko_fate",
+      "majorChoice": {
+        "id": "choice_01_kiko_fate",
+        "titleKey": "choice.01.title",
+        "options": [
+          {
+            "id": "spare_kiko",
+            "labelKey": "choice.01.opt_spare",
+            "setsFlags": [
+              "flag_kiko_ally"
+            ],
+            "reputation": {
+              "street_gang": 25
+            },
+            "trust": {
+              "npc_boss_street": 30
+            }
+          },
+          {
+            "id": "crush_kiko",
+            "labelKey": "choice.01.opt_crush",
+            "setsFlags": [
+              "flag_kiko_enemy"
+            ],
+            "reputation": {
+              "street_gang": -35
+            },
+            "trust": {
+              "npc_boss_street": -40
+            },
+            "bonusDirtyCash": 4000
+          }
+        ]
+      },
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 4500,
+        "fame": 14
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M11",
+      "day": 2,
+      "act": "act_1",
+      "titleKey": "quest.main.m11.title",
+      "titleEn": "Dry, Cure & Powder Line",
+      "titleVi": "Sấy, Ủ & Dây Chuyền Bột",
+      "summaryKey": "quest.main.m11.summary",
+      "summaryEn": "Unlock drying/curing and your second production chain (Powder / Energy Drink front), then buy your first Hatchback/Sedan with a 14–16 slot trunk.",
+      "summaryVi": "Mở khóa sấy, ủ và dây chuyền thứ 2 (Bột/Nước tăng lực vỏ bọc), mua xe ô tô đầu tiên có cốp 14–16 ô vận chuyển lô lớn.",
+      "prerequisiteQuestIds": [
+        "M10"
+      ],
+      "nextQuestIds": [
+        "M12"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m11_obj1",
+          "type": "minigame",
+          "minigameId": "mg_dry_flip",
+          "location": "green_river_apts",
+          "descKey": "quest.main.m11.obj1"
+        },
+        {
+          "id": "m11_obj2",
+          "type": "minigame",
+          "minigameId": "mg_cure_burp",
+          "location": "green_river_apts",
+          "descKey": "quest.main.m11.obj2"
+        },
+        {
+          "id": "m11_obj3",
+          "type": "buy_vehicle",
+          "location": "tin_slums",
+          "target": "veh_sedan_a",
+          "descKey": "quest.main.m11.obj3"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 1000,
+        "dirtyCash": 3500,
+        "fame": 10
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "powder_chain",
+        "curing_system",
+        "vehicle_trunk_storage"
+      ]
+    },
+    {
+      "id": "M12",
+      "day": 2,
+      "act": "act_1",
+      "titleKey": "quest.main.m12.title",
+      "titleEn": "Dress for Old Town",
+      "titleVi": "Trang Phục Phố Cổ",
+      "summaryKey": "quest.main.m12.summary",
+      "summaryEn": "Prepare for the Valdoro sit-down: tailor a sharp suit at Old Town Clothing and gather $15,000 debt payoff plus high-grade Blue Mist samples.",
+      "summaryVi": "Chuẩn bị trước bữa tối Valdoro: mua bộ vest lịch lãm tại tiệm đồ Phố Cổ và gom đủ $15,000 trả nợ kèm mẫu Sương Lam thượng hạng.",
+      "prerequisiteQuestIds": [
+        "M11"
+      ],
+      "nextQuestIds": [
+        "M13"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m12_obj1",
+          "type": "buy_clothing",
+          "location": "old_town",
+          "target": "outfit_peaky_suit",
+          "descKey": "quest.main.m12.obj1"
+        },
+        {
+          "id": "m12_obj2",
+          "type": "gather_cash",
+          "amount": 15000,
+          "descKey": "quest.main.m12.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 0,
+        "fame": 8
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M13",
+      "day": 2,
+      "act": "act_1",
+      "titleKey": "quest.main.m13.title",
+      "titleEn": "Dinner at Valdoro's",
+      "titleVi": "Bữa Tối Tại Nhà Hàng Valdoro",
+      "summaryKey": "quest.main.m13.summary",
+      "summaryEn": "Pay off the debt in Old Town with Don Aurelio and Lucia Valdoro in Velvet & Gold UI. Win the Syndicate Poker-Face negotiation to turn from debtor into preferred supplier.",
+      "summaryVi": "Mang tiền trả nợ tới Phố Cổ gặp Don Aurelio và Lucia trong giao diện Velvet & Gold. Thắng mini-game Đàm phán Phòng kín để trở thành đối tác cung ứng.",
+      "prerequisiteQuestIds": [
+        "M12"
+      ],
+      "nextQuestIds": [
+        "M14"
+      ],
+      "isSetPiece": true,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day2_valdoro",
+      "objectives": [
+        {
+          "id": "m13_obj1",
+          "type": "enter_interior",
+          "location": "old_town",
+          "target": "int_valdoro_trattoria",
+          "descKey": "quest.main.m13.obj1"
+        },
+        {
+          "id": "m13_obj2",
+          "type": "minigame",
+          "minigameId": "mg_syndicate_poker_face",
+          "npcId": "npc_boss_mafia",
+          "descKey": "quest.main.m13.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 5000,
+        "fame": 18,
+        "reputation": {
+          "italian_mafia": 20
+        },
+        "trust": {
+          "npc_boss_mafia": 25
+        }
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "boss_negotiation"
+      ]
+    },
+    {
+      "id": "M14",
+      "day": 2,
+      "act": "act_1",
+      "titleKey": "quest.main.m14.title",
+      "titleEn": "Shadow at the Crossroads",
+      "titleVi": "Cái Bóng Ở Ngã Tư",
+      "summaryKey": "quest.main.m14.summary",
+      "summaryEn": "Lucia corners you in the dark corridor demanding Uncle Tam's ledger. Back at the garage, a friendly 'customer' named Raymond Vance stops by and spots Verdis soil under the bench.",
+      "summaryVi": "Lucia chặn bạn ở hành lang tối đòi cuốn sổ của Chú Tám. Về gara, vị khách thân thiện Raymond Vance ghé sửa xe và tình cờ thấy vết đất Verdis dưới gầm bàn.",
+      "prerequisiteQuestIds": [
+        "M13"
+      ],
+      "nextQuestIds": [
+        "M15"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": true,
+      "dialogueId": "dlg_day2_valdoro",
+      "objectives": [
+        {
+          "id": "m14_obj1",
+          "type": "talk_npc",
+          "location": "old_town",
+          "npcId": "npc_hero_lucia_valdoro",
+          "descKey": "quest.main.m14.obj1"
+        },
+        {
+          "id": "m14_obj2",
+          "type": "talk_npc",
+          "location": "maple_suburbs",
+          "npcId": "npc_story_detective",
+          "descKey": "quest.main.m14.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 0,
+        "fame": 10,
+        "trust": {
+          "npc_story_detective": 10
+        }
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M15",
+      "day": 3,
+      "act": "act_2",
+      "titleKey": "quest.main.m15.title",
+      "titleEn": "The Family Needs Hands",
+      "titleVi": "Gia Đình Cần Quân",
+      "summaryKey": "quest.main.m15.summary",
+      "summaryEn": "Unlock NPC Worker hiring, run background checks to filter informants, hire your first grower/packer/courier, and pay wages via Depot cash envelopes.",
+      "summaryVi": "Mở khóa thuê Nhân công NPC, kiểm tra lý lịch lọc kẻ chỉ điểm, thuê thợ trồng/đóng gói/tài xế đầu tiên và trả lương bằng phong bì tiền qua Depo.",
+      "prerequisiteQuestIds": [
+        "M14"
+      ],
+      "nextQuestIds": [
+        "M16"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m15_obj1",
+          "type": "hire_worker",
+          "location": "green_river_apts",
+          "count": 2,
+          "descKey": "quest.main.m15.obj1"
+        },
+        {
+          "id": "m15_obj2",
+          "type": "pay_payroll_depot",
+          "location": "green_river_apts",
+          "descKey": "quest.main.m15.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 2000,
+        "dirtyCash": 0,
+        "fame": 10
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "npc_workers",
+        "background_checks"
+      ]
+    },
+    {
+      "id": "M16",
+      "day": 3,
+      "act": "act_2",
+      "titleKey": "quest.main.m16.title",
+      "titleEn": "Clean Money",
+      "titleVi": "Đồng Tiền Sạch",
+      "summaryKey": "quest.main.m16.summary",
+      "summaryEn": "Purchase your first front business (Green River Laundromat or Family Diner) and master the Ledger Audit money-laundering minigame without tripping tax alarms.",
+      "summaryVi": "Mua doanh nghiệp vỏ bọc đầu tiên (Tiệm giặt / Quán ăn), học mini-game Rửa tiền & Cân bằng Sổ sách để chuyển tiền bẩn thành tiền sạch ngân hàng.",
+      "prerequisiteQuestIds": [
+        "M15"
+      ],
+      "nextQuestIds": [
+        "M17"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m16_obj1",
+          "type": "buy_front_business",
+          "location": "green_river_apts",
+          "target": "front_laundromat_01",
+          "descKey": "quest.main.m16.obj1"
+        },
+        {
+          "id": "m16_obj2",
+          "type": "minigame",
+          "minigameId": "mg_ledger_audit",
+          "location": "green_river_apts",
+          "descKey": "quest.main.m16.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 6000,
+        "dirtyCash": 0,
+        "fame": 12
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "front_businesses",
+        "ledger_audit"
+      ]
+    },
+    {
+      "id": "M17",
+      "day": 3,
+      "act": "act_2",
+      "titleKey": "quest.main.m17.title",
+      "titleEn": "Law of the Docks",
+      "titleVi": "Luật Của Bến Cảng",
+      "summaryKey": "quest.main.m17.summary",
+      "summaryEn": "Meet Captain Halvorsen at Meridian Docks (Maritime Manifest UI) and clear a stuck customs shipment to unlock maritime imports and Container Auctions.",
+      "summaryVi": "Tới Cảng Meridian gặp Thuyền trưởng Halvorsen (giao diện Maritime Manifest), giải quyết lô hàng kẹt hải quan để mở khóa nhập khẩu & đấu thầu Container.",
+      "prerequisiteQuestIds": [
+        "M16"
+      ],
+      "nextQuestIds": [
+        "M18"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_factions_bosses",
+      "objectives": [
+        {
+          "id": "m17_obj1",
+          "type": "talk_npc",
+          "location": "meridian_port",
+          "npcId": "npc_boss_dock",
+          "descKey": "quest.main.m17.obj1"
+        },
+        {
+          "id": "m17_obj2",
+          "type": "clear_customs_lot",
+          "location": "meridian_port",
+          "descKey": "quest.main.m17.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 4000,
+        "dirtyCash": 3000,
+        "fame": 14,
+        "reputation": {
+          "dock_pirates": 20
+        },
+        "trust": {
+          "npc_boss_dock": 25
+        }
+      },
+      "unlocksDistricts": [
+        "meridian_port"
+      ],
+      "unlocksFeatures": [
+        "container_auctions"
+      ]
+    },
+    {
+      "id": "M18",
+      "day": 3,
+      "act": "act_2",
+      "titleKey": "quest.main.m18.title",
+      "titleEn": "Hot Machinery",
+      "titleVi": "Lô Máy Nóng",
+      "summaryKey": "quest.main.m18.summary",
+      "summaryEn": "Buy a cut-price T2 tablet press or distiller from an underground broker — discover it's flagged hot=true and run the Serial Scrub minigame at Hùng Máy's before patrols scan it.",
+      "summaryVi": "Mua máy ép viên/chưng cất T2 giá hời bị gắn cờ hot=true, chạy mini-game Rửa số seri tại xưởng Hùng Máy trước khi cảnh sát tuần tra quét qua.",
+      "prerequisiteQuestIds": [
+        "M17"
+      ],
+      "nextQuestIds": [
+        "M19"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m18_obj1",
+          "type": "acquire_hot_machine",
+          "location": "meridian_port",
+          "descKey": "quest.main.m18.obj1"
+        },
+        {
+          "id": "m18_obj2",
+          "type": "minigame",
+          "minigameId": "mg_hotwire_serial_scrub",
+          "location": "tin_slums",
+          "npcId": "npc_fixer_hung",
+          "descKey": "quest.main.m18.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 4000,
+        "fame": 10,
+        "trust": {
+          "npc_fixer_hung": 15
+        }
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "serial_scrub",
+        "t2_machines"
+      ]
+    },
+    {
+      "id": "M19",
+      "day": 3,
+      "act": "act_2",
+      "titleKey": "quest.main.m19.title",
+      "titleEn": "First Wholesale Run",
+      "titleVi": "Chuyến Hàng Sỉ Đầu Tiên",
+      "summaryKey": "quest.main.m19.summary",
+      "summaryEn": "Install a hidden compartment in your van at Tin Town and load a wholesale port shipment for Old Town distribution.",
+      "summaryVi": "Độ ngăn bí mật cho xe van tại Xóm Tôn và chất lô hàng sỉ từ Cảng Meridian chuẩn bị giao về Phố Cổ.",
+      "prerequisiteQuestIds": [
+        "M18"
+      ],
+      "nextQuestIds": [
+        "M20"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m19_obj1",
+          "type": "upgrade_vehicle",
+          "location": "tin_slums",
+          "target": "upg_hidden_compartment",
+          "descKey": "quest.main.m19.obj1"
+        },
+        {
+          "id": "m19_obj2",
+          "type": "load_vehicle_cargo",
+          "location": "meridian_port",
+          "descKey": "quest.main.m19.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 2500,
+        "fame": 8
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M20",
+      "day": 3,
+      "act": "act_2",
+      "titleKey": "quest.main.m20.title",
+      "titleEn": "Checkpoint Ambush",
+      "titleVi": "Bẫy Chốt Chặn",
+      "summaryKey": "quest.main.m20.summary",
+      "summaryEn": "A sudden police roadblock inspects your van leaving the Docks. Hidden cargo reduces seized evidence, but you suffer your first arrest and spend a night in holding.",
+      "summaryVi": "Chốt cảnh sát đột xuất kiểm tra xe van rời Cảng. Ngăn bí mật giúp giảm bằng chứng nhưng bạn bị bắt lần đầu và qua đêm trong phòng giam.",
+      "prerequisiteQuestIds": [
+        "M19"
+      ],
+      "nextQuestIds": [
+        "M21"
+      ],
+      "isSetPiece": true,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m20_obj1",
+          "type": "drive_route",
+          "location": "meridian_port",
+          "target": "loc_bridge_checkpoint",
+          "descKey": "quest.main.m20.obj1"
+        },
+        {
+          "id": "m20_obj2",
+          "type": "survive_arrest",
+          "location": "downtown",
+          "descKey": "quest.main.m20.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 0,
+        "fame": 15
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M21",
+      "day": 3,
+      "act": "act_2",
+      "titleKey": "quest.main.m21.title",
+      "titleEn": "First Trial & The Counselor",
+      "titleVi": "Phiên Tòa Đầu Tiên & Nữ Luật Sư",
+      "summaryKey": "quest.main.m21.summary",
+      "summaryEn": "Meet defense attorney Mira Okonkwo and win the Courtroom Showdown minigame to beat the heavy sentence. Outside court, Hùng Máy texts an invitation to the Underground Night Market.",
+      "summaryVi": "Gặp luật sư Mira Okonkwo, thắng mini-game Biện hộ Tòa án để thoát án nặng. Ra khỏi tòa, Hùng Máy nhắn hẹn xuống cánh cửa hầm sau quầy mì Chợ Đêm Cầu Vòm.",
+      "prerequisiteQuestIds": [
+        "M20"
+      ],
+      "nextQuestIds": [
+        "M22"
+      ],
+      "isSetPiece": true,
+      "isCliffhanger": true,
+      "dialogueId": "dlg_day3_courtroom",
+      "objectives": [
+        {
+          "id": "m21_obj1",
+          "type": "minigame",
+          "minigameId": "mg_courtroom_showdown",
+          "location": "downtown",
+          "npcId": "npc_story_lawyer",
+          "descKey": "quest.main.m21.obj1"
+        },
+        {
+          "id": "m21_obj2",
+          "type": "major_choice",
+          "choiceId": "choice_02_mira_retainer",
+          "descKey": "quest.main.m21.obj2"
+        }
+      ],
+      "majorChoiceId": "choice_02_mira_retainer",
+      "majorChoice": {
+        "id": "choice_02_mira_retainer",
+        "titleKey": "choice.02.title",
+        "options": [
+          {
+            "id": "trust_mira",
+            "labelKey": "choice.02.opt_trust",
+            "setsFlags": [
+              "flag_mira_trusted"
+            ],
+            "trust": {
+              "npc_story_lawyer": 25
+            }
+          },
+          {
+            "id": "limit_mira",
+            "labelKey": "choice.02.opt_limit",
+            "setsFlags": [
+              "flag_mira_guarded"
+            ],
+            "trust": {
+              "npc_story_lawyer": -10
+            }
+          }
+        ]
+      },
+      "rewards": {
+        "cleanCash": 3000,
+        "dirtyCash": 0,
+        "fame": 16,
+        "trust": {
+          "npc_story_lawyer": 25
+        }
+      },
+      "unlocksDistricts": [
+        "neon_strip"
+      ],
+      "unlocksFeatures": [
+        "courtroom"
+      ]
+    },
+    {
+      "id": "M22",
+      "day": 4,
+      "act": "act_2",
+      "titleKey": "quest.main.m22.title",
+      "titleEn": "Door to the Underground Market",
+      "titleVi": "Cánh Cửa Chợ Đêm Ngầm",
+      "summaryKey": "quest.main.m22.summary",
+      "summaryEn": "Knock on the peephole door beneath Archway Night Market using Hùng Máy's Referral (no password!) to meet Selene Ardent of the Crossroads Guild and unlock the Underground Night Market.",
+      "summaryVi": "Gõ cửa mắt thần dưới hầm Chợ Đêm Cầu Vòm bằng Giấy giới thiệu của Hùng Máy (không mật khẩu) để gặp Selene Ardent và mở khóa Chợ Đêm Ngầm + App Mạng Ngầm.",
+      "prerequisiteQuestIds": [
+        "M21"
+      ],
+      "nextQuestIds": [
+        "M23"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_blackmarket_selene",
+      "objectives": [
+        {
+          "id": "m22_obj1",
+          "type": "knock_peephole",
+          "location": "neon_strip",
+          "target": "door_underground_market",
+          "descKey": "quest.main.m22.obj1"
+        },
+        {
+          "id": "m22_obj2",
+          "type": "talk_npc",
+          "location": "underground_network",
+          "npcId": "npc_boss_syndicate",
+          "descKey": "quest.main.m22.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 4000,
+        "fame": 18,
+        "reputation": {
+          "alchemist_guild": 20
+        },
+        "trust": {
+          "npc_boss_syndicate": 25
+        }
+      },
+      "unlocksDistricts": [
+        "underground_network"
+      ],
+      "unlocksFeatures": [
+        "underground_night_market",
+        "darknet_app"
+      ]
+    },
+    {
+      "id": "M23",
+      "day": 4,
+      "act": "act_2",
+      "titleKey": "quest.main.m23.title",
+      "titleEn": "The Blue Line",
+      "titleVi": "Đường Dây Xanh",
+      "summaryKey": "quest.main.m23.summary",
+      "summaryEn": "Meet corrupt Lt. Dale Kruger (Police Dossier UI) in a dark alley, buy back a seized lot, and discover Meridian Ledger Page #04 naming Mayor Calloway.",
+      "summaryVi": "Gặp Trung uý Dale Kruger trong hẻm tối (giao diện Police Dossier), mua lại lô hàng tịch thu và phát hiện Trang Sổ Cái #04 có tên Thị trưởng Calloway.",
+      "prerequisiteQuestIds": [
+        "M22"
+      ],
+      "nextQuestIds": [
+        "M24"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_factions_bosses",
+      "objectives": [
+        {
+          "id": "m23_obj1",
+          "type": "talk_npc",
+          "location": "neon_strip",
+          "npcId": "npc_boss_cop",
+          "descKey": "quest.main.m23.obj1"
+        },
+        {
+          "id": "m23_obj2",
+          "type": "collect_ledger_page",
+          "location": "neon_strip",
+          "target": "page_04",
+          "descKey": "quest.main.m23.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 5000,
+        "fame": 14,
+        "reputation": {
+          "corrupt_police": 15
+        },
+        "items": [
+          "ledger_page_04"
+        ]
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M24",
+      "day": 4,
+      "act": "act_2",
+      "titleKey": "quest.main.m24.title",
+      "titleEn": "Rising Rivals: Grey Bears",
+      "titleVi": "Đối Thủ Mới Nổi: Gấu Xám",
+      "summaryKey": "quest.main.m24.summary",
+      "summaryEn": "The Grey Bears flood Green River Apartments with tainted knockoffs of your brand, hospitalizing regular customer Danny. Choose mercy and retribution or pure profit.",
+      "summaryVi": "Băng Gấu Xám bán hàng nhái pha tạp tại Chung cư Sông Xanh gây hại cho khách quen Danny. Chọn bỏ tiền cứu Danny ở phòng khám Bác sĩ Priya & truy lùng hàng giả, hay mặc kệ.",
+      "prerequisiteQuestIds": [
+        "M23"
+      ],
+      "nextQuestIds": [
+        "M25"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_regulars_doorstep",
+      "objectives": [
+        {
+          "id": "m24_obj1",
+          "type": "visit_npc",
+          "location": "green_river_apts",
+          "npcId": "npc_hero_danny",
+          "descKey": "quest.main.m24.obj1"
+        },
+        {
+          "id": "m24_obj2",
+          "type": "major_choice",
+          "choiceId": "choice_03_danny_mercy",
+          "descKey": "quest.main.m24.obj2"
+        }
+      ],
+      "majorChoiceId": "choice_03_danny_mercy",
+      "majorChoice": {
+        "id": "choice_03_danny_mercy",
+        "titleKey": "choice.03.title",
+        "options": [
+          {
+            "id": "save_danny",
+            "labelKey": "choice.03.opt_save",
+            "setsFlags": [
+              "flag_saved_danny"
+            ],
+            "trust": {
+              "npc_hero_danny": 40,
+              "npc_hero_dr_priya": 30
+            },
+            "costCleanCash": 3000
+          },
+          {
+            "id": "ignore_danny",
+            "labelKey": "choice.03.opt_ignore",
+            "setsFlags": [
+              "flag_ignored_danny"
+            ],
+            "trust": {
+              "npc_hero_danny": -50,
+              "npc_hero_dr_priya": -25
+            },
+            "bonusDirtyCash": 4000
+          }
+        ]
+      },
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 3000,
+        "fame": 12
+      },
+      "unlocksDistricts": [
+        "university_hospital"
+      ],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M25",
+      "day": 4,
+      "act": "act_2",
+      "titleKey": "quest.main.m25.title",
+      "titleEn": "The Wiretap",
+      "titleVi": "Bọ Nghe Lén",
+      "summaryKey": "quest.main.m25.summary",
+      "summaryEn": "Your convoy is ambushed after leaked SMS orders. Sweep your garage and van with the frequency detector (Bug Sweep minigame) and find a Special Investigations tracker.",
+      "summaryVi": "Convoy bị phục kích do rò rỉ tin nhắn. Chơi mini-game Dò bọ nghe lén lục tung gara và xe van, tìm ra thiết bị theo dõi của Đội Điều tra Đặc biệt.",
+      "prerequisiteQuestIds": [
+        "M24"
+      ],
+      "nextQuestIds": [
+        "M26"
+      ],
+      "isSetPiece": true,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day4_vance",
+      "objectives": [
+        {
+          "id": "m25_obj1",
+          "type": "minigame",
+          "minigameId": "mg_bug_sweep",
+          "location": "maple_suburbs",
+          "descKey": "quest.main.m25.obj1"
+        },
+        {
+          "id": "m25_obj2",
+          "type": "major_choice",
+          "choiceId": "choice_04_bug_play",
+          "descKey": "quest.main.m25.obj2"
+        }
+      ],
+      "majorChoiceId": "choice_04_bug_play",
+      "majorChoice": {
+        "id": "choice_04_bug_play",
+        "titleKey": "choice.04.title",
+        "options": [
+          {
+            "id": "feed_false_intel",
+            "labelKey": "choice.04.opt_feed",
+            "setsFlags": [
+              "flag_fed_false_intel"
+            ],
+            "fame": 10
+          },
+          {
+            "id": "destroy_bug",
+            "labelKey": "choice.04.opt_destroy",
+            "setsFlags": [
+              "flag_destroyed_bug"
+            ],
+            "heatDelta": -15
+          }
+        ]
+      },
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 4500,
+        "fame": 16
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "bug_sweep",
+        "burner_phones"
+      ]
+    },
+    {
+      "id": "M26",
+      "day": 4,
+      "act": "act_2",
+      "titleKey": "quest.main.m26.title",
+      "titleEn": "Price of Bail",
+      "titleVi": "Lời Bảo Lãnh Đắt Giá",
+      "summaryKey": "quest.main.m26.summary",
+      "summaryEn": "Police arrest Hùng Máy right outside his workshop. Pay heavily and leverage Mira/Kruger to bail him out tonight, or cut ties to protect yourself.",
+      "summaryVi": "Cảnh sát bắt Hùng Máy trước cổng xưởng. Bỏ tiền lớn + dùng quan hệ Mira/Kruger cứu Hùng ngay trong đêm hay cắt liên lạc để tự bảo vệ.",
+      "prerequisiteQuestIds": [
+        "M25"
+      ],
+      "nextQuestIds": [
+        "M27"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day4_vance",
+      "objectives": [
+        {
+          "id": "m26_obj1",
+          "type": "reach_location",
+          "location": "tin_slums",
+          "target": "loc_hung_workshop",
+          "descKey": "quest.main.m26.obj1"
+        },
+        {
+          "id": "m26_obj2",
+          "type": "major_choice",
+          "choiceId": "choice_05_hung_bail",
+          "descKey": "quest.main.m26.obj2"
+        }
+      ],
+      "majorChoiceId": "choice_05_hung_bail",
+      "majorChoice": {
+        "id": "choice_05_hung_bail",
+        "titleKey": "choice.05.title",
+        "options": [
+          {
+            "id": "bail_hung",
+            "labelKey": "choice.05.opt_bail",
+            "setsFlags": [
+              "flag_hung_bailed"
+            ],
+            "trust": {
+              "npc_fixer_hung": 40
+            },
+            "costCleanCash": 12000
+          },
+          {
+            "id": "abandon_hung",
+            "labelKey": "choice.05.opt_abandon",
+            "setsFlags": [
+              "flag_hung_abandoned"
+            ],
+            "trust": {
+              "npc_fixer_hung": -80
+            }
+          }
+        ]
+      },
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 0,
+        "fame": 14
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M27",
+      "day": 4,
+      "act": "act_2",
+      "titleKey": "quest.main.m27.title",
+      "titleEn": "Burn the Trail",
+      "titleVi": "Đêm Xóa Dấu Vết",
+      "summaryKey": "quest.main.m27.summary",
+      "summaryEn": "Toss compromised Burner phones, relocate core stock to backup Depots, and scrub your front business books before dawn.",
+      "summaryVi": "Vứt điện thoại Burner bị nghe lén, chuyển hàng cốt lõi sang Depo dự phòng và dọn sổ sách vỏ bọc trước bình minh.",
+      "prerequisiteQuestIds": [
+        "M26"
+      ],
+      "nextQuestIds": [
+        "M28"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m27_obj1",
+          "type": "toss_burner_phone",
+          "location": "maple_suburbs",
+          "descKey": "quest.main.m27.obj1"
+        },
+        {
+          "id": "m27_obj2",
+          "type": "relocate_depot_stock",
+          "location": "tin_slums",
+          "descKey": "quest.main.m27.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 2000,
+        "dirtyCash": 2000,
+        "fame": 8
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M28",
+      "day": 4,
+      "act": "act_2",
+      "titleKey": "quest.main.m28.title",
+      "titleEn": "Detective Vance's Visit",
+      "titleVi": "Cuộc Viếng Thăm Của Thám Tử Vance",
+      "summaryKey": "quest.main.m28.summary",
+      "summaryEn": "Detective Raymond Vance waits outside your garage at dawn — no handcuffs, just a bag of your branded Verdis on the hood: 'Valdoro doesn't want your money. They — and I — want the same Ledger.'",
+      "summaryVi": "Thám tử Raymond Vance đợi sẵn trước gara sáng sớm — không còng tay, chỉ đặt túi Verdis thương hiệu bạn lên bàn: 'Nhà Valdoro và tôi đang tìm cùng một cuốn sổ.'",
+      "prerequisiteQuestIds": [
+        "M27"
+      ],
+      "nextQuestIds": [
+        "M29"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": true,
+      "dialogueId": "dlg_day4_vance",
+      "objectives": [
+        {
+          "id": "m28_obj1",
+          "type": "talk_npc",
+          "location": "maple_suburbs",
+          "npcId": "npc_story_detective",
+          "descKey": "quest.main.m28.obj1"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 0,
+        "fame": 15,
+        "trust": {
+          "npc_story_detective": 15
+        }
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M29",
+      "day": 5,
+      "act": "act_3",
+      "titleKey": "quest.main.m29.title",
+      "titleEn": "Automated Empire",
+      "titleVi": "Đế Chế Tự Động Hóa",
+      "summaryKey": "quest.main.m29.summary",
+      "summaryEn": "Lease a heavy warehouse in Forge Industrial, build an automated production line with conveyors, sorters, PLC panels, and odor scrubbers to fulfill syndicate wholesale contracts.",
+      "summaryVi": "Thuê xưởng lớn tại Khu Công Nghiệp Lò Rèn, lắp dây chuyền tự động (băng chuyền, phân loại, bảng PLC, lọc mùi) đáp ứng hợp đồng sỉ cấp phe.",
+      "prerequisiteQuestIds": [
+        "M28"
+      ],
+      "nextQuestIds": [
+        "M30"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m29_obj1",
+          "type": "rent_property",
+          "location": "forge_industrial",
+          "target": "prop_forge_warehouse_01",
+          "descKey": "quest.main.m29.obj1"
+        },
+        {
+          "id": "m29_obj2",
+          "type": "build_automation_line",
+          "location": "forge_industrial",
+          "descKey": "quest.main.m29.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 8000,
+        "dirtyCash": 8000,
+        "fame": 20
+      },
+      "unlocksDistricts": [
+        "forge_industrial"
+      ],
+      "unlocksFeatures": [
+        "industrial_automation",
+        "plc_conveyors"
+      ]
+    },
+    {
+      "id": "M30",
+      "day": 5,
+      "act": "act_3",
+      "titleKey": "quest.main.m30.title",
+      "titleEn": "Board of Two Bosses",
+      "titleVi": "Bàn Cờ Hai Ông Trùm",
+      "summaryKey": "quest.main.m30.summary",
+      "summaryEn": "War erupts between Valdoro and Sierra Roja after an agri-warehouse arson. Ramiro Sierra invites you to Greenfield Farms (Desert Freight UI). Pick a side or declare independence.",
+      "summaryVi": "Xung đột bùng phát giữa Valdoro và Sierra Roja. Ramiro Sierra mời bạn tới Nông Trại Đồng Xanh đàm phán. Chọn theo Valdoro, bắt tay Sierra Roja, hay đi đường thứ ba độc lập.",
+      "prerequisiteQuestIds": [
+        "M29"
+      ],
+      "nextQuestIds": [
+        "M31"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_factions_bosses",
+      "objectives": [
+        {
+          "id": "m30_obj1",
+          "type": "minigame",
+          "minigameId": "mg_syndicate_poker_face",
+          "location": "greenfield_farms",
+          "npcId": "npc_boss_cartel",
+          "descKey": "quest.main.m30.obj1"
+        },
+        {
+          "id": "m30_obj2",
+          "type": "major_choice",
+          "choiceId": "choice_06_cartel_mafia",
+          "descKey": "quest.main.m30.obj2"
+        }
+      ],
+      "majorChoiceId": "choice_06_cartel_mafia",
+      "majorChoice": {
+        "id": "choice_06_cartel_mafia",
+        "titleKey": "choice.06.title",
+        "options": [
+          {
+            "id": "side_valdoro",
+            "labelKey": "choice.06.opt_valdoro",
+            "setsFlags": [
+              "flag_allied_valdoro"
+            ],
+            "reputation": {
+              "italian_mafia": 30,
+              "mexico_cartel": -30
+            }
+          },
+          {
+            "id": "side_sierra",
+            "labelKey": "choice.06.opt_sierra",
+            "setsFlags": [
+              "flag_allied_sierra"
+            ],
+            "reputation": {
+              "mexico_cartel": 30,
+              "italian_mafia": -30
+            }
+          },
+          {
+            "id": "go_independent",
+            "labelKey": "choice.06.opt_independent",
+            "setsFlags": [
+              "flag_independent_syndicate"
+            ],
+            "reputation": {
+              "italian_mafia": -15,
+              "mexico_cartel": -15
+            },
+            "fame": 25
+          }
+        ]
+      },
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 12000,
+        "fame": 22
+      },
+      "unlocksDistricts": [
+        "greenfield_farms"
+      ],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M31",
+      "day": 5,
+      "act": "act_3",
+      "titleKey": "quest.main.m31.title",
+      "titleEn": "Invitation from the Glass Tower",
+      "titleVi": "Lời Mời Từ Tháp Kính",
+      "summaryKey": "quest.main.m31.summary",
+      "summaryEn": "Dr. Elena Voss summons you to Helix Tower penthouse (Corporate Audit UI) offering to buy out your network as a 'legitimate contractor' — in exchange for the Meridian Ledger.",
+      "summaryVi": "Tiến sĩ Elena Voss mời lên tầng thượng Tháp Helix đề nghị mua lại mạng lưới và hợp pháp hóa thành nhà thầu — đổi lại phải giao Sổ Cái Meridian.",
+      "prerequisiteQuestIds": [
+        "M30"
+      ],
+      "nextQuestIds": [
+        "M32"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day5_helix_mira",
+      "objectives": [
+        {
+          "id": "m31_obj1",
+          "type": "talk_npc",
+          "location": "downtown",
+          "npcId": "npc_boss_corp",
+          "descKey": "quest.main.m31.obj1"
+        },
+        {
+          "id": "m31_obj2",
+          "type": "major_choice",
+          "choiceId": "choice_07_helix_offer",
+          "descKey": "quest.main.m31.obj2"
+        }
+      ],
+      "majorChoiceId": "choice_07_helix_offer",
+      "majorChoice": {
+        "id": "choice_07_helix_offer",
+        "titleKey": "choice.07.title",
+        "options": [
+          {
+            "id": "entertain_helix",
+            "labelKey": "choice.07.opt_entertain",
+            "setsFlags": [
+              "flag_helix_deal_open"
+            ],
+            "reputation": {
+              "corporate_syndicate": 30
+            }
+          },
+          {
+            "id": "reject_helix",
+            "labelKey": "choice.07.opt_reject",
+            "setsFlags": [
+              "flag_helix_rejected"
+            ],
+            "reputation": {
+              "corporate_syndicate": -30
+            },
+            "fame": 15
+          }
+        ]
+      },
+      "rewards": {
+        "cleanCash": 10000,
+        "dirtyCash": 0,
+        "fame": 20
+      },
+      "unlocksDistricts": [
+        "downtown"
+      ],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M32",
+      "day": 5,
+      "act": "act_3",
+      "titleKey": "quest.main.m32.title",
+      "titleEn": "Mole in the Office",
+      "titleVi": "Kẻ Nội Gián Trong Văn Phòng",
+      "summaryKey": "quest.main.m32.summary",
+      "summaryEn": "Acting on a tip from journalist Jade Whitfield, crack the Downtown archive safe (Lockpick & Safe minigame) and uncover the bombshell: Mira Okonkwo is an undercover State Prosecutor agent!",
+      "summaryVi": "Theo tin nhà báo Jade Whitfield, đột nhập kho lưu trữ (mini-game Phá khóa & Mở két sắt) phát hiện sự thật chấn động: Luật sư Mira là điệp viên của Công tố Tiểu bang!",
+      "prerequisiteQuestIds": [
+        "M31"
+      ],
+      "nextQuestIds": [
+        "M33"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day5_helix_mira",
+      "objectives": [
+        {
+          "id": "m32_obj1",
+          "type": "talk_npc",
+          "location": "downtown",
+          "npcId": "npc_story_ally",
+          "descKey": "quest.main.m32.obj1"
+        },
+        {
+          "id": "m32_obj2",
+          "type": "minigame",
+          "minigameId": "mg_lockpick_and_safe",
+          "location": "downtown",
+          "descKey": "quest.main.m32.obj2"
+        },
+        {
+          "id": "m32_obj3",
+          "type": "major_choice",
+          "choiceId": "choice_08_mira_confront",
+          "descKey": "quest.main.m32.obj3"
+        }
+      ],
+      "majorChoiceId": "choice_08_mira_confront",
+      "majorChoice": {
+        "id": "choice_08_mira_confront",
+        "titleKey": "choice.08.title",
+        "options": [
+          {
+            "id": "pact_with_mira",
+            "labelKey": "choice.08.opt_pact",
+            "setsFlags": [
+              "flag_mira_pact"
+            ],
+            "trust": {
+              "npc_story_lawyer": 30,
+              "npc_story_ally": 20
+            }
+          },
+          {
+            "id": "expose_mira",
+            "labelKey": "choice.08.opt_expose",
+            "setsFlags": [
+              "flag_mira_exposed"
+            ],
+            "trust": {
+              "npc_story_lawyer": -60
+            }
+          }
+        ]
+      },
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 5000,
+        "fame": 18,
+        "trust": {
+          "npc_story_ally": 25
+        }
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "lockpick_safe"
+      ]
+    },
+    {
+      "id": "M33",
+      "day": 5,
+      "act": "act_3",
+      "titleKey": "quest.main.m33.title",
+      "titleEn": "Cipher of the Ledger",
+      "titleVi": "Mật Mã Trang Sổ",
+      "summaryKey": "quest.main.m33.summary",
+      "summaryEn": "Cross-reference your collected Meridian Ledger pages with Selene and Jade to decode maritime coordinates pointing off the coast — just as raid sirens echo toward Forge Industrial.",
+      "summaryVi": "Đối chiếu các trang Sổ Cái đã thu thập cùng Selene và Jade giải mã tọa độ ngoài khơi — đúng lúc còi báo động đột kích vang lên hướng Khu Công Nghiệp.",
+      "prerequisiteQuestIds": [
+        "M32"
+      ],
+      "nextQuestIds": [
+        "M34"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m33_obj1",
+          "type": "decode_ledger",
+          "location": "underground_network",
+          "npcId": "npc_boss_syndicate",
+          "descKey": "quest.main.m33.obj1"
+        },
+        {
+          "id": "m33_obj2",
+          "type": "prepare_shredder",
+          "location": "forge_industrial",
+          "descKey": "quest.main.m33.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 5000,
+        "fame": 12
+      },
+      "unlocksDistricts": [
+        "pine_forest_mine"
+      ],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M34",
+      "day": 5,
+      "act": "act_3",
+      "titleKey": "quest.main.m34.title",
+      "titleEn": "The Great Raid",
+      "titleVi": "Cuộc Đột Kích Lớn",
+      "summaryKey": "quest.main.m34.summary",
+      "summaryEn": "Tipped off by rivals/Helix, police and rival gunmen raid Forge Industrial at midnight! Activate the Paper Shredder, escape via panic sewer tunnel, and break through roadblocks with core cargo.",
+      "summaryVi": "Liên quân Cảnh sát và đối thủ đột kích xưởng Lò Rèn lúc nửa đêm! Dùng Máy hủy giấy, thoát đường cống ngầm và lái xe tẩu tán lô hàng cốt lõi qua chốt chặn.",
+      "prerequisiteQuestIds": [
+        "M33"
+      ],
+      "nextQuestIds": [
+        "M35"
+      ],
+      "isSetPiece": true,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m34_obj1",
+          "type": "activate_shredder",
+          "location": "forge_industrial",
+          "descKey": "quest.main.m34.obj1"
+        },
+        {
+          "id": "m34_obj2",
+          "type": "escape_raid",
+          "location": "forge_industrial",
+          "target": "loc_meridian_pier_escape",
+          "descKey": "quest.main.m34.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 15000,
+        "fame": 25
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "raid_defense"
+      ]
+    },
+    {
+      "id": "M35",
+      "day": 5,
+      "act": "act_3",
+      "titleKey": "quest.main.m35.title",
+      "titleEn": "Into the Night Sea",
+      "titleVi": "Ra Khơi Trong Đêm",
+      "summaryKey": "quest.main.m35.summary",
+      "summaryEn": "Acquire a motorboat at Meridian Pier and cut through midnight waves toward Lighthouse Island — where the abandoned beacon suddenly flashes Uncle Tam's 3-beat childhood signal!",
+      "summaryVi": "Mua/lái thuyền máy vượt sóng đêm tới Đảo Hải Đăng — nơi ngọn hải đăng bỏ hoang bỗng bật sáng 3 nhịp đúng tín hiệu thời thơ ấu của Chú Tám!",
+      "prerequisiteQuestIds": [
+        "M34"
+      ],
+      "nextQuestIds": [
+        "M36"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": true,
+      "dialogueId": "dlg_day6_lighthouse_storm",
+      "objectives": [
+        {
+          "id": "m35_obj1",
+          "type": "mount_vehicle",
+          "location": "meridian_port",
+          "target": "veh_motorboat_a",
+          "descKey": "quest.main.m35.obj1"
+        },
+        {
+          "id": "m35_obj2",
+          "type": "reach_location",
+          "location": "lighthouse_island",
+          "target": "loc_lighthouse_dock",
+          "descKey": "quest.main.m35.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 0,
+        "fame": 20,
+        "trust": {
+          "npc_story_mentor": 30
+        }
+      },
+      "unlocksDistricts": [
+        "lighthouse_island"
+      ],
+      "unlocksFeatures": [
+        "boats"
+      ]
+    },
+    {
+      "id": "M36",
+      "day": 6,
+      "act": "act_4",
+      "titleKey": "quest.main.m36.title",
+      "titleEn": "The Man in the Lighthouse",
+      "titleVi": "Người Đàn Ông Trên Ngọn Hải Đăng",
+      "summaryKey": "quest.main.m36.summary",
+      "summaryEn": "Reunite with Uncle Tam alive on Lighthouse Island. He reveals the tragic truth: Helix and Lucia Valdoro staged the dock accident that killed your parents to seize port land.",
+      "summaryVi": "Gặp lại Chú Tám còn sống tại Đảo Hải Đăng. Chú tiết lộ sự thật bi kịch: Tập đoàn Helix và Lucia Valdoro đã dàn dựng vụ tai nạn cảng hại chết cha mẹ nhóm bạn.",
+      "prerequisiteQuestIds": [
+        "M35"
+      ],
+      "nextQuestIds": [
+        "M37"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day6_lighthouse_storm",
+      "objectives": [
+        {
+          "id": "m36_obj1",
+          "type": "talk_npc",
+          "location": "lighthouse_island",
+          "npcId": "npc_story_mentor",
+          "descKey": "quest.main.m36.obj1"
+        },
+        {
+          "id": "m36_obj2",
+          "type": "collect_ledger_page",
+          "location": "lighthouse_island",
+          "target": "page_08",
+          "descKey": "quest.main.m36.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 0,
+        "fame": 15,
+        "trust": {
+          "npc_story_mentor": 35
+        },
+        "items": [
+          "ledger_page_08"
+        ]
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M37",
+      "day": 6,
+      "act": "act_4",
+      "titleKey": "quest.main.m37.title",
+      "titleEn": "Election Night & Political Chess",
+      "titleVi": "Đêm Bầu Cử & Bàn Cờ Chính Trị",
+      "summaryKey": "quest.main.m37.summary",
+      "summaryEn": "Meadow Airfield opens (unlocking helicopters & international freight). Manipulate the Mayoral Election by funding Jade Whitfield's expose on Calloway or rigging ballots with syndicate money.",
+      "summaryVi": "Sân Bay Cánh Đồng mở cửa (mở trực thăng & vận tải quốc tế). Thao túng bầu cử Thị trưởng bằng báo chí của Jade Whitfield hoặc tung tiền lật kèo.",
+      "prerequisiteQuestIds": [
+        "M36"
+      ],
+      "nextQuestIds": [
+        "M38"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m37_obj1",
+          "type": "reach_location",
+          "location": "meadow_airfield",
+          "target": "loc_airfield_hangar",
+          "descKey": "quest.main.m37.obj1"
+        },
+        {
+          "id": "m37_obj2",
+          "type": "major_choice",
+          "choiceId": "choice_09_election_play",
+          "descKey": "quest.main.m37.obj2"
+        }
+      ],
+      "majorChoiceId": "choice_09_election_play",
+      "majorChoice": {
+        "id": "choice_09_election_play",
+        "titleKey": "choice.09.title",
+        "options": [
+          {
+            "id": "expose_calloway",
+            "labelKey": "choice.09.opt_expose",
+            "setsFlags": [
+              "flag_calloway_exposed"
+            ],
+            "trust": {
+              "npc_story_ally": 35,
+              "npc_story_mentor": 15
+            }
+          },
+          {
+            "id": "rig_election",
+            "labelKey": "choice.09.opt_rig",
+            "setsFlags": [
+              "flag_election_rigged"
+            ],
+            "reputation": {
+              "corporate_syndicate": 15,
+              "italian_mafia": 15
+            },
+            "bonusDirtyCash": 20000
+          }
+        ]
+      },
+      "rewards": {
+        "cleanCash": 15000,
+        "dirtyCash": 10000,
+        "fame": 25
+      },
+      "unlocksDistricts": [
+        "meadow_airfield",
+        "salt_rock_village",
+        "golden_hills"
+      ],
+      "unlocksFeatures": [
+        "helicopters",
+        "international_freight"
+      ]
+    },
+    {
+      "id": "M38",
+      "day": 6,
+      "act": "act_4",
+      "titleKey": "quest.main.m38.title",
+      "titleEn": "Calm Before Category 12",
+      "titleVi": "Trước Cơn Bão Lớn",
+      "summaryKey": "quest.main.m38.summary",
+      "summaryEn": "A Category 12 superstorm warning hits Meridian. Fuel your backup generators, secure your port warehouses, and stage rescue boats or raid vans before power fails.",
+      "summaryVi": "Cảnh báo Siêu bão cấp 12 đổ bộ Cảng Meridian. Nạp nhiên liệu máy phát, gia cố kho cảng và bố trí thuyền/xe trước khi mất điện toàn khu.",
+      "prerequisiteQuestIds": [
+        "M37"
+      ],
+      "nextQuestIds": [
+        "M39"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m38_obj1",
+          "type": "fuel_generators",
+          "location": "forge_industrial",
+          "descKey": "quest.main.m38.obj1"
+        },
+        {
+          "id": "m38_obj2",
+          "type": "talk_npc",
+          "location": "salt_rock_village",
+          "npcId": "npc_hero_ong_bao",
+          "descKey": "quest.main.m38.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 5000,
+        "dirtyCash": 0,
+        "fame": 10,
+        "trust": {
+          "npc_hero_ong_bao": 20
+        }
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M39",
+      "day": 6,
+      "act": "act_4",
+      "titleKey": "quest.main.m39.title",
+      "titleEn": "Category 12 Meridian Storm",
+      "titleVi": "Cơn Bão Cấp 12",
+      "summaryKey": "quest.main.m39.summary",
+      "summaryEn": "The 4-phase superstorm blacks out Industrial & Port districts! Choose: use your boats and generators to evacuate Ông Bảo's Saltrock Village, or exploit dark cameras to raid Helix's Port Vault.",
+      "summaryVi": "Siêu bão 4 pha làm mất điện Khu Công nghiệp & Cảng! Chọn dùng thuyền/máy phát cứu Làng Chài Đá Muối của Ông Bảo hay lợi dụng mất camera cướp kho tiền Helix tại Cảng.",
+      "prerequisiteQuestIds": [
+        "M38"
+      ],
+      "nextQuestIds": [
+        "M40"
+      ],
+      "isSetPiece": true,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day6_lighthouse_storm",
+      "objectives": [
+        {
+          "id": "m39_obj1",
+          "type": "survive_world_event",
+          "eventId": "evt_storm_blackout",
+          "location": "salt_rock_village",
+          "descKey": "quest.main.m39.obj1"
+        },
+        {
+          "id": "m39_obj2",
+          "type": "major_choice",
+          "choiceId": "choice_10_storm_choice",
+          "descKey": "quest.main.m39.obj2"
+        }
+      ],
+      "majorChoiceId": "choice_10_storm_choice",
+      "majorChoice": {
+        "id": "choice_10_storm_choice",
+        "titleKey": "choice.10.title",
+        "options": [
+          {
+            "id": "save_saltrock",
+            "labelKey": "choice.10.opt_save",
+            "setsFlags": [
+              "flag_saved_saltrock"
+            ],
+            "trust": {
+              "npc_hero_ong_bao": 50,
+              "npc_hero_chef_linh": 35,
+              "npc_story_mentor": 20
+            }
+          },
+          {
+            "id": "raid_helix_vault",
+            "labelKey": "choice.10.opt_raid",
+            "setsFlags": [
+              "flag_raided_helix_vault"
+            ],
+            "trust": {
+              "npc_hero_ong_bao": -60,
+              "npc_hero_chef_linh": -40
+            },
+            "bonusDirtyCash": 75000
+          }
+        ]
+      },
+      "rewards": {
+        "cleanCash": 10000,
+        "dirtyCash": 10000,
+        "fame": 25
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "cat12_storm_event"
+      ]
+    },
+    {
+      "id": "M40",
+      "day": 6,
+      "act": "act_4",
+      "titleKey": "quest.main.m40.title",
+      "titleEn": "Confession to Vance",
+      "titleVi": "Lời Thú Nhận Với Vance",
+      "summaryKey": "quest.main.m40.summary",
+      "summaryEn": "During the storm, Lt. Kruger's hitmen ambush Detective Vance to silence him. Rescue Vance and confess the truth about Helix/Grey Bears' tainted network — turning nemesis into legal ally.",
+      "summaryVi": "Trong cơn bão, tay sai Trung uý Kruger phục kích Thám tử Vance. Cứu Vance và nói thật về đường dây hàng giả Helix/Gấu Xám để biến kẻ thù thành đồng minh pháp lý.",
+      "prerequisiteQuestIds": [
+        "M39"
+      ],
+      "nextQuestIds": [
+        "M41"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day6_lighthouse_storm",
+      "objectives": [
+        {
+          "id": "m40_obj1",
+          "type": "reach_location",
+          "location": "meridian_port",
+          "target": "loc_storm_ambush_pier",
+          "descKey": "quest.main.m40.obj1"
+        },
+        {
+          "id": "m40_obj2",
+          "type": "major_choice",
+          "choiceId": "choice_11_vance_rescue",
+          "descKey": "quest.main.m40.obj2"
+        }
+      ],
+      "majorChoiceId": "choice_11_vance_rescue",
+      "majorChoice": {
+        "id": "choice_11_vance_rescue",
+        "titleKey": "choice.11.title",
+        "options": [
+          {
+            "id": "rescue_vance",
+            "labelKey": "choice.11.opt_rescue",
+            "setsFlags": [
+              "flag_vance_ally"
+            ],
+            "trust": {
+              "npc_story_detective": 65
+            },
+            "reputation": {
+              "corrupt_police": -40
+            }
+          },
+          {
+            "id": "leave_vance",
+            "labelKey": "choice.11.opt_leave",
+            "setsFlags": [
+              "flag_vance_enemy"
+            ],
+            "trust": {
+              "npc_story_detective": -80
+            },
+            "reputation": {
+              "corrupt_police": 30
+            }
+          }
+        ]
+      },
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 0,
+        "fame": 20
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M41",
+      "day": 6,
+      "act": "act_4",
+      "titleKey": "quest.main.m41.title",
+      "titleEn": "Grey Bears & Blood Test",
+      "titleVi": "Đối Đầu Gấu Xám & Phép Thử Nội Bộ",
+      "summaryKey": "quest.main.m41.summary",
+      "summaryEn": "Grey Bears strike a key front business (or offer a merger). In the aftermath, decide how crew equity and territory are shared — testing family loyalty before the final night.",
+      "summaryVi": "Gấu Xám tấn công doanh nghiệp vỏ bọc trọng yếu (hoặc đề nghị hợp nhất). Quyết định cách chia quyền kiểm soát quỹ chung & địa bàn trong nội bộ (ảnh hưởng kết thúc Chia rẽ).",
+      "prerequisiteQuestIds": [
+        "M40"
+      ],
+      "nextQuestIds": [
+        "M42"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day6_lighthouse_storm",
+      "objectives": [
+        {
+          "id": "m41_obj1",
+          "type": "defend_front",
+          "location": "green_river_apts",
+          "npcId": "npc_hero_grey_bears_leader",
+          "descKey": "quest.main.m41.obj1"
+        },
+        {
+          "id": "m41_obj2",
+          "type": "major_choice",
+          "choiceId": "choice_12_crew_unity",
+          "descKey": "quest.main.m41.obj2"
+        }
+      ],
+      "majorChoiceId": "choice_12_crew_unity",
+      "majorChoice": {
+        "id": "choice_12_crew_unity",
+        "titleKey": "choice.12.title",
+        "options": [
+          {
+            "id": "unite_crew",
+            "labelKey": "choice.12.opt_unite",
+            "setsFlags": [
+              "flag_crew_united"
+            ],
+            "trust": {
+              "npc_story_mentor": 20,
+              "npc_fixer_hung": 20
+            }
+          },
+          {
+            "id": "fracture_crew",
+            "labelKey": "choice.12.opt_fracture",
+            "setsFlags": [
+              "flag_crew_fractured"
+            ],
+            "bonusDirtyCash": 35000
+          }
+        ]
+      },
+      "rewards": {
+        "cleanCash": 15000,
+        "dirtyCash": 15000,
+        "fame": 22
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M42",
+      "day": 6,
+      "act": "act_4",
+      "titleKey": "quest.main.m42.title",
+      "titleEn": "Summit Beneath the City",
+      "titleVi": "Hội Nghị Thượng Đỉnh Dưới Lòng Đất",
+      "summaryKey": "quest.main.m42.summary",
+      "summaryEn": "Every power in Meridian — Valdoro, Sierra Roja, Helix, Docks, Police & Vance — learns Uncle Tam has returned and locks in Judgment Night at Meridian Port.",
+      "summaryVi": "Mọi thế lực tại Cảng Meridian đều biết Chú Tám đã trở lại và ấn định Đêm Phán Quyết tại Cảng Meridian.",
+      "prerequisiteQuestIds": [
+        "M41"
+      ],
+      "nextQuestIds": [
+        "M43"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": true,
+      "dialogueId": "dlg_day7_finale",
+      "objectives": [
+        {
+          "id": "m42_obj1",
+          "type": "attend_summit",
+          "location": "underground_network",
+          "npcId": "npc_boss_syndicate",
+          "descKey": "quest.main.m42.obj1"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 0,
+        "fame": 20
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M43",
+      "day": 7,
+      "act": "act_5",
+      "titleKey": "quest.main.m43.title",
+      "titleEn": "Assemble the Cards",
+      "titleVi": "Tập Hợp Quân Bài",
+      "summaryKey": "quest.main.m43.summary",
+      "summaryEn": "Mobilize every ally earned across Days 1–6: workers, trucks, helicopter, faction allies, press, and legal contacts. Every prior choice becomes a real tactical card tonight.",
+      "summaryVi": "Huy động toàn bộ đồng minh gây dựng suốt 6 ngày (nhân công, xe tải, trực thăng, phe đồng minh, báo chí, luật sư) chuẩn bị cho Đêm Sổ Cái.",
+      "prerequisiteQuestIds": [
+        "M42"
+      ],
+      "nextQuestIds": [
+        "M44"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day7_finale",
+      "objectives": [
+        {
+          "id": "m43_obj1",
+          "type": "brief_allies",
+          "location": "lighthouse_island",
+          "npcId": "npc_story_mentor",
+          "descKey": "quest.main.m43.obj1"
+        },
+        {
+          "id": "m43_obj2",
+          "type": "deploy_assets",
+          "location": "meadow_airfield",
+          "descKey": "quest.main.m43.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 20000,
+        "dirtyCash": 0,
+        "fame": 20
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "finale_operations"
+      ]
+    },
+    {
+      "id": "M44",
+      "day": 7,
+      "act": "act_5",
+      "titleKey": "quest.main.m44.title",
+      "titleEn": "Operation City Unlock: Signal Tower",
+      "titleVi": "Chiến Dịch Phá Khóa: Tháp Sóng",
+      "summaryKey": "quest.main.m44.summary",
+      "summaryEn": "Infiltrate Downtown Commerce Center to disable Helix's citywide signal jammers so your crew's phones, drones, and live press feed stay online.",
+      "summaryVi": "Đột nhập Trung tâm Thương mại vô hiệu hóa máy gây nhiễu sóng của Helix để giữ thông suốt điện thoại, drone và sóng truyền hình trực tiếp.",
+      "prerequisiteQuestIds": [
+        "M43"
+      ],
+      "nextQuestIds": [
+        "M45"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m44_obj1",
+          "type": "minigame",
+          "minigameId": "mg_lockpick_and_safe",
+          "location": "downtown",
+          "descKey": "quest.main.m44.obj1"
+        },
+        {
+          "id": "m44_obj2",
+          "type": "disable_jammer",
+          "location": "downtown",
+          "target": "prop_helix_jammer",
+          "descKey": "quest.main.m44.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 15000,
+        "fame": 22
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M45",
+      "day": 7,
+      "act": "act_5",
+      "titleKey": "quest.main.m45.title",
+      "titleEn": "Operation City Unlock: Steel Bridge",
+      "titleVi": "Chiến Dịch Phá Khóa: Cầu Thép Sông Lam",
+      "summaryKey": "quest.main.m45.summary",
+      "summaryEn": "Intercept Lucia Valdoro and Lt. Kruger's armored convoy on the Blue River Steel Bridge and escort Uncle Tam safely toward Meridian Port.",
+      "summaryVi": "Chặn đoàn xe của Lucia Valdoro hoặc Trung uý Kruger tại Cầu Thép Sông Lam và hộ tống Chú Tám an toàn tiến về Cảng Meridian.",
+      "prerequisiteQuestIds": [
+        "M44"
+      ],
+      "nextQuestIds": [
+        "M46"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m45_obj1",
+          "type": "intercept_convoy",
+          "location": "meridian_port",
+          "npcId": "npc_hero_lucia_valdoro",
+          "descKey": "quest.main.m45.obj1"
+        },
+        {
+          "id": "m45_obj2",
+          "type": "escort_npc",
+          "location": "meridian_port",
+          "npcId": "npc_story_mentor",
+          "descKey": "quest.main.m45.obj2"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 0,
+        "dirtyCash": 20000,
+        "fame": 25
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M46",
+      "day": 7,
+      "act": "act_5",
+      "titleKey": "quest.main.m46.title",
+      "titleEn": "Breach Central Port Vault",
+      "titleVi": "Đột Nhập Kho Cảng Trung Tâm",
+      "summaryKey": "quest.main.m46.summary",
+      "summaryEn": "Cut power to Helix's perimeter at Meridian Port and secure the central boardroom warehouse where Voss, Lucia, and Calloway await.",
+      "summaryVi": "Cắt tuyến bảo vệ vòng ngoài của Helix tại Cảng Meridian và kiểm soát Kho Cảng Trung tâm nơi Voss, Lucia và Calloway đang chờ.",
+      "prerequisiteQuestIds": [
+        "M45"
+      ],
+      "nextQuestIds": [
+        "M47"
+      ],
+      "isSetPiece": false,
+      "isCliffhanger": false,
+      "dialogueId": null,
+      "objectives": [
+        {
+          "id": "m46_obj1",
+          "type": "secure_perimeter",
+          "location": "meridian_port",
+          "target": "loc_central_port_vault",
+          "descKey": "quest.main.m46.obj1"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 10000,
+        "dirtyCash": 10000,
+        "fame": 20
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M47",
+      "day": 7,
+      "act": "act_5",
+      "titleKey": "quest.main.m47.title",
+      "titleEn": "Boardroom of Judgment",
+      "titleVi": "Phòng Hội Đồng Đêm Phán Quyết",
+      "summaryKey": "quest.main.m47.summary",
+      "summaryEn": "Confront Dr. Elena Voss, Lucia Valdoro, and Mayor Calloway face-to-face with the Meridian Ledger in hand — winning the final high-stakes Syndicate Poker-Face showdown.",
+      "summaryVi": "Đối mặt trực tiếp Tiến sĩ Elena Voss, Lucia Valdoro và Thị trưởng Calloway với Sổ Cái Meridian trên tay trong màn đấu trí cuối cùng.",
+      "prerequisiteQuestIds": [
+        "M46"
+      ],
+      "nextQuestIds": [
+        "M48"
+      ],
+      "isSetPiece": true,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_day7_finale",
+      "objectives": [
+        {
+          "id": "m47_obj1",
+          "type": "minigame",
+          "minigameId": "mg_syndicate_poker_face",
+          "location": "meridian_port",
+          "npcId": "npc_boss_corp",
+          "descKey": "quest.main.m47.obj1"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 25000,
+        "dirtyCash": 25000,
+        "fame": 30
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": []
+    },
+    {
+      "id": "M48",
+      "day": 7,
+      "act": "act_5",
+      "titleKey": "quest.main.m48.title",
+      "titleEn": "The Family's Verdict",
+      "titleVi": "Phán Quyết Của Gia Đình",
+      "summaryKey": "quest.main.m48.summary",
+      "summaryEn": "Decide the fate of the Meridian Ledger and the city itself — triggering one of 6 Main Endings or 2 Secret Endings, then unlocking Post-Game Freeplay and 1-Month+ Endgame!",
+      "summaryVi": "Chọn định mệnh cho Sổ Cái Meridian và cả thành phố — mở ra 1 trong 6 Kết thúc Chính hoặc 2 Kết thúc Ẩn, sau đó tiến thẳng vào Post-Game Freeplay dài hạn!",
+      "prerequisiteQuestIds": [
+        "M47"
+      ],
+      "nextQuestIds": [],
+      "isSetPiece": true,
+      "isCliffhanger": false,
+      "dialogueId": "dlg_endings",
+      "objectives": [
+        {
+          "id": "m48_obj1",
+          "type": "choose_ending",
+          "location": "meridian_port",
+          "descKey": "quest.main.m48.obj1"
+        }
+      ],
+      "majorChoiceId": null,
+      "majorChoice": null,
+      "rewards": {
+        "cleanCash": 50000,
+        "dirtyCash": 0,
+        "fame": 50
+      },
+      "unlocksDistricts": [],
+      "unlocksFeatures": [
+        "post_game_freeplay",
+        "dynamic_turf_war",
+        "weekly_syndicate_ops"
+      ]
+    }
+  ]
+}

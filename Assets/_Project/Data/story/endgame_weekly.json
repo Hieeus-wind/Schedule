@@ -1,0 +1,1458 @@
+{
+  "version": "5.0.0",
+  "loopDurationWeeks": 4,
+  "estimatedEndgameHours": {
+    "min": 120,
+    "max": 200
+  },
+  "dynamicTurfControl": {
+    "totalDistricts": 16,
+    "victoryThresholdPercent": 100,
+    "weeklyTickEventsPerDistrict": 2,
+    "districts": [
+      {
+        "districtId": "old_town",
+        "initialController": "italian_mafia",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 1800,
+        "basePolicePresence": 0.25,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "downtown",
+        "initialController": "corporate_syndicate",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 3200,
+        "basePolicePresence": 0.45,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "green_river_apts",
+        "initialController": "street_gang",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 1500,
+        "basePolicePresence": 0.2,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "maple_suburbs",
+        "initialController": "player_crew",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 1000,
+        "basePolicePresence": 0.1,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "tin_slums",
+        "initialController": "street_gang",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 1400,
+        "basePolicePresence": 0.22,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "forge_industrial",
+        "initialController": "corporate_syndicate",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 2600,
+        "basePolicePresence": 0.35,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "meridian_port",
+        "initialController": "dock_pirates",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 2800,
+        "basePolicePresence": 0.38,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "salt_rock_village",
+        "initialController": "dock_pirates",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 1200,
+        "basePolicePresence": 0.12,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "greenfield_farms",
+        "initialController": "mexico_cartel",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 2200,
+        "basePolicePresence": 0.28,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "golden_hills",
+        "initialController": "corporate_syndicate",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 4000,
+        "basePolicePresence": 0.5,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "university_hospital",
+        "initialController": "corrupt_police",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 1700,
+        "basePolicePresence": 0.3,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "neon_strip",
+        "initialController": "alchemist_guild",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 3000,
+        "basePolicePresence": 0.4,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "lighthouse_island",
+        "initialController": "player_crew",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 1600,
+        "basePolicePresence": 0.15,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "pine_forest_mine",
+        "initialController": "mexico_cartel",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 1300,
+        "basePolicePresence": 0.15,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "underground_network",
+        "initialController": "alchemist_guild",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 2500,
+        "basePolicePresence": 0.3,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      },
+      {
+        "districtId": "meadow_airfield",
+        "initialController": "corporate_syndicate",
+        "influenceRange": {
+          "min": 0,
+          "max": 100
+        },
+        "weeklyTributeDirtyCash": 3500,
+        "basePolicePresence": 0.48,
+        "contestEvents": [
+          "rival_encroachment",
+          "supply_cutoff",
+          "precinct_bribe",
+          "convoy_intercept"
+        ],
+        "defenseSlots": {
+          "shiftManagers": 1,
+          "guards": 2,
+          "exclusiveContracts": 2
+        }
+      }
+    ]
+  },
+  "weeklySyndicateOps": {
+    "opsPerWeek": 3,
+    "scalingDifficultyPerWeek": 0.15,
+    "templates": [
+      {
+        "id": "wop_storm_container_ship",
+        "titleKey": "endgame.wop.storm_container.title",
+        "titleEn": "Stormbound Container Ship",
+        "titleVi": "Chuyến Tàu Container Bão Tố",
+        "difficultyTier": 3,
+        "districtId": "meridian_port",
+        "requiredVehicles": [
+          "veh_motorboat_a",
+          "veh_truck_box"
+        ],
+        "objectives": [
+          "board_freighter_in_storm",
+          "crack_manifest_safe",
+          "unload_3_containers"
+        ],
+        "rewards": {
+          "cleanCash": 45000,
+          "dirtyCash": 35000,
+          "fame": 25,
+          "exclusiveRewardPool": [
+            "skin_truck_storm",
+            "decor_mansion_anchor"
+          ]
+        }
+      },
+      {
+        "id": "wop_underground_super_auction",
+        "titleKey": "endgame.wop.super_auction.title",
+        "titleEn": "Ultra-Rare Underground Auction",
+        "titleVi": "Đấu Giá Chợ Đêm Siêu Hiếm",
+        "difficultyTier": 2,
+        "districtId": "underground_network",
+        "requiredMinigames": [
+          "mg_syndicate_poker_face",
+          "mg_underground_poker"
+        ],
+        "objectives": [
+          "secure_vip_referral",
+          "outbid_3_syndicates",
+          "escort_relic_to_mansion"
+        ],
+        "rewards": {
+          "cleanCash": 30000,
+          "dirtyCash": 40000,
+          "fame": 20,
+          "exclusiveRewardPool": [
+            "mch_t4_blueprint_pack",
+            "artifact_gold_astrolabe"
+          ]
+        }
+      },
+      {
+        "id": "wop_helicopter_export",
+        "titleKey": "endgame.wop.heli_export.title",
+        "titleEn": "International Helicopter Export",
+        "titleVi": "Hợp Đồng Xuất Khẩu Trực Thăng",
+        "difficultyTier": 4,
+        "districtId": "meadow_airfield",
+        "requiredVehicles": [
+          "veh_helicopter_light"
+        ],
+        "objectives": [
+          "load_200_branded_units",
+          "fly_below_radar",
+          "complete_offshore_drop"
+        ],
+        "rewards": {
+          "cleanCash": 75000,
+          "dirtyCash": 25000,
+          "fame": 35,
+          "exclusiveRewardPool": [
+            "skin_heli_midnight",
+            "mch_plc_overclock_t4"
+          ]
+        }
+      },
+      {
+        "id": "wop_federal_dossier_purge",
+        "titleKey": "endgame.wop.dossier_purge.title",
+        "titleEn": "Counter-Intel Federal File Purge",
+        "titleVi": "Chiến Dịch Phản Gián Xóa Hồ Sơ Liên Bang",
+        "difficultyTier": 4,
+        "districtId": "downtown",
+        "requiredMinigames": [
+          "mg_bug_sweep",
+          "mg_lockpick_and_safe",
+          "mg_ledger_audit"
+        ],
+        "objectives": [
+          "sweep_3_front_businesses",
+          "swap_archive_backup",
+          "pass_emergency_audit"
+        ],
+        "rewards": {
+          "cleanCash": 55000,
+          "dirtyCash": 0,
+          "fame": 30,
+          "heatReset": true,
+          "exclusiveRewardPool": [
+            "decor_golden_hills_vault",
+            "skin_sedan_stealth"
+          ]
+        }
+      },
+      {
+        "id": "wop_eleven_chain_gala",
+        "titleKey": "endgame.wop.eleven_chain.title",
+        "titleEn": "Eleven-Chain Industrial Showcase",
+        "titleVi": "Đại Hợp Đồng 11 Chuỗi Công Nghiệp",
+        "difficultyTier": 3,
+        "districtId": "forge_industrial",
+        "objectives": [
+          "deliver_from_5_chains",
+          "maintain_90_percent_purity",
+          "zero_odor_breach"
+        ],
+        "rewards": {
+          "cleanCash": 60000,
+          "dirtyCash": 30000,
+          "fame": 28,
+          "exclusiveRewardPool": [
+            "mch_robot_arm_t4_gold",
+            "decor_industrial_trophy"
+          ]
+        }
+      },
+      {
+        "id": "wop_syndicate_convoy_intercept",
+        "titleKey": "endgame.wop.convoy_intercept.title",
+        "titleEn": "Rival Syndicate Convoy Intercept",
+        "titleVi": "Chặn Đoàn Xe Phe Đối Thủ",
+        "difficultyTier": 3,
+        "districtId": "greenfield_farms",
+        "objectives": [
+          "track_gps_signal",
+          "block_bridge_convoy",
+          "scrub_seized_serials"
+        ],
+        "rewards": {
+          "cleanCash": 20000,
+          "dirtyCash": 65000,
+          "fame": 25,
+          "exclusiveRewardPool": [
+            "skin_pickup_crimson",
+            "decor_neon_sign_meridian"
+          ]
+        }
+      }
+    ]
+  },
+  "monthlyTaxAudit": {
+    "cycleDays": 28,
+    "warningDaysBefore": 3,
+    "minFrontBusinessesForLateEmpire": 5,
+    "maxSafeAuditRisk": 0.65,
+    "minigameId": "mg_ledger_audit",
+    "passRewards": {
+      "auditImmunityDays": 14,
+      "cleanCashBonusMultiplier": 1.1,
+      "fame": 15
+    },
+    "failPenalties": {
+      "finePercentOfBank": 0.25,
+      "evidenceAdded": 35,
+      "frontFreezeDays": 3
+    },
+    "survivalModeModifiers": {
+      "hungerEnabled": true,
+      "auditRiskMultiplier": 1.35,
+      "heatDecayMultiplier": 0.65,
+      "workerPermadeath": true
+    }
+  },
+  "totalAchievements": 84,
+  "achievements": [
+    {
+      "id": "ach_story_m01",
+      "category": "story",
+      "titleKey": "achievement.ach_story_m01.title",
+      "titleEn": "Keys in the Rain",
+      "titleVi": "Chìa Khóa Trong Mưa",
+      "descKey": "achievement.ach_story_m01.desc",
+      "descEn": "Complete Prologue M01 and claim Uncle Tam's garage.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_story_blue_mist",
+      "category": "story",
+      "titleKey": "achievement.ach_story_blue_mist.title",
+      "titleEn": "Blue Signature",
+      "titleVi": "Chữ Ký Sương Lam",
+      "descKey": "achievement.ach_story_blue_mist.desc",
+      "descEn": "Craft your first >85% purity branded batch in M05.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_story_valdoro",
+      "category": "story",
+      "titleKey": "achievement.ach_story_valdoro.title",
+      "titleEn": "Velvet Seat",
+      "titleVi": "Ghế Nhung Phố Cổ",
+      "descKey": "achievement.ach_story_valdoro.desc",
+      "descEn": "Survive Dinner at Valdoro's and become a supplier in M13.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_story_courtroom",
+      "category": "story",
+      "titleKey": "achievement.ach_story_courtroom.title",
+      "titleEn": "Not Guilty, Your Honor",
+      "titleVi": "Vô Tội, Thưa Tòa",
+      "descKey": "achievement.ach_story_courtroom.desc",
+      "descEn": "Win your first Courtroom Showdown with Mira in M21.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_story_underground",
+      "category": "story",
+      "titleKey": "achievement.ach_story_underground.title",
+      "titleEn": "Friend of a Friend",
+      "titleVi": "Người Quen Giới Thiệu",
+      "descKey": "achievement.ach_story_underground.desc",
+      "descEn": "Enter the Underground Night Market via Referral or Trust+Fame.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_story_raid",
+      "category": "story",
+      "titleKey": "achievement.ach_story_raid.title",
+      "titleEn": "Ghost in the Smoke",
+      "titleVi": "Bóng Ma Trong Khói",
+      "descKey": "achievement.ach_story_raid.desc",
+      "descEn": "Survive the Midnight Forge Industrial Raid in M34.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_story_lighthouse",
+      "category": "story",
+      "titleKey": "achievement.ach_story_lighthouse.title",
+      "titleEn": "Three Flashes at Sea",
+      "titleVi": "Ba Nhịp Đèn Biển",
+      "descKey": "achievement.ach_story_lighthouse.desc",
+      "descEn": "Reunite with Uncle Tam on Lighthouse Island in M36.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_story_storm",
+      "category": "story",
+      "titleKey": "achievement.ach_story_storm.title",
+      "titleEn": "Eye of Category 12",
+      "titleVi": "Tâm Bão Cấp 12",
+      "descKey": "achievement.ach_story_storm.desc",
+      "descEn": "Survive all 4 phases of the Meridian Superstorm in M39.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_story_any_ending",
+      "category": "story",
+      "titleKey": "achievement.ach_story_any_ending.title",
+      "titleEn": "Night of the Ledger",
+      "titleVi": "Đêm Sổ Cái",
+      "descKey": "achievement.ach_story_any_ending.desc",
+      "descEn": "Complete the 7-Day Main Story and reach any ending.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_story_all_main_endings",
+      "category": "story",
+      "titleKey": "achievement.ach_story_all_main_endings.title",
+      "titleEn": "Six Fates of Meridian",
+      "titleVi": "Sáu Định Mệnh Meridian",
+      "descKey": "achievement.ach_story_all_main_endings.desc",
+      "descEn": "Unlock all 6 Main Endings.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_story_secret_chu_tam",
+      "category": "story",
+      "titleKey": "achievement.ach_story_secret_chu_tam.title",
+      "titleEn": "Uncle Tam Returns",
+      "titleVi": "Chú Tám Trở Về",
+      "descKey": "achievement.ach_story_secret_chu_tam.desc",
+      "descEn": "Unlock True Golden Secret Ending #1.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_story_secret_sewer",
+      "category": "story",
+      "titleKey": "achievement.ach_story_secret_sewer.title",
+      "titleEn": "Hail the Sewer King",
+      "titleVi": "Vạn Tuế Vua Cống Ngầm",
+      "descKey": "achievement.ach_story_secret_sewer.desc",
+      "descEn": "Unlock Comedy Secret Ending #2.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_prod_first_harvest",
+      "category": "production",
+      "titleKey": "achievement.ach_prod_first_harvest.title",
+      "titleEn": "Green Thumb",
+      "titleVi": "Bàn Tay Xanh",
+      "descKey": "achievement.ach_prod_first_harvest.desc",
+      "descEn": "Harvest your first Verdis plant manually.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_prod_watering_pro",
+      "category": "production",
+      "titleKey": "achievement.ach_prod_watering_pro.title",
+      "titleEn": "Not a Drop Spilled",
+      "titleVi": "Không Tràn Một Giọt",
+      "descKey": "achievement.ach_prod_watering_pro.desc",
+      "descEn": "Complete 25 perfect Watering Can pours without overwatering.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_prod_gold_cure",
+      "category": "production",
+      "titleKey": "achievement.ach_prod_gold_cure.title",
+      "titleEn": "Golden Jar",
+      "titleVi": "Hũ Ủ Vàng",
+      "descKey": "achievement.ach_prod_gold_cure.desc",
+      "descEn": "Cure a batch from Common all the way to Gold quality.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_prod_mixing_master",
+      "category": "production",
+      "titleKey": "achievement.ach_prod_mixing_master.title",
+      "titleEn": "Master Alchemist",
+      "titleVi": "Bậc Thầy Pha Chế",
+      "descKey": "achievement.ach_prod_mixing_master.desc",
+      "descEn": "Discover 15 unique fictional Mixing Station combinations.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_prod_11_chains",
+      "category": "production",
+      "titleKey": "achievement.ach_prod_11_chains.title",
+      "titleEn": "Elevenfold Empire",
+      "titleVi": "Đế Chế 11 Chuỗi",
+      "descKey": "achievement.ach_prod_11_chains.desc",
+      "descEn": "Produce output from all 11 fictional production chains.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_prod_100_machines",
+      "category": "production",
+      "titleKey": "achievement.ach_prod_100_machines.title",
+      "titleEn": "Steel Forest",
+      "titleVi": "Rừng Máy Móc",
+      "descKey": "achievement.ach_prod_100_machines.desc",
+      "descEn": "Own and operate 50+ machines simultaneously across properties.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_prod_plc_auto",
+      "category": "production",
+      "titleKey": "achievement.ach_prod_plc_auto.title",
+      "titleEn": "Zero-Touch Factory",
+      "titleVi": "Nhà Máy Không Chạm",
+      "descKey": "achievement.ach_prod_plc_auto.desc",
+      "descEn": "Run a fully automated Conveyor + Robot Arm + PLC line.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_prod_t4_machine",
+      "category": "production",
+      "titleKey": "achievement.ach_prod_t4_machine.title",
+      "titleEn": "Tier 4 Titan",
+      "titleVi": "Cỗ Máy Hạng T4",
+      "descKey": "achievement.ach_prod_t4_machine.desc",
+      "descEn": "Install your first Faction-exclusive Tier 4 machine.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_prod_zero_odor",
+      "category": "production",
+      "titleKey": "achievement.ach_prod_zero_odor.title",
+      "titleEn": "Scentless Operation",
+      "titleVi": "Không Một Mùi Hương",
+      "descKey": "achievement.ach_prod_zero_odor.desc",
+      "descEn": "Run a full industrial warehouse for 7 days with 0 odor alerts.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_prod_serial_clean",
+      "category": "production",
+      "titleKey": "achievement.ach_prod_serial_clean.title",
+      "titleEn": "Fresh Metal",
+      "titleVi": "Số Seri Sạch Bóng",
+      "descKey": "achievement.ach_prod_serial_clean.desc",
+      "descEn": "Scrub 10 hot machines without overheating the grinder.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_prod_tablet_combo",
+      "category": "production",
+      "titleKey": "achievement.ach_prod_tablet_combo.title",
+      "titleEn": "Rhythm of Steel",
+      "titleVi": "Nhịp Đập Thép",
+      "descKey": "achievement.ach_prod_tablet_combo.desc",
+      "descEn": "Hit a 20x perfect combo on the Tablet Press minigame.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_prod_distill_pure",
+      "category": "production",
+      "titleKey": "achievement.ach_prod_distill_pure.title",
+      "titleEn": "Heart of the Run",
+      "titleVi": "Giọt Tinh Túy",
+      "descKey": "achievement.ach_prod_distill_pure.desc",
+      "descEn": "Collect 10 perfect spirit cuts in the Distillation minigame.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_econ_first_10k",
+      "category": "economy",
+      "titleKey": "achievement.ach_econ_first_10k.title",
+      "titleEn": "First Ten Grand",
+      "titleVi": "Mười Ngàn Đầu Tiên",
+      "descKey": "achievement.ach_econ_first_10k.desc",
+      "descEn": "Hold $10,000 in cash.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_econ_debt_paid",
+      "category": "economy",
+      "titleKey": "achievement.ach_econ_debt_paid.title",
+      "titleEn": "Debt Free",
+      "titleVi": "Sạch Nợ Valdoro",
+      "descKey": "achievement.ach_econ_debt_paid.desc",
+      "descEn": "Pay off Uncle Tam's $15,000 debt to the Valdoro Family.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_econ_first_front",
+      "category": "economy",
+      "titleKey": "achievement.ach_econ_first_front.title",
+      "titleEn": "Soap & Bubbles",
+      "titleVi": "Bọt Xà Phòng Sạch",
+      "descKey": "achievement.ach_econ_first_front.desc",
+      "descEn": "Purchase your first Front Business.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_econ_5_fronts",
+      "category": "economy",
+      "titleKey": "achievement.ach_econ_5_fronts.title",
+      "titleEn": "Clean Conglomerate",
+      "titleVi": "Tập Đoàn Vỏ Bọc",
+      "descKey": "achievement.ach_econ_5_fronts.desc",
+      "descEn": "Operate 5+ Front Businesses simultaneously.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_econ_audit_zero",
+      "category": "economy",
+      "titleKey": "achievement.ach_econ_audit_zero.title",
+      "titleEn": "Spotless Books",
+      "titleVi": "Sổ Sách Hoàn Hảo",
+      "descKey": "achievement.ach_econ_audit_zero.desc",
+      "descEn": "Pass a Monthly Tax Audit with 0% penalty.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_econ_millionaire",
+      "category": "economy",
+      "titleKey": "achievement.ach_econ_millionaire.title",
+      "titleEn": "Meridian Millionaire",
+      "titleVi": "Triệu Phú Cảng Meridian",
+      "descKey": "achievement.ach_econ_millionaire.desc",
+      "descEn": "Accumulate $1,000,000 in clean bank balance.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_econ_container_win",
+      "category": "economy",
+      "titleKey": "achievement.ach_econ_container_win.title",
+      "titleEn": "Pier 7 High Bidder",
+      "titleVi": "Ông Hoàng Container",
+      "descKey": "achievement.ach_econ_container_win.desc",
+      "descEn": "Win 10 Harbor Guild Container Auctions.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_econ_depot_50",
+      "category": "economy",
+      "titleKey": "achievement.ach_econ_depot_50.title",
+      "titleEn": "Ghost Logistics",
+      "titleVi": "Hậu Cần Bóng Ma",
+      "descKey": "achievement.ach_econ_depot_50.desc",
+      "descEn": "Complete 50 SMS -> Pay Depot -> Pickup Depot orders without burning a depot.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_econ_dropbox_t3",
+      "category": "economy",
+      "titleKey": "achievement.ach_econ_dropbox_t3.title",
+      "titleEn": "Fort Knox Drop",
+      "titleVi": "Hộp Thả Hạng T3",
+      "descKey": "achievement.ach_econ_dropbox_t3.desc",
+      "descEn": "Upgrade a property Drop Box to Tier 3 refrigerated & concealed.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_econ_mansion",
+      "category": "economy",
+      "titleKey": "achievement.ach_econ_mansion.title",
+      "titleEn": "View from Golden Hills",
+      "titleVi": "Tầm Nhìn Đồi Vàng",
+      "descKey": "achievement.ach_econ_mansion.desc",
+      "descEn": "Purchase the Golden Hills Endgame Mansion.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_econ_haggle_25",
+      "category": "economy",
+      "titleKey": "achievement.ach_econ_haggle_25.title",
+      "titleEn": "Silver Tongue",
+      "titleVi": "Lưỡi Bạc Đường Phố",
+      "descKey": "achievement.ach_econ_haggle_25.desc",
+      "descEn": "Win 25 Doorstep Street Haggle deals above market price.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_econ_poker_win",
+      "category": "economy",
+      "titleKey": "achievement.ach_econ_poker_win.title",
+      "titleEn": "Peaky High Roller",
+      "titleVi": "Tay Chơi Xì Tố Ngầm",
+      "descKey": "achievement.ach_econ_poker_win.desc",
+      "descEn": "Win $25,000 cumulative in Underground Poker/Dice.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_exp_16_districts",
+      "category": "exploration",
+      "titleKey": "achievement.ach_exp_16_districts.title",
+      "titleEn": "Citizen of Meridian",
+      "titleVi": "Công Dân 16 Khu",
+      "descKey": "achievement.ach_exp_16_districts.desc",
+      "descEn": "Discover all 16 districts of Meridian Port.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_exp_all_ledger",
+      "category": "exploration",
+      "titleKey": "achievement.ach_exp_all_ledger.title",
+      "titleEn": "The Complete Ledger",
+      "titleVi": "Trọn Bộ 12 Trang Sổ",
+      "descKey": "achievement.ach_exp_all_ledger.desc",
+      "descEn": "Collect all 12/12 Meridian Ledger pages.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_exp_16_collectibles",
+      "category": "exploration",
+      "titleKey": "achievement.ach_exp_16_collectibles.title",
+      "titleEn": "Curator of Meridian",
+      "titleVi": "Nhà Sưu Tầm Meridian",
+      "descKey": "achievement.ach_exp_16_collectibles.desc",
+      "descEn": "Display all 16 District Collectibles in your trophy cabinet.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_exp_20_artifacts",
+      "category": "exploration",
+      "titleKey": "achievement.ach_exp_20_artifacts.title",
+      "titleEn": "Museum Quality",
+      "titleVi": "Kho Cổ Vật Hiếm",
+      "descKey": "achievement.ach_exp_20_artifacts.desc",
+      "descEn": "Recover and display 20 Rare Artifacts.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_exp_trash_50",
+      "category": "exploration",
+      "titleKey": "achievement.ach_exp_trash_50.title",
+      "titleEn": "Alley Scavenger",
+      "titleVi": "Thợ Săn Hẻm Nhỏ",
+      "descKey": "achievement.ach_exp_trash_50.desc",
+      "descEn": "Loot 50 interactive trash bins across all 4 bin types.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_exp_3_bridges",
+      "category": "exploration",
+      "titleKey": "achievement.ach_exp_3_bridges.title",
+      "titleEn": "Bridges of Blue River",
+      "titleVi": "Ba Cây Cầu Sông Lam",
+      "descKey": "achievement.ach_exp_3_bridges.desc",
+      "descEn": "Cross the Stone Arch, Steel, and Foot bridges in one run.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_exp_12_interiors",
+      "category": "exploration",
+      "titleKey": "achievement.ach_exp_12_interiors.title",
+      "titleEn": "Open Doors",
+      "titleVi": "Mười Hai Cánh Cửa",
+      "descKey": "achievement.ach_exp_12_interiors.desc",
+      "descEn": "Visit all 12 Interior Pocket types including both Night Markets.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_exp_lighthouse_cave",
+      "category": "exploration",
+      "titleKey": "achievement.ach_exp_lighthouse_cave.title",
+      "titleEn": "Low-Tide Secret",
+      "titleVi": "Bí Mật Thủy Triều Thấp",
+      "descKey": "achievement.ach_exp_lighthouse_cave.desc",
+      "descEn": "Discover the hidden smuggler's sea cave on Lighthouse Island.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_exp_no_signal",
+      "category": "exploration",
+      "titleKey": "achievement.ach_exp_no_signal.title",
+      "titleEn": "Off the Grid",
+      "titleVi": "Mất Sóng Hoàn Toàn",
+      "descKey": "achievement.ach_exp_no_signal.desc",
+      "descEn": "Find the abandoned mine shaft in Pine Forest where cell signal hits 0.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_exp_night_market_games",
+      "category": "exploration",
+      "titleKey": "achievement.ach_exp_night_market_games.title",
+      "titleEn": "Carnival King",
+      "titleVi": "Vua Chợ Đêm Cầu Vòm",
+      "descKey": "achievement.ach_exp_night_market_games.desc",
+      "descEn": "Win top prizes at Ring Toss & Balloon Pop at Archway Night Market.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_exp_fast_travel",
+      "category": "exploration",
+      "titleKey": "achievement.ach_exp_fast_travel.title",
+      "titleEn": "Commuter Pass",
+      "titleVi": "Vé Xe Bus Toàn Thành",
+      "descKey": "achievement.ach_exp_fast_travel.desc",
+      "descEn": "Unlock every bus and ferry Fast Travel stop.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_exp_sewer_easter",
+      "category": "exploration",
+      "titleKey": "achievement.ach_exp_sewer_easter.title",
+      "titleEn": "Underground Legend",
+      "titleVi": "Huyền Thoại Mạng Ngầm",
+      "descKey": "achievement.ach_exp_sewer_easter.desc",
+      "descEn": "Complete the full Underground Network Easter Egg chain.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_veh_first_ride",
+      "category": "vehicles_life",
+      "titleKey": "achievement.ach_veh_first_ride.title",
+      "titleEn": "Wheels Under Foot",
+      "titleVi": "Bánh Xe Đầu Tiên",
+      "descKey": "achievement.ach_veh_first_ride.desc",
+      "descEn": "Mount and ride your first Scooter or Skateboard.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_veh_first_car",
+      "category": "vehicles_life",
+      "titleKey": "achievement.ach_veh_first_car.title",
+      "titleEn": "Trunk Space",
+      "titleVi": "Cốp Xe Rộng Rãi",
+      "descKey": "achievement.ach_veh_first_car.desc",
+      "descEn": "Buy your first Sedan or Hatchback and fill its trunk.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_veh_hidden_stash",
+      "category": "vehicles_life",
+      "titleKey": "achievement.ach_veh_hidden_stash.title",
+      "titleEn": "False Bottom",
+      "titleVi": "Ngăn Bí Mật",
+      "descKey": "achievement.ach_veh_hidden_stash.desc",
+      "descEn": "Pass a police vehicle inspection with cargo hidden in a secret compartment.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_veh_boat",
+      "category": "vehicles_life",
+      "titleKey": "achievement.ach_veh_boat.title",
+      "titleEn": "Captain of Blue River",
+      "titleVi": "Thuyền Trưởng Sông Lam",
+      "descKey": "achievement.ach_veh_boat.desc",
+      "descEn": "Pilot a motorboat to Lighthouse Island.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_veh_helicopter",
+      "category": "vehicles_life",
+      "titleKey": "achievement.ach_veh_helicopter.title",
+      "titleEn": "Meridian Airspace",
+      "titleVi": "Bầu Trời Meridian",
+      "descKey": "achievement.ach_veh_helicopter.desc",
+      "descEn": "Fly a private helicopter from Meadow Airfield.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_veh_collector_10",
+      "category": "vehicles_life",
+      "titleKey": "achievement.ach_veh_collector_10.title",
+      "titleEn": "Showroom Garage",
+      "titleVi": "Gara 10 Chiến Mã",
+      "descKey": "achievement.ach_veh_collector_10.desc",
+      "descEn": "Own 10 different vehicles simultaneously.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_veh_street_race",
+      "category": "vehicles_life",
+      "titleKey": "achievement.ach_veh_street_race.title",
+      "titleEn": "Midnight Apex",
+      "titleVi": "Vua Tốc Độ Đêm",
+      "descKey": "achievement.ach_veh_street_race.desc",
+      "descEn": "Win 5 Street Races on Skateboard, Scooter, or Motorcycle.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_life_36_foods",
+      "category": "vehicles_life",
+      "titleKey": "achievement.ach_life_36_foods.title",
+      "titleEn": "Gourmet of Meridian",
+      "titleVi": "Thực Khách 8 Nền Ẩm Thực",
+      "descKey": "achievement.ach_life_36_foods.desc",
+      "descEn": "Taste all 36 restaurant dishes across 8 cuisines.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_life_home_chef",
+      "category": "vehicles_life",
+      "titleKey": "achievement.ach_life_home_chef.title",
+      "titleEn": "Family Kitchen",
+      "titleVi": "Bếp Gia Đình",
+      "descKey": "achievement.ach_life_home_chef.desc",
+      "descEn": "Cook 20 buff meals at home using fresh fish and farm produce.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_life_wardrobe",
+      "category": "vehicles_life",
+      "titleKey": "achievement.ach_life_wardrobe.title",
+      "titleEn": "Master of Disguise",
+      "titleVi": "Bậc Thầy Ngụy Trang",
+      "descKey": "achievement.ach_life_wardrobe.desc",
+      "descEn": "Save 3 full outfits and dodge police recognition with a quick swap.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_life_barber",
+      "category": "vehicles_life",
+      "titleKey": "achievement.ach_life_barber.title",
+      "titleEn": "Fresh Fade",
+      "titleVi": "Kiểu Tóc Phố Cổ",
+      "descKey": "achievement.ach_life_barber.desc",
+      "descEn": "Get a haircut from Marcus 'Fade' and act on his street rumor.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_life_effects_16",
+      "category": "vehicles_life",
+      "titleKey": "achievement.ach_life_effects_16.title",
+      "titleEn": "Taste Tester",
+      "titleVi": "Thử Nghiệm 16 Hiệu Ứng",
+      "descKey": "achievement.ach_life_effects_16.desc",
+      "descEn": "Experience all 16 fictional self-use effects (safely!).",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_fish_first",
+      "category": "fishing_factions",
+      "titleKey": "achievement.ach_fish_first.title",
+      "titleEn": "First Bite",
+      "titleVi": "Cú Giật Đầu Tiên",
+      "descKey": "achievement.ach_fish_first.desc",
+      "descEn": "Catch your first fish in the Stardew Fishing minigame.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_fish_perfect_10",
+      "category": "fishing_factions",
+      "titleKey": "achievement.ach_fish_perfect_10.title",
+      "titleEn": "Golden Reel",
+      "titleVi": "Cuộn Dây Hoàn Hảo",
+      "descKey": "achievement.ach_fish_perfect_10.desc",
+      "descEn": "Land 10 Perfect catches without losing the fish bar once.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_fish_40_species",
+      "category": "fishing_factions",
+      "titleKey": "achievement.ach_fish_40_species.title",
+      "titleEn": "Master Angler",
+      "titleVi": "Ngư Phủ Huyền Thoại",
+      "descKey": "achievement.ach_fish_40_species.desc",
+      "descEn": "Log 40+ unique fish species in the Fishing App.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_fish_5_legendary",
+      "category": "fishing_factions",
+      "titleKey": "achievement.ach_fish_5_legendary.title",
+      "titleEn": "Five Sea Titans",
+      "titleVi": "Năm Cá Huyền Thoại",
+      "descKey": "achievement.ach_fish_5_legendary.desc",
+      "descEn": "Catch all 5 Legendary Fish across Meridian's waters.",
+      "setsFlags": [
+        "flag_legendary_fish_all_5"
+      ],
+      "points": 15
+    },
+    {
+      "id": "ach_fish_treasure_10",
+      "category": "fishing_factions",
+      "titleKey": "achievement.ach_fish_treasure_10.title",
+      "titleEn": "Sunken Chests",
+      "titleVi": "Rương Báu Đáy Sông",
+      "descKey": "achievement.ach_fish_treasure_10.desc",
+      "descEn": "Reel in 10 fishing treasure chests.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_fac_allied_1",
+      "category": "fishing_factions",
+      "titleKey": "achievement.ach_fac_allied_1.title",
+      "titleEn": "Made Member",
+      "titleVi": "Đồng Minh Đầu Tiên",
+      "descKey": "achievement.ach_fac_allied_1.desc",
+      "descEn": "Reach Allied (+60) reputation with any faction.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_fac_allied_3",
+      "category": "fishing_factions",
+      "titleKey": "achievement.ach_fac_allied_3.title",
+      "titleEn": "Diplomat of Shadows",
+      "titleVi": "Nhà Ngoại Giao Bóng Tối",
+      "descKey": "achievement.ach_fac_allied_3.desc",
+      "descEn": "Reach Allied (+60) with 3 factions simultaneously.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_fac_boss_win_10",
+      "category": "fishing_factions",
+      "titleKey": "achievement.ach_fac_boss_win_10.title",
+      "titleEn": "Ice Cold Poker Face",
+      "titleVi": "Mặt Lạnh Phòng Kín",
+      "descKey": "achievement.ach_fac_boss_win_10.desc",
+      "descEn": "Win 10 Syndicate Poker-Face boss negotiations.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_fac_arc_complete",
+      "category": "fishing_factions",
+      "titleKey": "achievement.ach_fac_arc_complete.title",
+      "titleEn": "Faction Champion",
+      "titleVi": "Tướng Quân Phe Phái",
+      "descKey": "achievement.ach_fac_arc_complete.desc",
+      "descEn": "Complete all 6 quests (up to +90 Rep) for any faction.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_fac_all_7_arcs",
+      "category": "fishing_factions",
+      "titleKey": "achievement.ach_fac_all_7_arcs.title",
+      "titleEn": "Architect of the Underworld",
+      "titleVi": "Kiến Trúc Sư Thế Giới Ngầm",
+      "descKey": "achievement.ach_fac_all_7_arcs.desc",
+      "descEn": "Complete all 42 Faction Quests across all 7 factions.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_reg_all_12",
+      "category": "fishing_factions",
+      "titleKey": "achievement.ach_reg_all_12.title",
+      "titleEn": "Neighborhood Legend",
+      "titleVi": "Huyền Thoại Xóm Giềng",
+      "descKey": "achievement.ach_reg_all_12.desc",
+      "descEn": "Complete every doorstep story for all 12 Quirky Regulars.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_orig_complete",
+      "category": "fishing_factions",
+      "titleKey": "achievement.ach_orig_complete.title",
+      "titleEn": "Roots of Meridian",
+      "titleVi": "Nguồn Cội Meridian",
+      "descKey": "achievement.ach_orig_complete.desc",
+      "descEn": "Complete your chosen 4-quest Origin Arc.",
+      "setsFlags": [],
+      "points": 15
+    },
+    {
+      "id": "ach_end_turf_25",
+      "category": "endgame_coop",
+      "titleKey": "achievement.ach_end_turf_25.title",
+      "titleEn": "Quarter of the Port",
+      "titleVi": "Một Phần Tư Cảng",
+      "descKey": "achievement.ach_end_turf_25.desc",
+      "descEn": "Control 25% of Meridian Port in Dynamic Turf Control.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_end_turf_50",
+      "category": "endgame_coop",
+      "titleKey": "achievement.ach_end_turf_50.title",
+      "titleEn": "Half the City",
+      "titleVi": "Nửa Thành Phố",
+      "descKey": "achievement.ach_end_turf_50.desc",
+      "descEn": "Control 50% of Meridian Port in Dynamic Turf Control.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_end_turf_100",
+      "category": "endgame_coop",
+      "titleKey": "achievement.ach_end_turf_100.title",
+      "titleEn": "Absolute Meridian",
+      "titleVi": "Thống Lĩnh 100% Meridian",
+      "descKey": "achievement.ach_end_turf_100.desc",
+      "descEn": "Reach 100% Dynamic Turf Control across all 16 districts.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_end_wop_1",
+      "category": "endgame_coop",
+      "titleKey": "achievement.ach_end_wop_1.title",
+      "titleEn": "Syndicate Operator",
+      "titleVi": "Hợp Đồng Tuần Đầu Tiên",
+      "descKey": "achievement.ach_end_wop_1.desc",
+      "descEn": "Complete your first Weekly Syndicate Op.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_end_wop_12",
+      "category": "endgame_coop",
+      "titleKey": "achievement.ach_end_wop_12.title",
+      "titleEn": "Month of Mastery",
+      "titleVi": "Bản Lĩnh Một Tháng",
+      "descKey": "achievement.ach_end_wop_12.desc",
+      "descEn": "Complete 12 Weekly Syndicate Ops across a 4-week cycle.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_end_workers_20",
+      "category": "endgame_coop",
+      "titleKey": "achievement.ach_end_workers_20.title",
+      "titleEn": "CEO of the Underground",
+      "titleVi": "Ông Chủ 20 Nhân Công",
+      "descKey": "achievement.ach_end_workers_20.desc",
+      "descEn": "Employ 20 vetted NPC workers including Shift Managers.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_end_mole_caught",
+      "category": "endgame_coop",
+      "titleKey": "achievement.ach_end_mole_caught.title",
+      "titleEn": "Clean Roster",
+      "titleVi": "Lọc Sạch Nội Gián",
+      "descKey": "achievement.ach_end_mole_caught.desc",
+      "descEn": "Catch and reject 5 informants during worker background checks.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_end_bug_counter",
+      "category": "endgame_coop",
+      "titleKey": "achievement.ach_end_bug_counter.title",
+      "titleEn": "Counter-Intelligence",
+      "titleVi": "Phản Gián Thượng Thừa",
+      "descKey": "achievement.ach_end_bug_counter.desc",
+      "descEn": "Feed false intel through a discovered wiretap bug.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_end_survival_week",
+      "category": "endgame_coop",
+      "titleKey": "achievement.ach_end_survival_week.title",
+      "titleEn": "Hardcore Survivor",
+      "titleVi": "Sống Sót Khắc Nghiệt",
+      "descKey": "achievement.ach_end_survival_week.desc",
+      "descEn": "Survive 7 in-game days with Survival Mode enabled.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_coop_handover",
+      "category": "endgame_coop",
+      "titleKey": "achievement.ach_coop_handover.title",
+      "titleEn": "Pass the Bag",
+      "titleVi": "Trao Tay Đồng Đội",
+      "descKey": "achievement.ach_coop_handover.desc",
+      "descEn": "Use Co-op item handover and bank transfer with a teammate.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_coop_poker",
+      "category": "endgame_coop",
+      "titleKey": "achievement.ach_coop_poker.title",
+      "titleEn": "Family Table",
+      "titleVi": "Bàn Bài Gia Đình",
+      "descKey": "achievement.ach_coop_poker.desc",
+      "descEn": "Play a 4+ player Co-op Underground Poker game.",
+      "setsFlags": [],
+      "points": 25
+    },
+    {
+      "id": "ach_coop_8_crew",
+      "category": "endgame_coop",
+      "titleKey": "achievement.ach_coop_8_crew.title",
+      "titleEn": "Full Meridian Crew",
+      "titleVi": "Đủ 8 Anh Em",
+      "descKey": "achievement.ach_coop_8_crew.desc",
+      "descEn": "Complete a Weekly Syndicate Op with a Co-op crew.",
+      "setsFlags": [],
+      "points": 25
+    }
+  ]
+}

@@ -1,0 +1,1337 @@
+{
+  "version": "5.0.0",
+  "totalDistrictArcs": 16,
+  "totalDistrictQuests": 48,
+  "districtArcs": [
+    {
+      "districtId": "old_town",
+      "nameKey": "district.old_town.name",
+      "nameEn": "Old Town",
+      "nameVi": "Phố Cổ",
+      "contactNpcId": "npc_hero_marcus_fade",
+      "quests": [
+        {
+          "id": "Q_DIST_OLD_TOWN_01",
+          "districtId": "old_town",
+          "step": 1,
+          "titleKey": "quest.district.old_town.1.title",
+          "titleEn": "Whispers in the Barber Chair",
+          "titleVi": "Tin Đồn Ghế Cắt Tóc",
+          "summaryKey": "quest.district.old_town.1.summary",
+          "summaryEn": "Sit in Marcus 'Fade' Dubois's chair to decode three Old Town street rumors.",
+          "contactNpcId": "npc_hero_marcus_fade",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_OLD_TOWN_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_hero_marcus_fade": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_OLD_TOWN_02",
+          "districtId": "old_town",
+          "step": 2,
+          "titleKey": "quest.district.old_town.2.title",
+          "titleEn": "Bakery Before Dawn",
+          "titleVi": "Tiệm Bánh Trước Bình Minh",
+          "summaryKey": "quest.district.old_town.2.summary",
+          "summaryEn": "Deliver rare spice bags to the Old Town baker before morning bells ring.",
+          "contactNpcId": "npc_hero_marcus_fade",
+          "prerequisiteQuestIds": [
+            "Q_DIST_OLD_TOWN_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_OLD_TOWN_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_hero_marcus_fade": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_OLD_TOWN_03",
+          "districtId": "old_town",
+          "step": 3,
+          "titleKey": "quest.district.old_town.3.title",
+          "titleEn": "Bell Tower Vault",
+          "titleVi": "Hầm Chuông Quảng Trường",
+          "summaryKey": "quest.district.old_town.3.summary",
+          "summaryEn": "Solve the Old Town square plaque riddle to unlock a forgotten merchant stash.",
+          "contactNpcId": "npc_hero_marcus_fade",
+          "prerequisiteQuestIds": [
+            "Q_DIST_OLD_TOWN_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_hero_marcus_fade": 10
+            },
+            "collectibleId": "collectible_old_town"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "downtown",
+      "nameKey": "district.downtown.name",
+      "nameEn": "Downtown Commerce",
+      "nameVi": "Trung Tâm Thương Mại",
+      "contactNpcId": "npc_story_ally",
+      "quests": [
+        {
+          "id": "Q_DIST_DOWNTOWN_01",
+          "districtId": "downtown",
+          "step": 1,
+          "titleKey": "quest.district.downtown.1.title",
+          "titleEn": "Glass Skyscraper Tip",
+          "titleVi": "Tin Mật Cao Ốc Kính",
+          "summaryKey": "quest.district.downtown.1.summary",
+          "summaryEn": "Pick up an anonymous press envelope from a Downtown coffee kiosk.",
+          "contactNpcId": "npc_story_ally",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_DOWNTOWN_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_story_ally": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_DOWNTOWN_02",
+          "districtId": "downtown",
+          "step": 2,
+          "titleKey": "quest.district.downtown.2.title",
+          "titleEn": "Supermarket Loss Prevention",
+          "titleVi": "Bẫy Siêu Thị Lớn",
+          "summaryKey": "quest.district.downtown.2.summary",
+          "summaryEn": "Complete a high-volume clean supply run inside Downtown Supermarket without tripping security.",
+          "contactNpcId": "npc_story_ally",
+          "prerequisiteQuestIds": [
+            "Q_DIST_DOWNTOWN_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_DOWNTOWN_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_story_ally": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_DOWNTOWN_03",
+          "districtId": "downtown",
+          "step": 3,
+          "titleKey": "quest.district.downtown.3.title",
+          "titleEn": "Midnight Audit",
+          "titleVi": "Kiểm Toán Nửa Đêm",
+          "summaryKey": "quest.district.downtown.3.summary",
+          "summaryEn": "Escort Jade's encrypted drive past corporate security patrols in the parking garage.",
+          "contactNpcId": "npc_story_ally",
+          "prerequisiteQuestIds": [
+            "Q_DIST_DOWNTOWN_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_story_ally": 10
+            },
+            "collectibleId": "collectible_downtown"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "green_river_apts",
+      "nameKey": "district.green_river_apts.name",
+      "nameEn": "Green River Apartments",
+      "nameVi": "Chung Cư Sông Xanh",
+      "contactNpcId": "npc_hero_fiona",
+      "quests": [
+        {
+          "id": "Q_DIST_GREEN_RIVER_APTS_01",
+          "districtId": "green_river_apts",
+          "step": 1,
+          "titleKey": "quest.district.green_river_apts.1.title",
+          "titleEn": "Stairwell 4B",
+          "titleVi": "Cầu Thang 4B",
+          "summaryKey": "quest.district.green_river_apts.1.summary",
+          "summaryEn": "Deliver evening packages across 5 apartment doors without waking the night watchman.",
+          "contactNpcId": "npc_hero_fiona",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_GREEN_RIVER_APTS_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_hero_fiona": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_GREEN_RIVER_APTS_02",
+          "districtId": "green_river_apts",
+          "step": 2,
+          "titleKey": "quest.district.green_river_apts.2.title",
+          "titleEn": "Coin-Op Jam",
+          "titleVi": "Kẹt Máy Giặt",
+          "summaryKey": "quest.district.green_river_apts.2.summary",
+          "summaryEn": "Repair the jammed laundromat machines so your clean revenue keeps flowing.",
+          "contactNpcId": "npc_hero_fiona",
+          "prerequisiteQuestIds": [
+            "Q_DIST_GREEN_RIVER_APTS_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_GREEN_RIVER_APTS_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_hero_fiona": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_GREEN_RIVER_APTS_03",
+          "districtId": "green_river_apts",
+          "step": 3,
+          "titleKey": "quest.district.green_river_apts.3.title",
+          "titleEn": "Rooftop Antenna",
+          "titleVi": "Ăng-ten Sân Thượng",
+          "summaryKey": "quest.district.green_river_apts.3.summary",
+          "summaryEn": "Install a private signal booster on Block 6 roof to beat police jamming.",
+          "contactNpcId": "npc_hero_fiona",
+          "prerequisiteQuestIds": [
+            "Q_DIST_GREEN_RIVER_APTS_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_hero_fiona": 10
+            },
+            "collectibleId": "collectible_green_river_apts"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "maple_suburbs",
+      "nameKey": "district.maple_suburbs.name",
+      "nameEn": "Maple Suburbs",
+      "nameVi": "Ngoại Ô Cây Phong",
+      "contactNpcId": "npc_hero_gus",
+      "quests": [
+        {
+          "id": "Q_DIST_MAPLE_SUBURBS_01",
+          "districtId": "maple_suburbs",
+          "step": 1,
+          "titleKey": "quest.district.maple_suburbs.1.title",
+          "titleEn": "White Picket Gossip",
+          "titleVi": "Chuyện Hàng Rào Trắng",
+          "summaryKey": "quest.district.maple_suburbs.1.summary",
+          "summaryEn": "Win over three suspicious suburban neighbors with free culinary treats.",
+          "contactNpcId": "npc_hero_gus",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_MAPLE_SUBURBS_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_hero_gus": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_MAPLE_SUBURBS_02",
+          "districtId": "maple_suburbs",
+          "step": 2,
+          "titleKey": "quest.district.maple_suburbs.2.title",
+          "titleEn": "Mailbox Mix-Up",
+          "titleVi": "Nhầm Hộp Thư",
+          "summaryKey": "quest.district.maple_suburbs.2.summary",
+          "summaryEn": "Retrieve a misdelivered Depot key from the wrong suburban mailbox before noon.",
+          "contactNpcId": "npc_hero_gus",
+          "prerequisiteQuestIds": [
+            "Q_DIST_MAPLE_SUBURBS_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_MAPLE_SUBURBS_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_hero_gus": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_MAPLE_SUBURBS_03",
+          "districtId": "maple_suburbs",
+          "step": 3,
+          "titleKey": "quest.district.maple_suburbs.3.title",
+          "titleEn": "Garage Revival",
+          "titleVi": "Hồi Sinh Gara Cũ",
+          "summaryKey": "quest.district.maple_suburbs.3.summary",
+          "summaryEn": "Upgrade Uncle Tam's starter garage into a spotless neighborhood workshop front.",
+          "contactNpcId": "npc_hero_gus",
+          "prerequisiteQuestIds": [
+            "Q_DIST_MAPLE_SUBURBS_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_hero_gus": 10
+            },
+            "collectibleId": "collectible_maple_suburbs"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "tin_slums",
+      "nameKey": "district.tin_town.name",
+      "nameEn": "Tin Town",
+      "nameVi": "Khu Xóm Tôn",
+      "contactNpcId": "npc_fixer_hung",
+      "quests": [
+        {
+          "id": "Q_DIST_TIN_TOWN_01",
+          "districtId": "tin_slums",
+          "step": 1,
+          "titleKey": "quest.district.tin_town.1.title",
+          "titleEn": "Stray Cats of Tin Roofs",
+          "titleVi": "Mèo Hoang Mái Tôn",
+          "summaryKey": "quest.district.tin_town.1.summary",
+          "summaryEn": "Feed the alley strays and repair a sabotaged rooftop water tank for Tin Town residents.",
+          "contactNpcId": "npc_fixer_hung",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_TIN_TOWN_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_fixer_hung": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_TIN_TOWN_02",
+          "districtId": "tin_slums",
+          "step": 2,
+          "titleKey": "quest.district.tin_town.2.title",
+          "titleEn": "Brownout Bypass",
+          "titleVi": "Đấu Điện Vượt Mất Điện",
+          "summaryKey": "quest.district.tin_town.2.summary",
+          "summaryEn": "Help Hùng Máy wire an emergency generator during a Tin Town power failure.",
+          "contactNpcId": "npc_fixer_hung",
+          "prerequisiteQuestIds": [
+            "Q_DIST_TIN_TOWN_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_TIN_TOWN_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_fixer_hung": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_TIN_TOWN_03",
+          "districtId": "tin_slums",
+          "step": 3,
+          "titleKey": "quest.district.tin_town.3.title",
+          "titleEn": "Scrapyard King",
+          "titleVi": "Vua Bãi Phế Liệu",
+          "summaryKey": "quest.district.tin_town.3.summary",
+          "summaryEn": "Win a Tin Town scooter time-trial through the corrugated alleys.",
+          "contactNpcId": "npc_fixer_hung",
+          "prerequisiteQuestIds": [
+            "Q_DIST_TIN_TOWN_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_fixer_hung": 10
+            },
+            "collectibleId": "collectible_tin_town"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "forge_industrial",
+      "nameKey": "district.forge_industrial.name",
+      "nameEn": "Forge Industrial",
+      "nameVi": "Khu Công Nghiệp Lò Rèn",
+      "contactNpcId": "npc_hero_dr_priya",
+      "quests": [
+        {
+          "id": "Q_DIST_FORGE_INDUSTRIAL_01",
+          "districtId": "forge_industrial",
+          "step": 1,
+          "titleKey": "quest.district.forge_industrial.1.title",
+          "titleEn": "Smokestack Filters",
+          "titleVi": "Bộ Lọc Ống Khói",
+          "summaryKey": "quest.district.forge_industrial.1.summary",
+          "summaryEn": "Install industrial carbon scrubbers to keep Forge odor levels below patrol sensors.",
+          "contactNpcId": "npc_hero_dr_priya",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_FORGE_INDUSTRIAL_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_hero_dr_priya": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_FORGE_INDUSTRIAL_02",
+          "districtId": "forge_industrial",
+          "step": 2,
+          "titleKey": "quest.district.forge_industrial.2.title",
+          "titleEn": "Night Clinic Power",
+          "titleVi": "Nguồn Điện Phòng Khám",
+          "summaryKey": "quest.district.forge_industrial.2.summary",
+          "summaryEn": "Run a dedicated clean power line to Dr. Priya's hidden medical bay.",
+          "contactNpcId": "npc_hero_dr_priya",
+          "prerequisiteQuestIds": [
+            "Q_DIST_FORGE_INDUSTRIAL_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_FORGE_INDUSTRIAL_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_hero_dr_priya": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_FORGE_INDUSTRIAL_03",
+          "districtId": "forge_industrial",
+          "step": 3,
+          "titleKey": "quest.district.forge_industrial.3.title",
+          "titleEn": "Steel Mill Surplus",
+          "titleVi": "Thanh Lý Xưởng Thép",
+          "summaryKey": "quest.district.forge_industrial.3.summary",
+          "summaryEn": "Salvage precision PLC boards from a decommissioned Forge conveyor line.",
+          "contactNpcId": "npc_hero_dr_priya",
+          "prerequisiteQuestIds": [
+            "Q_DIST_FORGE_INDUSTRIAL_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_hero_dr_priya": 10
+            },
+            "collectibleId": "collectible_forge_industrial"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "meridian_port",
+      "nameKey": "district.meridian_docks.name",
+      "nameEn": "Meridian Docks",
+      "nameVi": "Cảng Biển Meridian",
+      "contactNpcId": "npc_boss_dock",
+      "quests": [
+        {
+          "id": "Q_DIST_MERIDIAN_DOCKS_01",
+          "districtId": "meridian_port",
+          "step": 1,
+          "titleKey": "quest.district.meridian_docks.1.title",
+          "titleEn": "Foghorn Shift",
+          "titleVi": "Ca Còi Sương Mù",
+          "summaryKey": "quest.district.meridian_docks.1.summary",
+          "summaryEn": "Guide a smuggling skiff into Pier 4 during heavy morning sea fog.",
+          "contactNpcId": "npc_boss_dock",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_MERIDIAN_DOCKS_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_boss_dock": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_MERIDIAN_DOCKS_02",
+          "districtId": "meridian_port",
+          "step": 2,
+          "titleKey": "quest.district.meridian_docks.2.title",
+          "titleEn": "Crab Trap Bounty",
+          "titleVi": "Mùa Bẫy Cua Cảng",
+          "summaryKey": "quest.district.meridian_docks.2.summary",
+          "summaryEn": "Set and harvest 6 crab pots along the stone breakwater for the sailors' tavern.",
+          "contactNpcId": "npc_boss_dock",
+          "prerequisiteQuestIds": [
+            "Q_DIST_MERIDIAN_DOCKS_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_MERIDIAN_DOCKS_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_boss_dock": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_MERIDIAN_DOCKS_03",
+          "districtId": "meridian_port",
+          "step": 3,
+          "titleKey": "quest.district.meridian_docks.3.title",
+          "titleEn": "Container #409",
+          "titleVi": "Container Số 409",
+          "summaryKey": "quest.district.meridian_docks.3.summary",
+          "summaryEn": "Win the dockside bidding war and crack open a mystery antique shipping crate.",
+          "contactNpcId": "npc_boss_dock",
+          "prerequisiteQuestIds": [
+            "Q_DIST_MERIDIAN_DOCKS_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_boss_dock": 10
+            },
+            "collectibleId": "collectible_meridian_docks"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "salt_rock_village",
+      "nameKey": "district.saltrock_village.name",
+      "nameEn": "Saltrock Fishing Village",
+      "nameVi": "Làng Chài Đá Muối",
+      "contactNpcId": "npc_hero_ong_bao",
+      "quests": [
+        {
+          "id": "Q_DIST_SALTROCK_VILLAGE_01",
+          "districtId": "salt_rock_village",
+          "step": 1,
+          "titleKey": "quest.district.saltrock_village.1.title",
+          "titleEn": "Legend of the Ghost Carp",
+          "titleVi": "Truyền Thuyết Cá Ma",
+          "summaryKey": "quest.district.saltrock_village.1.summary",
+          "summaryEn": "Fish with Ông Bảo at dusk using Stardew Fishing to hook a rare tidal species.",
+          "contactNpcId": "npc_hero_ong_bao",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_SALTROCK_VILLAGE_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_hero_ong_bao": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_SALTROCK_VILLAGE_02",
+          "districtId": "salt_rock_village",
+          "step": 2,
+          "titleKey": "quest.district.saltrock_village.2.title",
+          "titleEn": "Mending the Nets",
+          "titleVi": "Vá Lưới Trước Mùa Bão",
+          "summaryKey": "quest.district.saltrock_village.2.summary",
+          "summaryEn": "Deliver heavy rope and cedar planks from the Docks to reinforce Saltrock stilt houses.",
+          "contactNpcId": "npc_hero_ong_bao",
+          "prerequisiteQuestIds": [
+            "Q_DIST_SALTROCK_VILLAGE_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_SALTROCK_VILLAGE_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_hero_ong_bao": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_SALTROCK_VILLAGE_03",
+          "districtId": "salt_rock_village",
+          "step": 3,
+          "titleKey": "quest.district.saltrock_village.3.title",
+          "titleEn": "Lanterns on the Pier",
+          "titleVi": "Đèn Lồng Cầu Cảng",
+          "summaryKey": "quest.district.saltrock_village.3.summary",
+          "summaryEn": "Host a village seafood feast with Chef Linh and Ông Bảo boosting citywide Trust.",
+          "contactNpcId": "npc_hero_ong_bao",
+          "prerequisiteQuestIds": [
+            "Q_DIST_SALTROCK_VILLAGE_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_hero_ong_bao": 10
+            },
+            "collectibleId": "collectible_saltrock_village"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "greenfield_farms",
+      "nameKey": "district.greenfield_farms.name",
+      "nameEn": "Greenfield Farms",
+      "nameVi": "Nông Trại Đồng Xanh",
+      "contactNpcId": "npc_boss_cartel",
+      "quests": [
+        {
+          "id": "Q_DIST_GREENFIELD_FARMS_01",
+          "districtId": "greenfield_farms",
+          "step": 1,
+          "titleKey": "quest.district.greenfield_farms.1.title",
+          "titleEn": "Barn Antique Fair",
+          "titleVi": "Hội Chợ Đồ Cổ Nông Trại",
+          "summaryKey": "quest.district.greenfield_farms.1.summary",
+          "summaryEn": "Hunt through Greenfield's weekend flea market for a genuine Meridian heirloom.",
+          "contactNpcId": "npc_boss_cartel",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_GREENFIELD_FARMS_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_boss_cartel": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_GREENFIELD_FARMS_02",
+          "districtId": "greenfield_farms",
+          "step": 2,
+          "titleKey": "quest.district.greenfield_farms.2.title",
+          "titleEn": "Windmill Gears",
+          "titleVi": "Bánh Răng Cối Xay Gió",
+          "summaryKey": "quest.district.greenfield_farms.2.summary",
+          "summaryEn": "Repair the red barn windmill to restore irrigation for Verdis test plots.",
+          "contactNpcId": "npc_boss_cartel",
+          "prerequisiteQuestIds": [
+            "Q_DIST_GREENFIELD_FARMS_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_GREENFIELD_FARMS_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_boss_cartel": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_GREENFIELD_FARMS_03",
+          "districtId": "greenfield_farms",
+          "step": 3,
+          "titleKey": "quest.district.greenfield_farms.3.title",
+          "titleEn": "Harvest Moon Run",
+          "titleVi": "Chuyến Hàng Đêm Trăng",
+          "summaryKey": "quest.district.greenfield_farms.3.summary",
+          "summaryEn": "Haul a full pickup bed of fresh produce to Old Town restaurants before sunrise.",
+          "contactNpcId": "npc_boss_cartel",
+          "prerequisiteQuestIds": [
+            "Q_DIST_GREENFIELD_FARMS_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_boss_cartel": 10
+            },
+            "collectibleId": "collectible_greenfield_farms"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "golden_hills",
+      "nameKey": "district.golden_hills.name",
+      "nameEn": "Golden Hills",
+      "nameVi": "Đồi Vàng",
+      "contactNpcId": "npc_boss_corp",
+      "quests": [
+        {
+          "id": "Q_DIST_GOLDEN_HILLS_01",
+          "districtId": "golden_hills",
+          "step": 1,
+          "titleKey": "quest.district.golden_hills.1.title",
+          "titleEn": "Velvet Rope Invitation",
+          "titleVi": "Thiệp Mời Cổng Vàng",
+          "summaryKey": "quest.district.golden_hills.1.summary",
+          "summaryEn": "Wear luxury attire to slip into a Golden Hills golf-club gala and network with VIP buyers.",
+          "contactNpcId": "npc_boss_corp",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_GOLDEN_HILLS_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_boss_corp": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_GOLDEN_HILLS_02",
+          "districtId": "golden_hills",
+          "step": 2,
+          "titleKey": "quest.district.golden_hills.2.title",
+          "titleEn": "Poolside Tasting",
+          "titleVi": "Tiệc Thử Hàng Bể Bơi",
+          "summaryKey": "quest.district.golden_hills.2.summary",
+          "summaryEn": "Deliver 10 gold-star signature packs to discreet mansion clients without alerting gate guards.",
+          "contactNpcId": "npc_boss_corp",
+          "prerequisiteQuestIds": [
+            "Q_DIST_GOLDEN_HILLS_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_GOLDEN_HILLS_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_boss_corp": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_GOLDEN_HILLS_03",
+          "districtId": "golden_hills",
+          "step": 3,
+          "titleKey": "quest.district.golden_hills.3.title",
+          "titleEn": "Villa Appraisal",
+          "titleVi": "Định Giá Biệt Thự",
+          "summaryKey": "quest.district.golden_hills.3.summary",
+          "summaryEn": "Outbid rival tycoons to secure the pre-purchase option on the Golden Hills Endgame Mansion.",
+          "contactNpcId": "npc_boss_corp",
+          "prerequisiteQuestIds": [
+            "Q_DIST_GOLDEN_HILLS_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_boss_corp": 10
+            },
+            "collectibleId": "collectible_golden_hills"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "university_hospital",
+      "nameKey": "district.university_hospital.name",
+      "nameEn": "University & Hospital",
+      "nameVi": "Đại Học & Bệnh Viện",
+      "contactNpcId": "npc_hero_danny",
+      "quests": [
+        {
+          "id": "Q_DIST_UNIVERSITY_HOSPITAL_01",
+          "districtId": "university_hospital",
+          "step": 1,
+          "titleKey": "quest.district.university_hospital.1.title",
+          "titleEn": "Finals Week Hustle",
+          "titleVi": "Mùa Thi Căng Thẳng",
+          "summaryKey": "quest.district.university_hospital.1.summary",
+          "summaryEn": "Supply adult campus dorms with clean energy drinks and study-focus snacks.",
+          "contactNpcId": "npc_hero_danny",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_UNIVERSITY_HOSPITAL_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_hero_danny": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_UNIVERSITY_HOSPITAL_02",
+          "districtId": "university_hospital",
+          "step": 2,
+          "titleKey": "quest.district.university_hospital.2.title",
+          "titleEn": "ER Triage Supply",
+          "titleVi": "Tiếp Tế Cấp Cứu",
+          "summaryKey": "quest.district.university_hospital.2.summary",
+          "summaryEn": "Donate clean medical kits to Meridian General Hospital to reduce local law Heat.",
+          "contactNpcId": "npc_hero_danny",
+          "prerequisiteQuestIds": [
+            "Q_DIST_UNIVERSITY_HOSPITAL_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_UNIVERSITY_HOSPITAL_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_hero_danny": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_UNIVERSITY_HOSPITAL_03",
+          "districtId": "university_hospital",
+          "step": 3,
+          "titleKey": "quest.district.university_hospital.3.title",
+          "titleEn": "Clocktower Time Capsule",
+          "titleVi": "Hộp Thời Gian Tháp Đồng Hồ",
+          "summaryKey": "quest.district.university_hospital.3.summary",
+          "summaryEn": "Solve the campus statue clue to unearth a 1990s port blueprint.",
+          "contactNpcId": "npc_hero_danny",
+          "prerequisiteQuestIds": [
+            "Q_DIST_UNIVERSITY_HOSPITAL_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_hero_danny": 10
+            },
+            "collectibleId": "collectible_university_hospital"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "neon_strip",
+      "nameKey": "district.neon_strip.name",
+      "nameEn": "Neon Strip",
+      "nameVi": "Phố Neon",
+      "contactNpcId": "npc_boss_syndicate",
+      "quests": [
+        {
+          "id": "Q_DIST_NEON_STRIP_01",
+          "districtId": "neon_strip",
+          "step": 1,
+          "titleKey": "quest.district.neon_strip.1.title",
+          "titleEn": "Archway Night Market",
+          "titleVi": "Chợ Đêm Cầu Vòm",
+          "summaryKey": "quest.district.neon_strip.1.summary",
+          "summaryEn": "Win Ring Toss & Balloon Pop tickets at the 40-stall public Night Market.",
+          "contactNpcId": "npc_boss_syndicate",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_NEON_STRIP_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_boss_syndicate": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_NEON_STRIP_02",
+          "districtId": "neon_strip",
+          "step": 2,
+          "titleKey": "quest.district.neon_strip.2.title",
+          "titleEn": "Backroom Poker Run",
+          "titleVi": "Vòng Xì Tố Hậu Trường",
+          "summaryKey": "quest.district.neon_strip.2.summary",
+          "summaryEn": "Beat three Neon Strip regulars in Underground Poker to win a secret Depot map.",
+          "contactNpcId": "npc_boss_syndicate",
+          "prerequisiteQuestIds": [
+            "Q_DIST_NEON_STRIP_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_NEON_STRIP_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_boss_syndicate": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_NEON_STRIP_03",
+          "districtId": "neon_strip",
+          "step": 3,
+          "titleKey": "quest.district.neon_strip.3.title",
+          "titleEn": "Neon Karaoke Alibi",
+          "titleVi": "Bằng Chứng Ngoại Phạm Karaoke",
+          "summaryKey": "quest.district.neon_strip.3.summary",
+          "summaryEn": "Stage a loud public party at the Neon Lounge to establish a bulletproof alibi.",
+          "contactNpcId": "npc_boss_syndicate",
+          "prerequisiteQuestIds": [
+            "Q_DIST_NEON_STRIP_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_boss_syndicate": 10
+            },
+            "collectibleId": "collectible_neon_strip"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "lighthouse_island",
+      "nameKey": "district.lighthouse_island.name",
+      "nameEn": "Lighthouse Island",
+      "nameVi": "Đảo Hải Đăng",
+      "contactNpcId": "npc_story_mentor",
+      "quests": [
+        {
+          "id": "Q_DIST_LIGHTHOUSE_ISLAND_01",
+          "districtId": "lighthouse_island",
+          "step": 1,
+          "titleKey": "quest.district.lighthouse_island.1.title",
+          "titleEn": "Polishing the Fresnel",
+          "titleVi": "Đánh Bóng Đèn Hải Đăng",
+          "summaryKey": "quest.district.lighthouse_island.1.summary",
+          "summaryEn": "Restore the antique brass lighthouse lens so Uncle Tam's beacon shines across the bay.",
+          "contactNpcId": "npc_story_mentor",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_LIGHTHOUSE_ISLAND_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_story_mentor": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_LIGHTHOUSE_ISLAND_02",
+          "districtId": "lighthouse_island",
+          "step": 2,
+          "titleKey": "quest.district.lighthouse_island.2.title",
+          "titleEn": "Smuggler's Sea Cave",
+          "titleVi": "Hang Ngầm Đảo Đá",
+          "summaryKey": "quest.district.lighthouse_island.2.summary",
+          "summaryEn": "Navigate the low-tide sea cave behind the rocky cove to find a hidden boat slip.",
+          "contactNpcId": "npc_story_mentor",
+          "prerequisiteQuestIds": [
+            "Q_DIST_LIGHTHOUSE_ISLAND_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_LIGHTHOUSE_ISLAND_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_story_mentor": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_LIGHTHOUSE_ISLAND_03",
+          "districtId": "lighthouse_island",
+          "step": 3,
+          "titleKey": "quest.district.lighthouse_island.3.title",
+          "titleEn": "Island Legend Catch",
+          "titleVi": "Câu Cá Huyền Thoại Đảo",
+          "summaryKey": "quest.district.lighthouse_island.3.summary",
+          "summaryEn": "Land the Legendary Lighthouse Leviathan off the northern reef.",
+          "contactNpcId": "npc_story_mentor",
+          "prerequisiteQuestIds": [
+            "Q_DIST_LIGHTHOUSE_ISLAND_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_story_mentor": 10
+            },
+            "collectibleId": "collectible_lighthouse_island"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "pine_forest_mine",
+      "nameKey": "district.pine_forest_mines.name",
+      "nameEn": "Pine Forest & Old Mines",
+      "nameVi": "Rừng Thông & Mỏ Cũ",
+      "contactNpcId": "npc_story_mentor",
+      "quests": [
+        {
+          "id": "Q_DIST_PINE_FOREST_MINES_01",
+          "districtId": "pine_forest_mine",
+          "step": 1,
+          "titleKey": "quest.district.pine_forest_mines.1.title",
+          "titleEn": "Wild Verdis Foraging",
+          "titleVi": "Hái Thảo Mộc Rừng Thông",
+          "summaryKey": "quest.district.pine_forest_mines.1.summary",
+          "summaryEn": "Gather rare wild forest spores where cell signal drops to zero.",
+          "contactNpcId": "npc_story_mentor",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_PINE_FOREST_MINES_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_story_mentor": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_PINE_FOREST_MINES_02",
+          "districtId": "pine_forest_mine",
+          "step": 2,
+          "titleKey": "quest.district.pine_forest_mines.2.title",
+          "titleEn": "Abandoned Mine Cart",
+          "titleVi": "Xe Goòng Mỏ Cũ",
+          "summaryKey": "quest.district.pine_forest_mines.2.summary",
+          "summaryEn": "Unlock the rusted mine shaft gate with Lockpick to find an old prospector's strongbox.",
+          "contactNpcId": "npc_story_mentor",
+          "prerequisiteQuestIds": [
+            "Q_DIST_PINE_FOREST_MINES_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_PINE_FOREST_MINES_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_story_mentor": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_PINE_FOREST_MINES_03",
+          "districtId": "pine_forest_mine",
+          "step": 3,
+          "titleKey": "quest.district.pine_forest_mines.3.title",
+          "titleEn": "Cabin in the Mist",
+          "titleVi": "Cabin Trong Sương",
+          "summaryKey": "quest.district.pine_forest_mines.3.summary",
+          "summaryEn": "Set up an off-grid emergency safehouse cabin completely invisible to police radar.",
+          "contactNpcId": "npc_story_mentor",
+          "prerequisiteQuestIds": [
+            "Q_DIST_PINE_FOREST_MINES_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_story_mentor": 10
+            },
+            "collectibleId": "collectible_pine_forest_mines"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "underground_network",
+      "nameKey": "district.underground_network.name",
+      "nameEn": "Underground Network",
+      "nameVi": "Mạng Ngầm",
+      "contactNpcId": "npc_boss_syndicate",
+      "quests": [
+        {
+          "id": "Q_DIST_UNDERGROUND_NETWORK_01",
+          "districtId": "underground_network",
+          "step": 1,
+          "titleKey": "quest.district.underground_network.1.title",
+          "titleEn": "Subway Ghost Signals",
+          "titleVi": "Tín Hiệu Ga Tàu Cổ",
+          "summaryKey": "quest.district.underground_network.1.summary",
+          "summaryEn": "Follow three glowing graffiti arrows through the abandoned Meridian subway tunnels.",
+          "contactNpcId": "npc_boss_syndicate",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_UNDERGROUND_NETWORK_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_boss_syndicate": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_UNDERGROUND_NETWORK_02",
+          "districtId": "underground_network",
+          "step": 2,
+          "titleKey": "quest.district.underground_network.2.title",
+          "titleEn": "Sewer Catfish Hunt",
+          "titleVi": "Săn Cá Trê Cống Ngầm",
+          "summaryKey": "quest.district.underground_network.2.summary",
+          "summaryEn": "Catch the elusive glowing Sewer Kingfish in the dark underground canal.",
+          "contactNpcId": "npc_boss_syndicate",
+          "prerequisiteQuestIds": [
+            "Q_DIST_UNDERGROUND_NETWORK_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_UNDERGROUND_NETWORK_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_boss_syndicate": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_UNDERGROUND_NETWORK_03",
+          "districtId": "underground_network",
+          "step": 3,
+          "titleKey": "quest.district.underground_network.3.title",
+          "titleEn": "The Subway Party Vault",
+          "titleVi": "Hầm Tiệc Ga Tàu Cổ",
+          "summaryKey": "quest.district.underground_network.3.summary",
+          "summaryEn": "Restore power to the forgotten 1950s subway ballroom — completing the Underground Easter Egg chain!",
+          "contactNpcId": "npc_boss_syndicate",
+          "prerequisiteQuestIds": [
+            "Q_DIST_UNDERGROUND_NETWORK_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [
+            "flag_sewer_easter_egg_complete"
+          ],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_boss_syndicate": 10
+            },
+            "collectibleId": "collectible_underground_network"
+          }
+        }
+      ]
+    },
+    {
+      "districtId": "meadow_airfield",
+      "nameKey": "district.meadow_airfield.name",
+      "nameEn": "Meadow Airfield",
+      "nameVi": "Sân Bay Cánh Đồng",
+      "contactNpcId": "npc_boss_dock",
+      "quests": [
+        {
+          "id": "Q_DIST_MEADOW_AIRFIELD_01",
+          "districtId": "meadow_airfield",
+          "step": 1,
+          "titleKey": "quest.district.meadow_airfield.1.title",
+          "titleEn": "Runway Lights",
+          "titleVi": "Đèn Đường Băng",
+          "summaryKey": "quest.district.meadow_airfield.1.summary",
+          "summaryEn": "Replace burnt runway beacons so night charter flights can land safely.",
+          "contactNpcId": "npc_boss_dock",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_DIST_MEADOW_AIRFIELD_02"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 1200,
+            "fame": 6,
+            "trust": {
+              "npc_boss_dock": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_MEADOW_AIRFIELD_02",
+          "districtId": "meadow_airfield",
+          "step": 2,
+          "titleKey": "quest.district.meadow_airfield.2.title",
+          "titleEn": "Hangar 2 Lease",
+          "titleVi": "Hợp Đồng Nhà Chứa Số 2",
+          "summaryKey": "quest.district.meadow_airfield.2.summary",
+          "summaryEn": "Negotiate hangar storage for your first private helicopter.",
+          "contactNpcId": "npc_boss_dock",
+          "prerequisiteQuestIds": [
+            "Q_DIST_MEADOW_AIRFIELD_01"
+          ],
+          "nextQuestIds": [
+            "Q_DIST_MEADOW_AIRFIELD_03"
+          ],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 2400,
+            "fame": 12,
+            "trust": {
+              "npc_boss_dock": 10
+            },
+            "collectibleId": null
+          }
+        },
+        {
+          "id": "Q_DIST_MEADOW_AIRFIELD_03",
+          "districtId": "meadow_airfield",
+          "step": 3,
+          "titleKey": "quest.district.meadow_airfield.3.title",
+          "titleEn": "Cross-Border Drop",
+          "titleVi": "Chuyến Hàng Xuyên Biên Giới",
+          "summaryKey": "quest.district.meadow_airfield.3.summary",
+          "summaryEn": "Complete an international air-freight contract for massive clean bank payouts.",
+          "contactNpcId": "npc_boss_dock",
+          "prerequisiteQuestIds": [
+            "Q_DIST_MEADOW_AIRFIELD_02"
+          ],
+          "nextQuestIds": [],
+          "setsFlags": [],
+          "rewards": {
+            "cleanCash": 3600,
+            "fame": 18,
+            "trust": {
+              "npc_boss_dock": 10
+            },
+            "collectibleId": "collectible_meadow_airfield"
+          }
+        }
+      ]
+    }
+  ]
+}

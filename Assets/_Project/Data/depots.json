@@ -1,16 +1,22 @@
 {
-  "version": "1.0.0",
+  "version": "5.0.0",
   "districts": [
-    "residential_north",
-    "downtown",
-    "industrial_east",
-    "docks",
-    "sewers",
     "old_town",
-    "highway_strip",
-    "chinatown_market",
-    "suburbs",
-    "rail_yard"
+    "downtown",
+    "green_river_apts",
+    "maple_suburbs",
+    "tin_slums",
+    "forge_industrial",
+    "meridian_port",
+    "salt_rock_village",
+    "greenfield_farms",
+    "golden_hills",
+    "university_hospital",
+    "neon_strip",
+    "lighthouse_island",
+    "pine_forest_mine",
+    "underground_network",
+    "meadow_airfield"
   ],
   "depotTypes": [
     {
@@ -74,62 +80,87 @@
     {
       "id": "depot_res_north_01",
       "nameKey": "depot.res_north_01.name",
-      "districtId": "residential_north",
+      "districtId": "green_river_apts",
       "depotType": "loose_brick",
       "modelId": "DPT_Loose_Brick",
       "capacity": 8,
       "holdHours": 18,
       "cameraRisk": 0.12,
       "burnThreshold": 6,
-      "positionHint": { "x": -142.5, "y": 1.2, "z": 218.0, "landmarkKey": "depot.res_north_01.hint" }
+      "positionHint": {
+        "x": -142.5,
+        "y": 1.2,
+        "z": 218.0,
+        "landmarkKey": "depot.res_north_01.hint"
+      }
     },
     {
       "id": "depot_res_north_02",
       "nameKey": "depot.res_north_02.name",
-      "districtId": "residential_north",
+      "districtId": "green_river_apts",
       "depotType": "park_bin",
       "modelId": "DPT_Park_Bin",
       "capacity": 14,
       "holdHours": 12,
       "cameraRisk": 0.18,
       "burnThreshold": 5,
-      "positionHint": { "x": -118.0, "y": 0.0, "z": 244.5, "landmarkKey": "depot.res_north_02.hint" }
+      "positionHint": {
+        "x": -118.0,
+        "y": 0.0,
+        "z": 244.5,
+        "landmarkKey": "depot.res_north_02.hint"
+      }
     },
     {
       "id": "depot_res_north_03",
       "nameKey": "depot.res_north_03.name",
-      "districtId": "residential_north",
+      "districtId": "green_river_apts",
       "depotType": "abandoned_trunk",
       "modelId": "DPT_Abandoned_Trunk",
       "capacity": 32,
       "holdHours": 30,
       "cameraRisk": 0.15,
       "burnThreshold": 6,
-      "positionHint": { "x": -94.0, "y": 0.0, "z": 196.0, "landmarkKey": "depot.res_north_03.hint" }
+      "positionHint": {
+        "x": -94.0,
+        "y": 0.0,
+        "z": 196.0,
+        "landmarkKey": "depot.res_north_03.hint"
+      }
     },
     {
       "id": "depot_res_north_04",
       "nameKey": "depot.res_north_04.name",
-      "districtId": "residential_north",
+      "districtId": "university_hospital",
       "depotType": "front_counter",
       "modelId": "DPT_Front_Counter",
       "capacity": 24,
       "holdHours": 48,
       "cameraRisk": 0.25,
       "burnThreshold": 7,
-      "positionHint": { "x": -165.0, "y": 0.0, "z": 182.0, "landmarkKey": "depot.res_north_04.hint" }
+      "positionHint": {
+        "x": -165.0,
+        "y": 0.0,
+        "z": 182.0,
+        "landmarkKey": "depot.res_north_04.hint"
+      }
     },
     {
       "id": "depot_res_north_05",
       "nameKey": "depot.res_north_05.name",
-      "districtId": "residential_north",
+      "districtId": "university_hospital",
       "depotType": "station_locker",
       "modelId": "DPT_Station_Locker",
       "capacity": 20,
       "holdHours": 24,
-      "cameraRisk": 0.30,
+      "cameraRisk": 0.3,
       "burnThreshold": 5,
-      "positionHint": { "x": -80.5, "y": 0.0, "z": 260.0, "landmarkKey": "depot.res_north_05.hint" }
+      "positionHint": {
+        "x": -80.5,
+        "y": 0.0,
+        "z": 260.0,
+        "landmarkKey": "depot.res_north_05.hint"
+      }
     },
     {
       "id": "depot_downtown_01",
@@ -141,7 +172,12 @@
       "holdHours": 24,
       "cameraRisk": 0.55,
       "burnThreshold": 4,
-      "positionHint": { "x": 12.0, "y": 0.0, "z": 48.0, "landmarkKey": "depot.downtown_01.hint" }
+      "positionHint": {
+        "x": 12.0,
+        "y": 0.0,
+        "z": 48.0,
+        "landmarkKey": "depot.downtown_01.hint"
+      }
     },
     {
       "id": "depot_downtown_02",
@@ -153,7 +189,12 @@
       "holdHours": 48,
       "cameraRisk": 0.45,
       "burnThreshold": 5,
-      "positionHint": { "x": 38.5, "y": 0.0, "z": 22.0, "landmarkKey": "depot.downtown_02.hint" }
+      "positionHint": {
+        "x": 38.5,
+        "y": 0.0,
+        "z": 22.0,
+        "landmarkKey": "depot.downtown_02.hint"
+      }
     },
     {
       "id": "depot_downtown_03",
@@ -165,199 +206,284 @@
       "holdHours": 10,
       "cameraRisk": 0.48,
       "burnThreshold": 4,
-      "positionHint": { "x": -18.0, "y": 0.0, "z": 64.0, "landmarkKey": "depot.downtown_03.hint" }
+      "positionHint": {
+        "x": -18.0,
+        "y": 0.0,
+        "z": 64.0,
+        "landmarkKey": "depot.downtown_03.hint"
+      }
     },
     {
       "id": "depot_downtown_04",
       "nameKey": "depot.downtown_04.name",
-      "districtId": "downtown",
+      "districtId": "golden_hills",
       "depotType": "custom_safe",
       "modelId": "DPT_Custom_Safe",
       "capacity": 40,
       "holdHours": 72,
       "cameraRisk": 0.22,
       "burnThreshold": 9,
-      "positionHint": { "x": 54.0, "y": 4.0, "z": -12.0, "landmarkKey": "depot.downtown_04.hint" }
+      "positionHint": {
+        "x": 54.0,
+        "y": 4.0,
+        "z": -12.0,
+        "landmarkKey": "depot.downtown_04.hint"
+      }
     },
     {
       "id": "depot_downtown_05",
       "nameKey": "depot.downtown_05.name",
-      "districtId": "downtown",
+      "districtId": "golden_hills",
       "depotType": "loose_brick",
       "modelId": "DPT_Loose_Brick",
       "capacity": 8,
       "holdHours": 16,
       "cameraRisk": 0.35,
       "burnThreshold": 5,
-      "positionHint": { "x": -26.5, "y": 1.1, "z": 10.5, "landmarkKey": "depot.downtown_05.hint" }
+      "positionHint": {
+        "x": -26.5,
+        "y": 1.1,
+        "z": 10.5,
+        "landmarkKey": "depot.downtown_05.hint"
+      }
     },
     {
       "id": "depot_ind_east_01",
       "nameKey": "depot.ind_east_01.name",
-      "districtId": "industrial_east",
+      "districtId": "forge_industrial",
       "depotType": "abandoned_trunk",
       "modelId": "DPT_Abandoned_Trunk",
       "capacity": 36,
       "holdHours": 36,
       "cameraRisk": 0.14,
       "burnThreshold": 7,
-      "positionHint": { "x": 214.0, "y": 0.0, "z": 62.0, "landmarkKey": "depot.ind_east_01.hint" }
+      "positionHint": {
+        "x": 214.0,
+        "y": 0.0,
+        "z": 62.0,
+        "landmarkKey": "depot.ind_east_01.hint"
+      }
     },
     {
       "id": "depot_ind_east_02",
       "nameKey": "depot.ind_east_02.name",
-      "districtId": "industrial_east",
+      "districtId": "forge_industrial",
       "depotType": "faction_crate",
       "modelId": "DPT_Faction_Crate",
       "capacity": 60,
       "holdHours": 48,
-      "cameraRisk": 0.10,
+      "cameraRisk": 0.1,
       "burnThreshold": 9,
-      "positionHint": { "x": 248.0, "y": 0.0, "z": 95.0, "landmarkKey": "depot.ind_east_02.hint" }
+      "positionHint": {
+        "x": 248.0,
+        "y": 0.0,
+        "z": 95.0,
+        "landmarkKey": "depot.ind_east_02.hint"
+      }
     },
     {
       "id": "depot_ind_east_03",
       "nameKey": "depot.ind_east_03.name",
-      "districtId": "industrial_east",
+      "districtId": "forge_industrial",
       "depotType": "sewer_manhole",
       "modelId": "DPT_Sewer_Manhole",
       "capacity": 18,
       "holdHours": 30,
       "cameraRisk": 0.08,
       "burnThreshold": 8,
-      "positionHint": { "x": 188.5, "y": 0.0, "z": 34.0, "landmarkKey": "depot.ind_east_03.hint" }
+      "positionHint": {
+        "x": 188.5,
+        "y": 0.0,
+        "z": 34.0,
+        "landmarkKey": "depot.ind_east_03.hint"
+      }
     },
     {
       "id": "depot_ind_east_04",
       "nameKey": "depot.ind_east_04.name",
-      "districtId": "industrial_east",
+      "districtId": "meadow_airfield",
       "depotType": "custom_safe",
       "modelId": "DPT_Custom_Safe",
       "capacity": 42,
       "holdHours": 72,
       "cameraRisk": 0.12,
       "burnThreshold": 10,
-      "positionHint": { "x": 265.0, "y": 0.0, "z": 18.0, "landmarkKey": "depot.ind_east_04.hint" }
+      "positionHint": {
+        "x": 265.0,
+        "y": 0.0,
+        "z": 18.0,
+        "landmarkKey": "depot.ind_east_04.hint"
+      }
     },
     {
       "id": "depot_ind_east_05",
       "nameKey": "depot.ind_east_05.name",
-      "districtId": "industrial_east",
+      "districtId": "meadow_airfield",
       "depotType": "loose_brick",
       "modelId": "DPT_Loose_Brick",
       "capacity": 10,
       "holdHours": 20,
       "cameraRisk": 0.11,
       "burnThreshold": 7,
-      "positionHint": { "x": 202.0, "y": 1.3, "z": 112.0, "landmarkKey": "depot.ind_east_05.hint" }
+      "positionHint": {
+        "x": 202.0,
+        "y": 1.3,
+        "z": 112.0,
+        "landmarkKey": "depot.ind_east_05.hint"
+      }
     },
     {
       "id": "depot_docks_01",
       "nameKey": "depot.docks_01.name",
-      "districtId": "docks",
+      "districtId": "meridian_port",
       "depotType": "faction_crate",
       "modelId": "DPT_Faction_Crate",
       "capacity": 65,
       "holdHours": 48,
       "cameraRisk": 0.16,
       "burnThreshold": 8,
-      "positionHint": { "x": 162.0, "y": 0.0, "z": -190.0, "landmarkKey": "depot.docks_01.hint" }
+      "positionHint": {
+        "x": 162.0,
+        "y": 0.0,
+        "z": -190.0,
+        "landmarkKey": "depot.docks_01.hint"
+      }
     },
     {
       "id": "depot_docks_02",
       "nameKey": "depot.docks_02.name",
-      "districtId": "docks",
+      "districtId": "meridian_port",
       "depotType": "abandoned_trunk",
       "modelId": "DPT_Abandoned_Trunk",
       "capacity": 35,
       "holdHours": 36,
       "cameraRisk": 0.18,
       "burnThreshold": 7,
-      "positionHint": { "x": 124.0, "y": 0.0, "z": -212.0, "landmarkKey": "depot.docks_02.hint" }
+      "positionHint": {
+        "x": 124.0,
+        "y": 0.0,
+        "z": -212.0,
+        "landmarkKey": "depot.docks_02.hint"
+      }
     },
     {
       "id": "depot_docks_03",
       "nameKey": "depot.docks_03.name",
-      "districtId": "docks",
+      "districtId": "meridian_port",
       "depotType": "station_locker",
       "modelId": "DPT_Station_Locker",
       "capacity": 20,
       "holdHours": 24,
       "cameraRisk": 0.28,
       "burnThreshold": 6,
-      "positionHint": { "x": 88.0, "y": 0.0, "z": -175.0, "landmarkKey": "depot.docks_03.hint" }
+      "positionHint": {
+        "x": 88.0,
+        "y": 0.0,
+        "z": -175.0,
+        "landmarkKey": "depot.docks_03.hint"
+      }
     },
     {
       "id": "depot_docks_04",
       "nameKey": "depot.docks_04.name",
-      "districtId": "docks",
+      "districtId": "salt_rock_village",
       "depotType": "sewer_manhole",
       "modelId": "DPT_Sewer_Manhole",
       "capacity": 18,
       "holdHours": 30,
       "cameraRisk": 0.09,
       "burnThreshold": 8,
-      "positionHint": { "x": 195.0, "y": 0.0, "z": -160.0, "landmarkKey": "depot.docks_04.hint" }
+      "positionHint": {
+        "x": 195.0,
+        "y": 0.0,
+        "z": -160.0,
+        "landmarkKey": "depot.docks_04.hint"
+      }
     },
     {
       "id": "depot_docks_05",
       "nameKey": "depot.docks_05.name",
-      "districtId": "docks",
+      "districtId": "salt_rock_village",
       "depotType": "front_counter",
       "modelId": "DPT_Front_Counter",
       "capacity": 26,
       "holdHours": 48,
       "cameraRisk": 0.22,
       "burnThreshold": 7,
-      "positionHint": { "x": 140.0, "y": 0.0, "z": -142.0, "landmarkKey": "depot.docks_05.hint" }
+      "positionHint": {
+        "x": 140.0,
+        "y": 0.0,
+        "z": -142.0,
+        "landmarkKey": "depot.docks_05.hint"
+      }
     },
     {
       "id": "depot_sewers_01",
       "nameKey": "depot.sewers_01.name",
-      "districtId": "sewers",
+      "districtId": "underground_network",
       "depotType": "sewer_manhole",
       "modelId": "DPT_Sewer_Manhole",
       "capacity": 20,
       "holdHours": 36,
       "cameraRisk": 0.03,
       "burnThreshold": 10,
-      "positionHint": { "x": 8.0, "y": -6.0, "z": -24.0, "landmarkKey": "depot.sewers_01.hint" }
+      "positionHint": {
+        "x": 8.0,
+        "y": -6.0,
+        "z": -24.0,
+        "landmarkKey": "depot.sewers_01.hint"
+      }
     },
     {
       "id": "depot_sewers_02",
       "nameKey": "depot.sewers_02.name",
-      "districtId": "sewers",
+      "districtId": "underground_network",
       "depotType": "loose_brick",
       "modelId": "DPT_Loose_Brick",
       "capacity": 10,
       "holdHours": 24,
       "cameraRisk": 0.02,
       "burnThreshold": 10,
-      "positionHint": { "x": -42.0, "y": -6.0, "z": -58.0, "landmarkKey": "depot.sewers_02.hint" }
+      "positionHint": {
+        "x": -42.0,
+        "y": -6.0,
+        "z": -58.0,
+        "landmarkKey": "depot.sewers_02.hint"
+      }
     },
     {
       "id": "depot_sewers_03",
       "nameKey": "depot.sewers_03.name",
-      "districtId": "sewers",
+      "districtId": "underground_network",
       "depotType": "custom_safe",
       "modelId": "DPT_Custom_Safe",
       "capacity": 40,
       "holdHours": 72,
       "cameraRisk": 0.04,
       "burnThreshold": 10,
-      "positionHint": { "x": 64.0, "y": -6.0, "z": -82.0, "landmarkKey": "depot.sewers_03.hint" }
+      "positionHint": {
+        "x": 64.0,
+        "y": -6.0,
+        "z": -82.0,
+        "landmarkKey": "depot.sewers_03.hint"
+      }
     },
     {
       "id": "depot_sewers_04",
       "nameKey": "depot.sewers_04.name",
-      "districtId": "sewers",
+      "districtId": "lighthouse_island",
       "depotType": "faction_crate",
       "modelId": "DPT_Faction_Crate",
       "capacity": 55,
       "holdHours": 48,
       "cameraRisk": 0.05,
       "burnThreshold": 9,
-      "positionHint": { "x": -15.0, "y": -6.0, "z": 92.0, "landmarkKey": "depot.sewers_04.hint" }
+      "positionHint": {
+        "x": -15.0,
+        "y": -6.0,
+        "z": 92.0,
+        "landmarkKey": "depot.sewers_04.hint"
+      }
     },
     {
       "id": "depot_old_town_01",
@@ -369,7 +495,12 @@
       "holdHours": 20,
       "cameraRisk": 0.16,
       "burnThreshold": 7,
-      "positionHint": { "x": -110.0, "y": 1.2, "z": -48.0, "landmarkKey": "depot.old_town_01.hint" }
+      "positionHint": {
+        "x": -110.0,
+        "y": 1.2,
+        "z": -48.0,
+        "landmarkKey": "depot.old_town_01.hint"
+      }
     },
     {
       "id": "depot_old_town_02",
@@ -379,9 +510,14 @@
       "modelId": "DPT_Front_Counter",
       "capacity": 25,
       "holdHours": 48,
-      "cameraRisk": 0.20,
+      "cameraRisk": 0.2,
       "burnThreshold": 7,
-      "positionHint": { "x": -84.0, "y": 0.0, "z": -74.0, "landmarkKey": "depot.old_town_02.hint" }
+      "positionHint": {
+        "x": -84.0,
+        "y": 0.0,
+        "z": -74.0,
+        "landmarkKey": "depot.old_town_02.hint"
+      }
     },
     {
       "id": "depot_old_town_03",
@@ -393,223 +529,369 @@
       "holdHours": 14,
       "cameraRisk": 0.24,
       "burnThreshold": 6,
-      "positionHint": { "x": -136.0, "y": 0.0, "z": -22.0, "landmarkKey": "depot.old_town_03.hint" }
+      "positionHint": {
+        "x": -136.0,
+        "y": 0.0,
+        "z": -22.0,
+        "landmarkKey": "depot.old_town_03.hint"
+      }
     },
     {
       "id": "depot_old_town_04",
       "nameKey": "depot.old_town_04.name",
-      "districtId": "old_town",
+      "districtId": "university_hospital",
       "depotType": "custom_safe",
       "modelId": "DPT_Custom_Safe",
       "capacity": 38,
       "holdHours": 72,
-      "cameraRisk": 0.10,
+      "cameraRisk": 0.1,
       "burnThreshold": 9,
-      "positionHint": { "x": -96.0, "y": 0.0, "z": -108.0, "landmarkKey": "depot.old_town_04.hint" }
+      "positionHint": {
+        "x": -96.0,
+        "y": 0.0,
+        "z": -108.0,
+        "landmarkKey": "depot.old_town_04.hint"
+      }
     },
     {
       "id": "depot_old_town_05",
       "nameKey": "depot.old_town_05.name",
-      "districtId": "old_town",
+      "districtId": "salt_rock_village",
       "depotType": "faction_crate",
       "modelId": "DPT_Faction_Crate",
       "capacity": 58,
       "holdHours": 48,
       "cameraRisk": 0.14,
       "burnThreshold": 8,
-      "positionHint": { "x": -62.0, "y": 0.0, "z": -125.0, "landmarkKey": "depot.old_town_05.hint" }
+      "positionHint": {
+        "x": -62.0,
+        "y": 0.0,
+        "z": -125.0,
+        "landmarkKey": "depot.old_town_05.hint"
+      }
     },
     {
       "id": "depot_highway_01",
       "nameKey": "depot.highway_01.name",
-      "districtId": "highway_strip",
+      "districtId": "tin_slums",
       "depotType": "abandoned_trunk",
       "modelId": "DPT_Abandoned_Trunk",
       "capacity": 36,
       "holdHours": 36,
       "cameraRisk": 0.15,
       "burnThreshold": 7,
-      "positionHint": { "x": 145.0, "y": 0.0, "z": 240.0, "landmarkKey": "depot.highway_01.hint" }
+      "positionHint": {
+        "x": 145.0,
+        "y": 0.0,
+        "z": 240.0,
+        "landmarkKey": "depot.highway_01.hint"
+      }
     },
     {
       "id": "depot_highway_02",
       "nameKey": "depot.highway_02.name",
-      "districtId": "highway_strip",
+      "districtId": "tin_slums",
       "depotType": "station_locker",
       "modelId": "DPT_Station_Locker",
       "capacity": 22,
       "holdHours": 24,
       "cameraRisk": 0.32,
       "burnThreshold": 5,
-      "positionHint": { "x": 110.0, "y": 0.0, "z": 212.0, "landmarkKey": "depot.highway_02.hint" }
+      "positionHint": {
+        "x": 110.0,
+        "y": 0.0,
+        "z": 212.0,
+        "landmarkKey": "depot.highway_02.hint"
+      }
     },
     {
       "id": "depot_highway_03",
       "nameKey": "depot.highway_03.name",
-      "districtId": "highway_strip",
+      "districtId": "tin_slums",
       "depotType": "front_counter",
       "modelId": "DPT_Front_Counter",
       "capacity": 24,
       "holdHours": 48,
       "cameraRisk": 0.26,
       "burnThreshold": 6,
-      "positionHint": { "x": 178.0, "y": 0.0, "z": 268.0, "landmarkKey": "depot.highway_03.hint" }
+      "positionHint": {
+        "x": 178.0,
+        "y": 0.0,
+        "z": 268.0,
+        "landmarkKey": "depot.highway_03.hint"
+      }
     },
     {
       "id": "depot_highway_04",
       "nameKey": "depot.highway_04.name",
-      "districtId": "highway_strip",
+      "districtId": "pine_forest_mine",
       "depotType": "faction_crate",
       "modelId": "DPT_Faction_Crate",
       "capacity": 60,
       "holdHours": 48,
       "cameraRisk": 0.12,
       "burnThreshold": 8,
-      "positionHint": { "x": 208.0, "y": 0.0, "z": 225.0, "landmarkKey": "depot.highway_04.hint" }
+      "positionHint": {
+        "x": 208.0,
+        "y": 0.0,
+        "z": 225.0,
+        "landmarkKey": "depot.highway_04.hint"
+      }
     },
     {
       "id": "depot_chinatown_01",
       "nameKey": "depot.chinatown_01.name",
-      "districtId": "chinatown_market",
+      "districtId": "neon_strip",
       "depotType": "front_counter",
       "modelId": "DPT_Front_Counter",
       "capacity": 26,
       "holdHours": 48,
       "cameraRisk": 0.28,
       "burnThreshold": 6,
-      "positionHint": { "x": -48.0, "y": 0.0, "z": 124.0, "landmarkKey": "depot.chinatown_01.hint" }
+      "positionHint": {
+        "x": -48.0,
+        "y": 0.0,
+        "z": 124.0,
+        "landmarkKey": "depot.chinatown_01.hint"
+      }
     },
     {
       "id": "depot_chinatown_02",
       "nameKey": "depot.chinatown_02.name",
-      "districtId": "chinatown_market",
+      "districtId": "neon_strip",
       "depotType": "loose_brick",
       "modelId": "DPT_Loose_Brick",
       "capacity": 8,
       "holdHours": 18,
-      "cameraRisk": 0.20,
+      "cameraRisk": 0.2,
       "burnThreshold": 6,
-      "positionHint": { "x": -22.0, "y": 1.1, "z": 148.0, "landmarkKey": "depot.chinatown_02.hint" }
+      "positionHint": {
+        "x": -22.0,
+        "y": 1.1,
+        "z": 148.0,
+        "landmarkKey": "depot.chinatown_02.hint"
+      }
     },
     {
       "id": "depot_chinatown_03",
       "nameKey": "depot.chinatown_03.name",
-      "districtId": "chinatown_market",
+      "districtId": "neon_strip",
       "depotType": "sewer_manhole",
       "modelId": "DPT_Sewer_Manhole",
       "capacity": 18,
       "holdHours": 30,
       "cameraRisk": 0.12,
       "burnThreshold": 8,
-      "positionHint": { "x": -66.0, "y": 0.0, "z": 104.0, "landmarkKey": "depot.chinatown_03.hint" }
+      "positionHint": {
+        "x": -66.0,
+        "y": 0.0,
+        "z": 104.0,
+        "landmarkKey": "depot.chinatown_03.hint"
+      }
     },
     {
       "id": "depot_chinatown_04",
       "nameKey": "depot.chinatown_04.name",
-      "districtId": "chinatown_market",
+      "districtId": "lighthouse_island",
       "depotType": "custom_safe",
       "modelId": "DPT_Custom_Safe",
       "capacity": 40,
       "holdHours": 72,
       "cameraRisk": 0.15,
       "burnThreshold": 9,
-      "positionHint": { "x": -34.0, "y": 0.0, "z": 166.0, "landmarkKey": "depot.chinatown_04.hint" }
+      "positionHint": {
+        "x": -34.0,
+        "y": 0.0,
+        "z": 166.0,
+        "landmarkKey": "depot.chinatown_04.hint"
+      }
     },
     {
       "id": "depot_suburbs_01",
       "nameKey": "depot.suburbs_01.name",
-      "districtId": "suburbs",
+      "districtId": "maple_suburbs",
       "depotType": "park_bin",
       "modelId": "DPT_Park_Bin",
       "capacity": 14,
       "holdHours": 14,
       "cameraRisk": 0.22,
       "burnThreshold": 5,
-      "positionHint": { "x": -240.0, "y": 0.0, "z": 84.0, "landmarkKey": "depot.suburbs_01.hint" }
+      "positionHint": {
+        "x": -240.0,
+        "y": 0.0,
+        "z": 84.0,
+        "landmarkKey": "depot.suburbs_01.hint"
+      }
     },
     {
       "id": "depot_suburbs_02",
       "nameKey": "depot.suburbs_02.name",
-      "districtId": "suburbs",
+      "districtId": "maple_suburbs",
       "depotType": "abandoned_trunk",
       "modelId": "DPT_Abandoned_Trunk",
       "capacity": 32,
       "holdHours": 32,
       "cameraRisk": 0.16,
       "burnThreshold": 6,
-      "positionHint": { "x": -268.0, "y": 0.0, "z": 42.0, "landmarkKey": "depot.suburbs_02.hint" }
+      "positionHint": {
+        "x": -268.0,
+        "y": 0.0,
+        "z": 42.0,
+        "landmarkKey": "depot.suburbs_02.hint"
+      }
     },
     {
       "id": "depot_suburbs_03",
       "nameKey": "depot.suburbs_03.name",
-      "districtId": "suburbs",
+      "districtId": "maple_suburbs",
       "depotType": "loose_brick",
       "modelId": "DPT_Loose_Brick",
       "capacity": 8,
       "holdHours": 18,
       "cameraRisk": 0.14,
       "burnThreshold": 6,
-      "positionHint": { "x": -212.0, "y": 1.0, "z": 116.0, "landmarkKey": "depot.suburbs_03.hint" }
+      "positionHint": {
+        "x": -212.0,
+        "y": 1.0,
+        "z": 116.0,
+        "landmarkKey": "depot.suburbs_03.hint"
+      }
     },
     {
       "id": "depot_suburbs_04",
       "nameKey": "depot.suburbs_04.name",
-      "districtId": "suburbs",
+      "districtId": "golden_hills",
       "depotType": "custom_safe",
       "modelId": "DPT_Custom_Safe",
       "capacity": 38,
       "holdHours": 72,
-      "cameraRisk": 0.10,
+      "cameraRisk": 0.1,
       "burnThreshold": 9,
-      "positionHint": { "x": -284.0, "y": 0.0, "z": 98.0, "landmarkKey": "depot.suburbs_04.hint" }
+      "positionHint": {
+        "x": -284.0,
+        "y": 0.0,
+        "z": 98.0,
+        "landmarkKey": "depot.suburbs_04.hint"
+      }
     },
     {
       "id": "depot_rail_yard_01",
       "nameKey": "depot.rail_yard_01.name",
-      "districtId": "rail_yard",
+      "districtId": "greenfield_farms",
       "depotType": "faction_crate",
       "modelId": "DPT_Faction_Crate",
       "capacity": 62,
       "holdHours": 48,
       "cameraRisk": 0.11,
       "burnThreshold": 9,
-      "positionHint": { "x": 82.0, "y": 0.0, "z": 168.0, "landmarkKey": "depot.rail_yard_01.hint" }
+      "positionHint": {
+        "x": 82.0,
+        "y": 0.0,
+        "z": 168.0,
+        "landmarkKey": "depot.rail_yard_01.hint"
+      }
     },
     {
       "id": "depot_rail_yard_02",
       "nameKey": "depot.rail_yard_02.name",
-      "districtId": "rail_yard",
+      "districtId": "greenfield_farms",
       "depotType": "station_locker",
       "modelId": "DPT_Station_Locker",
       "capacity": 22,
       "holdHours": 24,
       "cameraRisk": 0.24,
       "burnThreshold": 6,
-      "positionHint": { "x": 46.0, "y": 0.0, "z": 144.0, "landmarkKey": "depot.rail_yard_02.hint" }
+      "positionHint": {
+        "x": 46.0,
+        "y": 0.0,
+        "z": 144.0,
+        "landmarkKey": "depot.rail_yard_02.hint"
+      }
     },
     {
       "id": "depot_rail_yard_03",
       "nameKey": "depot.rail_yard_03.name",
-      "districtId": "rail_yard",
+      "districtId": "greenfield_farms",
       "depotType": "abandoned_trunk",
       "modelId": "DPT_Abandoned_Trunk",
       "capacity": 35,
       "holdHours": 36,
       "cameraRisk": 0.13,
       "burnThreshold": 7,
-      "positionHint": { "x": 116.0, "y": 0.0, "z": 132.0, "landmarkKey": "depot.rail_yard_03.hint" }
+      "positionHint": {
+        "x": 116.0,
+        "y": 0.0,
+        "z": 132.0,
+        "landmarkKey": "depot.rail_yard_03.hint"
+      }
     },
     {
       "id": "depot_rail_yard_04",
       "nameKey": "depot.rail_yard_04.name",
-      "districtId": "rail_yard",
+      "districtId": "pine_forest_mine",
       "depotType": "sewer_manhole",
       "modelId": "DPT_Sewer_Manhole",
       "capacity": 18,
       "holdHours": 30,
       "cameraRisk": 0.07,
       "burnThreshold": 8,
-      "positionHint": { "x": 64.0, "y": 0.0, "z": 196.0, "landmarkKey": "depot.rail_yard_04.hint" }
+      "positionHint": {
+        "x": 64.0,
+        "y": 0.0,
+        "z": 196.0,
+        "landmarkKey": "depot.rail_yard_04.hint"
+      }
+    },
+    {
+      "id": "depot_lighthouse_01",
+      "nameKey": "depot.lighthouse_01.name",
+      "districtId": "lighthouse_island",
+      "depotType": "faction_crate",
+      "modelId": "DPT_Faction_Crate",
+      "capacity": 60,
+      "holdHours": 48,
+      "cameraRisk": 0.05,
+      "burnThreshold": 10,
+      "positionHint": {
+        "x": 22.0,
+        "y": 4.0,
+        "z": -648.0,
+        "landmarkKey": "depot.lighthouse_01.hint"
+      }
+    },
+    {
+      "id": "depot_pine_mine_01",
+      "nameKey": "depot.pine_mine_01.name",
+      "districtId": "pine_forest_mine",
+      "depotType": "abandoned_trunk",
+      "modelId": "DPT_Abandoned_Trunk",
+      "capacity": 35,
+      "holdHours": 36,
+      "cameraRisk": 0.06,
+      "burnThreshold": 9,
+      "positionHint": {
+        "x": 318.0,
+        "y": 14.0,
+        "z": 486.0,
+        "landmarkKey": "depot.pine_mine_01.hint"
+      }
+    },
+    {
+      "id": "depot_airfield_01",
+      "nameKey": "depot.airfield_01.name",
+      "districtId": "meadow_airfield",
+      "depotType": "custom_safe",
+      "modelId": "DPT_Custom_Safe",
+      "capacity": 45,
+      "holdHours": 72,
+      "cameraRisk": 0.32,
+      "burnThreshold": 8,
+      "positionHint": {
+        "x": 584.0,
+        "y": 0.0,
+        "z": 196.0,
+        "landmarkKey": "depot.airfield_01.hint"
+      }
     }
   ]
 }

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "5.0.0",
+  "gameVersion": "5.0.0",
+  "protocolVersion": 500,
+  "startupFlow": [
+    "Splash",
+    "Loading",
+    "MainMenu"
+  ],
+  "scenes": {
+    "splash": "Assets/_Project/Scenes/Splash.unity",
+    "mainMenu": "Assets/_Project/Scenes/MainMenu.unity",
+    "mainCity": "Assets/_Project/Scenes/MainCity.unity",
+    "interiorPockets": "Assets/_Project/Scenes/InteriorPockets.unity",
+    "verticalSlice": "Assets/_Project/Scenes/Dev_VerticalSlice.unity"
+  },
+  "mainMenu": {
+    "style": "ScheduleI_3D_LiveCity",
+    "background3DDayNightCycle": true,
+    "themeMusicId": "music_meridian_main_theme",
+    "buttons": [
+      {
+        "id": "btn_play_offline",
+        "labelKey": "menu.play_offline"
+      },
+      {
+        "id": "btn_play_online",
+        "labelKey": "menu.play_online"
+      },
+      {
+        "id": "btn_continue",
+        "labelKey": "menu.continue"
+      },
+      {
+        "id": "btn_character",
+        "labelKey": "menu.character"
+      },
+      {
+        "id": "btn_settings",
+        "labelKey": "menu.settings"
+      },
+      {
+        "id": "btn_credits",
+        "labelKey": "menu.credits"
+      },
+      {
+        "id": "btn_quit",
+        "labelKey": "menu.quit"
+      }
+    ]
+  },
+  "offlineMode": {
+    "useUnifiedLocalHost": true,
+    "openNetworkSockets": false,
+    "saveRootPath": "Application.persistentDataPath/Worlds/<id>/",
+    "maxSaveSlots": 12,
+    "worldOptions": {
+      "difficulties": [
+        "Casual",
+        "Standard",
+        "Hardcore"
+      ],
+      "storyEnabledDefault": true,
+      "survivalModeOptional": true,
+      "sandboxModeSupported": true
+    }
+  },
+  "onlineOneClickHost": {
+    "noPortForwardingRequired": true,
+    "minPlayers": 2,
+    "maxPlayers": 8,
+    "netcodeStack": "Unity.Netcode.GameObjects",
+    "transport": "UnityRelayTransport",
+    "sequence": [
+      "ugs_anonymous_auth",
+      "ugs_relay_create_allocation",
+      "ngo_start_host_with_relay",
+      "ugs_lobby_create_with_heartbeat",
+      "display_room_code_and_roster"
+    ],
+    "lobby": {
+      "supportsPublicAndPrivate": true,
+      "heartbeatIntervalSeconds": 15.0,
+      "roomCodeLength": 6,
+      "copyRoomCodeButton": true
+    },
+    "directIpFallback": {
+      "enabled": true,
+      "defaultPort": 7777,
+      "allowLanDiscovery": true
+    },
+    "versionCheck": {
+      "strictMajorMinorMatch": true,
+      "rejectMismatchKey": "online.error.version_mismatch"
+    },
+    "persistence": {
+      "lateJoinSyncByPlayerId": true,
+      "gracefulHostExitAutoSave": true,
+      "secretsInServiceConfigOnly": true
+    }
+  },
+  "dedicatedServer": {
+    "supportedPlatforms": [
+      "WindowsHeadless",
+      "LinuxHeadless"
+    ],
+    "cliFlags": [
+      "-batchmode",
+      "-nographics",
+      "-config",
+      "server.json"
+    ],
+    "defaultConfigFile": "server.json",
+    "defaultPort": 7777,
+    "maxPlayers": 8,
+    "adminConsoleCommands": [
+      "kick",
+      "ban",
+      "save",
+      "broadcast",
+      "status",
+      "stop"
+    ],
+    "incrementalAutosaveMinutes": 5,
+    "telemetry": {
+      "logTickRate": true,
+      "logBandwidthKBps": true,
+      "logActiveTierANpcs": true
+    }
+  }
+}

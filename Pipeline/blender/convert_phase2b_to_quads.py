@@ -241,6 +241,9 @@ def convert_mesh(geometry, clusters):
             vertices = tuple(index for index, _ in corners)
             if len(set(vertices)) != 4:
                 raise ValueError(f"Face {parent} produced repeated control points")
+            if len({points[index] for index in vertices}) < 3:
+                # A collapsed source face contributes no rendered surface.
+                continue
             start = len(new_indices)
             for i, (a, b) in enumerate(edges(vertices)):
                 new_edges.setdefault(edge_key(a, b), start + i)

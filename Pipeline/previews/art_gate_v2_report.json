@@ -1,0 +1,522 @@
+{
+  "gate_version": "V5_Art_V2",
+  "total_models": 11,
+  "passed_count": 11,
+  "failed_count": 0,
+  "all_passed": true,
+  "results": [
+    {
+      "model_name": "HouseKit_v2_OldTown_A",
+      "fbx_path": "Assets/_Project/Art/Models/Buildings/HouseKit_v2_OldTown_A.fbx",
+      "asset_class": "building",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 10868,
+      "tri_budget": [
+        3000,
+        12000
+      ],
+      "volume_ratio": 0.5135,
+      "max_volume_ratio": 0.82,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 2,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5322
+      },
+      "min_z_m": -0.0,
+      "bbox_size_m": [
+        6.16,
+        5.4636,
+        9.69
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [
+        "DoorUnit_Mount"
+      ],
+      "mesh_names": [
+        "HouseKit_v2_OldTown_A",
+        "Window_Glow_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "DoorUnit_Wood_A",
+      "fbx_path": "Assets/_Project/Art/Models/Buildings/DoorUnit_Wood_A.fbx",
+      "asset_class": "door_unit",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 2984,
+      "tri_budget": [
+        300,
+        4500
+      ],
+      "volume_ratio": 0.1414,
+      "max_volume_ratio": 0.82,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 6,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5322
+      },
+      "min_z_m": -0.0,
+      "bbox_size_m": [
+        1.44,
+        2.26,
+        2.86
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [
+        "Doorstep_Anchor",
+        "DropBox_Mount",
+        "Player_Knock_Anchor"
+      ],
+      "mesh_names": [
+        "Door_Frame",
+        "Door_Number_Plate",
+        "Door_Pivot",
+        "Foyer",
+        "Peephole_Slide",
+        "Window_Glow_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "MCH_Pot_Small",
+      "fbx_path": "Assets/_Project/Art/Models/Machines/MCH_Pot_Small.fbx",
+      "asset_class": "pot",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 922,
+      "tri_budget": [
+        400,
+        1800
+      ],
+      "volume_ratio": 0.3121,
+      "max_volume_ratio": 0.82,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 2,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5322
+      },
+      "min_z_m": -0.0,
+      "bbox_size_m": [
+        0.384,
+        0.384,
+        0.305
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [
+        "Plant_Socket",
+        "Water_Target_Anchor"
+      ],
+      "mesh_names": [
+        "MCH_Pot_Small",
+        "Soil_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "Plant_Verdis_Stages",
+      "fbx_path": "Assets/_Project/Art/Models/Machines/Plant_Verdis_Stages.fbx",
+      "asset_class": "plant",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 1612,
+      "tri_budget": [
+        400,
+        1800
+      ],
+      "volume_ratio": 0.0303,
+      "max_volume_ratio": 0.6,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 5,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.4971
+      },
+      "min_z_m": -0.0,
+      "bbox_size_m": [
+        0.4496,
+        0.439,
+        0.6903
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [],
+      "mesh_names": [
+        "Stage0_Seedling",
+        "Stage1_Sprout",
+        "Stage2_Vegetative",
+        "Stage3_Mature",
+        "Stage_Wilted"
+      ],
+      "stage_stats": [
+        {
+          "name": "Stage0_Seedling",
+          "tris": 144,
+          "ratio": 0.0303
+        },
+        {
+          "name": "Stage1_Sprout",
+          "tris": 232,
+          "ratio": 0.0166
+        },
+        {
+          "name": "Stage2_Vegetative",
+          "tris": 364,
+          "ratio": 0.0092
+        },
+        {
+          "name": "Stage3_Mature",
+          "tris": 574,
+          "ratio": 0.0115
+        },
+        {
+          "name": "Stage_Wilted",
+          "tris": 298,
+          "ratio": 0.0052
+        }
+      ],
+      "failures": []
+    },
+    {
+      "model_name": "Tool_WateringCan_T1",
+      "fbx_path": "Assets/_Project/Art/Models/Props/Tool_WateringCan_T1.fbx",
+      "asset_class": "small_prop",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 582,
+      "tri_budget": [
+        300,
+        900
+      ],
+      "volume_ratio": 0.1309,
+      "max_volume_ratio": 0.82,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 2,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5207
+      },
+      "min_z_m": -0.0,
+      "bbox_size_m": [
+        0.2098,
+        0.597,
+        0.3526
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [
+        "Grip_Anchor",
+        "Spout_Tip_Anchor"
+      ],
+      "mesh_names": [
+        "Tool_WateringCan_T1",
+        "Water_Level_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "MCH_MixingStation_T2",
+      "fbx_path": "Assets/_Project/Art/Models/Machines/MCH_MixingStation_T2.fbx",
+      "asset_class": "machine",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 3336,
+      "tri_budget": [
+        2000,
+        6000
+      ],
+      "volume_ratio": 0.0742,
+      "max_volume_ratio": 0.82,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 2,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5322
+      },
+      "min_z_m": -0.0,
+      "bbox_size_m": [
+        1.1422,
+        0.9456,
+        1.76
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [
+        "Input_Socket_01",
+        "Output_Socket_01",
+        "Power_Socket",
+        "Worker_Stand_Anchor"
+      ],
+      "mesh_names": [
+        "MCH_MixingStation_T2",
+        "Mixer_Blade_Pivot"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "VEH_Sedan_A",
+      "fbx_path": "Assets/_Project/Art/Models/Props/VEH_Sedan_A.fbx",
+      "asset_class": "vehicle",
+      "owner": "@v5-art-env",
+      "passed": true,
+      "visual_tris": 8176,
+      "tri_budget": [
+        3000,
+        9000
+      ],
+      "volume_ratio": 0.3329,
+      "max_volume_ratio": 0.82,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 7,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5322
+      },
+      "min_z_m": 0.0,
+      "bbox_size_m": [
+        2.04,
+        4.54,
+        1.455
+      ],
+      "bone_count": 0,
+      "shape_keys": [],
+      "empty_sockets": [
+        "Socket_Seat_01",
+        "Socket_Seat_02",
+        "Socket_Seat_03",
+        "Socket_Seat_Driver",
+        "Trunk_Storage_Anchor"
+      ],
+      "mesh_names": [
+        "Door_Driver_Pivot",
+        "Trunk_Pivot",
+        "VEH_Sedan_A",
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "Base_NPC_V2",
+      "fbx_path": "Assets/_Project/Art/Models/Characters/Base_NPC_V2.fbx",
+      "asset_class": "citizen_npc",
+      "owner": "@v5-art-chars",
+      "passed": true,
+      "visual_tris": 5364,
+      "tri_budget": [
+        5000,
+        7500
+      ],
+      "volume_ratio": 0.0989,
+      "max_volume_ratio": 0.6,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 1,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.6436
+      },
+      "min_z_m": 0.0,
+      "bbox_size_m": [
+        1.5321,
+        0.354,
+        1.7861
+      ],
+      "bone_count": 34,
+      "shape_keys": [
+        "Basis",
+        "Expr_Angry",
+        "Expr_Happy",
+        "Expr_Neutral",
+        "Expr_Scared",
+        "Expr_Sleepy",
+        "Expr_Suspicious"
+      ],
+      "empty_sockets": [],
+      "mesh_names": [
+        "Base_NPC_V2_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "NPC_Special_HungMay_Fixer",
+      "fbx_path": "Assets/_Project/Art/Models/Characters/NPC_Special_HungMay_Fixer.fbx",
+      "asset_class": "hero_npc",
+      "owner": "@v5-art-chars",
+      "passed": true,
+      "visual_tris": 7340,
+      "tri_budget": [
+        6000,
+        9000
+      ],
+      "volume_ratio": 0.1058,
+      "max_volume_ratio": 0.6,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 1,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.6436
+      },
+      "min_z_m": 0.0,
+      "bbox_size_m": [
+        1.5321,
+        0.4171,
+        1.8183
+      ],
+      "bone_count": 34,
+      "shape_keys": [
+        "Basis",
+        "Expr_Angry",
+        "Expr_Happy",
+        "Expr_Neutral",
+        "Expr_Scared",
+        "Expr_Sleepy",
+        "Expr_Suspicious"
+      ],
+      "empty_sockets": [],
+      "mesh_names": [
+        "NPC_Special_HungMay_Fixer_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "NPC_Special_DonValdoro",
+      "fbx_path": "Assets/_Project/Art/Models/Characters/NPC_Special_DonValdoro.fbx",
+      "asset_class": "hero_npc",
+      "owner": "@v5-art-chars",
+      "passed": true,
+      "visual_tris": 6642,
+      "tri_budget": [
+        6000,
+        9000
+      ],
+      "volume_ratio": 0.1053,
+      "max_volume_ratio": 0.6,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 1,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.6444
+      },
+      "min_z_m": 0.0,
+      "bbox_size_m": [
+        1.5321,
+        0.362,
+        1.8158
+      ],
+      "bone_count": 34,
+      "shape_keys": [
+        "Basis",
+        "Expr_Angry",
+        "Expr_Happy",
+        "Expr_Neutral",
+        "Expr_Scared",
+        "Expr_Sleepy",
+        "Expr_Suspicious"
+      ],
+      "empty_sockets": [],
+      "mesh_names": [
+        "NPC_Special_DonValdoro_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    },
+    {
+      "model_name": "FPS_Arms",
+      "fbx_path": "Assets/_Project/Art/Models/Characters/FPS_Arms.fbx",
+      "asset_class": "fps_arms",
+      "owner": "@v5-art-chars",
+      "passed": true,
+      "visual_tris": 1400,
+      "tri_budget": [
+        600,
+        2500
+      ],
+      "volume_ratio": 0.1199,
+      "max_volume_ratio": 0.6,
+      "vertex_color_ao": {
+        "passed": true,
+        "attribute_names": [
+          "Col"
+        ],
+        "meshes_with_vcol": 1,
+        "meshes_missing_vcol": [],
+        "meshes_constant_vcol": [],
+        "max_shading_span": 0.5603
+      },
+      "min_z_m": -0.3966,
+      "bbox_size_m": [
+        0.6347,
+        0.6516,
+        0.2372
+      ],
+      "bone_count": 21,
+      "shape_keys": [],
+      "empty_sockets": [
+        "Socket_Item_R",
+        "Socket_Phone_L"
+      ],
+      "mesh_names": [
+        "FPS_Arms_Mesh"
+      ],
+      "stage_stats": [],
+      "failures": []
+    }
+  ]
+}

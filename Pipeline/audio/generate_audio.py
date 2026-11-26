@@ -1332,6 +1332,417 @@ def sfx_weather_thunder_clap(rng: random.Random) -> list[list[float]]:
     return [fade_io(ch_l, 0.005, 0.25), fade_io(ch_r, 0.005, 0.25)]
 
 
+def sfx_fish_bite_alert(rng: random.Random) -> list[list[float]]:
+    buf = zeros(0.60)
+    bloop = pitch_sweep_sine(0.10, 380.0, 820.0, decay_rate=28.0, attack_sec=0.003, amp=0.65)
+    c1 = fm_bell(0.32, 1174.66, mod_ratio=2.0, mod_index=1.2, decay=10.5, amp=0.85)
+    c2 = fm_bell(0.42, 1567.98, mod_ratio=2.0, mod_index=1.0, decay=8.5, amp=0.95)
+    mix_into(buf, bloop, 0.01, 0.85)
+    mix_into(buf, c1, 0.05, 1.0)
+    mix_into(buf, c2, 0.16, 1.0)
+    return [fade_io(buf, 0.002, 0.03)]
+
+
+def sfx_fish_catch_fanfare(rng: random.Random) -> list[list[float]]:
+    buf = zeros(1.45)
+    notes = [(0.02, 523.25), (0.14, 659.25), (0.26, 783.99), (0.38, 1046.50), (0.54, 1318.51)]
+    for t0, freq in notes:
+        bell = fm_bell(0.75, freq, mod_ratio=2.0, mod_index=1.3, decay=4.2, amp=0.7)
+        mix_into(buf, bell, t0, 1.0)
+    buf = simple_reverb(buf, wet=0.22, decay=0.4)
+    return to_stereo(fade_io(buf, 0.004, 0.08), spread_ms=4.0)
+
+
+def sfx_fish_legendary_sting(rng: random.Random) -> list[list[float]]:
+    buf = zeros(2.10)
+    boom = pitch_sweep_sine(0.55, 130.0, 48.0, decay_rate=5.0, amp=0.75)
+    mix_into(buf, boom, 0.02, 1.0)
+    chord = [(0.04, 293.66), (0.09, 440.00), (0.14, 587.33), (0.20, 739.99), (0.28, 880.00), (0.38, 1174.66), (0.50, 1760.00)]
+    for t0, freq in chord:
+        v = fm_bell(1.45, freq, mod_ratio=2.5, mod_index=1.8, decay=2.1, amp=0.55)
+        mix_into(buf, v, t0, 1.0)
+    buf = simple_reverb(buf, wet=0.30, decay=0.55)
+    return to_stereo(fade_io(buf, 0.005, 0.16), spread_ms=6.5)
+
+
+def sfx_mg_lockpick_click(rng: random.Random) -> list[list[float]]:
+    buf = zeros(0.35)
+    scrape = envelope_noise(0.06, rng, "bandpass", 4400.0, 2.5, 0.004, 42.0)
+    pin = modal_hit(0.09, [(2850.0, 0.7, 72.0), (5400.0, 0.5, 95.0), (8100.0, 0.3, 120.0)], 0.75, 4800.0, rng)
+    mix_into(buf, scrape, 0.01, 0.55)
+    mix_into(buf, pin, 0.055, 1.0)
+    return [fade_io(buf, 0.001, 0.02)]
+
+
+def sfx_mg_safe_unlock(rng: random.Random) -> list[list[float]]:
+    buf = zeros(1.10)
+    for t0, p in [(0.03, 1.0), (0.24, 0.94), (0.45, 1.05)]:
+        slide = envelope_noise(0.14, rng, "bandpass", 1800.0, 1.8, 0.01, 18.0)
+        bolt = modal_hit(0.24, [(210.0 * p, 0.85, 16.0), (620.0 * p, 0.55, 25.0), (1680.0 * p, 0.35, 42.0)], 0.6, 1700.0, rng)
+        mix_into(buf, slide, t0, 0.65)
+        mix_into(buf, bolt, t0 + 0.09, 0.95)
+    thud = pitch_sweep_sine(0.24, 120.0, 44.0, decay_rate=14.0, amp=0.8)
+    mix_into(buf, thud, 0.56, 1.0)
+    buf = simple_reverb(buf, wet=0.18, decay=0.35)
+    return [fade_io(buf, 0.002, 0.05)]
+
+
+def sfx_mg_bugsweep_beep(rng: random.Random) -> list[list[float]]:
+    buf = zeros(0.28)
+    n = int(0.095 * SR)
+    beep = [math.sin(TWO_PI * 2680.0 * (i / SR)) * 0.85 + 0.2 * math.sin(TWO_PI * 5360.0 * (i / SR)) for i in range(n)]
+    mix_into(buf, fade_io(beep, 0.003, 0.01), 0.02, 1.0)
+    return [fade_io(buf, 0.002, 0.015)]
+
+
+def sfx_mg_bugsweep_found(rng: random.Random) -> list[list[float]]:
+    buf = zeros(0.85)
+    c1 = fm_bell(0.22, 1760.0, mod_ratio=1.5, mod_index=1.2, decay=14.0, amp=0.8)
+    down = pitch_sweep_sine(0.45, 1480.0, 190.0, decay_rate=4.8, attack_sec=0.005, amp=0.85)
+    crackle = envelope_noise(0.18, rng, "bandpass", 3100.0, 1.4, 0.003, 20.0)
+    mix_into(buf, c1, 0.02, 0.9)
+    mix_into(buf, down, 0.14, 1.0)
+    mix_into(buf, crackle, 0.16, 0.65)
+    return [fade_io(buf, 0.002, 0.04)]
+
+
+def sfx_mg_serialgrinder_sparks(rng: random.Random) -> list[list[float]]:
+    dur = 1.25
+    n = int(dur * SR)
+    buf = [0.0] * n
+    sparks = biquad_filter(white_noise(dur, rng), "bandpass", 4600.0, 1.1)
+    grind = biquad_filter(pink_noise(dur, rng), "bandpass", 1450.0, 1.4)
+    for i in range(n):
+        t = i / SR
+        env = math.sin(math.pi * i / n) ** 0.45
+        rpm = 520.0 + 90.0 * math.sin(TWO_PI * 3.5 * t)
+        whine = 0.45 * math.sin(TWO_PI * rpm * t) + 0.3 * math.sin(TWO_PI * rpm * 2.0 * t)
+        sizzle = sparks[i] * (0.55 + 0.45 * math.sin(TWO_PI * 42.0 * t))
+        buf[i] = (whine * 0.55 + grind[i] * 0.65 + sizzle * 0.85) * env
+    return [fade_io(soft_clip(buf, 1.6), 0.02, 0.08)]
+
+
+def sfx_mg_poker_chips(rng: random.Random) -> list[list[float]]:
+    buf = zeros(0.72)
+    times = [0.02, 0.09, 0.17, 0.24, 0.34, 0.43]
+    for idx, t0 in enumerate(times):
+        p = 0.94 + (idx % 3) * 0.06 + rng.uniform(-0.02, 0.02)
+        clink = modal_hit(
+            0.12,
+            [(2180.0 * p, 0.75, 45.0), (3890.0 * p, 0.60, 62.0), (6120.0 * p, 0.40, 88.0)],
+            0.55,
+            4200.0,
+            rng,
+        )
+        mix_into(buf, clink, t0, 0.85 + 0.15 * (idx % 2))
+    return [fade_io(buf, 0.002, 0.03)]
+
+
+def sfx_mg_dice_roll(rng: random.Random) -> list[list[float]]:
+    buf = zeros(0.95)
+    # Cup rattle
+    for t0 in [0.02, 0.10, 0.18]:
+        r = modal_hit(0.07, [(1350.0, 0.6, 55.0), (2750.0, 0.45, 78.0)], 0.5, 2400.0, rng)
+        mix_into(buf, r, t0, 0.8)
+    # Tumble bounces on wood
+    for idx, (t0, g) in enumerate([(0.30, 1.0), (0.37, 0.85), (0.45, 0.72), (0.52, 0.55), (0.61, 0.40), (0.69, 0.26)]):
+        p = 0.92 + (idx % 4) * 0.06
+        b = modal_hit(0.08, [(1120.0 * p, 0.7, 62.0), (2420.0 * p, 0.55, 85.0), (4100.0 * p, 0.35, 110.0)], 0.55, 2800.0, rng)
+        mix_into(buf, b, t0, g)
+    return [fade_io(buf, 0.002, 0.04)]
+
+
+def sfx_mg_darts_thud(rng: random.Random) -> list[list[float]]:
+    buf = zeros(0.45)
+    whoosh = envelope_noise(0.10, rng, "bandpass", 1900.0, 1.5, 0.015, 26.0)
+    thud = pitch_sweep_sine(0.11, 185.0, 62.0, decay_rate=30.0, amp=1.0)
+    cork = modal_hit(0.14, [(220.0, 0.7, 28.0), (580.0, 0.35, 48.0)], 0.5, 1200.0, rng)
+    mix_into(buf, whoosh, 0.01, 0.55)
+    mix_into(buf, thud, 0.09, 1.0)
+    mix_into(buf, cork, 0.09, 0.85)
+    return [fade_io(buf, 0.002, 0.03)]
+
+
+def sfx_mg_cook_sizzle(rng: random.Random) -> list[list[float]]:
+    dur = 1.60
+    sizz = biquad_filter(white_noise(dur, rng), "bandpass", 5200.0, 0.7)
+    warm = biquad_filter(pink_noise(dur, rng), "bandpass", 1800.0, 0.9)
+    n = len(sizz)
+    buf = [sizz[i] * 0.75 + warm[i] * 0.45 for i in range(n)]
+    # Oil pop crackles
+    for _ in range(36):
+        t0 = rng.uniform(0.04, dur - 0.08)
+        pop = envelope_noise(0.018, rng, "highpass", 3600.0, 0.9, 0.001, 140.0)
+        mix_into(buf, pop, t0, rng.uniform(0.4, 0.95))
+    return [fade_io(buf, 0.04, 0.14)]
+
+
+def sfx_veh_skate_roll(rng: random.Random) -> list[list[float]]:
+    dur = 2.60
+    n = int(dur * SR)
+    raw = pink_noise(dur, rng)
+    asphalt = biquad_filter(raw, "bandpass", 420.0, 0.8)
+    bearing = biquad_filter(white_noise(dur, rng), "bandpass", 2400.0, 1.8)
+    buf = [asphalt[i] * 0.85 + bearing[i] * 0.18 for i in range(n)]
+    # Sidewalk concrete slab cracks (clack-clack)
+    for t0 in [0.45, 0.56, 1.45, 1.56]:
+        clack = modal_hit(0.06, [(340.0, 0.65, 48.0), (1120.0, 0.4, 75.0)], 0.45, 1400.0, rng)
+        mix_into(buf, clack, t0, 0.65)
+    return [make_seamless_loop(buf, 0.18)]
+
+
+def sfx_veh_scooter_bell(rng: random.Random) -> list[list[float]]:
+    buf = zeros(0.75)
+    for t0 in [0.02, 0.18]:
+        ring = modal_hit(
+            0.48,
+            [(2217.46, 0.85, 6.2), (4434.92, 0.55, 8.8), (6180.0, 0.30, 13.0)],
+            0.35,
+            4500.0,
+            rng,
+        )
+        mix_into(buf, ring, t0, 1.0)
+    return [fade_io(buf, 0.002, 0.04)]
+
+
+def sfx_veh_engine_idle(rng: random.Random) -> list[list[float]]:
+    dur = 2.50
+    n = int(dur * SR)
+    rumble = biquad_filter(pink_noise(dur, rng), "lowpass", 220.0, 0.9)
+    buf = [0.0] * n
+    for i in range(n):
+        t = i / SR
+        chug = 0.78 + 0.22 * math.sin(TWO_PI * 14.0 * t)
+        eng = (
+            0.60 * math.sin(TWO_PI * 44.0 * t)
+            + 0.42 * math.sin(TWO_PI * 88.0 * t)
+            + 0.24 * math.sin(TWO_PI * 132.0 * t)
+            + 0.12 * math.sin(TWO_PI * 176.0 * t)
+        )
+        buf[i] = eng * chug + rumble[i] * 0.45
+    buf = biquad_filter(soft_clip(buf, 1.4), "lowpass", 650.0, 0.8)
+    return [make_seamless_loop(buf, 0.18)]
+
+
+def sfx_veh_boat_motor(rng: random.Random) -> list[list[float]]:
+    dur = 2.80
+    n = int(dur * SR)
+    wake = biquad_filter(pink_noise(dur, rng), "bandpass", 1250.0, 0.75)
+    buf = [0.0] * n
+    for i in range(n):
+        t = i / SR
+        putt = 0.65 + 0.35 * math.sin(TWO_PI * 18.0 * t)
+        eng = (
+            0.55 * math.sin(TWO_PI * 56.0 * t)
+            + 0.38 * math.sin(TWO_PI * 112.0 * t)
+            + 0.22 * math.sin(TWO_PI * 168.0 * t)
+        )
+        buf[i] = eng * putt + wake[i] * 0.42
+    buf = biquad_filter(soft_clip(buf, 1.5), "lowpass", 1600.0, 0.8)
+    return to_stereo(make_seamless_loop(buf, 0.20), spread_ms=4.0)
+
+
+def sfx_veh_heli_rotor(rng: random.Random) -> list[list[float]]:
+    dur = 2.80
+    n = int(dur * SR)
+    air = biquad_filter(pink_noise(dur, rng), "lowpass", 340.0, 0.85)
+    turb = biquad_filter(white_noise(dur, rng), "bandpass", 1850.0, 2.2)
+    buf = [0.0] * n
+    for i in range(n):
+        t = i / SR
+        # 11.5 Hz heavy blade slap pulse
+        chop = (0.5 + 0.5 * math.sin(TWO_PI * 11.5 * t)) ** 2.2
+        sub = math.sin(TWO_PI * 36.0 * t) * chop
+        buf[i] = (air[i] * (0.35 + 1.25 * chop) + sub * 0.55 + turb[i] * 0.14)
+    return to_stereo(make_seamless_loop(buf, 0.22), spread_ms=5.0)
+
+
+def sfx_trashbin_lid_open(rng: random.Random) -> list[list[float]]:
+    buf = zeros(0.90)
+    creak = sfx_door_open_creak(rng)[0][: int(0.45 * SR)]
+    clang = modal_hit(
+        0.48,
+        [(265.0, 0.75, 9.5), (512.0, 0.55, 13.0), (980.0, 0.40, 18.0), (1740.0, 0.25, 28.0)],
+        0.55,
+        1800.0,
+        rng,
+    )
+    mix_into(buf, creak, 0.02, 0.65)
+    mix_into(buf, clang, 0.34, 0.95)
+    return [fade_io(buf, 0.005, 0.05)]
+
+
+def sfx_watercan_refill(rng: random.Random) -> list[list[float]]:
+    dur = 1.45
+    n = int(dur * SR)
+    stream = biquad_filter(pink_noise(dur, rng), "bandpass", 1750.0, 0.8)
+    buf = [stream[i] * 0.65 for i in range(n)]
+    # Rising pitch hollow-can resonance as water fills
+    phase = 0.0
+    for i in range(n):
+        t = i / SR
+        frac = i / n
+        f = 240.0 + 380.0 * (frac ** 1.3)
+        phase += TWO_PI * f / SR
+        buf[i] += math.sin(phase) * 0.22 * math.sin(math.pi * frac)
+    for k in range(24):
+        t0 = 0.06 + k * 0.052 + rng.uniform(0, 0.015)
+        f0 = 420.0 + k * 34.0
+        bloop = pitch_sweep_sine(0.04, f0, f0 * 1.4, decay_rate=68.0, amp=0.25)
+        mix_into(buf, bloop, t0, 1.0)
+    return [fade_io(buf, 0.04, 0.10)]
+
+
+def sfx_door_slam_angry(rng: random.Random) -> list[list[float]]:
+    buf = zeros(0.95)
+    boom = pitch_sweep_sine(0.32, 135.0, 34.0, decay_rate=11.0, amp=1.0)
+    slam = modal_hit(
+        0.42,
+        [(118.0, 0.95, 11.0), (265.0, 0.72, 16.0), (620.0, 0.45, 25.0), (1450.0, 0.25, 40.0)],
+        0.75,
+        1300.0,
+        rng,
+    )
+    rattle = modal_hit(0.18, [(880.0, 0.4, 32.0), (1920.0, 0.3, 48.0)], 0.35, 2200.0, rng)
+    mix_into(buf, boom, 0.02, 1.0)
+    mix_into(buf, slam, 0.02, 0.95)
+    mix_into(buf, rattle, 0.14, 0.65)
+    buf = simple_reverb(buf, wet=0.24, decay=0.45)
+    return [fade_io(soft_clip(buf, 1.5), 0.002, 0.06)]
+
+
+def amb_meridian_harbor(rng: random.Random) -> list[list[float]]:
+    dur = 4.60
+    n = int(dur * SR)
+    l_raw = biquad_filter(pink_noise(dur, rng), "lowpass", 620.0, 0.7)
+    r_raw = biquad_filter(pink_noise(dur, rng), "lowpass", 660.0, 0.7)
+    ch_l = [0.0] * n
+    ch_r = [0.0] * n
+    for i in range(n):
+        t = i / SR
+        wave_l = 0.55 + 0.45 * math.sin(TWO_PI * 0.24 * t)
+        wave_r = 0.55 + 0.45 * math.sin(TWO_PI * 0.24 * t + 0.8)
+        ch_l[i] = l_raw[i] * wave_l
+        ch_r[i] = r_raw[i] * wave_r
+    # Distant harbor foghorn
+    fog = zeros(1.6)
+    for i in range(len(fog)):
+        t = i / SR
+        env = math.sin(math.pi * i / len(fog)) ** 0.6
+        fog[i] = (0.65 * math.sin(TWO_PI * 98.0 * t) + 0.35 * math.sin(TWO_PI * 147.0 * t)) * env * 0.28
+    mix_into(ch_l, fog, 1.2, 0.85)
+    mix_into(ch_r, fog, 1.25, 0.75)
+    # Distant gull cries
+    for t0, f0 in [(0.55, 1650.0), (2.95, 1520.0)]:
+        gull = pitch_sweep_sine(0.28, f0, f0 * 0.62, decay_rate=6.0, attack_sec=0.04, amp=0.18)
+        mix_into(ch_l, gull, t0, 0.8)
+        mix_into(ch_r, gull, t0 + 0.015, 0.6)
+    return [make_seamless_loop(ch_l, 0.25), make_seamless_loop(ch_r, 0.25)]
+
+
+def amb_meridian_storm_cat12(rng: random.Random) -> list[list[float]]:
+    dur = 4.60
+    n = int(dur * SR)
+    rain_l = biquad_filter(pink_noise(dur, rng), "bandpass", 1800.0, 0.55)
+    rain_r = biquad_filter(pink_noise(dur, rng), "bandpass", 1950.0, 0.55)
+    gale_l = biquad_filter(pink_noise(dur, rng), "bandpass", 380.0, 1.8)
+    gale_r = biquad_filter(pink_noise(dur, rng), "bandpass", 410.0, 1.8)
+    ch_l = [0.0] * n
+    ch_r = [0.0] * n
+    for i in range(n):
+        t = i / SR
+        howl = 0.6 + 0.4 * math.sin(TWO_PI * 0.35 * t)
+        ch_l[i] = rain_l[i] * 0.65 + gale_l[i] * 0.95 * howl
+        ch_r[i] = rain_r[i] * 0.65 + gale_r[i] * 0.95 * (1.2 - 0.5 * howl)
+    # Distant rolling thunder swell
+    th = biquad_filter(pink_noise(1.8, rng), "lowpass", 130.0, 0.8)
+    for i in range(len(th)):
+        th[i] *= math.sin(math.pi * i / len(th)) * 0.9
+    mix_into(ch_l, th, 1.6, 0.85)
+    mix_into(ch_r, th, 1.64, 0.85)
+    return [make_seamless_loop(ch_l, 0.25), make_seamless_loop(ch_r, 0.25)]
+
+
+def amb_nightmarket_crowd(rng: random.Random) -> list[list[float]]:
+    dur = 4.50
+    n = int(dur * SR)
+    bed_l = biquad_filter(pink_noise(dur, rng), "bandpass", 720.0, 0.8)
+    bed_r = biquad_filter(pink_noise(dur, rng), "bandpass", 780.0, 0.8)
+    ch_l = [bed_l[i] * 0.75 for i in range(n)]
+    ch_r = [bed_r[i] * 0.75 for i in range(n)]
+    # Soft crowd murmur swells + occasional market dish/glass clinks
+    for _ in range(14):
+        t0 = rng.uniform(0.1, dur - 0.5)
+        f = rng.uniform(360.0, 1100.0)
+        murmur = envelope_noise(0.35, rng, "bandpass", f, 2.2, 0.06, 4.5, pink=True)
+        target = ch_l if rng.random() < 0.5 else ch_r
+        mix_into(target, murmur, t0, 0.42)
+    for _ in range(8):
+        t0 = rng.uniform(0.15, dur - 0.3)
+        clink = modal_hit(0.12, [(2400.0, 0.35, 35.0), (4200.0, 0.22, 50.0)], 0.15, 3600.0, rng)
+        target = ch_l if rng.random() < 0.5 else ch_r
+        mix_into(target, clink, t0, 0.35)
+    return [make_seamless_loop(ch_l, 0.25), make_seamless_loop(ch_r, 0.25)]
+
+
+def amb_underbelly_sewers(rng: random.Random) -> list[list[float]]:
+    dur = 4.50
+    n = int(dur * SR)
+    flow_l = biquad_filter(pink_noise(dur, rng), "bandpass", 280.0, 0.9)
+    flow_r = biquad_filter(pink_noise(dur, rng), "bandpass", 310.0, 0.9)
+    ch_l = [flow_l[i] * 0.65 for i in range(n)]
+    ch_r = [flow_r[i] * 0.65 for i in range(n)]
+    # Echoing resonant tunnel water drips
+    for t0, f0 in [(0.45, 780.0), (1.35, 920.0), (2.40, 680.0), (3.55, 860.0)]:
+        drip = pitch_sweep_sine(0.055, f0, f0 * 1.55, decay_rate=48.0, amp=0.55)
+        target = ch_l if int(t0 * 10) % 2 == 0 else ch_r
+        mix_into(target, drip, t0, 1.0)
+    ch_l = simple_reverb(ch_l, wet=0.38, decay=0.65)
+    ch_r = simple_reverb(ch_r, wet=0.38, decay=0.65)
+    return [make_seamless_loop(ch_l, 0.25), make_seamless_loop(ch_r, 0.25)]
+
+
+def amb_radio_meridianfm(rng: random.Random) -> list[list[float]]:
+    """Stylized lo-fi noir jazz Rhodes progression (Dm9 -> G13 -> Cmaj9 -> A7alt) + vinyl crackle."""
+    dur = 4.80
+    n = int(dur * SR)
+    buf = [0.0] * n
+    chords = [
+        (0.0, [146.83, 220.00, 261.63, 329.63, 392.00]),   # Dm9
+        (1.2, [196.00, 246.94, 329.63, 349.23, 440.00]),   # G13
+        (2.4, [130.81, 196.00, 246.94, 293.66, 329.63]),   # Cmaj9
+        (3.6, [110.00, 196.00, 277.18, 311.13, 392.00]),   # A7#9
+    ]
+    for t0, freqs in chords:
+        for f in freqs:
+            voice = fm_bell(1.25, f, mod_ratio=1.0, mod_index=0.65, decay=1.4, amp=0.22)
+            mix_into(buf, voice, t0, 1.0)
+    # Warm lo-fi radio band-limiting + gentle vinyl crackle
+    buf = biquad_filter(buf, "lowpass", 2800.0, 0.75)
+    buf = biquad_filter(buf, "highpass", 120.0, 0.7)
+    hiss = biquad_filter(pink_noise(dur, rng), "bandpass", 2200.0, 0.9)
+    for i in range(n):
+        buf[i] += hiss[i] * 0.045
+    for _ in range(28):
+        t0 = rng.uniform(0.05, dur - 0.05)
+        pop = envelope_noise(0.008, rng, "highpass", 3500.0, 0.8, 0.001, 260.0)
+        mix_into(buf, pop, t0, 0.14)
+    buf = simple_reverb(buf, wet=0.22, decay=0.45)
+    return to_stereo(make_seamless_loop(buf, 0.25), spread_ms=5.0)
+
+
+def sfx_ledger_page_found(rng: random.Random) -> list[list[float]]:
+    buf = zeros(1.40)
+    paper = envelope_noise(0.20, rng, "bandpass", 2600.0, 1.2, 0.01, 16.0)
+    mix_into(buf, paper, 0.02, 0.65)
+    chord = [(0.10, 329.63), (0.16, 493.88), (0.22, 659.25), (0.30, 783.99), (0.40, 1046.50)]
+    for t0, freq in chord:
+        v = fm_bell(0.95, freq, mod_ratio=2.0, mod_index=0.9, decay=2.6, amp=0.55)
+        mix_into(buf, v, t0, 1.0)
+    buf = simple_reverb(buf, wet=0.28, decay=0.5)
+    return to_stereo(fade_io(buf, 0.005, 0.10), spread_ms=4.5)
+
+
 def sfx_generic_fallback(rng: random.Random) -> list[list[float]]:
     buf = zeros(0.45)
     tone = fm_bell(0.35, 523.25, mod_ratio=2.0, mod_index=1.0, decay=8.0, amp=0.8)
@@ -1396,6 +1807,41 @@ SYNTH_REGISTRY: dict[str, Callable[[random.Random], list[list[float]]]] = {
     "SFX_Vehicle_Trunk_Slam": sfx_vehicle_trunk_slam,
     "SFX_Weather_Rain_Loop": sfx_weather_rain_loop,
     "SFX_Weather_Thunder_Clap": sfx_weather_thunder_clap,
+    # V5 34 New SFX / Ambient / Radio Assets
+    "SFX_Fish_Cast_Splash": sfx_fishing_cast_line,
+    "SFX_Fish_Bite_Alert": sfx_fish_bite_alert,
+    "SFX_Fish_Reel_Click": sfx_fishing_reel_Click,
+    "SFX_Fish_Catch_Fanfare": sfx_fish_catch_fanfare,
+    "SFX_Fish_Legendary_Sting": sfx_fish_legendary_sting,
+    "SFX_MG_Lockpick_Click": sfx_mg_lockpick_click,
+    "SFX_MG_Safe_Unlock": sfx_mg_safe_unlock,
+    "SFX_MG_BugSweep_Beep": sfx_mg_bugsweep_beep,
+    "SFX_MG_BugSweep_Found": sfx_mg_bugsweep_found,
+    "SFX_MG_SerialGrinder_Sparks": sfx_mg_serialgrinder_sparks,
+    "SFX_MG_Court_Gavel": sfx_blackmarket_auction_gavel,
+    "SFX_MG_Poker_Chips": sfx_mg_poker_chips,
+    "SFX_MG_Dice_Roll": sfx_mg_dice_roll,
+    "SFX_MG_Darts_Thud": sfx_mg_darts_thud,
+    "SFX_MG_Cook_Sizzle": sfx_mg_cook_sizzle,
+    "SFX_MG_Audit_Stamp": sfx_faction_deal_stamp,
+    "SFX_Veh_Skate_Roll": sfx_veh_skate_roll,
+    "SFX_Veh_Scooter_Bell": sfx_veh_scooter_bell,
+    "SFX_Veh_Ignition_Start": sfx_vehicle_engine_start,
+    "SFX_Veh_Engine_Idle": sfx_veh_engine_idle,
+    "SFX_Veh_Horn_Honk": sfx_vehicle_horn_short,
+    "SFX_Veh_Trunk_Open": sfx_depot_trunk_pop,
+    "SFX_Veh_Boat_Motor": sfx_veh_boat_motor,
+    "SFX_Veh_Heli_Rotor": sfx_veh_heli_rotor,
+    "SFX_TrashBin_Lid_Open": sfx_trashbin_lid_open,
+    "SFX_WaterCan_Refill": sfx_watercan_refill,
+    "SFX_Shears_Snip": sfx_farm_harvest_snip,
+    "SFX_Door_Slam_Angry": sfx_door_slam_angry,
+    "AMB_Meridian_Harbor": amb_meridian_harbor,
+    "AMB_Meridian_Storm_Cat12": amb_meridian_storm_cat12,
+    "AMB_NightMarket_Crowd": amb_nightmarket_crowd,
+    "AMB_Underbelly_Sewers": amb_underbelly_sewers,
+    "AMB_Radio_MeridianFM": amb_radio_meridianfm,
+    "SFX_Ledger_Page_Found": sfx_ledger_page_found,
 }
 
 
@@ -1484,26 +1930,77 @@ def write_wav(path: Path, channels: list[list[float]]) -> None:
         wf.writeframes(interleaved.tobytes())
 
 
-def write_audio(path: Path, channels: list[list[float]]) -> None:
+def find_blender_exe() -> str | None:
+    exe = shutil.which("blender")
+    if exe:
+        return exe
+    base = Path(r"C:\Program Files\Blender Foundation")
+    if base.is_dir():
+        candidates = sorted(base.glob("Blender */blender.exe"), reverse=True)
+        if candidates:
+            return str(candidates[0])
+    return None
+
+
+def transcode_ogg_batch_blender(jobs: list[tuple[Path, Path, int]]) -> None:
+    """Transcode a batch of (tmp_wav, out_ogg, n_channels) in one headless Blender aud call."""
+    if not jobs:
+        return
+    blender = find_blender_exe()
+    if not blender:
+        raise RuntimeError("Cannot encode .ogg: neither ffmpeg nor Blender was found.")
+    manifest = [{"wav": str(w), "ogg": str(o), "ch": ch} for w, o, ch in jobs]
+    with tempfile.NamedTemporaryFile(mode="w", suffix=".json", delete=False, encoding="utf-8") as mf:
+        json.dump(manifest, mf)
+        manifest_path = Path(mf.name)
+    script = (
+        "import aud, json, sys\n"
+        "from pathlib import Path\n"
+        "jobs = json.loads(Path(sys.argv[-1]).read_text(encoding='utf-8'))\n"
+        "for j in jobs:\n"
+        "    Path(j['ogg']).parent.mkdir(parents=True, exist_ok=True)\n"
+        "    s = aud.Sound(j['wav'])\n"
+        "    s.write(j['ogg'], 44100, int(j['ch']), aud.FORMAT_FLOAT32, aud.CONTAINER_OGG, aud.CODEC_VORBIS, 160000, 4096)\n"
+    )
+    with tempfile.NamedTemporaryFile(mode="w", suffix=".py", delete=False, encoding="utf-8") as sf:
+        sf.write(script)
+        script_path = Path(sf.name)
+    try:
+        cmd = [blender, "--background", "--python", str(script_path), "--", str(manifest_path)]
+        res = subprocess.run(cmd, capture_output=True, text=True, check=False)
+        if res.returncode != 0:
+            raise RuntimeError(f"Blender aud OGG transcode failed: {res.stderr or res.stdout}")
+    finally:
+        manifest_path.unlink(missing_ok=True)
+        script_path.unlink(missing_ok=True)
+
+
+def write_audio(path: Path, channels: list[list[float]], ogg_queue: list[tuple[Path, Path, int]] | None = None) -> None:
     ext = path.suffix.lower()
     if ext == ".wav":
         write_wav(path, channels)
         return
-    # If .ogg or .mp3 is ever requested in CSV, write temp wav and transcode via ffmpeg
     ffmpeg = shutil.which("ffmpeg")
-    if not ffmpeg:
-        raise RuntimeError(f"Cannot encode {ext} for {path}: ffmpeg not found on PATH")
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tmp:
-        tmp_wav = Path(tmp.name)
-    try:
+    if ffmpeg:
+        with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tmp:
+            tmp_wav = Path(tmp.name)
+        try:
+            write_wav(tmp_wav, channels)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            cmd = [ffmpeg, "-y", "-i", str(tmp_wav), "-ar", str(SR), str(path)]
+            res = subprocess.run(cmd, capture_output=True, check=False)
+            if res.returncode != 0:
+                raise RuntimeError(f"ffmpeg failed for {path}: {res.stderr.decode(errors='ignore')}")
+        finally:
+            tmp_wav.unlink(missing_ok=True)
+        return
+    if ext == ".ogg" and ogg_queue is not None:
+        with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tmp:
+            tmp_wav = Path(tmp.name)
         write_wav(tmp_wav, channels)
-        path.parent.mkdir(parents=True, exist_ok=True)
-        cmd = [ffmpeg, "-y", "-i", str(tmp_wav), "-ar", str(SR), str(path)]
-        res = subprocess.run(cmd, capture_output=True, check=False)
-        if res.returncode != 0:
-            raise RuntimeError(f"ffmpeg failed for {path}: {res.stderr.decode(errors='ignore')}")
-    finally:
-        tmp_wav.unlink(missing_ok=True)
+        ogg_queue.append((tmp_wav, path, len(channels)))
+        return
+    raise RuntimeError(f"Cannot encode {ext} for {path}: ffmpeg not found on PATH")
 
 
 # =============================================================================
@@ -1530,6 +2027,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Generate all Phase 2B Audio/SFX assets from Contract/AssetRequests.csv")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[2], help="Project root directory")
     parser.add_argument("--use-elevenlabs", action="store_true", help="Use ELEVENLABS_API_KEY if present")
+    parser.add_argument("--force", action="store_true", help="Regenerate all audio even if already ready on disk")
     args = parser.parse_args()
 
     root = args.root.resolve()
@@ -1540,19 +2038,26 @@ def main() -> int:
 
     audio_rows = load_audio_requests(csv_path)
     api_key = load_dotenv_key(root) if args.use_elevenlabs else None
-    mode = "ElevenLabs + Procedural Fallback" if api_key else "Procedural DSP Synthesis (44.1kHz 16-bit)"
+    mode = "ElevenLabs + Procedural Fallback" if api_key else "Procedural DSP Synthesis (44.1kHz 16-bit / OGG Vorbis)"
     print(f"=== Phase 2B Audio Pipeline ({len(audio_rows)} assets) | Mode: {mode} ===")
 
     lufs_values: list[float] = []
     peak_values: list[float] = []
     missing_synth: list[str] = []
+    ogg_queue: list[tuple[Path, Path, int]] = []
     generated = 0
+    preserved = 0
 
     for idx, row in enumerate(audio_rows, start=1):
         asset_id = (row.get("assetId") or "").strip()
         rel_path = (row.get("outputPath") or "").strip()
         spec = (row.get("specNotes") or "").strip()
+        status = (row.get("status") or "").strip().lower()
         out_path = root / rel_path
+
+        if not args.force and status == "ready" and out_path.is_file() and out_path.stat().st_size > 0:
+            preserved += 1
+            continue
 
         used_api = False
         if api_key:
@@ -1566,18 +2071,31 @@ def main() -> int:
             rng = make_rng(asset_id)
             raw_channels = synth_fn(rng)
             norm_channels, lufs, peak_db = normalize_lufs(raw_channels)
-            write_audio(out_path, norm_channels)
+            write_audio(out_path, norm_channels, ogg_queue=ogg_queue)
             lufs_values.append(lufs)
             peak_values.append(peak_db)
             ch_label = "ST" if len(norm_channels) == 2 else "MO"
             dur_s = len(norm_channels[0]) / SR
-            sz = out_path.stat().st_size
-            print(f"[{idx:02d}/{len(audio_rows)}] {asset_id:<32s} {ch_label} {dur_s:4.2f}s | {lufs:6.2f} LUFS | pk {peak_db:5.2f} dBFS | {sz:7d} B")
+            sz = out_path.stat().st_size if out_path.is_file() else 0
+            ext_tag = "OGG*" if out_path.suffix.lower() == ".ogg" and not out_path.is_file() else f"{sz:7d} B"
+            print(f"[{idx:02d}/{len(audio_rows)}] {asset_id:<32s} {ch_label} {dur_s:4.2f}s | {lufs:6.2f} LUFS | pk {peak_db:5.2f} dBFS | {ext_tag}")
         else:
             sz = out_path.stat().st_size
             print(f"[{idx:02d}/{len(audio_rows)}] {asset_id:<32s} API | {sz:7d} B")
 
         generated += 1
+
+    # Batch-transcode queued .ogg files via Blender aud (Ogg Vorbis 160 kbps)
+    if ogg_queue:
+        print(f"[generate_audio] Encoding {len(ogg_queue)} OGG Vorbis files via Blender aud...")
+        try:
+            transcode_ogg_batch_blender(ogg_queue)
+        finally:
+            for tmp_wav, _out_ogg, _ch in ogg_queue:
+                tmp_wav.unlink(missing_ok=True)
+        for _tmp_wav, out_ogg, _ch in ogg_queue:
+            sz = out_ogg.stat().st_size if out_ogg.is_file() else 0
+            print(f"  [OGG] {out_ogg.name:<36s} {sz:7d} B")
 
     # Verification pass
     verified = 0
@@ -1587,7 +2105,7 @@ def main() -> int:
             verified += 1
 
     print("=" * 78)
-    print(f"Generated: {generated}/{len(audio_rows)} | Verified on disk (>0 B): {verified}/{len(audio_rows)}")
+    print(f"Generated: {generated} | Preserved ready: {preserved} | Verified on disk (>0 B): {verified}/{len(audio_rows)}")
     if lufs_values:
         print(
             f"Loudness:  min={min(lufs_values):.2f} LUFS, avg={sum(lufs_values)/len(lufs_values):.2f} LUFS, "

@@ -1,0 +1,567 @@
+{
+  "schemaVersion": "5.0.0",
+  "nightMarkets": [
+    "market_arch_bridge_night",
+    "market_underground_night"
+  ],
+  "instances": [
+    {
+      "id": "shop_maple_garden",
+      "nameKey": "shop_int.maple_garden.name",
+      "interiorTemplateId": "int_medium_shop",
+      "variant": "garden_supply",
+      "districtId": "maple_suburbs",
+      "openHour": 7,
+      "closeHour": 21,
+      "doorWorldPos": {
+        "x": -486.0,
+        "y": 0.0,
+        "z": 164.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_downtown_supermarket",
+      "nameKey": "shop_int.downtown_supermarket.name",
+      "interiorTemplateId": "int_supermarket",
+      "variant": "meridian_hypermarket",
+      "districtId": "downtown",
+      "openHour": 6,
+      "closeHour": 23,
+      "doorWorldPos": {
+        "x": 24.0,
+        "y": 0.0,
+        "z": 142.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_downtown_electronics",
+      "nameKey": "shop_int.downtown_electronics.name",
+      "interiorTemplateId": "int_medium_shop",
+      "variant": "electronics",
+      "districtId": "downtown",
+      "openHour": 9,
+      "closeHour": 21,
+      "doorWorldPos": {
+        "x": 88.0,
+        "y": 0.0,
+        "z": 168.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_oldtown_pawn",
+      "nameKey": "shop_int.oldtown_pawn.name",
+      "interiorTemplateId": "int_small_shop",
+      "variant": "pawn",
+      "districtId": "old_town",
+      "openHour": 9,
+      "closeHour": 22,
+      "doorWorldPos": {
+        "x": -212.0,
+        "y": 0.0,
+        "z": 168.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_oldtown_bakery",
+      "nameKey": "shop_int.oldtown_bakery.name",
+      "interiorTemplateId": "int_cafe",
+      "variant": "oldtown_espresso",
+      "districtId": "old_town",
+      "openHour": 6,
+      "closeHour": 19,
+      "doorWorldPos": {
+        "x": -264.0,
+        "y": 0.0,
+        "z": 214.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_oldtown_cafe",
+      "nameKey": "shop_int.oldtown_cafe.name",
+      "interiorTemplateId": "int_cafe",
+      "variant": "oldtown_espresso",
+      "districtId": "old_town",
+      "openHour": 6,
+      "closeHour": 22,
+      "doorWorldPos": {
+        "x": -198.0,
+        "y": 0.0,
+        "z": 204.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_greenriver_convenience",
+      "nameKey": "shop_int.greenriver_convenience.name",
+      "interiorTemplateId": "int_small_shop",
+      "variant": "hardware",
+      "districtId": "green_river_apts",
+      "openHour": 0,
+      "closeHour": 24,
+      "doorWorldPos": {
+        "x": -248.0,
+        "y": 0.0,
+        "z": 332.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_tinslums_hung_garage",
+      "nameKey": "shop_int.hung_garage.name",
+      "interiorTemplateId": "int_medium_shop",
+      "variant": "auto_parts",
+      "districtId": "tin_slums",
+      "openHour": 8,
+      "closeHour": 24,
+      "ownerNpcId": "npc_fixer_hung",
+      "doorWorldPos": {
+        "x": 274.0,
+        "y": 0.0,
+        "z": 162.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_tinslums_flea_market",
+      "nameKey": "shop_int.tinslums_flea.name",
+      "interiorTemplateId": "int_small_shop",
+      "variant": "fabric",
+      "districtId": "tin_slums",
+      "openHour": 8,
+      "closeHour": 20,
+      "doorWorldPos": {
+        "x": 348.0,
+        "y": 0.0,
+        "z": 212.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_forge_hardware",
+      "nameKey": "shop_int.forge_hardware.name",
+      "interiorTemplateId": "int_small_shop",
+      "variant": "hardware",
+      "districtId": "forge_industrial",
+      "openHour": 7,
+      "closeHour": 20,
+      "doorWorldPos": {
+        "x": 256.0,
+        "y": 0.0,
+        "z": -24.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_forge_gas_station",
+      "nameKey": "shop_int.forge_gas.name",
+      "interiorTemplateId": "int_small_shop",
+      "variant": "hardware",
+      "districtId": "forge_industrial",
+      "openHour": 0,
+      "closeHour": 24,
+      "doorWorldPos": {
+        "x": 334.0,
+        "y": 0.0,
+        "z": 48.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_port_fish_market",
+      "nameKey": "shop_int.port_fish_market.name",
+      "interiorTemplateId": "int_small_shop",
+      "variant": "fish_tackle",
+      "districtId": "meridian_port",
+      "openHour": 5,
+      "closeHour": 18,
+      "doorWorldPos": {
+        "x": 18.0,
+        "y": 0.0,
+        "z": -244.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_saltrock_tackle",
+      "nameKey": "shop_int.saltrock_tackle.name",
+      "interiorTemplateId": "int_small_shop",
+      "variant": "fish_tackle",
+      "districtId": "salt_rock_village",
+      "openHour": 5,
+      "closeHour": 20,
+      "ownerNpcId": "npc_story_ong_bao",
+      "doorWorldPos": {
+        "x": -342.0,
+        "y": 0.0,
+        "z": -362.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_greenfield_farmers_market",
+      "nameKey": "shop_int.greenfield_farmers.name",
+      "interiorTemplateId": "int_medium_shop",
+      "variant": "garden_supply",
+      "districtId": "greenfield_farms",
+      "openHour": 6,
+      "closeHour": 19,
+      "doorWorldPos": {
+        "x": -512.0,
+        "y": 0.0,
+        "z": 484.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_greenfield_agro_supply",
+      "nameKey": "shop_int.greenfield_agro.name",
+      "interiorTemplateId": "int_medium_shop",
+      "variant": "garden_supply",
+      "districtId": "greenfield_farms",
+      "openHour": 7,
+      "closeHour": 19,
+      "doorWorldPos": {
+        "x": -456.0,
+        "y": 0.0,
+        "z": 528.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "bank_meridian_central",
+      "nameKey": "shop_int.bank_central.name",
+      "interiorTemplateId": "int_bank",
+      "variant": "meridian_central_bank",
+      "districtId": "downtown",
+      "openHour": 8,
+      "closeHour": 18,
+      "doorWorldPos": {
+        "x": 62.0,
+        "y": 0.0,
+        "z": 224.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "front_greenriver_laundromat",
+      "nameKey": "shop_int.greenriver_laundromat.name",
+      "interiorTemplateId": "int_small_shop",
+      "variant": "fabric",
+      "districtId": "green_river_apts",
+      "openHour": 7,
+      "closeHour": 23,
+      "isFrontBusiness": true,
+      "doorWorldPos": {
+        "x": -284.0,
+        "y": 0.0,
+        "z": 356.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_downtown_clothing_1",
+      "nameKey": "shop_int.clothing_downtown.name",
+      "interiorTemplateId": "int_clothing_store",
+      "variant": "downtown_fashion",
+      "districtId": "downtown",
+      "openHour": 9,
+      "closeHour": 21,
+      "doorWorldPos": {
+        "x": -22.0,
+        "y": 0.0,
+        "z": 188.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_neon_clothing",
+      "nameKey": "shop_int.clothing_neon.name",
+      "interiorTemplateId": "int_clothing_store",
+      "variant": "neon_streetwear",
+      "districtId": "neon_strip",
+      "openHour": 11,
+      "closeHour": 24,
+      "doorWorldPos": {
+        "x": 44.0,
+        "y": 0.0,
+        "z": 34.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_campus_clothing",
+      "nameKey": "shop_int.clothing_campus.name",
+      "interiorTemplateId": "int_clothing_store",
+      "variant": "campus_casual",
+      "districtId": "university_hospital",
+      "openHour": 9,
+      "closeHour": 20,
+      "doorWorldPos": {
+        "x": -186.0,
+        "y": 0.0,
+        "z": -64.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_goldenhills_luxury_clothing",
+      "nameKey": "shop_int.clothing_goldenhills.name",
+      "interiorTemplateId": "int_clothing_store",
+      "variant": "goldenhills_tailor",
+      "districtId": "golden_hills",
+      "openHour": 10,
+      "closeHour": 21,
+      "doorWorldPos": {
+        "x": 48.0,
+        "y": 18.0,
+        "z": 456.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_oldtown_barber",
+      "nameKey": "shop_int.barber_oldtown.name",
+      "interiorTemplateId": "int_barbershop",
+      "variant": "oldtown_marcus_fade",
+      "districtId": "old_town",
+      "openHour": 8,
+      "closeHour": 21,
+      "ownerNpcId": "npc_story_marcus",
+      "doorWorldPos": {
+        "x": -236.0,
+        "y": 0.0,
+        "z": 152.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "shop_neon_barber",
+      "nameKey": "shop_int.barber_neon.name",
+      "interiorTemplateId": "int_barbershop",
+      "variant": "neon_stylist",
+      "districtId": "neon_strip",
+      "openHour": 10,
+      "closeHour": 23,
+      "doorWorldPos": {
+        "x": 82.0,
+        "y": 0.0,
+        "z": -18.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "rest_valdoro_italian",
+      "nameKey": "shop_int.rest_valdoro.name",
+      "interiorTemplateId": "int_restaurant",
+      "variant": "italian_valdoro",
+      "districtId": "old_town",
+      "openHour": 11,
+      "closeHour": 24,
+      "ownerNpcId": "npc_boss_mafia",
+      "doorWorldPos": {
+        "x": -164.0,
+        "y": 0.0,
+        "z": 184.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "rest_maple_family_diner",
+      "nameKey": "shop_int.rest_maple_diner.name",
+      "interiorTemplateId": "int_restaurant",
+      "variant": "american_diner",
+      "districtId": "maple_suburbs",
+      "openHour": 7,
+      "closeHour": 22,
+      "doorWorldPos": {
+        "x": -538.0,
+        "y": 0.0,
+        "z": 212.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "rest_saltrock_seafood",
+      "nameKey": "shop_int.rest_saltrock_seafood.name",
+      "interiorTemplateId": "int_restaurant",
+      "variant": "seafood_saltrock",
+      "districtId": "salt_rock_village",
+      "openHour": 10,
+      "closeHour": 23,
+      "ownerNpcId": "npc_story_chef_linh",
+      "doorWorldPos": {
+        "x": -294.0,
+        "y": 0.0,
+        "z": -348.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "rest_campus_canteen",
+      "nameKey": "shop_int.rest_campus_canteen.name",
+      "interiorTemplateId": "int_cafe",
+      "variant": "campus_canteen",
+      "districtId": "university_hospital",
+      "openHour": 7,
+      "closeHour": 21,
+      "doorWorldPos": {
+        "x": -244.0,
+        "y": 0.0,
+        "z": -112.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "bar_port_sailor_pub",
+      "nameKey": "shop_int.bar_port_pub.name",
+      "interiorTemplateId": "int_bar_club_pub",
+      "variant": "peaky_dock_pub",
+      "districtId": "meridian_port",
+      "openHour": 14,
+      "closeHour": 3,
+      "doorWorldPos": {
+        "x": 92.0,
+        "y": 0.0,
+        "z": -212.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "bar_neon_casino",
+      "nameKey": "shop_int.bar_neon_casino.name",
+      "interiorTemplateId": "int_bar_club_pub",
+      "variant": "neon_casino_lounge",
+      "districtId": "neon_strip",
+      "openHour": 16,
+      "closeHour": 5,
+      "doorWorldPos": {
+        "x": 112.0,
+        "y": 0.0,
+        "z": 24.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "club_goldenhills_private",
+      "nameKey": "shop_int.club_goldenhills.name",
+      "interiorTemplateId": "int_bar_club_pub",
+      "variant": "golden_hills_club",
+      "districtId": "golden_hills",
+      "openHour": 12,
+      "closeHour": 2,
+      "doorWorldPos": {
+        "x": 88.0,
+        "y": 20.0,
+        "z": 492.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "safehouse_starter_garage",
+      "nameKey": "shop_int.starter_garage.name",
+      "interiorTemplateId": "int_player_safehouse",
+      "variant": "maple_starter_garage",
+      "districtId": "maple_suburbs",
+      "openHour": 0,
+      "closeHour": 24,
+      "doorWorldPos": {
+        "x": -564.0,
+        "y": 0.0,
+        "z": 148.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "safehouse_greenriver_apt",
+      "nameKey": "shop_int.greenriver_apt.name",
+      "interiorTemplateId": "int_player_safehouse",
+      "variant": "greenriver_apartment",
+      "districtId": "green_river_apts",
+      "openHour": 0,
+      "closeHour": 24,
+      "doorWorldPos": {
+        "x": -192.0,
+        "y": 0.0,
+        "z": 388.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "safehouse_forge_warehouse",
+      "nameKey": "shop_int.forge_warehouse.name",
+      "interiorTemplateId": "int_player_safehouse",
+      "variant": "forge_industrial_warehouse",
+      "districtId": "forge_industrial",
+      "openHour": 0,
+      "closeHour": 24,
+      "doorWorldPos": {
+        "x": 362.0,
+        "y": 0.0,
+        "z": -68.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "safehouse_goldenhills_mansion",
+      "nameKey": "shop_int.goldenhills_mansion.name",
+      "interiorTemplateId": "int_player_safehouse",
+      "variant": "goldenhills_mansion",
+      "districtId": "golden_hills",
+      "openHour": 0,
+      "closeHour": 24,
+      "doorWorldPos": {
+        "x": 128.0,
+        "y": 24.0,
+        "z": 524.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "market_arch_bridge_night",
+      "nameKey": "shop_int.arch_bridge_night_market.name",
+      "interiorTemplateId": "int_night_market_archbridge",
+      "variant": "arch_bridge_public_40_stalls",
+      "districtId": "neon_strip",
+      "openHour": 18,
+      "closeHour": 4,
+      "stallCount": 40,
+      "isPublic": true,
+      "doorWorldPos": {
+        "x": -48.0,
+        "y": 0.0,
+        "z": 48.0
+      },
+      "accessRuleId": null
+    },
+    {
+      "id": "market_underground_night",
+      "nameKey": "shop_int.underground_night_market.name",
+      "interiorTemplateId": "int_night_market_underground",
+      "variant": "underground_black_market_hq",
+      "districtId": "underground_network",
+      "openHour": 20,
+      "closeHour": 5,
+      "stallCount": 14,
+      "isPublic": false,
+      "ownerNpcId": "npc_boss_syndicate",
+      "doorWorldPos": {
+        "x": -42.0,
+        "y": -12.0,
+        "z": 42.0
+      },
+      "mobileRotationDistricts": [
+        "underground_network",
+        "meridian_port",
+        "forge_industrial",
+        "tin_slums",
+        "pine_forest_mine"
+      ],
+      "accessRuleId": "access_underground_night_market"
+    }
+  ]
+}

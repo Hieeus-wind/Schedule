@@ -1,0 +1,156 @@
+{
+  "id": "dlg_day4_vance",
+  "version": "5.0.0",
+  "uiThemeId": "theme_cinematic_story",
+  "tone": "breaking_bad",
+  "entryNodeId": "n1_bug_found",
+  "nodeCount": 3,
+  "nodes": [
+    {
+      "id": "n1_bug_found",
+      "speakerNpcId": "npc_fixer_hung",
+      "portraitExpression": "alarmed",
+      "textKey": "dlg.dlg_day4_vance.n1_bug_found.text",
+      "textEn": "Look at that little black pill under the van bumper — Special Investigations frequency! That's how they ambushed our convoy. Smash it now, or feed them a fake drop?",
+      "textVi": "Nhìn cục đen xì dưới cản xe van kìa — tần số Đội Điều tra Đặc biệt! Thảo nào đoàn xe bị úp. Đập nát ngay hay giữ lại mớm tin giả?",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day4_vance.n1_bug_found.c1",
+          "labelEn": "Leave it live and feed them a dummy Depot across town.",
+          "labelVi": "Để nguyên đấy, mớm cho họ một Depo giả bên kia thành phố.",
+          "nextNodeId": "n2_hung_arrest",
+          "effects": {
+            "trust": {},
+            "fame": 10,
+            "reputation": {},
+            "setsFlags": [
+              "flag_fed_false_intel"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day4_vance.n1_bug_found.c2",
+          "labelEn": "Crush it under a wrench and burn every phone.",
+          "labelVi": "Đập nát bằng cờ-lê và đốt sạch điện thoại Burner.",
+          "nextNodeId": "n2_hung_arrest",
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "flag_destroyed_bug"
+            ],
+            "heatDelta": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_hung_arrest",
+      "speakerNpcId": "npc_fixer_hung",
+      "portraitExpression": "urgent",
+      "textKey": "dlg.dlg_day4_vance.n2_hung_arrest.text",
+      "textEn": "Kid — sirens outside my shop! Kruger's boys just pinned me for a scrubbed serial! Either drop twelve grand on emergency bail tonight or cut me loose before they trace your garage!",
+      "textVi": "Nhóc ơi — còi hụ trước xưởng tao! Đám lính của Kruger vừa chụp tao vụ máy rửa seri! Hoặc bỏ $12,000 bảo lãnh ngay đêm nay, hoặc cắt liên lạc tự cứu mình đi!",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day4_vance.n2_hung_arrest.c1",
+          "labelEn": "We don't leave family behind. Mira's posting your bail right now.",
+          "labelVi": "Tụi em không bỏ người nhà. Mira đang nộp tiền bảo lãnh ngay.",
+          "nextNodeId": "n3_vance_dawn",
+          "effects": {
+            "trust": {
+              "npc_fixer_hung": 40
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "flag_hung_bailed"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day4_vance.n2_hung_arrest.c2",
+          "labelEn": "Sorry Hùng... if they trace the garage, we're all dead.",
+          "labelVi": "Xin lỗi anh Hùng... lộ gara là cả nhóm chết hết.",
+          "nextNodeId": "n3_vance_dawn",
+          "effects": {
+            "trust": {
+              "npc_fixer_hung": -80
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "flag_hung_abandoned"
+            ],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n3_vance_dawn",
+      "speakerNpcId": "npc_story_detective",
+      "portraitExpression": "cold_calm",
+      "textKey": "dlg.dlg_day4_vance.n3_vance_dawn.text",
+      "textEn": "Relax, I left the cuffs in the cruiser. Nice blue seal on this pouch — cleanest Verdis in three counties. You think I'm here for a carburetor? Valdoro, Helix, and I are all hunting the exact same Ledger.",
+      "textVi": "Bình tĩnh, tôi để còng tay ngoài xe rồi. Tem xanh trên túi hàng này đẹp đấy — Verdis sạch nhất cả vùng. Cậu tưởng tôi tới sửa bộ chế hòa khí sao? Valdoro, Helix và tôi đang tìm cùng một cuốn Sổ Cái.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day4_vance.n3_vance_dawn.c1",
+          "labelEn": "You lost your brother to dirty knockoffs, Vance. Our batch isn't the poison.",
+          "labelVi": "Anh mất em trai vì hàng pha tạp, Vance. Hàng của tụi tôi không phải thứ độc đó.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_detective": 20
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day4_vance.n3_vance_dawn.c2",
+          "labelEn": "Without a warrant, get off my driveway, Detective.",
+          "labelVi": "Không có lệnh khám thì mời rời khỏi sân nhà tôi, Thám tử.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_detective": -10
+            },
+            "fame": 8,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_day4_vance.n3_vance_dawn.c3",
+          "labelEn": "Look at who's funding Grey Bears and Mayor Calloway before you point at us.",
+          "labelVi": "Hãy xem ai chống lưng cho Gấu Xám và Thị trưởng Calloway trước khi chĩa mũi vào tụi tôi.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_detective": 15
+            },
+            "fame": 5,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1429 @@
+{
+  "version": "5.0.0",
+  "totalFactionArcs": 7,
+  "totalFactionQuests": 42,
+  "reputationMilestones": [
+    10,
+    25,
+    40,
+    55,
+    75,
+    90
+  ],
+  "factionArcs": [
+    {
+      "factionId": "italian_mafia",
+      "nameKey": "faction.italian_mafia.name",
+      "nameEn": "Valdoro Family",
+      "nameVi": "Gia Tộc Valdoro",
+      "bossNpcId": "npc_boss_mafia",
+      "hqDistrictId": "old_town",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "finalUnlocks": {
+        "exclusiveFormula": "recipe_valdoro_velvet_cigar",
+        "t4Machine": "mch_cigar_roller_t4_valdoro",
+        "customVehicle": "veh_sedan_valdoro_custom"
+      },
+      "quests": [
+        {
+          "id": "Q_FAC_ITALIAN_MAFIA_01",
+          "factionId": "italian_mafia",
+          "step": 1,
+          "requiredReputation": 10,
+          "titleKey": "quest.faction.italian_mafia.1.title",
+          "titleEn": "Velvet Introduction",
+          "titleVi": "Lời Chào Nhung Lụa",
+          "summaryKey": "quest.faction.italian_mafia.1.summary",
+          "summaryEn": "Deliver a pristine batch of aged spirits to Don Aurelio's Old Town cellar.",
+          "bossNpcId": "npc_boss_mafia",
+          "districtId": "old_town",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_FAC_ITALIAN_MAFIA_02"
+          ],
+          "rewards": {
+            "cleanCash": 2500,
+            "dirtyCash": 2500,
+            "fame": 8,
+            "reputation": {
+              "italian_mafia": 10
+            },
+            "trust": {
+              "npc_boss_mafia": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_ITALIAN_MAFIA_02",
+          "factionId": "italian_mafia",
+          "step": 2,
+          "requiredReputation": 25,
+          "titleKey": "quest.faction.italian_mafia.2.title",
+          "titleEn": "Quiet the Bookie",
+          "titleVi": "Dẹp Kẻ Phá Luật",
+          "summaryKey": "quest.faction.italian_mafia.2.summary",
+          "summaryEn": "Resolve a dispute between two Valdoro capos without alerting police.",
+          "bossNpcId": "npc_boss_mafia",
+          "districtId": "old_town",
+          "prerequisiteQuestIds": [
+            "Q_FAC_ITALIAN_MAFIA_01"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_ITALIAN_MAFIA_03"
+          ],
+          "rewards": {
+            "cleanCash": 5000,
+            "dirtyCash": 5000,
+            "fame": 16,
+            "reputation": {
+              "italian_mafia": 10
+            },
+            "trust": {
+              "npc_boss_mafia": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_ITALIAN_MAFIA_03",
+          "factionId": "italian_mafia",
+          "step": 3,
+          "requiredReputation": 40,
+          "titleKey": "quest.faction.italian_mafia.3.title",
+          "titleEn": "Old Town Exclusive",
+          "titleVi": "Hợp Đồng Độc Quyền Phố Cổ",
+          "summaryKey": "quest.faction.italian_mafia.3.summary",
+          "summaryEn": "Fulfill a 50-unit wholesale order of luxury cigars and Blue Mist.",
+          "bossNpcId": "npc_boss_mafia",
+          "districtId": "old_town",
+          "prerequisiteQuestIds": [
+            "Q_FAC_ITALIAN_MAFIA_02"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_ITALIAN_MAFIA_04"
+          ],
+          "rewards": {
+            "cleanCash": 7500,
+            "dirtyCash": 7500,
+            "fame": 24,
+            "reputation": {
+              "italian_mafia": 10
+            },
+            "trust": {
+              "npc_boss_mafia": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_ITALIAN_MAFIA_04",
+          "factionId": "italian_mafia",
+          "step": 4,
+          "requiredReputation": 55,
+          "titleKey": "quest.faction.italian_mafia.4.title",
+          "titleEn": "The Hollow Ring",
+          "titleVi": "Chiếc Nhẫn Rỗng",
+          "summaryKey": "quest.faction.italian_mafia.4.summary",
+          "summaryEn": "Expose a traitor skimming from Don Aurelio's wine shipments.",
+          "bossNpcId": "npc_boss_mafia",
+          "districtId": "old_town",
+          "prerequisiteQuestIds": [
+            "Q_FAC_ITALIAN_MAFIA_03"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_ITALIAN_MAFIA_05"
+          ],
+          "rewards": {
+            "cleanCash": 10000,
+            "dirtyCash": 10000,
+            "fame": 32,
+            "reputation": {
+              "italian_mafia": 10
+            },
+            "trust": {
+              "npc_boss_mafia": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_ITALIAN_MAFIA_05",
+          "factionId": "italian_mafia",
+          "step": 5,
+          "requiredReputation": 75,
+          "titleKey": "quest.faction.italian_mafia.5.title",
+          "titleEn": "Truce or Blood",
+          "titleVi": "Hòa Ước Hay Máu",
+          "summaryKey": "quest.faction.italian_mafia.5.summary",
+          "summaryEn": "Negotiate a border pact (or launch a turf strike) against Sierra Roja.",
+          "bossNpcId": "npc_boss_mafia",
+          "districtId": "old_town",
+          "prerequisiteQuestIds": [
+            "Q_FAC_ITALIAN_MAFIA_04"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_ITALIAN_MAFIA_06"
+          ],
+          "rewards": {
+            "cleanCash": 12500,
+            "dirtyCash": 12500,
+            "fame": 40,
+            "reputation": {
+              "italian_mafia": 10
+            },
+            "trust": {
+              "npc_boss_mafia": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_ITALIAN_MAFIA_06",
+          "factionId": "italian_mafia",
+          "step": 6,
+          "requiredReputation": 90,
+          "titleKey": "quest.faction.italian_mafia.6.title",
+          "titleEn": "Signet of the Don",
+          "titleVi": "Ấn Ký Của Ông Trùm",
+          "summaryKey": "quest.faction.italian_mafia.6.summary",
+          "summaryEn": "Earn Don Aurelio's permanent favor — unlocking Valdoro's T4 Cigar Roller & Custom Velvet Sedan.",
+          "bossNpcId": "npc_boss_mafia",
+          "districtId": "old_town",
+          "prerequisiteQuestIds": [
+            "Q_FAC_ITALIAN_MAFIA_05"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 15000,
+            "dirtyCash": 15000,
+            "fame": 48,
+            "reputation": {
+              "italian_mafia": 10
+            },
+            "trust": {
+              "npc_boss_mafia": 12
+            },
+            "unlocksExclusiveFormula": "recipe_valdoro_velvet_cigar",
+            "unlocksT4Machine": "mch_cigar_roller_t4_valdoro",
+            "unlocksCustomVehicle": "veh_sedan_valdoro_custom"
+          }
+        }
+      ]
+    },
+    {
+      "factionId": "mexico_cartel",
+      "nameKey": "faction.mexico_cartel.name",
+      "nameEn": "Sierra Roja Organization",
+      "nameVi": "Tổ Chức Sierra Roja",
+      "bossNpcId": "npc_boss_cartel",
+      "hqDistrictId": "greenfield_farms",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "finalUnlocks": {
+        "exclusiveFormula": "recipe_sierra_crimson_powder",
+        "t4Machine": "mch_powder_refiner_t4_sierra",
+        "customVehicle": "veh_pickup_sierra_armored"
+      },
+      "quests": [
+        {
+          "id": "Q_FAC_MEXICO_CARTEL_01",
+          "factionId": "mexico_cartel",
+          "step": 1,
+          "requiredReputation": 10,
+          "titleKey": "quest.faction.mexico_cartel.1.title",
+          "titleEn": "Dust on the Tires",
+          "titleVi": "Bụi Đường Nông Trại",
+          "summaryKey": "quest.faction.mexico_cartel.1.summary",
+          "summaryEn": "Haul bulk agricultural fertilizer and Verdis crates cleanly to Greenfield Silo.",
+          "bossNpcId": "npc_boss_cartel",
+          "districtId": "greenfield_farms",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_FAC_MEXICO_CARTEL_02"
+          ],
+          "rewards": {
+            "cleanCash": 2500,
+            "dirtyCash": 2500,
+            "fame": 8,
+            "reputation": {
+              "mexico_cartel": 10
+            },
+            "trust": {
+              "npc_boss_cartel": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_MEXICO_CARTEL_02",
+          "factionId": "mexico_cartel",
+          "step": 2,
+          "requiredReputation": 25,
+          "titleKey": "quest.faction.mexico_cartel.2.title",
+          "titleEn": "Broken Axle",
+          "titleVi": "Trục Xe Gãy",
+          "summaryKey": "quest.faction.mexico_cartel.2.summary",
+          "summaryEn": "Rescue a stranded Sierra Roja freight truck before police tow it.",
+          "bossNpcId": "npc_boss_cartel",
+          "districtId": "greenfield_farms",
+          "prerequisiteQuestIds": [
+            "Q_FAC_MEXICO_CARTEL_01"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_MEXICO_CARTEL_03"
+          ],
+          "rewards": {
+            "cleanCash": 5000,
+            "dirtyCash": 5000,
+            "fame": 16,
+            "reputation": {
+              "mexico_cartel": 10
+            },
+            "trust": {
+              "npc_boss_cartel": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_MEXICO_CARTEL_03",
+          "factionId": "mexico_cartel",
+          "step": 3,
+          "requiredReputation": 40,
+          "titleKey": "quest.faction.mexico_cartel.3.title",
+          "titleEn": "Desert Freight Quota",
+          "titleVi": "Hạn Mức Vận Đơn Đỏ",
+          "summaryKey": "quest.faction.mexico_cartel.3.summary",
+          "summaryEn": "Complete three timed wholesale powder drops across the highway strip.",
+          "bossNpcId": "npc_boss_cartel",
+          "districtId": "greenfield_farms",
+          "prerequisiteQuestIds": [
+            "Q_FAC_MEXICO_CARTEL_02"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_MEXICO_CARTEL_04"
+          ],
+          "rewards": {
+            "cleanCash": 7500,
+            "dirtyCash": 7500,
+            "fame": 24,
+            "reputation": {
+              "mexico_cartel": 10
+            },
+            "trust": {
+              "npc_boss_cartel": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_MEXICO_CARTEL_04",
+          "factionId": "mexico_cartel",
+          "step": 4,
+          "requiredReputation": 55,
+          "titleKey": "quest.faction.mexico_cartel.4.title",
+          "titleEn": "The Loose Tongue",
+          "titleVi": "Kẻ Lắm Mồm",
+          "summaryKey": "quest.faction.mexico_cartel.4.summary",
+          "summaryEn": "Track down a rogue driver selling Sierra Roja routes to Grey Bears.",
+          "bossNpcId": "npc_boss_cartel",
+          "districtId": "greenfield_farms",
+          "prerequisiteQuestIds": [
+            "Q_FAC_MEXICO_CARTEL_03"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_MEXICO_CARTEL_05"
+          ],
+          "rewards": {
+            "cleanCash": 10000,
+            "dirtyCash": 10000,
+            "fame": 32,
+            "reputation": {
+              "mexico_cartel": 10
+            },
+            "trust": {
+              "npc_boss_cartel": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_MEXICO_CARTEL_05",
+          "factionId": "mexico_cartel",
+          "step": 5,
+          "requiredReputation": 75,
+          "titleKey": "quest.faction.mexico_cartel.5.title",
+          "titleEn": "Border Freight War",
+          "titleVi": "Chiến Tranh Tuyến Hàng",
+          "summaryKey": "quest.faction.mexico_cartel.5.summary",
+          "summaryEn": "Outmaneuver Valdoro checkpoints to secure permanent farm-to-port corridors.",
+          "bossNpcId": "npc_boss_cartel",
+          "districtId": "greenfield_farms",
+          "prerequisiteQuestIds": [
+            "Q_FAC_MEXICO_CARTEL_04"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_MEXICO_CARTEL_06"
+          ],
+          "rewards": {
+            "cleanCash": 12500,
+            "dirtyCash": 12500,
+            "fame": 40,
+            "reputation": {
+              "mexico_cartel": 10
+            },
+            "trust": {
+              "npc_boss_cartel": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_MEXICO_CARTEL_06",
+          "factionId": "mexico_cartel",
+          "step": 6,
+          "requiredReputation": 90,
+          "titleKey": "quest.faction.mexico_cartel.6.title",
+          "titleEn": "Ramiro's Manifest",
+          "titleVi": "Vận Đơn Của Ramiro",
+          "summaryKey": "quest.faction.mexico_cartel.6.summary",
+          "summaryEn": "Unlock Sierra Roja's exclusive Crimson Formula, T4 Powder Refiner & Armored Pickup.",
+          "bossNpcId": "npc_boss_cartel",
+          "districtId": "greenfield_farms",
+          "prerequisiteQuestIds": [
+            "Q_FAC_MEXICO_CARTEL_05"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 15000,
+            "dirtyCash": 15000,
+            "fame": 48,
+            "reputation": {
+              "mexico_cartel": 10
+            },
+            "trust": {
+              "npc_boss_cartel": 12
+            },
+            "unlocksExclusiveFormula": "recipe_sierra_crimson_powder",
+            "unlocksT4Machine": "mch_powder_refiner_t4_sierra",
+            "unlocksCustomVehicle": "veh_pickup_sierra_armored"
+          }
+        }
+      ]
+    },
+    {
+      "factionId": "street_gang",
+      "nameKey": "faction.street_gang.name",
+      "nameEn": "Neon Rats",
+      "nameVi": "Băng Chuột Neon",
+      "bossNpcId": "npc_boss_street",
+      "hqDistrictId": "tin_slums",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "finalUnlocks": {
+        "exclusiveFormula": "recipe_neon_spark_energy",
+        "t4Machine": "mch_bottler_t4_neon",
+        "customVehicle": "veh_moto_neon_custom"
+      },
+      "quests": [
+        {
+          "id": "Q_FAC_STREET_GANG_01",
+          "factionId": "street_gang",
+          "step": 1,
+          "requiredReputation": 10,
+          "titleKey": "quest.faction.street_gang.1.title",
+          "titleEn": "Tag the Block",
+          "titleVi": "Đánh Dấu Khu Phố",
+          "summaryKey": "quest.faction.street_gang.1.summary",
+          "summaryEn": "Drop street samples across Tin Town and earn Kiko's crew respect.",
+          "bossNpcId": "npc_boss_street",
+          "districtId": "tin_slums",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_FAC_STREET_GANG_02"
+          ],
+          "rewards": {
+            "cleanCash": 2500,
+            "dirtyCash": 2500,
+            "fame": 8,
+            "reputation": {
+              "street_gang": 10
+            },
+            "trust": {
+              "npc_boss_street": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_STREET_GANG_02",
+          "factionId": "street_gang",
+          "step": 2,
+          "requiredReputation": 25,
+          "titleKey": "quest.faction.street_gang.2.title",
+          "titleEn": "Stolen Bikes",
+          "titleVi": "Dàn Xe Bị Nhảy",
+          "summaryKey": "quest.faction.street_gang.2.summary",
+          "summaryEn": "Recover three custom scooters stolen by rival punks without spiking Heat.",
+          "bossNpcId": "npc_boss_street",
+          "districtId": "tin_slums",
+          "prerequisiteQuestIds": [
+            "Q_FAC_STREET_GANG_01"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_STREET_GANG_03"
+          ],
+          "rewards": {
+            "cleanCash": 5000,
+            "dirtyCash": 5000,
+            "fame": 16,
+            "reputation": {
+              "street_gang": 10
+            },
+            "trust": {
+              "npc_boss_street": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_STREET_GANG_03",
+          "factionId": "street_gang",
+          "step": 3,
+          "requiredReputation": 40,
+          "titleKey": "quest.faction.street_gang.3.title",
+          "titleEn": "Block Party Supply",
+          "titleVi": "Nguồn Hàng Tiệc Phố",
+          "summaryKey": "quest.faction.street_gang.3.summary",
+          "summaryEn": "Supply 60 units of Neon Spark energy front for the Tin Town street race.",
+          "bossNpcId": "npc_boss_street",
+          "districtId": "tin_slums",
+          "prerequisiteQuestIds": [
+            "Q_FAC_STREET_GANG_02"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_STREET_GANG_04"
+          ],
+          "rewards": {
+            "cleanCash": 7500,
+            "dirtyCash": 7500,
+            "fame": 24,
+            "reputation": {
+              "street_gang": 10
+            },
+            "trust": {
+              "npc_boss_street": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_STREET_GANG_04",
+          "factionId": "street_gang",
+          "step": 4,
+          "requiredReputation": 55,
+          "titleKey": "quest.faction.street_gang.4.title",
+          "titleEn": "Rat in the Alley",
+          "titleVi": "Chuột Phản Trong Hẻm",
+          "summaryKey": "quest.faction.street_gang.4.summary",
+          "summaryEn": "Unmask an undercover informant trying to flip Kiko's runners.",
+          "bossNpcId": "npc_boss_street",
+          "districtId": "tin_slums",
+          "prerequisiteQuestIds": [
+            "Q_FAC_STREET_GANG_03"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_STREET_GANG_05"
+          ],
+          "rewards": {
+            "cleanCash": 10000,
+            "dirtyCash": 10000,
+            "fame": 32,
+            "reputation": {
+              "street_gang": 10
+            },
+            "trust": {
+              "npc_boss_street": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_STREET_GANG_05",
+          "factionId": "street_gang",
+          "step": 5,
+          "requiredReputation": 75,
+          "titleKey": "quest.faction.street_gang.5.title",
+          "titleEn": "Neon vs Steel",
+          "titleVi": "Neon Đối Đầu Thép",
+          "summaryKey": "quest.faction.street_gang.5.summary",
+          "summaryEn": "Push Helix private security out of Tin Town's perimeter.",
+          "bossNpcId": "npc_boss_street",
+          "districtId": "tin_slums",
+          "prerequisiteQuestIds": [
+            "Q_FAC_STREET_GANG_04"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_STREET_GANG_06"
+          ],
+          "rewards": {
+            "cleanCash": 12500,
+            "dirtyCash": 12500,
+            "fame": 40,
+            "reputation": {
+              "street_gang": 10
+            },
+            "trust": {
+              "npc_boss_street": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_STREET_GANG_06",
+          "factionId": "street_gang",
+          "step": 6,
+          "requiredReputation": 90,
+          "titleKey": "quest.faction.street_gang.6.title",
+          "titleEn": "Crown of Tin Town",
+          "titleVi": "Vương Miện Xóm Tôn",
+          "summaryKey": "quest.faction.street_gang.6.summary",
+          "summaryEn": "Unlock Neon Rats' exclusive Spark Formula, T4 High-Speed Bottler & Custom Street Superbike.",
+          "bossNpcId": "npc_boss_street",
+          "districtId": "tin_slums",
+          "prerequisiteQuestIds": [
+            "Q_FAC_STREET_GANG_05"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 15000,
+            "dirtyCash": 15000,
+            "fame": 48,
+            "reputation": {
+              "street_gang": 10
+            },
+            "trust": {
+              "npc_boss_street": 12
+            },
+            "unlocksExclusiveFormula": "recipe_neon_spark_energy",
+            "unlocksT4Machine": "mch_bottler_t4_neon",
+            "unlocksCustomVehicle": "veh_moto_neon_custom"
+          }
+        }
+      ]
+    },
+    {
+      "factionId": "corporate_syndicate",
+      "nameKey": "faction.corporate_syndicate.name",
+      "nameEn": "Helix Corporation",
+      "nameVi": "Tập Đoàn Helix",
+      "bossNpcId": "npc_boss_corp",
+      "hqDistrictId": "downtown",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "finalUnlocks": {
+        "exclusiveFormula": "recipe_helix_clean_crystal",
+        "t4Machine": "mch_plc_synthesizer_t4_helix",
+        "customVehicle": "veh_luxury_helix_ev"
+      },
+      "quests": [
+        {
+          "id": "Q_FAC_CORPORATE_SYNDICATE_01",
+          "factionId": "corporate_syndicate",
+          "step": 1,
+          "requiredReputation": 10,
+          "titleKey": "quest.faction.corporate_syndicate.1.title",
+          "titleEn": "Compliance Check",
+          "titleVi": "Kiểm Tra Tuân Thủ",
+          "summaryKey": "quest.faction.corporate_syndicate.1.summary",
+          "summaryEn": "Deliver an immaculate corporate-grade batch to Helix R&D receiving dock.",
+          "bossNpcId": "npc_boss_corp",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_FAC_CORPORATE_SYNDICATE_02"
+          ],
+          "rewards": {
+            "cleanCash": 2500,
+            "dirtyCash": 2500,
+            "fame": 8,
+            "reputation": {
+              "corporate_syndicate": 10
+            },
+            "trust": {
+              "npc_boss_corp": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_CORPORATE_SYNDICATE_02",
+          "factionId": "corporate_syndicate",
+          "step": 2,
+          "requiredReputation": 25,
+          "titleKey": "quest.faction.corporate_syndicate.2.title",
+          "titleEn": "PR Crisis",
+          "titleVi": "Khủng Hoảng Truyền Thông",
+          "summaryKey": "quest.faction.corporate_syndicate.2.summary",
+          "summaryEn": "Recover a leaked accounting drive before tabloid bloggers publish it.",
+          "bossNpcId": "npc_boss_corp",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_FAC_CORPORATE_SYNDICATE_01"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_CORPORATE_SYNDICATE_03"
+          ],
+          "rewards": {
+            "cleanCash": 5000,
+            "dirtyCash": 5000,
+            "fame": 16,
+            "reputation": {
+              "corporate_syndicate": 10
+            },
+            "trust": {
+              "npc_boss_corp": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_CORPORATE_SYNDICATE_03",
+          "factionId": "corporate_syndicate",
+          "step": 3,
+          "requiredReputation": 40,
+          "titleKey": "quest.faction.corporate_syndicate.3.title",
+          "titleEn": "Quarterly Supply",
+          "titleVi": "Hợp Đồng Quý",
+          "summaryKey": "quest.faction.corporate_syndicate.3.summary",
+          "summaryEn": "Automate a 100-unit wholesale delivery via clean shell invoices.",
+          "bossNpcId": "npc_boss_corp",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_FAC_CORPORATE_SYNDICATE_02"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_CORPORATE_SYNDICATE_04"
+          ],
+          "rewards": {
+            "cleanCash": 7500,
+            "dirtyCash": 7500,
+            "fame": 24,
+            "reputation": {
+              "corporate_syndicate": 10
+            },
+            "trust": {
+              "npc_boss_corp": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_CORPORATE_SYNDICATE_04",
+          "factionId": "corporate_syndicate",
+          "step": 4,
+          "requiredReputation": 55,
+          "titleKey": "quest.faction.corporate_syndicate.4.title",
+          "titleEn": "Boardroom Saboteur",
+          "titleVi": "Kẻ Phá Hoại Hội Đồng",
+          "summaryKey": "quest.faction.corporate_syndicate.4.summary",
+          "summaryEn": "Expose a middle manager funneling Helix prototypes to the Underground Market.",
+          "bossNpcId": "npc_boss_corp",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_FAC_CORPORATE_SYNDICATE_03"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_CORPORATE_SYNDICATE_05"
+          ],
+          "rewards": {
+            "cleanCash": 10000,
+            "dirtyCash": 10000,
+            "fame": 32,
+            "reputation": {
+              "corporate_syndicate": 10
+            },
+            "trust": {
+              "npc_boss_corp": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_CORPORATE_SYNDICATE_05",
+          "factionId": "corporate_syndicate",
+          "step": 5,
+          "requiredReputation": 75,
+          "titleKey": "quest.faction.corporate_syndicate.5.title",
+          "titleEn": "Hostile Takeover",
+          "titleVi": "Thâu Tóm Thù Địch",
+          "summaryKey": "quest.faction.corporate_syndicate.5.summary",
+          "summaryEn": "Buy out or undercut two rival front businesses in Downtown Commerce.",
+          "bossNpcId": "npc_boss_corp",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_FAC_CORPORATE_SYNDICATE_04"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_CORPORATE_SYNDICATE_06"
+          ],
+          "rewards": {
+            "cleanCash": 12500,
+            "dirtyCash": 12500,
+            "fame": 40,
+            "reputation": {
+              "corporate_syndicate": 10
+            },
+            "trust": {
+              "npc_boss_corp": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_CORPORATE_SYNDICATE_06",
+          "factionId": "corporate_syndicate",
+          "step": 6,
+          "requiredReputation": 90,
+          "titleKey": "quest.faction.corporate_syndicate.6.title",
+          "titleEn": "Executive Clearance",
+          "titleVi": "Thẻ Tầng Thượng Helix",
+          "summaryKey": "quest.faction.corporate_syndicate.6.summary",
+          "summaryEn": "Unlock Helix's exclusive Clean Formula, T4 PLC Auto-Synthesizer & Executive Luxury EV.",
+          "bossNpcId": "npc_boss_corp",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_FAC_CORPORATE_SYNDICATE_05"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 15000,
+            "dirtyCash": 15000,
+            "fame": 48,
+            "reputation": {
+              "corporate_syndicate": 10
+            },
+            "trust": {
+              "npc_boss_corp": 12
+            },
+            "unlocksExclusiveFormula": "recipe_helix_clean_crystal",
+            "unlocksT4Machine": "mch_plc_synthesizer_t4_helix",
+            "unlocksCustomVehicle": "veh_luxury_helix_ev"
+          }
+        }
+      ]
+    },
+    {
+      "factionId": "dock_pirates",
+      "nameKey": "faction.dock_pirates.name",
+      "nameEn": "Harbor Guild",
+      "nameVi": "Hội Bến Cảng",
+      "bossNpcId": "npc_boss_dock",
+      "hqDistrictId": "meridian_port",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "finalUnlocks": {
+        "exclusiveFormula": "recipe_harbor_salt_rum",
+        "t4Machine": "mch_distiller_t4_halvorsen",
+        "customVehicle": "veh_speedboat_harbor_custom"
+      },
+      "quests": [
+        {
+          "id": "Q_FAC_DOCK_PIRATES_01",
+          "factionId": "dock_pirates",
+          "step": 1,
+          "requiredReputation": 10,
+          "titleKey": "quest.faction.dock_pirates.1.title",
+          "titleEn": "First Tide",
+          "titleVi": "Con Nước Đầu",
+          "summaryKey": "quest.faction.dock_pirates.1.summary",
+          "summaryEn": "Help Halvorsen's stevedores unload a night barge without dropping a crate.",
+          "bossNpcId": "npc_boss_dock",
+          "districtId": "meridian_port",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_FAC_DOCK_PIRATES_02"
+          ],
+          "rewards": {
+            "cleanCash": 2500,
+            "dirtyCash": 2500,
+            "fame": 8,
+            "reputation": {
+              "dock_pirates": 10
+            },
+            "trust": {
+              "npc_boss_dock": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_DOCK_PIRATES_02",
+          "factionId": "dock_pirates",
+          "step": 2,
+          "requiredReputation": 25,
+          "titleKey": "quest.faction.dock_pirates.2.title",
+          "titleEn": "Customs Bribe Gone Wrong",
+          "titleVi": "Hối Lộ Lệch Pha",
+          "summaryKey": "quest.faction.dock_pirates.2.summary",
+          "summaryEn": "Retrieve impounded dockyard manifest papers from Pier 3.",
+          "bossNpcId": "npc_boss_dock",
+          "districtId": "meridian_port",
+          "prerequisiteQuestIds": [
+            "Q_FAC_DOCK_PIRATES_01"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_DOCK_PIRATES_03"
+          ],
+          "rewards": {
+            "cleanCash": 5000,
+            "dirtyCash": 5000,
+            "fame": 16,
+            "reputation": {
+              "dock_pirates": 10
+            },
+            "trust": {
+              "npc_boss_dock": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_DOCK_PIRATES_03",
+          "factionId": "dock_pirates",
+          "step": 3,
+          "requiredReputation": 40,
+          "titleKey": "quest.faction.dock_pirates.3.title",
+          "titleEn": "Container Syndicate",
+          "titleVi": "Liên Minh Container",
+          "summaryKey": "quest.faction.dock_pirates.3.summary",
+          "summaryEn": "Win and clear two high-value Container Auctions for the Guild.",
+          "bossNpcId": "npc_boss_dock",
+          "districtId": "meridian_port",
+          "prerequisiteQuestIds": [
+            "Q_FAC_DOCK_PIRATES_02"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_DOCK_PIRATES_04"
+          ],
+          "rewards": {
+            "cleanCash": 7500,
+            "dirtyCash": 7500,
+            "fame": 24,
+            "reputation": {
+              "dock_pirates": 10
+            },
+            "trust": {
+              "npc_boss_dock": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_DOCK_PIRATES_04",
+          "factionId": "dock_pirates",
+          "step": 4,
+          "requiredReputation": 55,
+          "titleKey": "quest.faction.dock_pirates.4.title",
+          "titleEn": "Mutiny on Pier 5",
+          "titleVi": "Binh Biến Bến 5",
+          "summaryKey": "quest.faction.dock_pirates.4.summary",
+          "summaryEn": "Stop a crooked dock foreman selling union workers out to Helix.",
+          "bossNpcId": "npc_boss_dock",
+          "districtId": "meridian_port",
+          "prerequisiteQuestIds": [
+            "Q_FAC_DOCK_PIRATES_03"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_DOCK_PIRATES_05"
+          ],
+          "rewards": {
+            "cleanCash": 10000,
+            "dirtyCash": 10000,
+            "fame": 32,
+            "reputation": {
+              "dock_pirates": 10
+            },
+            "trust": {
+              "npc_boss_dock": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_DOCK_PIRATES_05",
+          "factionId": "dock_pirates",
+          "step": 5,
+          "requiredReputation": 75,
+          "titleKey": "quest.faction.dock_pirates.5.title",
+          "titleEn": "Sea Lane Dominance",
+          "titleVi": "Làm Chủ Hải Trình",
+          "summaryKey": "quest.faction.dock_pirates.5.summary",
+          "summaryEn": "Break Blue Line's harbor patrol blockade during thick morning fog.",
+          "bossNpcId": "npc_boss_dock",
+          "districtId": "meridian_port",
+          "prerequisiteQuestIds": [
+            "Q_FAC_DOCK_PIRATES_04"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_DOCK_PIRATES_06"
+          ],
+          "rewards": {
+            "cleanCash": 12500,
+            "dirtyCash": 12500,
+            "fame": 40,
+            "reputation": {
+              "dock_pirates": 10
+            },
+            "trust": {
+              "npc_boss_dock": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_DOCK_PIRATES_06",
+          "factionId": "dock_pirates",
+          "step": 6,
+          "requiredReputation": 90,
+          "titleKey": "quest.faction.dock_pirates.6.title",
+          "titleEn": "Captain's Charter",
+          "titleVi": "Hiến Chương Thuyền Trưởng",
+          "summaryKey": "quest.faction.dock_pirates.6.summary",
+          "summaryEn": "Unlock Harbor Guild's Aged Salt Rum Formula, T4 Copper Distiller & Twin-Engine Speedboat.",
+          "bossNpcId": "npc_boss_dock",
+          "districtId": "meridian_port",
+          "prerequisiteQuestIds": [
+            "Q_FAC_DOCK_PIRATES_05"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 15000,
+            "dirtyCash": 15000,
+            "fame": 48,
+            "reputation": {
+              "dock_pirates": 10
+            },
+            "trust": {
+              "npc_boss_dock": 12
+            },
+            "unlocksExclusiveFormula": "recipe_harbor_salt_rum",
+            "unlocksT4Machine": "mch_distiller_t4_halvorsen",
+            "unlocksCustomVehicle": "veh_speedboat_harbor_custom"
+          }
+        }
+      ]
+    },
+    {
+      "factionId": "corrupt_police",
+      "nameKey": "faction.corrupt_police.name",
+      "nameEn": "Blue Line Squad",
+      "nameVi": "Đội Blue Line",
+      "bossNpcId": "npc_boss_cop",
+      "hqDistrictId": "downtown",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "finalUnlocks": {
+        "exclusiveFormula": "recipe_blueline_stealth_pack",
+        "t4Machine": "mch_shredder_jammer_t4_kruger",
+        "customVehicle": "veh_interceptor_blueline"
+      },
+      "quests": [
+        {
+          "id": "Q_FAC_CORRUPT_POLICE_01",
+          "factionId": "corrupt_police",
+          "step": 1,
+          "requiredReputation": 10,
+          "titleKey": "quest.faction.corrupt_police.1.title",
+          "titleEn": "Evidence Locker Tax",
+          "titleVi": "Phí Kho Tang Vật",
+          "summaryKey": "quest.faction.corrupt_police.1.summary",
+          "summaryEn": "Pay Kruger's retainer via a blind Depot drop to clear minor street citations.",
+          "bossNpcId": "npc_boss_cop",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_FAC_CORRUPT_POLICE_02"
+          ],
+          "rewards": {
+            "cleanCash": 2500,
+            "dirtyCash": 2500,
+            "fame": 8,
+            "reputation": {
+              "corrupt_police": 10
+            },
+            "trust": {
+              "npc_boss_cop": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_CORRUPT_POLICE_02",
+          "factionId": "corrupt_police",
+          "step": 2,
+          "requiredReputation": 25,
+          "titleKey": "quest.faction.corrupt_police.2.title",
+          "titleEn": "Missing Dashcam",
+          "titleVi": "Camera Hành Trình Mất Tích",
+          "summaryKey": "quest.faction.corrupt_police.2.summary",
+          "summaryEn": "Swap a patrol car's memory card before Internal Affairs audits the garage.",
+          "bossNpcId": "npc_boss_cop",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_FAC_CORRUPT_POLICE_01"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_CORRUPT_POLICE_03"
+          ],
+          "rewards": {
+            "cleanCash": 5000,
+            "dirtyCash": 5000,
+            "fame": 16,
+            "reputation": {
+              "corrupt_police": 10
+            },
+            "trust": {
+              "npc_boss_cop": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_CORRUPT_POLICE_03",
+          "factionId": "corrupt_police",
+          "step": 3,
+          "requiredReputation": 40,
+          "titleKey": "quest.faction.corrupt_police.3.title",
+          "titleEn": "Seized Goods Flip",
+          "titleVi": "Thanh Lý Hàng Tịch Thu",
+          "summaryKey": "quest.faction.corrupt_police.3.summary",
+          "summaryEn": "Move a seized wholesale batch through the Underground Night Market.",
+          "bossNpcId": "npc_boss_cop",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_FAC_CORRUPT_POLICE_02"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_CORRUPT_POLICE_04"
+          ],
+          "rewards": {
+            "cleanCash": 7500,
+            "dirtyCash": 7500,
+            "fame": 24,
+            "reputation": {
+              "corrupt_police": 10
+            },
+            "trust": {
+              "npc_boss_cop": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_CORRUPT_POLICE_04",
+          "factionId": "corrupt_police",
+          "step": 4,
+          "requiredReputation": 55,
+          "titleKey": "quest.faction.corrupt_police.4.title",
+          "titleEn": "Watch the Watchers",
+          "titleVi": "Canh Chừng Kẻ Điều Tra",
+          "summaryKey": "quest.faction.corrupt_police.4.summary",
+          "summaryEn": "Plant false leads to stall an Internal Affairs probe sniffing around Kruger.",
+          "bossNpcId": "npc_boss_cop",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_FAC_CORRUPT_POLICE_03"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_CORRUPT_POLICE_05"
+          ],
+          "rewards": {
+            "cleanCash": 10000,
+            "dirtyCash": 10000,
+            "fame": 32,
+            "reputation": {
+              "corrupt_police": 10
+            },
+            "trust": {
+              "npc_boss_cop": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_CORRUPT_POLICE_05",
+          "factionId": "corrupt_police",
+          "step": 5,
+          "requiredReputation": 75,
+          "titleKey": "quest.faction.corrupt_police.5.title",
+          "titleEn": "Precinct Turf Deal",
+          "titleVi": "Thỏa Thuận Phân Khu",
+          "summaryKey": "quest.faction.corrupt_police.5.summary",
+          "summaryEn": "Secure guaranteed patrol blind-spots across three districts for a full week.",
+          "bossNpcId": "npc_boss_cop",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_FAC_CORRUPT_POLICE_04"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_CORRUPT_POLICE_06"
+          ],
+          "rewards": {
+            "cleanCash": 12500,
+            "dirtyCash": 12500,
+            "fame": 40,
+            "reputation": {
+              "corrupt_police": 10
+            },
+            "trust": {
+              "npc_boss_cop": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_CORRUPT_POLICE_06",
+          "factionId": "corrupt_police",
+          "step": 6,
+          "requiredReputation": 90,
+          "titleKey": "quest.faction.corrupt_police.6.title",
+          "titleEn": "Gold Badge Immunity",
+          "titleVi": "Kim Bài Miễn Tử",
+          "summaryKey": "quest.faction.corrupt_police.6.summary",
+          "summaryEn": "Unlock Blue Line's Stealth Pack Formula, T4 Signal Jammer/Shredder & Unmarked Interceptor.",
+          "bossNpcId": "npc_boss_cop",
+          "districtId": "downtown",
+          "prerequisiteQuestIds": [
+            "Q_FAC_CORRUPT_POLICE_05"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 15000,
+            "dirtyCash": 15000,
+            "fame": 48,
+            "reputation": {
+              "corrupt_police": 10
+            },
+            "trust": {
+              "npc_boss_cop": 12
+            },
+            "unlocksExclusiveFormula": "recipe_blueline_stealth_pack",
+            "unlocksT4Machine": "mch_shredder_jammer_t4_kruger",
+            "unlocksCustomVehicle": "veh_interceptor_blueline"
+          }
+        }
+      ]
+    },
+    {
+      "factionId": "alchemist_guild",
+      "nameKey": "faction.alchemist_guild.name",
+      "nameEn": "Crossroads Guild",
+      "nameVi": "Hội Ngã Tư",
+      "bossNpcId": "npc_boss_syndicate",
+      "hqDistrictId": "underground_network",
+      "reputationMilestones": [
+        10,
+        25,
+        40,
+        55,
+        75,
+        90
+      ],
+      "finalUnlocks": {
+        "exclusiveFormula": "recipe_crossroads_prism_tablet",
+        "t4Machine": "mch_mixing_station_t4_selene",
+        "customVehicle": "veh_van_crossroads_stealth"
+      },
+      "quests": [
+        {
+          "id": "Q_FAC_ALCHEMIST_GUILD_01",
+          "factionId": "alchemist_guild",
+          "step": 1,
+          "requiredReputation": 10,
+          "titleKey": "quest.faction.alchemist_guild.1.title",
+          "titleEn": "Referral Vouched",
+          "titleVi": "Bảo Lãnh Uy Tín",
+          "summaryKey": "quest.faction.alchemist_guild.1.summary",
+          "summaryEn": "Complete three flawless underground market trades without tripping sting flags.",
+          "bossNpcId": "npc_boss_syndicate",
+          "districtId": "underground_network",
+          "prerequisiteQuestIds": [],
+          "nextQuestIds": [
+            "Q_FAC_ALCHEMIST_GUILD_02"
+          ],
+          "rewards": {
+            "cleanCash": 2500,
+            "dirtyCash": 2500,
+            "fame": 8,
+            "reputation": {
+              "alchemist_guild": 10
+            },
+            "trust": {
+              "npc_boss_syndicate": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_ALCHEMIST_GUILD_02",
+          "factionId": "alchemist_guild",
+          "step": 2,
+          "requiredReputation": 25,
+          "titleKey": "quest.faction.alchemist_guild.2.title",
+          "titleEn": "Stolen Auction Lot",
+          "titleVi": "Lô Đấu Giá Bị Trộm",
+          "summaryKey": "quest.faction.alchemist_guild.2.summary",
+          "summaryEn": "Recover a rare antique stolen from Selene's rotating mobile market.",
+          "bossNpcId": "npc_boss_syndicate",
+          "districtId": "underground_network",
+          "prerequisiteQuestIds": [
+            "Q_FAC_ALCHEMIST_GUILD_01"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_ALCHEMIST_GUILD_03"
+          ],
+          "rewards": {
+            "cleanCash": 5000,
+            "dirtyCash": 5000,
+            "fame": 16,
+            "reputation": {
+              "alchemist_guild": 10
+            },
+            "trust": {
+              "npc_boss_syndicate": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_ALCHEMIST_GUILD_03",
+          "factionId": "alchemist_guild",
+          "step": 3,
+          "requiredReputation": 40,
+          "titleKey": "quest.faction.alchemist_guild.3.title",
+          "titleEn": "Shadow Broker Contract",
+          "titleVi": "Hợp Đồng Môi Giới Ngầm",
+          "summaryKey": "quest.faction.alchemist_guild.3.summary",
+          "summaryEn": "Fulfill a mixed-chain mystery contract spanning 4 fictional production lines.",
+          "bossNpcId": "npc_boss_syndicate",
+          "districtId": "underground_network",
+          "prerequisiteQuestIds": [
+            "Q_FAC_ALCHEMIST_GUILD_02"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_ALCHEMIST_GUILD_04"
+          ],
+          "rewards": {
+            "cleanCash": 7500,
+            "dirtyCash": 7500,
+            "fame": 24,
+            "reputation": {
+              "alchemist_guild": 10
+            },
+            "trust": {
+              "npc_boss_syndicate": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_ALCHEMIST_GUILD_04",
+          "factionId": "alchemist_guild",
+          "step": 4,
+          "requiredReputation": 55,
+          "titleKey": "quest.faction.alchemist_guild.4.title",
+          "titleEn": "The Sting Operative",
+          "titleVi": "Nội Gián Chợ Đêm",
+          "summaryKey": "quest.faction.alchemist_guild.4.summary",
+          "summaryEn": "Identify and blacklist a fake buyer trying to compromise the peephole doors.",
+          "bossNpcId": "npc_boss_syndicate",
+          "districtId": "underground_network",
+          "prerequisiteQuestIds": [
+            "Q_FAC_ALCHEMIST_GUILD_03"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_ALCHEMIST_GUILD_05"
+          ],
+          "rewards": {
+            "cleanCash": 10000,
+            "dirtyCash": 10000,
+            "fame": 32,
+            "reputation": {
+              "alchemist_guild": 10
+            },
+            "trust": {
+              "npc_boss_syndicate": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_ALCHEMIST_GUILD_05",
+          "factionId": "alchemist_guild",
+          "step": 5,
+          "requiredReputation": 75,
+          "titleKey": "quest.faction.alchemist_guild.5.title",
+          "titleEn": "Balance of Meridian",
+          "titleVi": "Cán Cân Quyền Lực",
+          "summaryKey": "quest.faction.alchemist_guild.5.summary",
+          "summaryEn": "Broker a covert ceasefire between two warring syndicates inside the Subway Vault.",
+          "bossNpcId": "npc_boss_syndicate",
+          "districtId": "underground_network",
+          "prerequisiteQuestIds": [
+            "Q_FAC_ALCHEMIST_GUILD_04"
+          ],
+          "nextQuestIds": [
+            "Q_FAC_ALCHEMIST_GUILD_06"
+          ],
+          "rewards": {
+            "cleanCash": 12500,
+            "dirtyCash": 12500,
+            "fame": 40,
+            "reputation": {
+              "alchemist_guild": 10
+            },
+            "trust": {
+              "npc_boss_syndicate": 12
+            }
+          }
+        },
+        {
+          "id": "Q_FAC_ALCHEMIST_GUILD_06",
+          "factionId": "alchemist_guild",
+          "step": 6,
+          "requiredReputation": 90,
+          "titleKey": "quest.faction.alchemist_guild.6.title",
+          "titleEn": "Key of the Crossroads",
+          "titleVi": "Chìa Khóa Ngã Tư",
+          "summaryKey": "quest.faction.alchemist_guild.6.summary",
+          "summaryEn": "Unlock Crossroads' Prism Tablet Formula, T4 Master Mixing Station & Stealth Armored Van.",
+          "bossNpcId": "npc_boss_syndicate",
+          "districtId": "underground_network",
+          "prerequisiteQuestIds": [
+            "Q_FAC_ALCHEMIST_GUILD_05"
+          ],
+          "nextQuestIds": [],
+          "rewards": {
+            "cleanCash": 15000,
+            "dirtyCash": 15000,
+            "fame": 48,
+            "reputation": {
+              "alchemist_guild": 10
+            },
+            "trust": {
+              "npc_boss_syndicate": 12
+            },
+            "unlocksExclusiveFormula": "recipe_crossroads_prism_tablet",
+            "unlocksT4Machine": "mch_mixing_station_t4_selene",
+            "unlocksCustomVehicle": "veh_van_crossroads_stealth"
+          }
+        }
+      ]
+    }
+  ]
+}

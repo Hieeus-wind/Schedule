@@ -1,0 +1,119 @@
+{
+  "id": "dlg_day5_helix_mira",
+  "version": "5.0.0",
+  "uiThemeId": "theme_corporate_audit",
+  "tone": "peaky_blinders_breaking_bad",
+  "entryNodeId": "n1_voss_penthouse",
+  "nodeCount": 2,
+  "nodes": [
+    {
+      "id": "n1_voss_penthouse",
+      "speakerNpcId": "npc_boss_corp",
+      "portraitExpression": "composed",
+      "textKey": "dlg.dlg_day5_helix_mira.n1_voss_penthouse.text",
+      "textEn": "Look at Meridian Port from forty floors up. Streets are messy; corporations are permanent. Hand Helix the Meridian Ledger and your entire network becomes a licensed, billion-dollar logistics subsidiary.",
+      "textVi": "Hãy nhìn Cảng Meridian từ tầng bốn mươi. Đường phố hỗn loạn; tập đoàn mới trường tồn. Giao Sổ Cái Meridian cho Helix, toàn bộ mạng lưới của cậu sẽ trở thành công ty con hợp pháp tỷ đô.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day5_helix_mira.n1_voss_penthouse.c1",
+          "labelEn": "Keep the contract on the table, Dr. Voss. Let's talk numbers.",
+          "labelVi": "Cứ để hợp đồng trên bàn, Tiến sĩ Voss. Ta bàn con số.",
+          "nextNodeId": "n2_mira_confront",
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {
+              "corporate_syndicate": 30
+            },
+            "setsFlags": [
+              "flag_helix_deal_open"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day5_helix_mira.n1_voss_penthouse.c2",
+          "labelEn": "We don't sell out to suits who flood apartments with knockoff poison.",
+          "labelVi": "Tụi tôi không bán mình cho lũ vest trắng tuồn hàng giả hại người.",
+          "nextNodeId": "n2_mira_confront",
+          "effects": {
+            "trust": {},
+            "fame": 15,
+            "reputation": {
+              "corporate_syndicate": -30
+            },
+            "setsFlags": [
+              "flag_helix_rejected"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_day5_helix_mira.n1_voss_penthouse.c3",
+          "labelEn": "Ask me again when I hold all twelve pages.",
+          "labelVi": "Hỏi lại khi tôi cầm đủ mười hai trang sổ.",
+          "nextNodeId": "n2_mira_confront",
+          "effects": {
+            "trust": {},
+            "fame": 10,
+            "reputation": {},
+            "setsFlags": [
+              "flag_helix_deal_open"
+            ],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_mira_confront",
+      "speakerNpcId": "npc_story_lawyer",
+      "portraitExpression": "shocked_guarded",
+      "textKey": "dlg.dlg_day5_helix_mira.n2_mira_confront.text",
+      "textEn": "You cracked the State Prosecutor archive... Listen to me! Yes, I wear their badge — because Helix and Calloway own every judge in this city. I kept your family off the raid list twice!",
+      "textVi": "Cậu phá két kho lưu trữ Công tố... Nghe tôi nói! Đúng, tôi là người của Công tố Tiểu bang — vì Helix và Calloway mua sạch tòa án thành phố này. Tôi đã gạch tên nhà cậu khỏi danh sách đột kích hai lần rồi!",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day5_helix_mira.n2_mira_confront.c1",
+          "labelEn": "Then work with us for real. Help us bury Helix and we keep your cover.",
+          "labelVi": "Vậy hãy hợp tác thật lòng. Giúp tụi tôi chôn vùi Helix, tôi giữ kín thân phận cô.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_lawyer": 30,
+              "npc_story_ally": 20
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [
+              "flag_mira_pact"
+            ],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day5_helix_mira.n2_mira_confront.c2",
+          "labelEn": "You lied to our faces. Every boss in Meridian is getting your file tonight.",
+          "labelVi": "Cô lừa tụi tôi. Tối nay mọi ông trùm Meridian sẽ nhận hồ sơ của cô.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_lawyer": -60
+            },
+            "fame": 12,
+            "reputation": {},
+            "setsFlags": [
+              "flag_mira_exposed"
+            ],
+            "heatDelta": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,525 @@
+{
+  "version": "5.0.0",
+  "adultsOnlyPolicy": true,
+  "minNpcAgeYears": 20,
+  "populationTarget": 420,
+  "networkSeedBytes": 16,
+  "antiDuplicateRule": {
+    "radiusMeters": 30.0,
+    "maxSharedPrimaryFeatures": 2,
+    "totalPrimaryFeatures": 6
+  },
+  "lodTiers": [
+    {
+      "tier": "A",
+      "maxDistanceMeters": 35,
+      "serverMaxActive": 60,
+      "animatorHz": 30,
+      "useNavMesh": true,
+      "useIK": true
+    },
+    {
+      "tier": "B",
+      "maxDistanceMeters": 120,
+      "animatorHz": 15,
+      "useNavMesh": false,
+      "useIK": false
+    },
+    {
+      "tier": "C",
+      "minDistanceMeters": 120,
+      "abstractSplineOnly": true
+    }
+  ],
+  "workerUniformVariants": [
+    "NPC_Worker_01",
+    "NPC_Worker_02",
+    "NPC_Worker_03",
+    "NPC_Worker_04",
+    "NPC_Worker_05",
+    "NPC_Worker_06",
+    "NPC_Worker_07",
+    "NPC_Worker_08",
+    "NPC_Worker_09",
+    "NPC_Worker_10",
+    "NPC_Worker_11",
+    "NPC_Worker_12",
+    "NPC_Worker_13",
+    "NPC_Worker_14",
+    "NPC_Worker_15",
+    "NPC_Worker_16",
+    "NPC_Worker_17",
+    "NPC_Worker_18",
+    "NPC_Worker_19",
+    "NPC_Worker_20"
+  ],
+  "archetypes": [
+    {
+      "id": "arch_oldtown_artisan",
+      "nameKey": "archetype.arch_oldtown_artisan.name",
+      "isAdult": true,
+      "districtIds": [
+        "old_town"
+      ],
+      "routineId": "rtn_shopkeeper",
+      "spendingPower": "medium",
+      "baseTrust": 45,
+      "defaultTopId": "cloth_top_01",
+      "defaultBottomId": "cloth_bottom_01",
+      "weatherRaincoatOverride": "raincoat_canvas_olive",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_cafe_regular",
+      "nameKey": "archetype.arch_cafe_regular.name",
+      "isAdult": true,
+      "districtIds": [
+        "old_town",
+        "downtown"
+      ],
+      "routineId": "rtn_day_office",
+      "spendingPower": "medium",
+      "baseTrust": 50,
+      "defaultTopId": "cloth_top_02",
+      "defaultBottomId": "cloth_bottom_02",
+      "weatherRaincoatOverride": "raincoat_trench_tan",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_downtown_analyst",
+      "nameKey": "archetype.arch_downtown_analyst.name",
+      "isAdult": true,
+      "districtIds": [
+        "downtown"
+      ],
+      "routineId": "rtn_day_office",
+      "spendingPower": "high",
+      "baseTrust": 40,
+      "defaultTopId": "cloth_top_03",
+      "defaultBottomId": "cloth_bottom_03",
+      "weatherRaincoatOverride": "raincoat_trench_navy",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_bank_teller",
+      "nameKey": "archetype.arch_bank_teller.name",
+      "isAdult": true,
+      "districtIds": [
+        "downtown"
+      ],
+      "routineId": "rtn_day_office",
+      "spendingPower": "medium",
+      "baseTrust": 45,
+      "defaultTopId": "cloth_top_04",
+      "defaultBottomId": "cloth_bottom_04",
+      "weatherRaincoatOverride": "raincoat_trench_slate",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_apartment_commuter",
+      "nameKey": "archetype.arch_apartment_commuter.name",
+      "isAdult": true,
+      "districtIds": [
+        "green_river_apts"
+      ],
+      "routineId": "rtn_day_office",
+      "spendingPower": "low",
+      "baseTrust": 55,
+      "defaultTopId": "cloth_top_05",
+      "defaultBottomId": "cloth_bottom_05",
+      "weatherRaincoatOverride": "raincoat_poncho_blue",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_night_shift_guard",
+      "nameKey": "archetype.arch_night_shift_guard.name",
+      "isAdult": true,
+      "districtIds": [
+        "green_river_apts",
+        "downtown",
+        "golden_hills"
+      ],
+      "routineId": "rtn_night_owl",
+      "spendingPower": "medium",
+      "baseTrust": 35,
+      "defaultTopId": "cloth_top_06",
+      "defaultBottomId": "cloth_bottom_06",
+      "weatherRaincoatOverride": "raincoat_hi_vis_black",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_suburb_homeowner",
+      "nameKey": "archetype.arch_suburb_homeowner.name",
+      "isAdult": true,
+      "districtIds": [
+        "maple_suburbs"
+      ],
+      "routineId": "rtn_day_office",
+      "spendingPower": "medium",
+      "baseTrust": 60,
+      "defaultTopId": "cloth_top_07",
+      "defaultBottomId": "cloth_bottom_07",
+      "weatherRaincoatOverride": "raincoat_parka_green",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_garden_hobbyist",
+      "nameKey": "archetype.arch_garden_hobbyist.name",
+      "isAdult": true,
+      "districtIds": [
+        "maple_suburbs"
+      ],
+      "routineId": "rtn_day_office",
+      "spendingPower": "medium",
+      "baseTrust": 65,
+      "defaultTopId": "cloth_top_08",
+      "defaultBottomId": "cloth_bottom_08",
+      "weatherRaincoatOverride": "raincoat_poncho_yellow",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_tin_slum_mechanic",
+      "nameKey": "archetype.arch_tin_slum_mechanic.name",
+      "isAdult": true,
+      "districtIds": [
+        "tin_slums",
+        "forge_industrial"
+      ],
+      "routineId": "rtn_dock_shift",
+      "spendingPower": "low",
+      "baseTrust": 50,
+      "defaultTopId": "cloth_top_09",
+      "defaultBottomId": "cloth_bottom_09",
+      "weatherRaincoatOverride": "raincoat_oilskin_grey",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_street_skater_adult",
+      "nameKey": "archetype.arch_street_skater_adult.name",
+      "isAdult": true,
+      "districtIds": [
+        "tin_slums",
+        "neon_strip",
+        "green_river_apts"
+      ],
+      "routineId": "rtn_night_owl",
+      "spendingPower": "low",
+      "baseTrust": 55,
+      "defaultTopId": "cloth_top_10",
+      "defaultBottomId": "cloth_bottom_10",
+      "weatherRaincoatOverride": "raincoat_windbreaker_neon",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_foundry_welder",
+      "nameKey": "archetype.arch_foundry_welder.name",
+      "isAdult": true,
+      "districtIds": [
+        "forge_industrial"
+      ],
+      "routineId": "rtn_dock_shift",
+      "spendingPower": "medium",
+      "baseTrust": 45,
+      "defaultTopId": "cloth_top_11",
+      "defaultBottomId": "cloth_bottom_11",
+      "weatherRaincoatOverride": "raincoat_hi_vis_orange",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_warehouse_clerk",
+      "nameKey": "archetype.arch_warehouse_clerk.name",
+      "isAdult": true,
+      "districtIds": [
+        "forge_industrial",
+        "meridian_port"
+      ],
+      "routineId": "rtn_dock_shift",
+      "spendingPower": "medium",
+      "baseTrust": 45,
+      "defaultTopId": "cloth_top_12",
+      "defaultBottomId": "cloth_bottom_12",
+      "weatherRaincoatOverride": "raincoat_parka_navy",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_dock_stevedore",
+      "nameKey": "archetype.arch_dock_stevedore.name",
+      "isAdult": true,
+      "districtIds": [
+        "meridian_port"
+      ],
+      "routineId": "rtn_dock_shift",
+      "spendingPower": "medium",
+      "baseTrust": 50,
+      "defaultTopId": "cloth_top_13",
+      "defaultBottomId": "cloth_bottom_13",
+      "weatherRaincoatOverride": "raincoat_oilskin_yellow",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_customs_inspector",
+      "nameKey": "archetype.arch_customs_inspector.name",
+      "isAdult": true,
+      "districtIds": [
+        "meridian_port",
+        "meadow_airfield"
+      ],
+      "routineId": "rtn_day_office",
+      "spendingPower": "high",
+      "baseTrust": 25,
+      "defaultTopId": "cloth_top_14",
+      "defaultBottomId": "cloth_bottom_14",
+      "weatherRaincoatOverride": "raincoat_trench_navy",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_salt_rock_fisher",
+      "nameKey": "archetype.arch_salt_rock_fisher.name",
+      "isAdult": true,
+      "districtIds": [
+        "salt_rock_village"
+      ],
+      "routineId": "rtn_fisher_early",
+      "spendingPower": "low",
+      "baseTrust": 65,
+      "defaultTopId": "cloth_top_15",
+      "defaultBottomId": "cloth_bottom_15",
+      "weatherRaincoatOverride": "raincoat_oilskin_yellow",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_fish_monger",
+      "nameKey": "archetype.arch_fish_monger.name",
+      "isAdult": true,
+      "districtIds": [
+        "salt_rock_village",
+        "meridian_port"
+      ],
+      "routineId": "rtn_fisher_early",
+      "spendingPower": "medium",
+      "baseTrust": 60,
+      "defaultTopId": "cloth_top_16",
+      "defaultBottomId": "cloth_bottom_16",
+      "weatherRaincoatOverride": "raincoat_apron_rubber",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_farm_hand",
+      "nameKey": "archetype.arch_farm_hand.name",
+      "isAdult": true,
+      "districtIds": [
+        "greenfield_farms"
+      ],
+      "routineId": "rtn_farm_worker",
+      "spendingPower": "low",
+      "baseTrust": 55,
+      "defaultTopId": "cloth_top_17",
+      "defaultBottomId": "cloth_bottom_17",
+      "weatherRaincoatOverride": "raincoat_poncho_olive",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_produce_trucker",
+      "nameKey": "archetype.arch_produce_trucker.name",
+      "isAdult": true,
+      "districtIds": [
+        "greenfield_farms",
+        "forge_industrial"
+      ],
+      "routineId": "rtn_farm_worker",
+      "spendingPower": "medium",
+      "baseTrust": 50,
+      "defaultTopId": "cloth_top_18",
+      "defaultBottomId": "cloth_bottom_18",
+      "weatherRaincoatOverride": "raincoat_parka_brown",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_golden_hills_socialite",
+      "nameKey": "archetype.arch_golden_hills_socialite.name",
+      "isAdult": true,
+      "districtIds": [
+        "golden_hills"
+      ],
+      "routineId": "rtn_day_office",
+      "spendingPower": "luxury",
+      "baseTrust": 35,
+      "defaultTopId": "cloth_top_19",
+      "defaultBottomId": "cloth_bottom_19",
+      "weatherRaincoatOverride": "raincoat_designer_cream",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_estate_chauffeur",
+      "nameKey": "archetype.arch_estate_chauffeur.name",
+      "isAdult": true,
+      "districtIds": [
+        "golden_hills",
+        "downtown"
+      ],
+      "routineId": "rtn_day_office",
+      "spendingPower": "high",
+      "baseTrust": 40,
+      "defaultTopId": "cloth_top_20",
+      "defaultBottomId": "cloth_bottom_20",
+      "weatherRaincoatOverride": "raincoat_trench_black",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_university_student_adult",
+      "nameKey": "archetype.arch_university_student_adult.name",
+      "isAdult": true,
+      "districtIds": [
+        "university_hospital"
+      ],
+      "routineId": "rtn_adult_student",
+      "spendingPower": "low",
+      "baseTrust": 60,
+      "defaultTopId": "cloth_top_21",
+      "defaultBottomId": "cloth_bottom_01",
+      "weatherRaincoatOverride": "raincoat_windbreaker_teal",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_hospital_nurse",
+      "nameKey": "archetype.arch_hospital_nurse.name",
+      "isAdult": true,
+      "districtIds": [
+        "university_hospital"
+      ],
+      "routineId": "rtn_hospital_shift",
+      "spendingPower": "medium",
+      "baseTrust": 65,
+      "defaultTopId": "cloth_top_22",
+      "defaultBottomId": "cloth_bottom_02",
+      "weatherRaincoatOverride": "raincoat_parka_white",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_neon_bartender",
+      "nameKey": "archetype.arch_neon_bartender.name",
+      "isAdult": true,
+      "districtIds": [
+        "neon_strip"
+      ],
+      "routineId": "rtn_night_owl",
+      "spendingPower": "medium",
+      "baseTrust": 55,
+      "defaultTopId": "cloth_top_23",
+      "defaultBottomId": "cloth_bottom_03",
+      "weatherRaincoatOverride": "raincoat_trench_black",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_casino_highroller",
+      "nameKey": "archetype.arch_casino_highroller.name",
+      "isAdult": true,
+      "districtIds": [
+        "neon_strip",
+        "golden_hills"
+      ],
+      "routineId": "rtn_night_owl",
+      "spendingPower": "luxury",
+      "baseTrust": 40,
+      "defaultTopId": "cloth_top_24",
+      "defaultBottomId": "cloth_bottom_04",
+      "weatherRaincoatOverride": "raincoat_designer_burgundy",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_night_market_vendor",
+      "nameKey": "archetype.arch_night_market_vendor.name",
+      "isAdult": true,
+      "districtIds": [
+        "neon_strip",
+        "old_town"
+      ],
+      "routineId": "rtn_night_owl",
+      "spendingPower": "medium",
+      "baseTrust": 60,
+      "defaultTopId": "cloth_top_25",
+      "defaultBottomId": "cloth_bottom_05",
+      "weatherRaincoatOverride": "raincoat_poncho_red",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_island_caretaker",
+      "nameKey": "archetype.arch_island_caretaker.name",
+      "isAdult": true,
+      "districtIds": [
+        "lighthouse_island",
+        "salt_rock_village"
+      ],
+      "routineId": "rtn_fisher_early",
+      "spendingPower": "low",
+      "baseTrust": 55,
+      "defaultTopId": "cloth_top_26",
+      "defaultBottomId": "cloth_bottom_06",
+      "weatherRaincoatOverride": "raincoat_oilskin_navy",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_forest_ranger",
+      "nameKey": "archetype.arch_forest_ranger.name",
+      "isAdult": true,
+      "districtIds": [
+        "pine_forest_mine"
+      ],
+      "routineId": "rtn_farm_worker",
+      "spendingPower": "medium",
+      "baseTrust": 45,
+      "defaultTopId": "cloth_top_27",
+      "defaultBottomId": "cloth_bottom_07",
+      "weatherRaincoatOverride": "raincoat_parka_forest",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_underground_courier",
+      "nameKey": "archetype.arch_underground_courier.name",
+      "isAdult": true,
+      "districtIds": [
+        "underground_network",
+        "tin_slums"
+      ],
+      "routineId": "rtn_night_owl",
+      "spendingPower": "medium",
+      "baseTrust": 35,
+      "defaultTopId": "cloth_top_28",
+      "defaultBottomId": "cloth_bottom_08",
+      "weatherRaincoatOverride": "raincoat_windbreaker_charcoal",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_airfield_pilot",
+      "nameKey": "archetype.arch_airfield_pilot.name",
+      "isAdult": true,
+      "districtIds": [
+        "meadow_airfield"
+      ],
+      "routineId": "rtn_day_office",
+      "spendingPower": "high",
+      "baseTrust": 45,
+      "defaultTopId": "cloth_top_29",
+      "defaultBottomId": "cloth_bottom_09",
+      "weatherRaincoatOverride": "raincoat_trench_navy",
+      "modelId": "NPC_Base_Citizen"
+    },
+    {
+      "id": "arch_harbor_journalist",
+      "nameKey": "archetype.arch_harbor_journalist.name",
+      "isAdult": true,
+      "districtIds": [
+        "old_town",
+        "downtown",
+        "university_hospital"
+      ],
+      "routineId": "rtn_day_office",
+      "spendingPower": "medium",
+      "baseTrust": 50,
+      "defaultTopId": "cloth_top_30",
+      "defaultBottomId": "cloth_bottom_10",
+      "weatherRaincoatOverride": "raincoat_trench_khaki",
+      "modelId": "NPC_Base_Citizen"
+    }
+  ]
+}

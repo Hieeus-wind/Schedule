@@ -1,0 +1,238 @@
+{
+  "version": "5.0.0",
+  "totalPages": 12,
+  "goldenEndingRequiredPages": 12,
+  "pages": [
+    {
+      "id": "page_01",
+      "pageNumber": 1,
+      "districtId": "maple_suburbs",
+      "discoveryMethod": "story_quest_M07",
+      "puzzleHintKey": "ledger.page_01.hint",
+      "puzzleHintEn": "Hidden inside Uncle Tam's spare tire in the starter garage.",
+      "titleKey": "ledger.page_01.title",
+      "titleEn": "Blue Line Kickbacks",
+      "titleVi": "Danh Sách Hối Lộ Đội Blue Line",
+      "loreTextKey": "ledger.page_01.lore",
+      "loreTextEn": "Lists Lt. Dale Kruger's monthly cash drops from three syndicates, signed by Uncle Tam: 'Trust nobody wearing a gold badge.'",
+      "loreTextVi": "Liệt kê các khoản tiền mặt hàng tháng cho Trung uý Dale Kruger, kèm chữ ký Chú Tám: 'Đừng tin bất kỳ ai đeo phù hiệu vàng.'",
+      "implicatedNpcIds": [
+        "npc_boss_cop",
+        "npc_story_mentor"
+      ],
+      "journalAppSection": "meridian_ledger"
+    },
+    {
+      "id": "page_02",
+      "pageNumber": 2,
+      "districtId": "old_town",
+      "discoveryMethod": "lockpick_safe",
+      "puzzleHintKey": "ledger.page_02.hint",
+      "puzzleHintEn": "Crack the brass wall safe behind the abandoned Old Town clockmaker's shop.",
+      "titleKey": "ledger.page_02.title",
+      "titleEn": "Valdoro Wine Cellar Pact",
+      "titleVi": "Hiệp Ước Hầm Rượu Valdoro",
+      "loreTextKey": "ledger.page_02.lore",
+      "loreTextEn": "Shows Don Aurelio wanted a peaceful exit from the underworld, while Lucia Valdoro secretly mortgaged Old Town leases to Helix.",
+      "loreTextVi": "Tiết lộ Don Aurelio muốn giải nghệ yên ổn, còn Lucia Valdoro âm thầm thế chấp Phố Cổ cho Helix.",
+      "implicatedNpcIds": [
+        "npc_boss_mafia",
+        "npc_hero_lucia_valdoro"
+      ],
+      "journalAppSection": "meridian_ledger"
+    },
+    {
+      "id": "page_03",
+      "pageNumber": 3,
+      "districtId": "tin_slums",
+      "discoveryMethod": "fixer_trust",
+      "puzzleHintKey": "ledger.page_03.hint",
+      "puzzleHintEn": "Rewarded by Hùng Máy at Trust >= 40 from his hidden toolbox drawer.",
+      "titleKey": "ledger.page_03.title",
+      "titleEn": "Helix Serial Bypass",
+      "titleVi": "Sơ Đồ Rửa Số Máy Helix",
+      "loreTextKey": "ledger.page_03.lore",
+      "loreTextEn": "Hùng Máy's old engineering log proving Helix intentionally dumped untraceable equipment into street gangs to frame rivals.",
+      "loreTextVi": "Nhật ký kỹ thuật cũ của Hùng Máy chứng minh Helix cố tình tuồn máy không rõ nguồn cho băng phố để gài bẫy đối thủ.",
+      "implicatedNpcIds": [
+        "npc_fixer_hung",
+        "npc_boss_corp"
+      ],
+      "journalAppSection": "meridian_ledger"
+    },
+    {
+      "id": "page_04",
+      "pageNumber": 4,
+      "districtId": "neon_strip",
+      "discoveryMethod": "story_quest_M23",
+      "puzzleHintKey": "ledger.page_04.hint",
+      "puzzleHintEn": "Found inside a seized evidence crate bought from Lt. Dale Kruger in M23.",
+      "titleKey": "ledger.page_04.title",
+      "titleEn": "Mayor Calloway's Campaign Ledger",
+      "titleVi": "Sổ Quỹ Tranh Cử Thị Trưởng Calloway",
+      "loreTextKey": "ledger.page_04.lore",
+      "loreTextEn": "Direct bank routing numbers linking Mayor Calloway's re-election slush fund to Helix shell corporations.",
+      "loreTextVi": "Số tài khoản ngân hàng nối thẳng quỹ tranh cử của Thị trưởng Calloway với các công ty vỏ bọc của Helix.",
+      "implicatedNpcIds": [
+        "npc_hero_mayor_calloway",
+        "npc_boss_corp"
+      ],
+      "journalAppSection": "meridian_ledger"
+    },
+    {
+      "id": "page_05",
+      "pageNumber": 5,
+      "districtId": "meridian_port",
+      "discoveryMethod": "container_auction",
+      "puzzleHintKey": "ledger.page_05.hint",
+      "puzzleHintEn": "Discovered inside a welded secret compartment of Auction Container #409 at Pier 7.",
+      "titleKey": "ledger.page_05.title",
+      "titleEn": "Pier 7 Customs Manifest",
+      "titleVi": "Vận Đơn Ma Bến Cảng 7",
+      "loreTextKey": "ledger.page_05.lore",
+      "loreTextEn": "Unregistered port manifests showing who signed off on the lethal crane 'malfunction' ten years ago.",
+      "loreTextVi": "Vận đơn cảng không đăng ký ghi rõ kẻ đã ký duyệt cho 'sự cố' cần cẩu chết người 10 năm trước.",
+      "implicatedNpcIds": [
+        "npc_boss_dock",
+        "npc_hero_lucia_valdoro"
+      ],
+      "journalAppSection": "meridian_ledger"
+    },
+    {
+      "id": "page_06",
+      "pageNumber": 6,
+      "districtId": "greenfield_farms",
+      "discoveryMethod": "faction_rep",
+      "puzzleHintKey": "ledger.page_06.hint",
+      "puzzleHintEn": "Handed over by Ramiro Sierra upon reaching Friendly/Allied standing or raiding his silo ledger.",
+      "titleKey": "ledger.page_06.title",
+      "titleEn": "Sierra Roja Freight Corridors",
+      "titleVi": "Hành Lang Vận Tải Sierra Roja",
+      "loreTextKey": "ledger.page_06.lore",
+      "loreTextEn": "Details the non-aggression truce Uncle Tam brokered between Sierra Roja and the Harbor Guild before his disappearance.",
+      "loreTextVi": "Chi tiết thỏa thuận không xâm phạm mà Chú Tám từng đứng ra dàn xếp giữa Sierra Roja và Hội Bến Cảng.",
+      "implicatedNpcIds": [
+        "npc_boss_cartel",
+        "npc_story_mentor"
+      ],
+      "journalAppSection": "meridian_ledger"
+    },
+    {
+      "id": "page_07",
+      "pageNumber": 7,
+      "districtId": "university_hospital",
+      "discoveryMethod": "library_riddle",
+      "puzzleHintKey": "ledger.page_07.hint",
+      "puzzleHintEn": "Retrieved from the University restricted archive using librarian Arthur's spare key.",
+      "titleKey": "ledger.page_07.title",
+      "titleEn": "The Knockoff Formula Memo",
+      "titleVi": "Bản Ghi Nhớ Hàng Nhái Độc Hại",
+      "loreTextKey": "ledger.page_07.lore",
+      "loreTextEn": "Internal Helix lab email authorizing Grey Bears to flood Green River Apartments with cheap tainted knockoffs to bankrupt independent growers.",
+      "loreTextVi": "Email nội bộ phòng lab Helix bật đèn xanh cho Gấu Xám tung hàng nhái pha tạp vào Chung cư Sông Xanh nhằm triệt hạ đối thủ độc lập.",
+      "implicatedNpcIds": [
+        "npc_boss_corp",
+        "npc_hero_grey_bears_leader",
+        "npc_story_detective"
+      ],
+      "journalAppSection": "meridian_ledger"
+    },
+    {
+      "id": "page_08",
+      "pageNumber": 8,
+      "districtId": "lighthouse_island",
+      "discoveryMethod": "story_quest_M36",
+      "puzzleHintKey": "ledger.page_08.hint",
+      "puzzleHintEn": "Given directly by Uncle Tam atop Lighthouse Island in M36.",
+      "titleKey": "ledger.page_08.title",
+      "titleEn": "The Night of the Fog",
+      "titleVi": "Đêm Sương Mù Ở Bến Tàu",
+      "loreTextKey": "ledger.page_08.lore",
+      "loreTextEn": "Uncle Tam's eyewitness confession proving Dr. Elena Voss and Lucia Valdoro jointly ordered the dockland sabotage that killed the protagonists' parents.",
+      "loreTextVi": "Lời chứng tận mắt của Chú Tám chứng minh Tiến sĩ Elena Voss và Lucia Valdoro đã bắt tay dàn dựng vụ tai nạn cảng hại chết cha mẹ nhóm bạn.",
+      "implicatedNpcIds": [
+        "npc_story_mentor",
+        "npc_boss_corp",
+        "npc_hero_lucia_valdoro"
+      ],
+      "journalAppSection": "meridian_ledger"
+    },
+    {
+      "id": "page_09",
+      "pageNumber": 9,
+      "districtId": "salt_rock_village",
+      "discoveryMethod": "legendary_fishing",
+      "puzzleHintKey": "ledger.page_09.hint",
+      "puzzleHintEn": "Pulled from a waterproof brass cylinder swallowed by the Legendary Saltrock Ghost Carp.",
+      "titleKey": "ledger.page_09.title",
+      "titleEn": "Saltrock Harbor Deed",
+      "titleVi": "Khế Ước Đất Làng Chài Đá Muối",
+      "loreTextKey": "ledger.page_09.lore",
+      "loreTextEn": "Original coastal land deeds proving Helix's planned luxury resort on Saltrock Village was built on forged signatures.",
+      "loreTextVi": "Giấy chủ quyền ven biển gốc chứng minh dự án khu nghỉ dưỡng của Helix tại Làng Chài dùng chữ ký giả.",
+      "implicatedNpcIds": [
+        "npc_hero_ong_bao",
+        "npc_hero_mayor_calloway"
+      ],
+      "journalAppSection": "meridian_ledger"
+    },
+    {
+      "id": "page_10",
+      "pageNumber": 10,
+      "districtId": "pine_forest_mine",
+      "discoveryMethod": "mine_safe_puzzle",
+      "puzzleHintKey": "ledger.page_10.hint",
+      "puzzleHintEn": "Unlocked inside the abandoned Pine Forest mine cart strongbox (Lockpick & Safe minigame).",
+      "titleKey": "ledger.page_10.title",
+      "titleEn": "The Prosecutor's Secret File",
+      "titleVi": "Hồ Sơ Mật Của Công Tố Viên",
+      "loreTextKey": "ledger.page_10.lore",
+      "loreTextEn": "Encrypted correspondence showing Mira Okonkwo secretly shielded Uncle Tam's family from an early federal sweep while building her case against Helix.",
+      "loreTextVi": "Thư mã hóa cho thấy Mira Okonkwo đã âm thầm che chắn cho gia đình Chú Tám khỏi đợt truy quét sớm trong khi gom bằng chứng đánh Helix.",
+      "implicatedNpcIds": [
+        "npc_story_lawyer",
+        "npc_story_detective"
+      ],
+      "journalAppSection": "meridian_ledger"
+    },
+    {
+      "id": "page_11",
+      "pageNumber": 11,
+      "districtId": "underground_network",
+      "discoveryMethod": "underground_market_puzzle",
+      "puzzleHintKey": "ledger.page_11.hint",
+      "puzzleHintEn": "Decoded from three glowing chalk ciphers in the abandoned Subway tunnels behind Selene's market.",
+      "titleKey": "ledger.page_11.title",
+      "titleEn": "Crossroads Balance Protocol",
+      "titleVi": "Giao Thức Cân Bằng Ngã Tư",
+      "loreTextKey": "ledger.page_11.lore",
+      "loreTextEn": "Selene Ardent's shadow ledger proving every faction boss owes at least one unpayable debt to the Underground Night Market.",
+      "loreTextVi": "Sổ mật của Selene Ardent chứng minh mọi ông trùm phe phái đều nợ Chợ Đêm Ngầm ít nhất một món nợ không thể trả.",
+      "implicatedNpcIds": [
+        "npc_boss_syndicate"
+      ],
+      "journalAppSection": "meridian_ledger"
+    },
+    {
+      "id": "page_12",
+      "pageNumber": 12,
+      "districtId": "golden_hills",
+      "discoveryMethod": "mansion_infiltration",
+      "puzzleHintKey": "ledger.page_12.hint",
+      "puzzleHintEn": "Lifted from Mayor Calloway's private golf-club locker during Act 4–5 Golden Hills gala.",
+      "titleKey": "ledger.page_12.title",
+      "titleEn": "The Final Signature",
+      "titleVi": "Chữ Ký Cuối Cùng",
+      "loreTextKey": "ledger.page_12.lore",
+      "loreTextEn": "The master counter-signed treaty uniting Helix, Lucia Valdoro, Calloway, and Kruger — the ultimate legal and political checkmate for Meridian Port.",
+      "loreTextVi": "Bản hiệp ước tổng có đủ chữ ký của Helix, Lucia Valdoro, Calloway và Kruger — quân bài chiếu hết tuyệt đối định đoạt số phận Cảng Meridian.",
+      "implicatedNpcIds": [
+        "npc_boss_corp",
+        "npc_hero_lucia_valdoro",
+        "npc_hero_mayor_calloway",
+        "npc_boss_cop"
+      ],
+      "journalAppSection": "meridian_ledger"
+    }
+  ]
+}

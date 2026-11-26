@@ -1,0 +1,166 @@
+{
+  "id": "dlg_day1_garage",
+  "version": "5.0.0",
+  "uiThemeId": "theme_cinematic_story",
+  "tone": "schedule_i_breaking_bad",
+  "entryNodeId": "n1_hung_intro",
+  "nodeCount": 3,
+  "nodes": [
+    {
+      "id": "n1_hung_intro",
+      "speakerNpcId": "npc_fixer_hung",
+      "portraitExpression": "smirk",
+      "textKey": "dlg.dlg_day1_garage.n1_hung_intro.text",
+      "textEn": "Rain's leaking through Uncle Tam's roof, the scooter's wheezing, and you owe the Valdoro Family fifteen grand by next week. Welcome to Meridian Port, kid.",
+      "textVi": "Mái gara Chú Tám dột như rây, chiếc scooter thì ho sặc sụa, còn tụi mày nợ nhà Valdoro 15 ngàn đô trong tuần này. Chào mừng tới Cảng Meridian!",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day1_garage.n1_hung_intro.c1",
+          "labelEn": "Where did Uncle Tam go? Tell me the truth.",
+          "labelVi": "Chú Tám đi đâu rồi? Nói thật đi.",
+          "nextNodeId": "n2_hung_ledger",
+          "effects": {
+            "trust": {
+              "npc_fixer_hung": 5
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day1_garage.n1_hung_intro.c2",
+          "labelEn": "Just fix the scooter and show me how Depots work.",
+          "labelVi": "Cứ sửa xe và chỉ tụi em cách chạy Depo trước đã.",
+          "nextNodeId": "n2_hung_ledger",
+          "effects": {
+            "trust": {},
+            "fame": 2,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_day1_garage.n1_hung_intro.c3",
+          "labelEn": "Fifteen grand? We'll make double with clean quality.",
+          "labelVi": "15 ngàn? Tụi em sẽ kiếm gấp đôi bằng hàng chất lượng cực phẩm.",
+          "nextNodeId": "n2_hung_ledger",
+          "effects": {
+            "trust": {
+              "npc_fixer_hung": 8
+            },
+            "fame": 4,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_hung_ledger",
+      "speakerNpcId": "npc_fixer_hung",
+      "portraitExpression": "serious",
+      "textKey": "dlg.dlg_day1_garage.n2_hung_ledger.text",
+      "textEn": "Tam tore twelve pages out of that Meridian Ledger before he vanished. Keep your head down, cook something purer than the street junk, and never answer the door after midnight.",
+      "textVi": "Chú mày xé 12 trang Sổ Cái Meridian trước khi biến mất. Cứ cúi đầu làm mẻ hàng tinh khiết hơn rác ngoài phố, và nhớ đừng mở cửa sau nửa đêm.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day1_garage.n2_hung_ledger.c1",
+          "labelEn": "Got it. First batch goes into the Mixing Station tonight.",
+          "labelVi": "Rõ rồi. Mẻ đầu tiên sẽ lên bàn trộn ngay tối nay.",
+          "nextNodeId": "n3_midnight_knock",
+          "effects": {
+            "trust": {
+              "npc_fixer_hung": 5
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day1_garage.n2_hung_ledger.c2",
+          "labelEn": "If Lucia Valdoro knocks, I'll answer with cash on the table.",
+          "labelVi": "Nếu Lucia Valdoro gõ cửa, em sẽ đặt tiền thẳng lên bàn.",
+          "nextNodeId": "n3_midnight_knock",
+          "effects": {
+            "trust": {},
+            "fame": 5,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n3_midnight_knock",
+      "speakerNpcId": "npc_hero_lucia_valdoro",
+      "portraitExpression": "cold",
+      "textKey": "dlg.dlg_day1_garage.n3_midnight_knock.text",
+      "textEn": "Midnight, nephews. My brother Aurelio is a patient gentleman. I am not. Three thousand now, or we take the garage and whatever is rotting under these floorboards.",
+      "textVi": "Nửa đêm rồi, mấy đứa cháu. Anh trai Aurelio của tôi là quý ông kiên nhẫn. Tôi thì không. Ba ngàn ngay bây giờ, hoặc chúng tôi lấy gara lẫn thứ giấu dưới tấm ván sàn này.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day1_garage.n3_midnight_knock.c1",
+          "labelEn": "Here's your $3,000. Tell Don Aurelio we pay in full next.",
+          "labelVi": "Cầm lấy $3,000. Nhắn Don Aurelio tụi tôi sẽ trả đủ phần còn lại.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {},
+            "fame": 5,
+            "reputation": {
+              "italian_mafia": 10
+            },
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day1_garage.n3_midnight_knock.c2",
+          "labelEn": "Take the cash and keep your boots off my uncle's floor.",
+          "labelVi": "Cầm tiền đi và bỏ giày ra khỏi sàn nhà chú tôi.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_hero_lucia_valdoro": -5
+            },
+            "fame": 8,
+            "reputation": {
+              "italian_mafia": -5
+            },
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_day1_garage.n3_midnight_knock.c3",
+          "labelEn": "Try a sample of our Blue Mist too — your Old Town clients will beg for it.",
+          "labelVi": "Cầm thêm mẫu Sương Lam này — khách Phố Cổ của cô sẽ phát cuồng đấy.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {},
+            "fame": 10,
+            "reputation": {
+              "italian_mafia": 15
+            },
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    }
+  ]
+}

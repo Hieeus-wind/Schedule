@@ -1,20 +1,22 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "5.0.0",
   "events": [
     {
       "id": "evt_storm_blackout",
       "nameKey": "event.evt_storm_blackout.name",
       "descKey": "event.evt_storm_blackout.desc",
       "category": "weather",
-      "severity": "high",
+      "severity": "emergency",
       "durationHours": 24,
       "affectedDistricts": [
-        "industrial_east",
-        "docks"
+        "forge_industrial",
+        "meridian_port",
+        "salt_rock_village",
+        "lighthouse_island"
       ],
       "cooldownDays": 5,
       "warning": {
-        "leadHours": 4,
+        "leadHours": 6,
         "titleKey": "event.evt_storm_blackout.warning.title",
         "bodyKey": "event.evt_storm_blackout.warning.body",
         "notificationTemplateId": "tpl_world_event_emergency"
@@ -24,8 +26,9 @@
         "bodyKey": "event.evt_storm_blackout.start.body",
         "effects": {
           "powerGrid": -1.0,
-          "cameraRisk": -0.4,
-          "travelSpeed": 0.8
+          "cameraRisk": -0.5,
+          "travelSpeed": 0.75,
+          "boatDanger": 1.8
         }
       },
       "updates": [
@@ -46,7 +49,8 @@
         "cleanupEffects": {
           "restoreDefaults": true
         }
-      }
+      },
+      "category12Storm": true
     },
     {
       "id": "evt_convoy_ambush",
@@ -56,8 +60,8 @@
       "severity": "high",
       "durationHours": 12,
       "affectedDistricts": [
-        "highway_strip",
-        "rail_yard"
+        "tin_slums",
+        "greenfield_farms"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -150,7 +154,7 @@
       "durationHours": 48,
       "affectedDistricts": [
         "downtown",
-        "residential_north"
+        "green_river_apts"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -196,7 +200,7 @@
       "durationHours": 72,
       "affectedDistricts": [
         "downtown",
-        "suburbs"
+        "maple_suburbs"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -241,8 +245,8 @@
       "severity": "high",
       "durationHours": 16,
       "affectedDistricts": [
-        "docks",
-        "sewers"
+        "meridian_port",
+        "underground_network"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -288,7 +292,7 @@
       "durationHours": 36,
       "affectedDistricts": [
         "old_town",
-        "chinatown_market"
+        "neon_strip"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -334,7 +338,7 @@
       "severity": "high",
       "durationHours": 24,
       "affectedDistricts": [
-        "industrial_east",
+        "forge_industrial",
         "downtown"
       ],
       "cooldownDays": 5,
@@ -380,7 +384,7 @@
       "severity": "high",
       "durationHours": 48,
       "affectedDistricts": [
-        "docks"
+        "meridian_port"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -471,7 +475,7 @@
       "severity": "high",
       "durationHours": 18,
       "affectedDistricts": [
-        "sewers",
+        "underground_network",
         "old_town"
       ],
       "cooldownDays": 5,
@@ -517,8 +521,8 @@
       "severity": "high",
       "durationHours": 10,
       "affectedDistricts": [
-        "industrial_east",
-        "rail_yard"
+        "forge_industrial",
+        "greenfield_farms"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -564,7 +568,7 @@
       "durationHours": 14,
       "affectedDistricts": [
         "downtown",
-        "suburbs"
+        "maple_suburbs"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -609,8 +613,8 @@
       "severity": "normal",
       "durationHours": 8,
       "affectedDistricts": [
-        "highway_strip",
-        "industrial_east"
+        "tin_slums",
+        "forge_industrial"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -655,8 +659,8 @@
       "severity": "normal",
       "durationHours": 20,
       "affectedDistricts": [
-        "residential_north",
-        "industrial_east"
+        "green_river_apts",
+        "forge_industrial"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -701,7 +705,7 @@
       "severity": "low",
       "durationHours": 24,
       "affectedDistricts": [
-        "docks"
+        "meridian_port"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -746,8 +750,8 @@
       "severity": "high",
       "durationHours": 48,
       "affectedDistricts": [
-        "docks",
-        "rail_yard"
+        "meridian_port",
+        "greenfield_farms"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -837,7 +841,7 @@
       "severity": "high",
       "durationHours": 36,
       "affectedDistricts": [
-        "chinatown_market",
+        "neon_strip",
         "downtown"
       ],
       "cooldownDays": 5,
@@ -883,7 +887,7 @@
       "severity": "normal",
       "durationHours": 48,
       "affectedDistricts": [
-        "suburbs",
+        "maple_suburbs",
         "downtown"
       ],
       "cooldownDays": 5,
@@ -929,7 +933,7 @@
       "severity": "normal",
       "durationHours": 24,
       "affectedDistricts": [
-        "highway_strip",
+        "tin_slums",
         "old_town"
       ],
       "cooldownDays": 5,
@@ -1020,9 +1024,9 @@
       "severity": "normal",
       "durationHours": 16,
       "affectedDistricts": [
-        "docks",
-        "sewers",
-        "rail_yard"
+        "meridian_port",
+        "underground_network",
+        "greenfield_farms"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -1112,7 +1116,7 @@
       "severity": "high",
       "durationHours": 12,
       "affectedDistricts": [
-        "industrial_east"
+        "forge_industrial"
       ],
       "cooldownDays": 5,
       "warning": {
@@ -1157,7 +1161,7 @@
       "severity": "normal",
       "durationHours": 10,
       "affectedDistricts": [
-        "sewers",
+        "underground_network",
         "old_town"
       ],
       "cooldownDays": 5,
@@ -1191,6 +1195,851 @@
       "end": {
         "titleKey": "event.evt_underground_fight_night.end.title",
         "summaryKey": "event.evt_underground_fight_night.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_mayoral_election_night",
+      "nameKey": "event.evt_mayoral_election_night.name",
+      "descKey": "event.evt_mayoral_election_night.desc",
+      "category": "story",
+      "severity": "emergency",
+      "durationHours": 24,
+      "affectedDistricts": [
+        "downtown",
+        "old_town",
+        "golden_hills"
+      ],
+      "cooldownDays": 14,
+      "warning": {
+        "leadHours": 6,
+        "titleKey": "event.evt_mayoral_election_night.warning.title",
+        "bodyKey": "event.evt_mayoral_election_night.warning.body",
+        "notificationTemplateId": "tpl_world_event_emergency"
+      },
+      "start": {
+        "titleKey": "event.evt_mayoral_election_night.start.title",
+        "bodyKey": "event.evt_mayoral_election_night.start.body",
+        "effects": {
+          "policePatrol": 1.6,
+          "bribeCost": 1.35,
+          "fameGain": 1.4
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 8,
+          "titleKey": "event.evt_mayoral_election_night.update1.title",
+          "bodyKey": "event.evt_mayoral_election_night.update1.body"
+        },
+        {
+          "offsetHours": 16,
+          "titleKey": "event.evt_mayoral_election_night.update2.title",
+          "bodyKey": "event.evt_mayoral_election_night.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_mayoral_election_night.end.title",
+        "summaryKey": "event.evt_mayoral_election_night.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_archbridge_lantern_fair",
+      "nameKey": "event.evt_archbridge_lantern_fair.name",
+      "descKey": "event.evt_archbridge_lantern_fair.desc",
+      "category": "festival",
+      "severity": "normal",
+      "durationHours": 36,
+      "affectedDistricts": [
+        "neon_strip",
+        "old_town"
+      ],
+      "cooldownDays": 7,
+      "warning": {
+        "leadHours": 4,
+        "titleKey": "event.evt_archbridge_lantern_fair.warning.title",
+        "bodyKey": "event.evt_archbridge_lantern_fair.warning.body",
+        "notificationTemplateId": "tpl_world_event_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_archbridge_lantern_fair.start.title",
+        "bodyKey": "event.evt_archbridge_lantern_fair.start.body",
+        "effects": {
+          "customerDemand": 1.7,
+          "footTraffic": 2.0,
+          "nightMarketStalls": 1.25
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 12,
+          "titleKey": "event.evt_archbridge_lantern_fair.update1.title",
+          "bodyKey": "event.evt_archbridge_lantern_fair.update1.body"
+        },
+        {
+          "offsetHours": 24,
+          "titleKey": "event.evt_archbridge_lantern_fair.update2.title",
+          "bodyKey": "event.evt_archbridge_lantern_fair.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_archbridge_lantern_fair.end.title",
+        "summaryKey": "event.evt_archbridge_lantern_fair.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_saltrock_fishing_frenzy",
+      "nameKey": "event.evt_saltrock_fishing_frenzy.name",
+      "descKey": "event.evt_saltrock_fishing_frenzy.desc",
+      "category": "maritime",
+      "severity": "normal",
+      "durationHours": 18,
+      "affectedDistricts": [
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "cooldownDays": 5,
+      "warning": {
+        "leadHours": 4,
+        "titleKey": "event.evt_saltrock_fishing_frenzy.warning.title",
+        "bodyKey": "event.evt_saltrock_fishing_frenzy.warning.body",
+        "notificationTemplateId": "tpl_world_event_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_saltrock_fishing_frenzy.start.title",
+        "bodyKey": "event.evt_saltrock_fishing_frenzy.start.body",
+        "effects": {
+          "fishBiteRate": 1.6,
+          "rareFishChance": 1.5
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 6,
+          "titleKey": "event.evt_saltrock_fishing_frenzy.update1.title",
+          "bodyKey": "event.evt_saltrock_fishing_frenzy.update1.body"
+        },
+        {
+          "offsetHours": 12,
+          "titleKey": "event.evt_saltrock_fishing_frenzy.update2.title",
+          "bodyKey": "event.evt_saltrock_fishing_frenzy.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_saltrock_fishing_frenzy.end.title",
+        "summaryKey": "event.evt_saltrock_fishing_frenzy.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_helix_supply_embargo",
+      "nameKey": "event.evt_helix_supply_embargo.name",
+      "descKey": "event.evt_helix_supply_embargo.desc",
+      "category": "faction",
+      "severity": "high",
+      "durationHours": 48,
+      "affectedDistricts": [
+        "downtown",
+        "forge_industrial",
+        "meadow_airfield"
+      ],
+      "cooldownDays": 10,
+      "warning": {
+        "leadHours": 6,
+        "titleKey": "event.evt_helix_supply_embargo.warning.title",
+        "bodyKey": "event.evt_helix_supply_embargo.warning.body",
+        "notificationTemplateId": "tpl_world_event_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_helix_supply_embargo.start.title",
+        "bodyKey": "event.evt_helix_supply_embargo.start.body",
+        "effects": {
+          "wholesalePrice": 1.45,
+          "auditRisk": 1.3
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 16,
+          "titleKey": "event.evt_helix_supply_embargo.update1.title",
+          "bodyKey": "event.evt_helix_supply_embargo.update1.body"
+        },
+        {
+          "offsetHours": 32,
+          "titleKey": "event.evt_helix_supply_embargo.update2.title",
+          "bodyKey": "event.evt_helix_supply_embargo.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_helix_supply_embargo.end.title",
+        "summaryKey": "event.evt_helix_supply_embargo.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_valdoro_sierra_skirmish",
+      "nameKey": "event.evt_valdoro_sierra_skirmish.name",
+      "descKey": "event.evt_valdoro_sierra_skirmish.desc",
+      "category": "faction",
+      "severity": "emergency",
+      "durationHours": 20,
+      "affectedDistricts": [
+        "old_town",
+        "greenfield_farms",
+        "green_river_apts"
+      ],
+      "cooldownDays": 8,
+      "warning": {
+        "leadHours": 4,
+        "titleKey": "event.evt_valdoro_sierra_skirmish.warning.title",
+        "bodyKey": "event.evt_valdoro_sierra_skirmish.warning.body",
+        "notificationTemplateId": "tpl_world_event_emergency"
+      },
+      "start": {
+        "titleKey": "event.evt_valdoro_sierra_skirmish.start.title",
+        "bodyKey": "event.evt_valdoro_sierra_skirmish.start.body",
+        "effects": {
+          "factionHeat": 25,
+          "policePatrol": 1.5,
+          "productDemand": 1.3
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 6,
+          "titleKey": "event.evt_valdoro_sierra_skirmish.update1.title",
+          "bodyKey": "event.evt_valdoro_sierra_skirmish.update1.body"
+        },
+        {
+          "offsetHours": 13,
+          "titleKey": "event.evt_valdoro_sierra_skirmish.update2.title",
+          "bodyKey": "event.evt_valdoro_sierra_skirmish.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_valdoro_sierra_skirmish.end.title",
+        "summaryKey": "event.evt_valdoro_sierra_skirmish.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_blueline_checkpoint_blitz",
+      "nameKey": "event.evt_blueline_checkpoint_blitz.name",
+      "descKey": "event.evt_blueline_checkpoint_blitz.desc",
+      "category": "law",
+      "severity": "emergency",
+      "durationHours": 16,
+      "affectedDistricts": [
+        "meridian_port",
+        "forge_industrial",
+        "tin_slums",
+        "downtown"
+      ],
+      "cooldownDays": 6,
+      "warning": {
+        "leadHours": 4,
+        "titleKey": "event.evt_blueline_checkpoint_blitz.warning.title",
+        "bodyKey": "event.evt_blueline_checkpoint_blitz.warning.body",
+        "notificationTemplateId": "tpl_law_raid_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_blueline_checkpoint_blitz.start.title",
+        "bodyKey": "event.evt_blueline_checkpoint_blitz.start.body",
+        "effects": {
+          "checkpointDensity": 2.2,
+          "vehicleSearchChance": 1.8,
+          "heatGain": 1.4
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 5,
+          "titleKey": "event.evt_blueline_checkpoint_blitz.update1.title",
+          "bodyKey": "event.evt_blueline_checkpoint_blitz.update1.body"
+        },
+        {
+          "offsetHours": 10,
+          "titleKey": "event.evt_blueline_checkpoint_blitz.update2.title",
+          "bodyKey": "event.evt_blueline_checkpoint_blitz.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_blueline_checkpoint_blitz.end.title",
+        "summaryKey": "event.evt_blueline_checkpoint_blitz.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_monthly_tax_audit_blitz",
+      "nameKey": "event.evt_monthly_tax_audit_blitz.name",
+      "descKey": "event.evt_monthly_tax_audit_blitz.desc",
+      "category": "finance",
+      "severity": "high",
+      "durationHours": 72,
+      "affectedDistricts": [
+        "downtown",
+        "golden_hills",
+        "old_town"
+      ],
+      "cooldownDays": 28,
+      "warning": {
+        "leadHours": 12,
+        "titleKey": "event.evt_monthly_tax_audit_blitz.warning.title",
+        "bodyKey": "event.evt_monthly_tax_audit_blitz.warning.body",
+        "notificationTemplateId": "tpl_world_event_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_monthly_tax_audit_blitz.start.title",
+        "bodyKey": "event.evt_monthly_tax_audit_blitz.start.body",
+        "effects": {
+          "auditRisk": 2.0,
+          "launderFee": 1.35,
+          "frontCapacityPenalty": 0.8
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 24,
+          "titleKey": "event.evt_monthly_tax_audit_blitz.update1.title",
+          "bodyKey": "event.evt_monthly_tax_audit_blitz.update1.body"
+        },
+        {
+          "offsetHours": 48,
+          "titleKey": "event.evt_monthly_tax_audit_blitz.update2.title",
+          "bodyKey": "event.evt_monthly_tax_audit_blitz.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_monthly_tax_audit_blitz.end.title",
+        "summaryKey": "event.evt_monthly_tax_audit_blitz.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_container_mystery_auction",
+      "nameKey": "event.evt_container_mystery_auction.name",
+      "descKey": "event.evt_container_mystery_auction.desc",
+      "category": "blackmarket",
+      "severity": "high",
+      "durationHours": 12,
+      "affectedDistricts": [
+        "meridian_port"
+      ],
+      "cooldownDays": 7,
+      "warning": {
+        "leadHours": 6,
+        "titleKey": "event.evt_container_mystery_auction.warning.title",
+        "bodyKey": "event.evt_container_mystery_auction.warning.body",
+        "notificationTemplateId": "tpl_world_event_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_container_mystery_auction.start.title",
+        "bodyKey": "event.evt_container_mystery_auction.start.body",
+        "effects": {
+          "auctionRareMachineChance": 1.6,
+          "dockTraffic": 1.4
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 4,
+          "titleKey": "event.evt_container_mystery_auction.update1.title",
+          "bodyKey": "event.evt_container_mystery_auction.update1.body"
+        },
+        {
+          "offsetHours": 8,
+          "titleKey": "event.evt_container_mystery_auction.update2.title",
+          "bodyKey": "event.evt_container_mystery_auction.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_container_mystery_auction.end.title",
+        "summaryKey": "event.evt_container_mystery_auction.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_underground_subway_rave",
+      "nameKey": "event.evt_underground_subway_rave.name",
+      "descKey": "event.evt_underground_subway_rave.desc",
+      "category": "underground",
+      "severity": "normal",
+      "durationHours": 14,
+      "affectedDistricts": [
+        "underground_network",
+        "neon_strip"
+      ],
+      "cooldownDays": 7,
+      "warning": {
+        "leadHours": 4,
+        "titleKey": "event.evt_underground_subway_rave.warning.title",
+        "bodyKey": "event.evt_underground_subway_rave.warning.body",
+        "notificationTemplateId": "tpl_world_event_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_underground_subway_rave.start.title",
+        "bodyKey": "event.evt_underground_subway_rave.start.body",
+        "effects": {
+          "customerDemand": 1.9,
+          "signalStrength": 0.0,
+          "undergroundPrice": 1.25
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 4,
+          "titleKey": "event.evt_underground_subway_rave.update1.title",
+          "bodyKey": "event.evt_underground_subway_rave.update1.body"
+        },
+        {
+          "offsetHours": 9,
+          "titleKey": "event.evt_underground_subway_rave.update2.title",
+          "bodyKey": "event.evt_underground_subway_rave.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_underground_subway_rave.end.title",
+        "summaryKey": "event.evt_underground_subway_rave.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_pine_forest_herb_bloom",
+      "nameKey": "event.evt_pine_forest_herb_bloom.name",
+      "descKey": "event.evt_pine_forest_herb_bloom.desc",
+      "category": "weather",
+      "severity": "normal",
+      "durationHours": 24,
+      "affectedDistricts": [
+        "pine_forest_mine",
+        "greenfield_farms"
+      ],
+      "cooldownDays": 8,
+      "warning": {
+        "leadHours": 4,
+        "titleKey": "event.evt_pine_forest_herb_bloom.warning.title",
+        "bodyKey": "event.evt_pine_forest_herb_bloom.warning.body",
+        "notificationTemplateId": "tpl_world_event_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_pine_forest_herb_bloom.start.title",
+        "bodyKey": "event.evt_pine_forest_herb_bloom.start.body",
+        "effects": {
+          "wildHerbYield": 2.0,
+          "rareSeedDrop": 1.5
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 8,
+          "titleKey": "event.evt_pine_forest_herb_bloom.update1.title",
+          "bodyKey": "event.evt_pine_forest_herb_bloom.update1.body"
+        },
+        {
+          "offsetHours": 16,
+          "titleKey": "event.evt_pine_forest_herb_bloom.update2.title",
+          "bodyKey": "event.evt_pine_forest_herb_bloom.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_pine_forest_herb_bloom.end.title",
+        "summaryKey": "event.evt_pine_forest_herb_bloom.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_airfield_charter_window",
+      "nameKey": "event.evt_airfield_charter_window.name",
+      "descKey": "event.evt_airfield_charter_window.desc",
+      "category": "economy",
+      "severity": "high",
+      "durationHours": 18,
+      "affectedDistricts": [
+        "meadow_airfield"
+      ],
+      "cooldownDays": 7,
+      "warning": {
+        "leadHours": 6,
+        "titleKey": "event.evt_airfield_charter_window.warning.title",
+        "bodyKey": "event.evt_airfield_charter_window.warning.body",
+        "notificationTemplateId": "tpl_world_event_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_airfield_charter_window.start.title",
+        "bodyKey": "event.evt_airfield_charter_window.start.body",
+        "effects": {
+          "exportPayout": 1.5,
+          "customsHeat": 1.25
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 6,
+          "titleKey": "event.evt_airfield_charter_window.update1.title",
+          "bodyKey": "event.evt_airfield_charter_window.update1.body"
+        },
+        {
+          "offsetHours": 12,
+          "titleKey": "event.evt_airfield_charter_window.update2.title",
+          "bodyKey": "event.evt_airfield_charter_window.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_airfield_charter_window.end.title",
+        "summaryKey": "event.evt_airfield_charter_window.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_grey_bears_turf_push",
+      "nameKey": "event.evt_grey_bears_turf_push.name",
+      "descKey": "event.evt_grey_bears_turf_push.desc",
+      "category": "crime",
+      "severity": "high",
+      "durationHours": 24,
+      "affectedDistricts": [
+        "green_river_apts",
+        "tin_slums",
+        "maple_suburbs"
+      ],
+      "cooldownDays": 6,
+      "warning": {
+        "leadHours": 4,
+        "titleKey": "event.evt_grey_bears_turf_push.warning.title",
+        "bodyKey": "event.evt_grey_bears_turf_push.warning.body",
+        "notificationTemplateId": "tpl_world_event_emergency"
+      },
+      "start": {
+        "titleKey": "event.evt_grey_bears_turf_push.start.title",
+        "bodyKey": "event.evt_grey_bears_turf_push.start.body",
+        "effects": {
+          "rivalAggression": 1.8,
+          "customerRetention": 0.75
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 8,
+          "titleKey": "event.evt_grey_bears_turf_push.update1.title",
+          "bodyKey": "event.evt_grey_bears_turf_push.update1.body"
+        },
+        {
+          "offsetHours": 16,
+          "titleKey": "event.evt_grey_bears_turf_push.update2.title",
+          "bodyKey": "event.evt_grey_bears_turf_push.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_grey_bears_turf_push.end.title",
+        "summaryKey": "event.evt_grey_bears_turf_push.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_hospital_overdose_alert",
+      "nameKey": "event.evt_hospital_overdose_alert.name",
+      "descKey": "event.evt_hospital_overdose_alert.desc",
+      "category": "law",
+      "severity": "high",
+      "durationHours": 24,
+      "affectedDistricts": [
+        "university_hospital",
+        "green_river_apts"
+      ],
+      "cooldownDays": 9,
+      "warning": {
+        "leadHours": 4,
+        "titleKey": "event.evt_hospital_overdose_alert.warning.title",
+        "bodyKey": "event.evt_hospital_overdose_alert.warning.body",
+        "notificationTemplateId": "tpl_law_raid_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_hospital_overdose_alert.start.title",
+        "bodyKey": "event.evt_hospital_overdose_alert.start.body",
+        "effects": {
+          "policePatrol": 1.4,
+          "purityDemand": 1.5,
+          "lowQualityPenalty": 2.0
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 8,
+          "titleKey": "event.evt_hospital_overdose_alert.update1.title",
+          "bodyKey": "event.evt_hospital_overdose_alert.update1.body"
+        },
+        {
+          "offsetHours": 16,
+          "titleKey": "event.evt_hospital_overdose_alert.update2.title",
+          "bodyKey": "event.evt_hospital_overdose_alert.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_hospital_overdose_alert.end.title",
+        "summaryKey": "event.evt_hospital_overdose_alert.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_golden_hills_charity_gala",
+      "nameKey": "event.evt_golden_hills_charity_gala.name",
+      "descKey": "event.evt_golden_hills_charity_gala.desc",
+      "category": "festival",
+      "severity": "normal",
+      "durationHours": 16,
+      "affectedDistricts": [
+        "golden_hills",
+        "downtown"
+      ],
+      "cooldownDays": 10,
+      "warning": {
+        "leadHours": 6,
+        "titleKey": "event.evt_golden_hills_charity_gala.warning.title",
+        "bodyKey": "event.evt_golden_hills_charity_gala.warning.body",
+        "notificationTemplateId": "tpl_world_event_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_golden_hills_charity_gala.start.title",
+        "bodyKey": "event.evt_golden_hills_charity_gala.start.body",
+        "effects": {
+          "vipDemand": 2.0,
+          "luxuryPrice": 1.4,
+          "policePatrol": 1.3
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 5,
+          "titleKey": "event.evt_golden_hills_charity_gala.update1.title",
+          "bodyKey": "event.evt_golden_hills_charity_gala.update1.body"
+        },
+        {
+          "offsetHours": 10,
+          "titleKey": "event.evt_golden_hills_charity_gala.update2.title",
+          "bodyKey": "event.evt_golden_hills_charity_gala.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_golden_hills_charity_gala.end.title",
+        "summaryKey": "event.evt_golden_hills_charity_gala.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_neon_rats_chopshop_sale",
+      "nameKey": "event.evt_neon_rats_chopshop_sale.name",
+      "descKey": "event.evt_neon_rats_chopshop_sale.desc",
+      "category": "blackmarket",
+      "severity": "normal",
+      "durationHours": 20,
+      "affectedDistricts": [
+        "tin_slums"
+      ],
+      "cooldownDays": 6,
+      "warning": {
+        "leadHours": 4,
+        "titleKey": "event.evt_neon_rats_chopshop_sale.warning.title",
+        "bodyKey": "event.evt_neon_rats_chopshop_sale.warning.body",
+        "notificationTemplateId": "tpl_world_event_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_neon_rats_chopshop_sale.start.title",
+        "bodyKey": "event.evt_neon_rats_chopshop_sale.start.body",
+        "effects": {
+          "vehicleUpgradeDiscount": 0.75,
+          "serialScrubSpeed": 1.35
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 6,
+          "titleKey": "event.evt_neon_rats_chopshop_sale.update1.title",
+          "bodyKey": "event.evt_neon_rats_chopshop_sale.update1.body"
+        },
+        {
+          "offsetHours": 13,
+          "titleKey": "event.evt_neon_rats_chopshop_sale.update2.title",
+          "bodyKey": "event.evt_neon_rats_chopshop_sale.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_neon_rats_chopshop_sale.end.title",
+        "summaryKey": "event.evt_neon_rats_chopshop_sale.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_river_bridge_maintenance",
+      "nameKey": "event.evt_river_bridge_maintenance.name",
+      "descKey": "event.evt_river_bridge_maintenance.desc",
+      "category": "economy",
+      "severity": "normal",
+      "durationHours": 18,
+      "affectedDistricts": [
+        "old_town",
+        "downtown",
+        "neon_strip"
+      ],
+      "cooldownDays": 8,
+      "warning": {
+        "leadHours": 4,
+        "titleKey": "event.evt_river_bridge_maintenance.warning.title",
+        "bodyKey": "event.evt_river_bridge_maintenance.warning.body",
+        "notificationTemplateId": "tpl_world_event_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_river_bridge_maintenance.start.title",
+        "bodyKey": "event.evt_river_bridge_maintenance.start.body",
+        "effects": {
+          "bridgeTrafficDelay": 1.5,
+          "boatDemand": 1.3
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 6,
+          "titleKey": "event.evt_river_bridge_maintenance.update1.title",
+          "bodyKey": "event.evt_river_bridge_maintenance.update1.body"
+        },
+        {
+          "offsetHours": 12,
+          "titleKey": "event.evt_river_bridge_maintenance.update2.title",
+          "bodyKey": "event.evt_river_bridge_maintenance.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_river_bridge_maintenance.end.title",
+        "summaryKey": "event.evt_river_bridge_maintenance.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_lighthouse_ghost_fog",
+      "nameKey": "event.evt_lighthouse_ghost_fog.name",
+      "descKey": "event.evt_lighthouse_ghost_fog.desc",
+      "category": "weather",
+      "severity": "high",
+      "durationHours": 16,
+      "affectedDistricts": [
+        "lighthouse_island",
+        "salt_rock_village",
+        "meridian_port"
+      ],
+      "cooldownDays": 6,
+      "warning": {
+        "leadHours": 4,
+        "titleKey": "event.evt_lighthouse_ghost_fog.warning.title",
+        "bodyKey": "event.evt_lighthouse_ghost_fog.warning.body",
+        "notificationTemplateId": "tpl_world_event_warning"
+      },
+      "start": {
+        "titleKey": "event.evt_lighthouse_ghost_fog.start.title",
+        "bodyKey": "event.evt_lighthouse_ghost_fog.start.body",
+        "effects": {
+          "visibility": 0.35,
+          "cameraRisk": -0.35,
+          "legendaryFishChance": 1.8
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 5,
+          "titleKey": "event.evt_lighthouse_ghost_fog.update1.title",
+          "bodyKey": "event.evt_lighthouse_ghost_fog.update1.body"
+        },
+        {
+          "offsetHours": 10,
+          "titleKey": "event.evt_lighthouse_ghost_fog.update2.title",
+          "bodyKey": "event.evt_lighthouse_ghost_fog.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_lighthouse_ghost_fog.end.title",
+        "summaryKey": "event.evt_lighthouse_ghost_fog.end.summary",
+        "cleanupEffects": {
+          "restoreDefaults": true
+        }
+      }
+    },
+    {
+      "id": "evt_meridian_syndicate_summit",
+      "nameKey": "event.evt_meridian_syndicate_summit.name",
+      "descKey": "event.evt_meridian_syndicate_summit.desc",
+      "category": "story",
+      "severity": "emergency",
+      "durationHours": 24,
+      "affectedDistricts": [
+        "meridian_port",
+        "underground_network",
+        "downtown"
+      ],
+      "cooldownDays": 14,
+      "warning": {
+        "leadHours": 6,
+        "titleKey": "event.evt_meridian_syndicate_summit.warning.title",
+        "bodyKey": "event.evt_meridian_syndicate_summit.warning.body",
+        "notificationTemplateId": "tpl_world_event_emergency"
+      },
+      "start": {
+        "titleKey": "event.evt_meridian_syndicate_summit.start.title",
+        "bodyKey": "event.evt_meridian_syndicate_summit.start.body",
+        "effects": {
+          "factionVolatility": 1.75,
+          "contractPayout": 1.5,
+          "heatGain": 1.3
+        }
+      },
+      "updates": [
+        {
+          "offsetHours": 8,
+          "titleKey": "event.evt_meridian_syndicate_summit.update1.title",
+          "bodyKey": "event.evt_meridian_syndicate_summit.update1.body"
+        },
+        {
+          "offsetHours": 16,
+          "titleKey": "event.evt_meridian_syndicate_summit.update2.title",
+          "bodyKey": "event.evt_meridian_syndicate_summit.update2.body"
+        }
+      ],
+      "end": {
+        "titleKey": "event.evt_meridian_syndicate_summit.end.title",
+        "summaryKey": "event.evt_meridian_syndicate_summit.end.summary",
         "cleanupEffects": {
           "restoreDefaults": true
         }

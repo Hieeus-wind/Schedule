@@ -1,0 +1,2983 @@
+{
+  "schemaVersion": "5.0.0",
+  "totalPropTypes": 162,
+  "lootableTrashBinCount": 4,
+  "defaultLodDistancesMeters": {
+    "LOD0": 25.0,
+    "LOD1": 65.0,
+    "LOD2": 120.0,
+    "cull": 180.0
+  },
+  "props": [
+    {
+      "id": "prop_trash_wheeled_plastic",
+      "nameKey": "prop.trash_wheeled_plastic.name",
+      "category": "trash_bin_lootable",
+      "trashBinType": "wheeled_plastic",
+      "modelId": "PROP_Trash_WheeledPlastic",
+      "allowedDistricts": [
+        "maple_suburbs",
+        "old_town",
+        "green_river_apts",
+        "tin_slums",
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "curb",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": true,
+      "hasHingedLid": true,
+      "lidPivotName": "Lid_Pivot",
+      "lootTableId": "dumpster",
+      "lootCooldownMinutes": 180,
+      "noiseLevel": 0.25
+    },
+    {
+      "id": "prop_trash_public_steel",
+      "nameKey": "prop.trash_public_steel.name",
+      "category": "trash_bin_lootable",
+      "trashBinType": "public_steel",
+      "modelId": "PROP_Trash_PublicSteel",
+      "allowedDistricts": [
+        "downtown",
+        "old_town",
+        "neon_strip",
+        "university_hospital",
+        "golden_hills"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": true,
+      "hasHingedLid": true,
+      "lidPivotName": "Lid_Pivot",
+      "lootTableId": "alley_stash",
+      "lootCooldownMinutes": 150,
+      "noiseLevel": 0.3
+    },
+    {
+      "id": "prop_trash_large_dumpster",
+      "nameKey": "prop.trash_large_dumpster.name",
+      "category": "trash_bin_lootable",
+      "trashBinType": "large_dumpster",
+      "modelId": "PROP_Trash_LargeDumpster",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums",
+        "green_river_apts",
+        "downtown",
+        "neon_strip"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "alley",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": true,
+      "hasHingedLid": true,
+      "lidPivotName": "Lid_Pivot",
+      "lootTableId": "dumpster",
+      "lootCooldownMinutes": 240,
+      "noiseLevel": 0.55
+    },
+    {
+      "id": "prop_trash_recycling_cluster",
+      "nameKey": "prop.trash_recycling_cluster.name",
+      "category": "trash_bin_lootable",
+      "trashBinType": "recycling_cluster",
+      "modelId": "PROP_Trash_RecyclingCluster",
+      "allowedDistricts": [
+        "downtown",
+        "university_hospital",
+        "maple_suburbs",
+        "green_river_apts",
+        "golden_hills"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "plaza",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": true,
+      "hasHingedLid": true,
+      "lidPivotName": "Lid_Pivot",
+      "lootTableId": "office_ruin",
+      "lootCooldownMinutes": 210,
+      "noiseLevel": 0.35
+    },
+    {
+      "id": "prop_streetlight_vintage_iron",
+      "nameKey": "prop.streetlight_vintage_iron.name",
+      "category": "lighting",
+      "modelId": "PROP_StreetlightVintageIron",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "salt_rock_village"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_streetlight_modern_led",
+      "nameKey": "prop.streetlight_modern_led.name",
+      "category": "lighting",
+      "modelId": "PROP_StreetlightModernLed",
+      "allowedDistricts": [
+        "downtown",
+        "golden_hills",
+        "university_hospital",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_streetlight_industrial_sodium",
+      "nameKey": "prop.streetlight_industrial_sodium.name",
+      "category": "lighting",
+      "modelId": "PROP_StreetlightIndustrialSodium",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_streetlight_wooden_rural",
+      "nameKey": "prop.streetlight_wooden_rural.name",
+      "category": "lighting",
+      "modelId": "PROP_StreetlightWoodenRural",
+      "allowedDistricts": [
+        "maple_suburbs",
+        "greenfield_farms",
+        "pine_forest_mine",
+        "golden_hills",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 5,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_bollard_light_modern",
+      "nameKey": "prop.bollard_light_modern.name",
+      "category": "lighting",
+      "modelId": "PROP_BollardLightModern",
+      "allowedDistricts": [
+        "downtown",
+        "golden_hills",
+        "university_hospital"
+      ],
+      "densityPerChunk": 10,
+      "placementRule": "plaza",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_neon_arch_portal",
+      "nameKey": "prop.neon_arch_portal.name",
+      "category": "lighting",
+      "modelId": "PROP_NeonArchPortal",
+      "allowedDistricts": [
+        "neon_strip"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "market_lane",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_night_market_lantern_pole",
+      "nameKey": "prop.night_market_lantern_pole.name",
+      "category": "lighting",
+      "modelId": "PROP_NightMarketLanternPole",
+      "allowedDistricts": [
+        "neon_strip",
+        "old_town"
+      ],
+      "densityPerChunk": 10,
+      "placementRule": "market_lane",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_string_lights_overhead",
+      "nameKey": "prop.string_lights_overhead.name",
+      "category": "lighting",
+      "modelId": "PROP_StringLightsOverhead",
+      "allowedDistricts": [
+        "old_town",
+        "neon_strip",
+        "salt_rock_village"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "market_lane",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_floodlight_tower_port",
+      "nameKey": "prop.floodlight_tower_port.name",
+      "category": "lighting",
+      "modelId": "PROP_FloodlightTowerPort",
+      "allowedDistricts": [
+        "meridian_port",
+        "forge_industrial",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_tunnel_amber_cage_lamp",
+      "nameKey": "prop.tunnel_amber_cage_lamp.name",
+      "category": "lighting",
+      "modelId": "PROP_TunnelAmberCageLamp",
+      "allowedDistricts": [
+        "underground_network"
+      ],
+      "densityPerChunk": 12,
+      "placementRule": "tunnel_wall",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_harbor_beacon_post",
+      "nameKey": "prop.harbor_beacon_post.name",
+      "category": "lighting",
+      "modelId": "PROP_HarborBeaconPost",
+      "allowedDistricts": [
+        "meridian_port",
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_garden_solar_stake_light",
+      "nameKey": "prop.garden_solar_stake_light.name",
+      "category": "lighting",
+      "modelId": "PROP_GardenSolarStakeLight",
+      "allowedDistricts": [
+        "maple_suburbs",
+        "golden_hills"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_bench_wood_slat",
+      "nameKey": "prop.bench_wood_slat.name",
+      "category": "seating",
+      "modelId": "PROP_BenchWoodSlat",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "maple_suburbs",
+        "greenfield_farms",
+        "pine_forest_mine",
+        "golden_hills"
+      ],
+      "densityPerChunk": 5,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "sit"
+    },
+    {
+      "id": "prop_bench_cast_iron_oldtown",
+      "nameKey": "prop.bench_cast_iron_oldtown.name",
+      "category": "seating",
+      "modelId": "PROP_BenchCastIronOldtown",
+      "allowedDistricts": [
+        "old_town",
+        "university_hospital"
+      ],
+      "densityPerChunk": 5,
+      "placementRule": "plaza",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "sit"
+    },
+    {
+      "id": "prop_bench_concrete_modern",
+      "nameKey": "prop.bench_concrete_modern.name",
+      "category": "seating",
+      "modelId": "PROP_BenchConcreteModern",
+      "allowedDistricts": [
+        "downtown",
+        "golden_hills"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "plaza",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "sit"
+    },
+    {
+      "id": "prop_picnic_table_timber",
+      "nameKey": "prop.picnic_table_timber.name",
+      "category": "seating",
+      "modelId": "PROP_PicnicTableTimber",
+      "allowedDistricts": [
+        "maple_suburbs",
+        "greenfield_farms",
+        "pine_forest_mine",
+        "salt_rock_village"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "plaza",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "sit"
+    },
+    {
+      "id": "prop_cafe_bistro_table_set",
+      "nameKey": "prop.cafe_bistro_table_set.name",
+      "category": "seating",
+      "modelId": "PROP_CafeBistroTableSet",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "neon_strip"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "sit"
+    },
+    {
+      "id": "prop_plastic_stool_cluster",
+      "nameKey": "prop.plastic_stool_cluster.name",
+      "category": "seating",
+      "modelId": "PROP_PlasticStoolCluster",
+      "allowedDistricts": [
+        "tin_slums",
+        "neon_strip",
+        "salt_rock_village"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "sit"
+    },
+    {
+      "id": "prop_wooden_crate_seat",
+      "nameKey": "prop.wooden_crate_seat.name",
+      "category": "seating",
+      "modelId": "PROP_WoodenCrateSeat",
+      "allowedDistricts": [
+        "meridian_port",
+        "forge_industrial",
+        "tin_slums"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "alley",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "sit"
+    },
+    {
+      "id": "prop_stone_fountain_plaza",
+      "nameKey": "prop.stone_fountain_plaza.name",
+      "category": "seating",
+      "modelId": "PROP_StoneFountainPlaza",
+      "allowedDistricts": [
+        "old_town",
+        "golden_hills",
+        "university_hospital"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "plaza",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_bronze_statue_pedestal",
+      "nameKey": "prop.bronze_statue_pedestal.name",
+      "category": "seating",
+      "modelId": "PROP_BronzeStatuePedestal",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "university_hospital"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "plaza",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_chess_table_park",
+      "nameKey": "prop.chess_table_park.name",
+      "category": "seating",
+      "modelId": "PROP_ChessTablePark",
+      "allowedDistricts": [
+        "old_town",
+        "green_river_apts",
+        "university_hospital"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "plaza",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "sit"
+    },
+    {
+      "id": "prop_gazebo_timber",
+      "nameKey": "prop.gazebo_timber.name",
+      "category": "seating",
+      "modelId": "PROP_GazeboTimber",
+      "allowedDistricts": [
+        "maple_suburbs",
+        "golden_hills"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "plaza",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_planter_box_concrete",
+      "nameKey": "prop.planter_box_concrete.name",
+      "category": "seating",
+      "modelId": "PROP_PlanterBoxConcrete",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "golden_hills"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_bus_stop_shelter_glass",
+      "nameKey": "prop.bus_stop_shelter_glass.name",
+      "category": "transit",
+      "modelId": "PROP_BusStopShelterGlass",
+      "allowedDistricts": [
+        "downtown",
+        "old_town",
+        "university_hospital",
+        "neon_strip",
+        "golden_hills"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "curb",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "fast_travel"
+    },
+    {
+      "id": "prop_bus_stop_bench_sign",
+      "nameKey": "prop.bus_stop_bench_sign.name",
+      "category": "transit",
+      "modelId": "PROP_BusStopBenchSign",
+      "allowedDistricts": [
+        "maple_suburbs",
+        "green_river_apts",
+        "tin_slums",
+        "forge_industrial",
+        "greenfield_farms",
+        "pine_forest_mine"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "curb",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "fast_travel"
+    },
+    {
+      "id": "prop_ferry_ticket_kiosk",
+      "nameKey": "prop.ferry_ticket_kiosk.name",
+      "category": "transit",
+      "modelId": "PROP_FerryTicketKiosk",
+      "allowedDistricts": [
+        "meridian_port",
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "waterfront",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "fast_travel"
+    },
+    {
+      "id": "prop_metro_entrance_stair",
+      "nameKey": "prop.metro_entrance_stair.name",
+      "category": "transit",
+      "modelId": "PROP_MetroEntranceStair",
+      "allowedDistricts": [
+        "downtown",
+        "neon_strip",
+        "underground_network"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "fast_travel"
+    },
+    {
+      "id": "prop_bike_rack_steel",
+      "nameKey": "prop.bike_rack_steel.name",
+      "category": "transit",
+      "modelId": "PROP_BikeRackSteel",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "maple_suburbs"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_taxi_stand_sign",
+      "nameKey": "prop.taxi_stand_sign.name",
+      "category": "transit",
+      "modelId": "PROP_TaxiStandSign",
+      "allowedDistricts": [
+        "downtown",
+        "neon_strip",
+        "old_town",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_parking_meter_single",
+      "nameKey": "prop.parking_meter_single.name",
+      "category": "transit",
+      "modelId": "PROP_ParkingMeterSingle",
+      "allowedDistricts": [
+        "downtown",
+        "old_town",
+        "neon_strip"
+      ],
+      "densityPerChunk": 10,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_parking_pay_kiosk",
+      "nameKey": "prop.parking_pay_kiosk.name",
+      "category": "transit",
+      "modelId": "PROP_ParkingPayKiosk",
+      "allowedDistricts": [
+        "downtown",
+        "university_hospital",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_traffic_light_pole",
+      "nameKey": "prop.traffic_light_pole.name",
+      "category": "transit",
+      "modelId": "PROP_TrafficLightPole",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_crosswalk_stripe_set",
+      "nameKey": "prop.crosswalk_stripe_set.name",
+      "category": "transit",
+      "modelId": "PROP_CrosswalkStripeSet",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "maple_suburbs"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_speed_bump_rubber",
+      "nameKey": "prop.speed_bump_rubber.name",
+      "category": "transit",
+      "modelId": "PROP_SpeedBumpRubber",
+      "allowedDistricts": [
+        "maple_suburbs",
+        "green_river_apts",
+        "university_hospital",
+        "golden_hills"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_helipad_windsock",
+      "nameKey": "prop.helipad_windsock.name",
+      "category": "transit",
+      "modelId": "PROP_HelipadWindsock",
+      "allowedDistricts": [
+        "meadow_airfield",
+        "golden_hills"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_atm_bank_kiosk",
+      "nameKey": "prop.atm_bank_kiosk.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_AtmBankKiosk",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "meridian_port",
+        "golden_hills"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "atm_bank"
+    },
+    {
+      "id": "prop_vending_machine_drinks",
+      "nameKey": "prop.vending_machine_drinks.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_VendingMachineDrinks",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "forge_industrial",
+        "meridian_port"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "vending_buy"
+    },
+    {
+      "id": "prop_vending_machine_snacks",
+      "nameKey": "prop.vending_machine_snacks.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_VendingMachineSnacks",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "green_river_apts"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "vending_buy"
+    },
+    {
+      "id": "prop_phone_charging_kiosk",
+      "nameKey": "prop.phone_charging_kiosk.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_PhoneChargingKiosk",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "meridian_port",
+        "tin_slums"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "charge_phone"
+    },
+    {
+      "id": "prop_public_payphone_booth",
+      "nameKey": "prop.public_payphone_booth.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_PublicPayphoneBooth",
+      "allowedDistricts": [
+        "old_town",
+        "tin_slums",
+        "meridian_port",
+        "neon_strip"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "burner_call"
+    },
+    {
+      "id": "prop_water_fountain_tap",
+      "nameKey": "prop.water_fountain_tap.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_WaterFountainTap",
+      "allowedDistricts": [
+        "maple_suburbs",
+        "old_town",
+        "university_hospital",
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "plaza",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "refill_water"
+    },
+    {
+      "id": "prop_newspaper_dispenser_box",
+      "nameKey": "prop.newspaper_dispenser_box.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_NewspaperDispenserBox",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "maple_suburbs"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "read_news"
+    },
+    {
+      "id": "prop_post_mailbox_blue",
+      "nameKey": "prop.post_mailbox_blue.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_PostMailboxBlue",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "maple_suburbs"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_residential_mailbox_post",
+      "nameKey": "prop.residential_mailbox_post.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_ResidentialMailboxPost",
+      "allowedDistricts": [
+        "maple_suburbs",
+        "greenfield_farms",
+        "golden_hills"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_parcel_locker_station",
+      "nameKey": "prop.parcel_locker_station.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_ParcelLockerStation",
+      "allowedDistricts": [
+        "downtown",
+        "green_river_apts",
+        "university_hospital"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "dropbox_access"
+    },
+    {
+      "id": "prop_ev_charger_pillar",
+      "nameKey": "prop.ev_charger_pillar.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_EvChargerPillar",
+      "allowedDistricts": [
+        "downtown",
+        "golden_hills",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "curb",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "recharge_vehicle"
+    },
+    {
+      "id": "prop_air_water_pump_station",
+      "nameKey": "prop.air_water_pump_station.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_AirWaterPumpStation",
+      "allowedDistricts": [
+        "forge_industrial",
+        "tin_slums",
+        "maple_suburbs"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "roadside",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "refill_water"
+    },
+    {
+      "id": "prop_community_notice_board",
+      "nameKey": "prop.community_notice_board.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_CommunityNoticeBoard",
+      "allowedDistricts": [
+        "old_town",
+        "green_river_apts",
+        "salt_rock_village",
+        "university_hospital"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "plaza",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "read_rumors"
+    },
+    {
+      "id": "prop_arcade_claw_machine_street",
+      "nameKey": "prop.arcade_claw_machine_street.name",
+      "category": "utility_interactive",
+      "modelId": "PROP_ArcadeClawMachineStreet",
+      "allowedDistricts": [
+        "neon_strip"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "market_lane",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "minigame_arcade"
+    },
+    {
+      "id": "prop_fire_hydrant_red",
+      "nameKey": "prop.fire_hydrant_red.name",
+      "category": "infrastructure",
+      "modelId": "PROP_FireHydrantRed",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "maple_suburbs",
+        "forge_industrial"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_electrical_transformer_box",
+      "nameKey": "prop.electrical_transformer_box.name",
+      "category": "infrastructure",
+      "modelId": "PROP_ElectricalTransformerBox",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_telecom_junction_cabinet",
+      "nameKey": "prop.telecom_junction_cabinet.name",
+      "category": "infrastructure",
+      "modelId": "PROP_TelecomJunctionCabinet",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "maple_suburbs"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_manhole_cover_iron",
+      "nameKey": "prop.manhole_cover_iron.name",
+      "category": "infrastructure",
+      "modelId": "PROP_ManholeCoverIron",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_storm_drain_grate",
+      "nameKey": "prop.storm_drain_grate.name",
+      "category": "infrastructure",
+      "modelId": "PROP_StormDrainGrate",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_utility_pole_wood_wires",
+      "nameKey": "prop.utility_pole_wood_wires.name",
+      "category": "infrastructure",
+      "modelId": "PROP_UtilityPoleWoodWires",
+      "allowedDistricts": [
+        "maple_suburbs",
+        "tin_slums",
+        "greenfield_farms",
+        "salt_rock_village"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_power_line_cable_span",
+      "nameKey": "prop.power_line_cable_span.name",
+      "category": "infrastructure",
+      "modelId": "PROP_PowerLineCableSpan",
+      "allowedDistricts": [
+        "tin_slums",
+        "maple_suburbs",
+        "forge_industrial"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "rooftop",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_cctv_camera_pole",
+      "nameKey": "prop.cctv_camera_pole.name",
+      "category": "infrastructure",
+      "modelId": "PROP_CctvCameraPole",
+      "allowedDistricts": [
+        "downtown",
+        "golden_hills",
+        "meridian_port",
+        "university_hospital",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_police_call_box",
+      "nameKey": "prop.police_call_box.name",
+      "category": "infrastructure",
+      "modelId": "PROP_PoliceCallBox",
+      "allowedDistricts": [
+        "downtown",
+        "old_town",
+        "university_hospital"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_concrete_jersey_barrier",
+      "nameKey": "prop.concrete_jersey_barrier.name",
+      "category": "infrastructure",
+      "modelId": "PROP_ConcreteJerseyBarrier",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums",
+        "meadow_airfield",
+        "tin_slums"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_steel_guardrail_segment",
+      "nameKey": "prop.steel_guardrail_segment.name",
+      "category": "infrastructure",
+      "modelId": "PROP_SteelGuardrailSegment",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums",
+        "meadow_airfield",
+        "golden_hills",
+        "pine_forest_mine"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_traffic_cone_orange",
+      "nameKey": "prop.traffic_cone_orange.name",
+      "category": "infrastructure",
+      "modelId": "PROP_TrafficConeOrange",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums",
+        "meadow_airfield",
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_construction_barricade_horse",
+      "nameKey": "prop.construction_barricade_horse.name",
+      "category": "infrastructure",
+      "modelId": "PROP_ConstructionBarricadeHorse",
+      "allowedDistricts": [
+        "forge_industrial",
+        "tin_slums",
+        "downtown"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_bollard_steel_fixed",
+      "nameKey": "prop.bollard_steel_fixed.name",
+      "category": "infrastructure",
+      "modelId": "PROP_BollardSteelFixed",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "meridian_port"
+      ],
+      "densityPerChunk": 10,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_outdoor_ac_compressor_ground",
+      "nameKey": "prop.outdoor_ac_compressor_ground.name",
+      "category": "infrastructure",
+      "modelId": "PROP_OutdoorAcCompressorGround",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "tin_slums",
+        "forge_industrial"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_propane_cage_rack",
+      "nameKey": "prop.propane_cage_rack.name",
+      "category": "infrastructure",
+      "modelId": "PROP_PropaneCageRack",
+      "allowedDistricts": [
+        "forge_industrial",
+        "tin_slums",
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_street_name_signpost",
+      "nameKey": "prop.street_name_signpost.name",
+      "category": "signage",
+      "modelId": "PROP_StreetNameSignpost",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "maple_suburbs",
+        "tin_slums",
+        "forge_industrial",
+        "meridian_port",
+        "salt_rock_village",
+        "greenfield_farms",
+        "golden_hills",
+        "university_hospital",
+        "neon_strip",
+        "lighthouse_island",
+        "pine_forest_mine",
+        "underground_network",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_stop_sign_octagonal",
+      "nameKey": "prop.stop_sign_octagonal.name",
+      "category": "signage",
+      "modelId": "PROP_StopSignOctagonal",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "maple_suburbs",
+        "greenfield_farms",
+        "pine_forest_mine",
+        "golden_hills"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_speed_limit_sign",
+      "nameKey": "prop.speed_limit_sign.name",
+      "category": "signage",
+      "modelId": "PROP_SpeedLimitSign",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "green_river_apts",
+        "neon_strip",
+        "university_hospital",
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums",
+        "meadow_airfield",
+        "maple_suburbs",
+        "greenfield_farms",
+        "pine_forest_mine",
+        "golden_hills"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_no_parking_sign",
+      "nameKey": "prop.no_parking_sign.name",
+      "category": "signage",
+      "modelId": "PROP_NoParkingSign",
+      "allowedDistricts": [
+        "downtown",
+        "old_town",
+        "university_hospital",
+        "golden_hills"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_one_way_arrow_sign",
+      "nameKey": "prop.one_way_arrow_sign.name",
+      "category": "signage",
+      "modelId": "PROP_OneWayArrowSign",
+      "allowedDistricts": [
+        "old_town",
+        "downtown",
+        "neon_strip"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_billboard_highway_large",
+      "nameKey": "prop.billboard_highway_large.name",
+      "category": "signage",
+      "modelId": "PROP_BillboardHighwayLarge",
+      "allowedDistricts": [
+        "downtown",
+        "forge_industrial",
+        "tin_slums",
+        "neon_strip"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "rooftop",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_a_frame_chalkboard_menu",
+      "nameKey": "prop.a_frame_chalkboard_menu.name",
+      "category": "signage",
+      "modelId": "PROP_AFrameChalkboardMenu",
+      "allowedDistricts": [
+        "old_town",
+        "neon_strip",
+        "downtown",
+        "salt_rock_village"
+      ],
+      "densityPerChunk": 5,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_neon_open_window_sign",
+      "nameKey": "prop.neon_open_window_sign.name",
+      "category": "signage",
+      "modelId": "PROP_NeonOpenWindowSign",
+      "allowedDistricts": [
+        "neon_strip",
+        "old_town",
+        "tin_slums"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_warning_high_voltage_sign",
+      "nameKey": "prop.warning_high_voltage_sign.name",
+      "category": "signage",
+      "modelId": "PROP_WarningHighVoltageSign",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meridian_port",
+        "underground_network"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_harbor_customs_sign",
+      "nameKey": "prop.harbor_customs_sign.name",
+      "category": "signage",
+      "modelId": "PROP_HarborCustomsSign",
+      "allowedDistricts": [
+        "meridian_port"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_private_property_gate_sign",
+      "nameKey": "prop.private_property_gate_sign.name",
+      "category": "signage",
+      "modelId": "PROP_PrivatePropertyGateSign",
+      "allowedDistricts": [
+        "golden_hills",
+        "greenfield_farms",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_trail_map_kiosk_wood",
+      "nameKey": "prop.trail_map_kiosk_wood.name",
+      "category": "signage",
+      "modelId": "PROP_TrailMapKioskWood",
+      "allowedDistricts": [
+        "pine_forest_mine",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "forest_trail",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_hospital_cross_wayfinder",
+      "nameKey": "prop.hospital_cross_wayfinder.name",
+      "category": "signage",
+      "modelId": "PROP_HospitalCrossWayfinder",
+      "allowedDistricts": [
+        "university_hospital"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_subway_line_map_board",
+      "nameKey": "prop.subway_line_map_board.name",
+      "category": "signage",
+      "modelId": "PROP_SubwayLineMapBoard",
+      "allowedDistricts": [
+        "underground_network"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "tunnel_wall",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_shipping_container_20ft_red",
+      "nameKey": "prop.shipping_container_20ft_red.name",
+      "category": "industrial_port",
+      "modelId": "PROP_ShippingContainer20ftRed",
+      "allowedDistricts": [
+        "meridian_port",
+        "forge_industrial"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_shipping_container_40ft_blue",
+      "nameKey": "prop.shipping_container_40ft_blue.name",
+      "category": "industrial_port",
+      "modelId": "PROP_ShippingContainer40ftBlue",
+      "allowedDistricts": [
+        "meridian_port",
+        "forge_industrial"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_shipping_container_yellow",
+      "nameKey": "prop.shipping_container_yellow.name",
+      "category": "industrial_port",
+      "modelId": "PROP_ShippingContainerYellow",
+      "allowedDistricts": [
+        "meridian_port",
+        "tin_slums"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_harbor_mooring_bollard",
+      "nameKey": "prop.harbor_mooring_bollard.name",
+      "category": "industrial_port",
+      "modelId": "PROP_HarborMooringBollard",
+      "allowedDistricts": [
+        "meridian_port",
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 10,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_dock_tire_fender",
+      "nameKey": "prop.dock_tire_fender.name",
+      "category": "industrial_port",
+      "modelId": "PROP_DockTireFender",
+      "allowedDistricts": [
+        "meridian_port",
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 12,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_wooden_cargo_pallet_stack",
+      "nameKey": "prop.wooden_cargo_pallet_stack.name",
+      "category": "industrial_port",
+      "modelId": "PROP_WoodenCargoPalletStack",
+      "allowedDistricts": [
+        "meridian_port",
+        "forge_industrial",
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_steel_oil_drum_55gal",
+      "nameKey": "prop.steel_oil_drum_55gal.name",
+      "category": "industrial_port",
+      "modelId": "PROP_SteelOilDrum55gal",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums",
+        "meadow_airfield",
+        "underground_network"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_ibc_chemical_tote_cage",
+      "nameKey": "prop.ibc_chemical_tote_cage.name",
+      "category": "industrial_port",
+      "modelId": "PROP_IbcChemicalToteCage",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meridian_port"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_cable_spool_wood_large",
+      "nameKey": "prop.cable_spool_wood_large.name",
+      "category": "industrial_port",
+      "modelId": "PROP_CableSpoolWoodLarge",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_forklift_parked_prop",
+      "nameKey": "prop.forklift_parked_prop.name",
+      "category": "industrial_port",
+      "modelId": "PROP_ForkliftParkedProp",
+      "allowedDistricts": [
+        "meridian_port",
+        "forge_industrial",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_industrial_pipe_manifold",
+      "nameKey": "prop.industrial_pipe_manifold.name",
+      "category": "industrial_port",
+      "modelId": "PROP_IndustrialPipeManifold",
+      "allowedDistricts": [
+        "forge_industrial",
+        "underground_network"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_steel_catwalk_stairs",
+      "nameKey": "prop.steel_catwalk_stairs.name",
+      "category": "industrial_port",
+      "modelId": "PROP_SteelCatwalkStairs",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meridian_port"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_scrap_metal_pile",
+      "nameKey": "prop.scrap_metal_pile.name",
+      "category": "industrial_port",
+      "modelId": "PROP_ScrapMetalPile",
+      "allowedDistricts": [
+        "tin_slums",
+        "forge_industrial"
+      ],
+      "densityPerChunk": 5,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_stacked_car_tires",
+      "nameKey": "prop.stacked_car_tires.name",
+      "category": "industrial_port",
+      "modelId": "PROP_StackedCarTires",
+      "allowedDistricts": [
+        "tin_slums",
+        "forge_industrial"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_chain_link_fence_panel",
+      "nameKey": "prop.chain_link_fence_panel.name",
+      "category": "industrial_port",
+      "modelId": "PROP_ChainLinkFencePanel",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meridian_port",
+        "tin_slums",
+        "meadow_airfield",
+        "green_river_apts"
+      ],
+      "densityPerChunk": 10,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_barbed_wire_gate",
+      "nameKey": "prop.barbed_wire_gate.name",
+      "category": "industrial_port",
+      "modelId": "PROP_BarbedWireGate",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meridian_port",
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_fuel_storage_tank_horiz",
+      "nameKey": "prop.fuel_storage_tank_horiz.name",
+      "category": "industrial_port",
+      "modelId": "PROP_FuelStorageTankHoriz",
+      "allowedDistricts": [
+        "forge_industrial",
+        "meadow_airfield",
+        "meridian_port"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_runway_edge_marker_light",
+      "nameKey": "prop.runway_edge_marker_light.name",
+      "category": "industrial_port",
+      "modelId": "PROP_RunwayEdgeMarkerLight",
+      "allowedDistricts": [
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 14,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_aircraft_wheel_chock_set",
+      "nameKey": "prop.aircraft_wheel_chock_set.name",
+      "category": "industrial_port",
+      "modelId": "PROP_AircraftWheelChockSet",
+      "allowedDistricts": [
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_baggage_cart_trolley",
+      "nameKey": "prop.baggage_cart_trolley.name",
+      "category": "industrial_port",
+      "modelId": "PROP_BaggageCartTrolley",
+      "allowedDistricts": [
+        "meadow_airfield"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_gantry_crane_base_bumper",
+      "nameKey": "prop.gantry_crane_base_bumper.name",
+      "category": "industrial_port",
+      "modelId": "PROP_GantryCraneBaseBumper",
+      "allowedDistricts": [
+        "meridian_port"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_life_preserver_ring_post",
+      "nameKey": "prop.life_preserver_ring_post.name",
+      "category": "industrial_port",
+      "modelId": "PROP_LifePreserverRingPost",
+      "allowedDistricts": [
+        "meridian_port",
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 5,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_wooden_pier_piling",
+      "nameKey": "prop.wooden_pier_piling.name",
+      "category": "coastal",
+      "modelId": "PROP_WoodenPierPiling",
+      "allowedDistricts": [
+        "meridian_port",
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 12,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_fishing_net_drying_frame",
+      "nameKey": "prop.fishing_net_drying_frame.name",
+      "category": "coastal",
+      "modelId": "PROP_FishingNetDryingFrame",
+      "allowedDistricts": [
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 5,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_crab_trap_cage_stack",
+      "nameKey": "prop.crab_trap_cage_stack.name",
+      "category": "coastal",
+      "modelId": "PROP_CrabTrapCageStack",
+      "allowedDistricts": [
+        "meridian_port",
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "waterfront",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "crab_trap_spot"
+    },
+    {
+      "id": "prop_wooden_rowboat_beached",
+      "nameKey": "prop.wooden_rowboat_beached.name",
+      "category": "coastal",
+      "modelId": "PROP_WoodenRowboatBeached",
+      "allowedDistricts": [
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_anchor_rusted_iron",
+      "nameKey": "prop.anchor_rusted_iron.name",
+      "category": "coastal",
+      "modelId": "PROP_AnchorRustedIron",
+      "allowedDistricts": [
+        "meridian_port",
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_fish_ice_cooler_box",
+      "nameKey": "prop.fish_ice_cooler_box.name",
+      "category": "coastal",
+      "modelId": "PROP_FishIceCoolerBox",
+      "allowedDistricts": [
+        "salt_rock_village",
+        "meridian_port"
+      ],
+      "densityPerChunk": 5,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_buoy_channel_marker",
+      "nameKey": "prop.buoy_channel_marker.name",
+      "category": "coastal",
+      "modelId": "PROP_BuoyChannelMarker",
+      "allowedDistricts": [
+        "meridian_port",
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_driftwood_log_cluster",
+      "nameKey": "prop.driftwood_log_cluster.name",
+      "category": "coastal",
+      "modelId": "PROP_DriftwoodLogCluster",
+      "allowedDistricts": [
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_coastal_boulder_mossy",
+      "nameKey": "prop.coastal_boulder_mossy.name",
+      "category": "coastal",
+      "modelId": "PROP_CoastalBoulderMossy",
+      "allowedDistricts": [
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_rope_coil_hemp",
+      "nameKey": "prop.rope_coil_hemp.name",
+      "category": "coastal",
+      "modelId": "PROP_RopeCoilHemp",
+      "allowedDistricts": [
+        "meridian_port",
+        "salt_rock_village",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_bait_bucket_plastic",
+      "nameKey": "prop.bait_bucket_plastic.name",
+      "category": "coastal",
+      "modelId": "PROP_BaitBucketPlastic",
+      "allowedDistricts": [
+        "salt_rock_village",
+        "meridian_port"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_lighthouse_foghorn_tower",
+      "nameKey": "prop.lighthouse_foghorn_tower.name",
+      "category": "coastal",
+      "modelId": "PROP_LighthouseFoghornTower",
+      "allowedDistricts": [
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_smuggler_crate_tarped",
+      "nameKey": "prop.smuggler_crate_tarped.name",
+      "category": "coastal",
+      "modelId": "PROP_SmugglerCrateTarped",
+      "allowedDistricts": [
+        "lighthouse_island",
+        "salt_rock_village",
+        "underground_network"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_sea_cave_lantern_stake",
+      "nameKey": "prop.sea_cave_lantern_stake.name",
+      "category": "coastal",
+      "modelId": "PROP_SeaCaveLanternStake",
+      "allowedDistricts": [
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "waterfront",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_market_stall_canopy_red",
+      "nameKey": "prop.market_stall_canopy_red.name",
+      "category": "market_neon",
+      "modelId": "PROP_MarketStallCanopyRed",
+      "allowedDistricts": [
+        "neon_strip",
+        "old_town",
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "market_lane",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_market_stall_canopy_blue",
+      "nameKey": "prop.market_stall_canopy_blue.name",
+      "category": "market_neon",
+      "modelId": "PROP_MarketStallCanopyBlue",
+      "allowedDistricts": [
+        "neon_strip",
+        "salt_rock_village",
+        "tin_slums"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "market_lane",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_street_food_cart_noodle",
+      "nameKey": "prop.street_food_cart_noodle.name",
+      "category": "market_neon",
+      "modelId": "PROP_StreetFoodCartNoodle",
+      "allowedDistricts": [
+        "neon_strip",
+        "old_town",
+        "tin_slums"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "market_lane",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "street_food_buy"
+    },
+    {
+      "id": "prop_produce_crate_display",
+      "nameKey": "prop.produce_crate_display.name",
+      "category": "market_neon",
+      "modelId": "PROP_ProduceCrateDisplay",
+      "allowedDistricts": [
+        "old_town",
+        "greenfield_farms",
+        "neon_strip"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "market_lane",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_velvet_rope_stanchion",
+      "nameKey": "prop.velvet_rope_stanchion.name",
+      "category": "market_neon",
+      "modelId": "PROP_VelvetRopeStanchion",
+      "allowedDistricts": [
+        "neon_strip",
+        "golden_hills",
+        "downtown"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_red_carpet_runner",
+      "nameKey": "prop.red_carpet_runner.name",
+      "category": "market_neon",
+      "modelId": "PROP_RedCarpetRunner",
+      "allowedDistricts": [
+        "neon_strip",
+        "golden_hills"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_neon_dragon_arch_sign",
+      "nameKey": "prop.neon_dragon_arch_sign.name",
+      "category": "market_neon",
+      "modelId": "PROP_NeonDragonArchSign",
+      "allowedDistricts": [
+        "neon_strip"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "market_lane",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_portable_generator_stall",
+      "nameKey": "prop.portable_generator_stall.name",
+      "category": "market_neon",
+      "modelId": "PROP_PortableGeneratorStall",
+      "allowedDistricts": [
+        "neon_strip",
+        "tin_slums",
+        "underground_network"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_folding_market_table",
+      "nameKey": "prop.folding_market_table.name",
+      "category": "market_neon",
+      "modelId": "PROP_FoldingMarketTable",
+      "allowedDistricts": [
+        "neon_strip",
+        "tin_slums",
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "market_lane",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_beer_keg_stack",
+      "nameKey": "prop.beer_keg_stack.name",
+      "category": "market_neon",
+      "modelId": "PROP_BeerKegStack",
+      "allowedDistricts": [
+        "old_town",
+        "neon_strip",
+        "meridian_port"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_patio_umbrella_table",
+      "nameKey": "prop.patio_umbrella_table.name",
+      "category": "market_neon",
+      "modelId": "PROP_PatioUmbrellaTable",
+      "allowedDistricts": [
+        "old_town",
+        "golden_hills",
+        "salt_rock_village"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "plaza",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_balloon_dart_booth_frame",
+      "nameKey": "prop.balloon_dart_booth_frame.name",
+      "category": "market_neon",
+      "modelId": "PROP_BalloonDartBoothFrame",
+      "allowedDistricts": [
+        "neon_strip"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "market_lane",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "minigame_balloon_dart"
+    },
+    {
+      "id": "prop_ring_toss_booth_frame",
+      "nameKey": "prop.ring_toss_booth_frame.name",
+      "category": "market_neon",
+      "modelId": "PROP_RingTossBoothFrame",
+      "allowedDistricts": [
+        "neon_strip"
+      ],
+      "densityPerChunk": 1,
+      "placementRule": "market_lane",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "minigame_ring_toss"
+    },
+    {
+      "id": "prop_dj_speaker_stack_street",
+      "nameKey": "prop.dj_speaker_stack_street.name",
+      "category": "market_neon",
+      "modelId": "PROP_DjSpeakerStackStreet",
+      "allowedDistricts": [
+        "neon_strip",
+        "underground_network"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "market_lane",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_white_picket_fence_seg",
+      "nameKey": "prop.white_picket_fence_seg.name",
+      "category": "rural_nature",
+      "modelId": "PROP_WhitePicketFenceSeg",
+      "allowedDistricts": [
+        "maple_suburbs"
+      ],
+      "densityPerChunk": 12,
+      "placementRule": "curb",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_wooden_post_rail_fence",
+      "nameKey": "prop.wooden_post_rail_fence.name",
+      "category": "rural_nature",
+      "modelId": "PROP_WoodenPostRailFence",
+      "allowedDistricts": [
+        "greenfield_farms",
+        "pine_forest_mine"
+      ],
+      "densityPerChunk": 12,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_hay_bale_round",
+      "nameKey": "prop.hay_bale_round.name",
+      "category": "rural_nature",
+      "modelId": "PROP_HayBaleRound",
+      "allowedDistricts": [
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_hay_bale_square_stack",
+      "nameKey": "prop.hay_bale_square_stack.name",
+      "category": "rural_nature",
+      "modelId": "PROP_HayBaleSquareStack",
+      "allowedDistricts": [
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_wooden_wagon_wheel",
+      "nameKey": "prop.wooden_wagon_wheel.name",
+      "category": "rural_nature",
+      "modelId": "PROP_WoodenWagonWheel",
+      "allowedDistricts": [
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_farm_water_trough",
+      "nameKey": "prop.farm_water_trough.name",
+      "category": "rural_nature",
+      "modelId": "PROP_FarmWaterTrough",
+      "allowedDistricts": [
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_scarecrow_post",
+      "nameKey": "prop.scarecrow_post.name",
+      "category": "rural_nature",
+      "modelId": "PROP_ScarecrowPost",
+      "allowedDistricts": [
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_tractor_parked_vintage",
+      "nameKey": "prop.tractor_parked_vintage.name",
+      "category": "rural_nature",
+      "modelId": "PROP_TractorParkedVintage",
+      "allowedDistricts": [
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "roadside",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_garden_hose_reel",
+      "nameKey": "prop.garden_hose_reel.name",
+      "category": "rural_nature",
+      "modelId": "PROP_GardenHoseReel",
+      "allowedDistricts": [
+        "maple_suburbs",
+        "golden_hills"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_lawn_gnome_ornament",
+      "nameKey": "prop.lawn_gnome_ornament.name",
+      "category": "rural_nature",
+      "modelId": "PROP_LawnGnomeOrnament",
+      "allowedDistricts": [
+        "maple_suburbs"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "sidewalk_edge",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_golf_flag_pin_cup",
+      "nameKey": "prop.golf_flag_pin_cup.name",
+      "category": "rural_nature",
+      "modelId": "PROP_GolfFlagPinCup",
+      "allowedDistricts": [
+        "golden_hills"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "plaza",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_pool_lounger_chair",
+      "nameKey": "prop.pool_lounger_chair.name",
+      "category": "rural_nature",
+      "modelId": "PROP_PoolLoungerChair",
+      "allowedDistricts": [
+        "golden_hills"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "plaza",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "sit"
+    },
+    {
+      "id": "prop_stacked_firewood_pile",
+      "nameKey": "prop.stacked_firewood_pile.name",
+      "category": "rural_nature",
+      "modelId": "PROP_StackedFirewoodPile",
+      "allowedDistricts": [
+        "pine_forest_mine",
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "forest_trail",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_campfire_stone_ring",
+      "nameKey": "prop.campfire_stone_ring.name",
+      "category": "rural_nature",
+      "modelId": "PROP_CampfireStoneRing",
+      "allowedDistricts": [
+        "pine_forest_mine",
+        "lighthouse_island"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "forest_trail",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_mine_cart_rusted_rail",
+      "nameKey": "prop.mine_cart_rusted_rail.name",
+      "category": "rural_nature",
+      "modelId": "PROP_MineCartRustedRail",
+      "allowedDistricts": [
+        "pine_forest_mine"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "forest_trail",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_mine_timber_support_beam",
+      "nameKey": "prop.mine_timber_support_beam.name",
+      "category": "rural_nature",
+      "modelId": "PROP_MineTimberSupportBeam",
+      "allowedDistricts": [
+        "pine_forest_mine"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "forest_trail",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_wild_herb_forage_patch",
+      "nameKey": "prop.wild_herb_forage_patch.name",
+      "category": "rural_nature",
+      "modelId": "PROP_WildHerbForagePatch",
+      "allowedDistricts": [
+        "pine_forest_mine",
+        "greenfield_farms"
+      ],
+      "densityPerChunk": 5,
+      "placementRule": "forest_trail",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "forage_herb"
+    },
+    {
+      "id": "prop_fallen_pine_log_mossy",
+      "nameKey": "prop.fallen_pine_log_mossy.name",
+      "category": "rural_nature",
+      "modelId": "PROP_FallenPineLogMossy",
+      "allowedDistricts": [
+        "pine_forest_mine"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "forest_trail",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_sewer_pipe_valve_wheel",
+      "nameKey": "prop.sewer_pipe_valve_wheel.name",
+      "category": "underground",
+      "modelId": "PROP_SewerPipeValveWheel",
+      "allowedDistricts": [
+        "underground_network"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "tunnel_wall",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_sewer_iron_grate_gate",
+      "nameKey": "prop.sewer_iron_grate_gate.name",
+      "category": "underground",
+      "modelId": "PROP_SewerIronGrateGate",
+      "allowedDistricts": [
+        "underground_network"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "tunnel_wall",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_subway_turnstile_rusted",
+      "nameKey": "prop.subway_turnstile_rusted.name",
+      "category": "underground",
+      "modelId": "PROP_SubwayTurnstileRusted",
+      "allowedDistricts": [
+        "underground_network"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "tunnel_wall",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_subway_tile_pillar",
+      "nameKey": "prop.subway_tile_pillar.name",
+      "category": "underground",
+      "modelId": "PROP_SubwayTilePillar",
+      "allowedDistricts": [
+        "underground_network"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "tunnel_wall",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_abandoned_subway_bench",
+      "nameKey": "prop.abandoned_subway_bench.name",
+      "category": "underground",
+      "modelId": "PROP_AbandonedSubwayBench",
+      "allowedDistricts": [
+        "underground_network"
+      ],
+      "densityPerChunk": 4,
+      "placementRule": "tunnel_wall",
+      "gpuInstanced": false,
+      "isInteractive": true,
+      "isLootable": false,
+      "interactionType": "sit"
+    },
+    {
+      "id": "prop_underground_water_pump",
+      "nameKey": "prop.underground_water_pump.name",
+      "category": "underground",
+      "modelId": "PROP_UndergroundWaterPump",
+      "allowedDistricts": [
+        "underground_network"
+      ],
+      "densityPerChunk": 3,
+      "placementRule": "tunnel_wall",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_blackmarket_crate_sealed",
+      "nameKey": "prop.blackmarket_crate_sealed.name",
+      "category": "underground",
+      "modelId": "PROP_BlackmarketCrateSealed",
+      "allowedDistricts": [
+        "underground_network",
+        "meridian_port"
+      ],
+      "densityPerChunk": 5,
+      "placementRule": "alley",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_cable_tray_overhead",
+      "nameKey": "prop.cable_tray_overhead.name",
+      "category": "underground",
+      "modelId": "PROP_CableTrayOverhead",
+      "allowedDistricts": [
+        "underground_network",
+        "forge_industrial"
+      ],
+      "densityPerChunk": 8,
+      "placementRule": "tunnel_wall",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_drainage_sluice_gate",
+      "nameKey": "prop.drainage_sluice_gate.name",
+      "category": "underground",
+      "modelId": "PROP_DrainageSluiceGate",
+      "allowedDistricts": [
+        "underground_network"
+      ],
+      "densityPerChunk": 2,
+      "placementRule": "tunnel_wall",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    },
+    {
+      "id": "prop_graffiti_stencil_arrow",
+      "nameKey": "prop.graffiti_stencil_arrow.name",
+      "category": "underground",
+      "modelId": "PROP_GraffitiStencilArrow",
+      "allowedDistricts": [
+        "underground_network",
+        "tin_slums"
+      ],
+      "densityPerChunk": 6,
+      "placementRule": "tunnel_wall",
+      "gpuInstanced": true,
+      "isInteractive": false,
+      "isLootable": false,
+      "interactionType": null
+    }
+  ],
+  "districtPropProfiles": [
+    {
+      "districtId": "old_town",
+      "maxPropsPerChunk": 65,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 48,
+      "trashBinPropIds": [
+        "prop_trash_wheeled_plastic",
+        "prop_trash_public_steel"
+      ]
+    },
+    {
+      "districtId": "downtown",
+      "maxPropsPerChunk": 65,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 46,
+      "trashBinPropIds": [
+        "prop_trash_public_steel",
+        "prop_trash_large_dumpster",
+        "prop_trash_recycling_cluster"
+      ]
+    },
+    {
+      "districtId": "green_river_apts",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 32,
+      "trashBinPropIds": [
+        "prop_trash_wheeled_plastic",
+        "prop_trash_large_dumpster",
+        "prop_trash_recycling_cluster"
+      ]
+    },
+    {
+      "districtId": "maple_suburbs",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 26,
+      "trashBinPropIds": [
+        "prop_trash_wheeled_plastic",
+        "prop_trash_recycling_cluster"
+      ]
+    },
+    {
+      "districtId": "tin_slums",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 36,
+      "trashBinPropIds": [
+        "prop_trash_wheeled_plastic",
+        "prop_trash_large_dumpster"
+      ]
+    },
+    {
+      "districtId": "forge_industrial",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 38,
+      "trashBinPropIds": [
+        "prop_trash_large_dumpster"
+      ]
+    },
+    {
+      "districtId": "meridian_port",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 48,
+      "trashBinPropIds": [
+        "prop_trash_large_dumpster"
+      ]
+    },
+    {
+      "districtId": "salt_rock_village",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 27,
+      "trashBinPropIds": []
+    },
+    {
+      "districtId": "greenfield_farms",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 26,
+      "trashBinPropIds": [
+        "prop_trash_wheeled_plastic"
+      ]
+    },
+    {
+      "districtId": "golden_hills",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 30,
+      "trashBinPropIds": [
+        "prop_trash_public_steel",
+        "prop_trash_recycling_cluster"
+      ]
+    },
+    {
+      "districtId": "university_hospital",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 41,
+      "trashBinPropIds": [
+        "prop_trash_public_steel",
+        "prop_trash_recycling_cluster"
+      ]
+    },
+    {
+      "districtId": "neon_strip",
+      "maxPropsPerChunk": 65,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 53,
+      "trashBinPropIds": [
+        "prop_trash_public_steel",
+        "prop_trash_large_dumpster"
+      ]
+    },
+    {
+      "districtId": "lighthouse_island",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 21,
+      "trashBinPropIds": []
+    },
+    {
+      "districtId": "pine_forest_mine",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 16,
+      "trashBinPropIds": []
+    },
+    {
+      "districtId": "underground_network",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 20,
+      "trashBinPropIds": []
+    },
+    {
+      "districtId": "meadow_airfield",
+      "maxPropsPerChunk": 45,
+      "gpuInstancingBatching": true,
+      "allowedPropCount": 26,
+      "trashBinPropIds": []
+    }
+  ]
+}

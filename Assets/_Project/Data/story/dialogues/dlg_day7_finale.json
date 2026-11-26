@@ -1,0 +1,106 @@
+{
+  "id": "dlg_day7_finale",
+  "version": "5.0.0",
+  "uiThemeId": "theme_cinematic_story",
+  "tone": "peaky_blinders_breaking_bad_finale",
+  "entryNodeId": "n1_boardroom_showdown",
+  "nodeCount": 2,
+  "nodes": [
+    {
+      "id": "n1_boardroom_showdown",
+      "speakerNpcId": "npc_boss_corp",
+      "portraitExpression": "icy",
+      "textKey": "dlg.dlg_day7_finale.n1_boardroom_showdown.text",
+      "textEn": "Impressive. You killed my jammers, stopped Lucia's convoy on the Steel Bridge, and walked into my boardroom holding the Meridian Ledger. Now tell this room: what are you — saints, gangsters, or businessmen?",
+      "textVi": "Ấn tượng đấy. Cậu tắt máy gây nhiễu, chặn đoàn xe Lucia trên Cầu Thép và bước vào phòng hội đồng với Sổ Cái Meridian. Giờ nói cho cả phòng nghe: các cậu là thánh nhân, trùm giang hồ hay doanh nhân?",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day7_finale.n1_boardroom_showdown.c1",
+          "labelEn": "We're the people who own Meridian tonight. Put down your pens.",
+          "labelVi": "Tụi tôi là kẻ làm chủ Meridian đêm nay. Đặt bút xuống đi.",
+          "nextNodeId": "n2_lucia_last_word",
+          "effects": {
+            "trust": {},
+            "fame": 20,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day7_finale.n1_boardroom_showdown.c2",
+          "labelEn": "We're Uncle Tam's family — and your ten-year lie ends right here.",
+          "labelVi": "Tụi tôi là gia đình Chú Tám — và lời dối trá 10 năm của bà kết thúc tại đây.",
+          "nextNodeId": "n2_lucia_last_word",
+          "effects": {
+            "trust": {
+              "npc_story_mentor": 20
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c3",
+          "labelKey": "dlg.dlg_day7_finale.n1_boardroom_showdown.c3",
+          "labelEn": "Let's hear your final offer before the cameras go live.",
+          "labelVi": "Nghe giá cuối của bà trước khi sóng truyền hình bật lên nào.",
+          "nextNodeId": "n2_lucia_last_word",
+          "effects": {
+            "trust": {},
+            "fame": 0,
+            "reputation": {
+              "corporate_syndicate": 10
+            },
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_lucia_last_word",
+      "speakerNpcId": "npc_hero_lucia_valdoro",
+      "portraitExpression": "defiant",
+      "textKey": "dlg.dlg_day7_finale.n2_lucia_last_word.text",
+      "textEn": "Burn that book and take the throne, or hand it to the press and watch the whole port collapse. Make your verdict, little cousin.",
+      "textVi": "Đốt cuốn sổ đó mà lên ngôi, hoặc đưa cho báo chí rồi nhìn cả bến cảng sụp đổ. Đưa ra phán quyết đi.",
+      "choices": [
+        {
+          "id": "c1",
+          "labelKey": "dlg.dlg_day7_finale.n2_lucia_last_word.c1",
+          "labelEn": "Proceed to the Family's Verdict.",
+          "labelVi": "Tiến hành Phán quyết của Gia đình.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {},
+            "fame": 15,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        },
+        {
+          "id": "c2",
+          "labelKey": "dlg.dlg_day7_finale.n2_lucia_last_word.c2",
+          "labelEn": "Turn to Uncle Tam for one last nod.",
+          "labelVi": "Nhìn sang Chú Tám gật đầu lần cuối.",
+          "nextNodeId": null,
+          "effects": {
+            "trust": {
+              "npc_story_mentor": 15
+            },
+            "fame": 0,
+            "reputation": {},
+            "setsFlags": [],
+            "heatDelta": 0
+          }
+        }
+      ]
+    }
+  ]
+}
